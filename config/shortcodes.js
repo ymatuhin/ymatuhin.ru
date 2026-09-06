@@ -44,3 +44,18 @@ export async function mediaImageShortcode(
 
   return `<figure${figureClass}>${wrappedIfNeeded}${captionHtml}</figure>`;
 }
+
+// og:image / twitter:image / schema.org: один JPEG ≤1200px вместо сырого оригинала.
+// AVIF/WebP краулеры соцсетей поддерживают нестабильно, поэтому только JPEG.
+export async function ogImageFilter(path) {
+  if (!path) return '';
+  const source = `./public/assets/img/${path}`;
+  const metadata = await Image(source, {
+    widths: [1200],
+    formats: ['jpeg'],
+    outputDir: './.cache/eleventy-img/',
+    urlPath: '/assets/img-optimized/',
+    sharpJpegOptions: { quality: 82, mozjpeg: true },
+  });
+  return metadata.jpeg[0].url;
+}

@@ -8,6 +8,7 @@ tags:
   - non-development
   - lifehacks
   - macos
+  - archive
 image:
   path: mac/dialog.png
   alt: Диалог смены расширения у файла в Mac OS
@@ -30,10 +31,10 @@ controls__».
 
 {% mediaImage "mac/dialog.gif", "Mac OS — смена расширения файла через клавиатуру" %}
 
-Я пользуюсь маком уже полтора года, и только сегодня узнал как изменить это поведение. Удивляюсь только почему
+Я пользуюсь маком уже полтора года, и только сегодня узнал, как изменить это поведение. Удивляюсь только почему
 разработчики не включили эту настройку по умолчанию.
 
 ## Дополнение от 17.11.2015
 
 В OS X доступно сочетание клавиш `CMD + D` для нажатия на кнопку «Don't Save». Спасибо `zencoder`
-за [комментарий](https://disqus.com/home/discussion/ymatuhin/mac_os_95/#comment-2364464096){:rel='nofollow'}.
+за [комментарий](https://disqus.com/home/discussion/ymatuhin/mac_os_95/#comment-2364464096){rel="nofollow"}.

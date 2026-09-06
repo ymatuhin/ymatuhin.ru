@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вариант B — Журнал · ymatuhin.ru</title>
+<link rel="stylesheet" href="/design-variants/_tokens.css">
+<style>
+html{background:var(--crust)}
+body{min-height:100vh}
+.wrap{padding-inline:clamp(20px,4vw,64px)}
+
+/* ---------- top bar ---------- */
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;border-bottom:var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--crust) 85%,transparent);backdrop-filter:blur(12px);z-index:5}
+.bar__logo svg{height:16px;width:auto;display:block}
+.bar__logo svg path{fill:var(--accent)}
+.bar nav{display:flex;gap:28px;font-size:16px}
+.bar nav a{color:var(--subtext)}.bar nav a:hover,.bar nav a.is-active{color:var(--text)}
+.bar__right{justify-self:end;display:flex;gap:20px;font-size:16px;color:var(--subtext)}
+.bar__right a:hover{color:var(--accent)}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(48px,8vw,112px) 48px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end;border-bottom:var(--line)}
+.hero h1{font-size:clamp(48px,7.6vw,112px);line-height:.94;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero__lede{font-size:20px;line-height:30px;color:var(--subtext);max-width:44ch}
+.hero__lede a{color:var(--text);border-bottom:1px solid var(--surface1)}
+.hero__lede a:hover{color:var(--accent);border-color:var(--accent)}
+.hero__facts{display:flex;gap:28px;margin-top:28px;font-size:15px;line-height:22px;color:var(--overlay0)}
+.hero__facts b{display:block;font-weight:400;color:var(--text)}
+
+/* ticker */
+.ticker{overflow:hidden;border-bottom:var(--line);height:44px;display:flex;align-items:center;color:var(--subtext);font-size:15px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker__track{display:flex;gap:40px;white-space:nowrap;animation:tick 60s linear infinite;padding-left:40px}
+.ticker__track span::before{content:"·";color:var(--accent);margin-right:40px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- featured full-bleed ---------- */
+.feat{position:relative;min-height:720px;display:grid;align-items:end;border-bottom:var(--line);overflow:hidden}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transform:scale(1.02);transition:transform 1.2s ease}
+.feat:hover img{transform:scale(1.06)}
+.feat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,27,.2) 0%,rgba(17,17,27,.55) 50%,rgba(17,17,27,.96) 100%)}
+.feat__body{position:relative;z-index:1;padding-block:64px;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:48px;align-items:end}
+.feat__kicker{display:flex;gap:16px;font-size:15px;color:var(--subtext);margin-bottom:18px}
+.feat__kicker b{font-weight:400;color:var(--accent)}
+.feat h2{font-size:clamp(36px,5vw,72px);line-height:1.02;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+.feat p{font-size:18px;line-height:28px;color:var(--subtext);margin-bottom:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;background:var(--accent);color:#11111b;font-weight:600}
+.btn:hover{filter:brightness(1.08)}
+.btn--ghost{background:transparent;color:var(--text);border:1px solid var(--surface1)}
+.btn--ghost:hover{border-color:var(--accent);color:var(--accent);filter:none}
+
+/* ---------- fresh ---------- */
+.sec{padding-block:64px;border-bottom:var(--line)}
+.sec__head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:36px}
+.sec__head h2{font-size:15px;font-weight:400;color:var(--overlay0)}
+.sec__head a{font-size:15px;color:var(--subtext)}.sec__head a:hover{color:var(--accent)}
+.fresh{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.post{display:grid;gap:16px}
+.post__cover{aspect-ratio:4/3;overflow:hidden;border-radius:12px;background:var(--base);border:var(--line)}
+.post__cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.post:hover .post__cover img{transform:scale(1.04)}
+.post time{font-size:14px;color:var(--overlay0)}
+.post h3{font-size:26px;line-height:32px;letter-spacing:-.015em;font-weight:600}
+.post:hover h3{color:var(--accent)}
+.post p{color:var(--subtext);font-size:16px;line-height:25px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--overlay0)}
+.tags a:hover{color:var(--accent)}
+
+/* ---------- archive ---------- */
+.arch{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.arch__aside{position:sticky;top:96px;align-self:start}
+.arch__aside h2{font-size:40px;line-height:44px;letter-spacing:-.03em;font-weight:600;margin-bottom:16px;text-wrap:balance}
+.arch__aside p{color:var(--subtext);margin-bottom:24px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters a{font-size:14px;padding:5px 12px;border:var(--line);border-radius:999px;color:var(--subtext)}
+.filters a.is-active,.filters a:hover{border-color:var(--accent);color:var(--accent)}
+.list{border-top:var(--line)}
+.list a{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:baseline;padding:18px 0;border-bottom:var(--line);color:var(--text)}
+.list a:hover{color:var(--accent)}
+.list time,.list span{font-size:14px;color:var(--overlay0)}
+.list a:hover time,.list a:hover span{color:var(--subtext)}
+.list b{font-weight:400;font-size:19px;line-height:27px}
+.list a.is-year{grid-template-columns:1fr;padding:32px 0 10px;border-bottom:0;color:var(--overlay0);font-size:14px;pointer-events:none}
+.list__more{display:flex;justify-content:center;padding-top:32px}
+
+/* ---------- projects ---------- */
+.projects{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(360px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-inline:calc(-1 * clamp(20px,4vw,64px));padding-inline:clamp(20px,4vw,64px);scrollbar-width:none}
+.proj{scroll-snap-align:start;aspect-ratio:16/10;border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;background:var(--base);border:var(--line);position:relative;overflow:hidden}
+.proj:hover{border-color:var(--accent)}
+.proj::before{content:"";position:absolute;inset:auto -20% -40% auto;width:70%;aspect-ratio:1;border-radius:50%;background:var(--c,var(--accent));opacity:.12;filter:blur(40px)}
+.proj small{font-size:14px;color:var(--overlay0)}
+.proj b{font-size:26px;line-height:32px;letter-spacing:-.02em;font-weight:600;display:block;margin-bottom:8px}
+.proj span{color:var(--subtext);font-size:16px;line-height:24px}
+.proj i{font-style:normal;color:var(--c,var(--accent));font-size:15px}
+
+/* ---------- contact + footer ---------- */
+.cta{padding-block:96px;text-align:left;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:48px;align-items:end;border-bottom:var(--line)}
+.cta h2{font-size:clamp(40px,7vw,104px);line-height:.95;letter-spacing:-.04em;font-weight:600}
+.cta h2 a{color:var(--accent)}
+.cta h2 a:hover{text-decoration:underline;text-underline-offset:.08em;text-decoration-thickness:.04em}
+.cta__links{display:grid;gap:10px;font-size:18px}
+.cta__links a{display:flex;justify-content:space-between;padding:12px 0;border-bottom:var(--line);color:var(--text)}
+.cta__links a:hover{color:var(--accent)}
+.cta__links span{color:var(--overlay0);font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:24px;padding-block:24px;font-size:14px;color:var(--overlay0)}
+.foot a{color:var(--subtext)}.foot a:hover{color:var(--accent)}
+
+@media (max-width:1000px){
+  .bar{grid-template-columns:1fr auto}.bar nav{display:none}
+  .hero,.feat__body,.arch,.cta{grid-template-columns:1fr}
+  .fresh{grid-template-columns:1fr}
+  .arch__aside{position:static}
+  .list a{grid-template-columns:1fr;gap:4px}
+  .hero__facts{flex-wrap:wrap}
+  .feat{min-height:560px}
+  .projects{grid-auto-columns:minmax(300px,1fr)}
+  .foot{flex-direction:column}
+  .bar__right{gap:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="bar wrap">
+  <a class="bar__logo" href="/" aria-label="Юра Матюхин — главная"><svg fill="none" width="128" height="16" viewBox="0 0 259 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" >   <clipPath id="a">     <path d="m0 0h259v32h-259z"/>   </clipPath>   <g clip-path="url(#a)" >     <path       d="m234.262 27.8376-.004 3.849h.004-3.983v-31.32869h3.58l20.946 24.83919v-24.83919h3.983v31.32869h-3.352l-3.272-3.849-17.902-21.12444z"/>     <path d="m252.162 27.8374 3.277 3.849h-21.179v-3.849z" fill-opacity=".25"/>     <path d="m218.699 31.6866v-31.32869h3.983v31.32869z"/>     <path       d="m207.115 16.6936v-16.33569h3.985v31.32869h-3.985v-11.1441h-21.131v11.1441h-3.984v-31.32869h3.984v16.33569z"/>     <path       d="m149.876 4.20686v13.47134c0 2.8196.893 5.2811 2.636 7.3846 1.742 2.1035 4.288 3.1776 7.638 3.1776s5.941-1.0741 7.684-3.1776c1.742-2.1035 2.591-4.565 2.591-7.3846v-13.47134-3.84895h3.975v17.23079c0 4.0279-1.25 7.4293-3.796 10.2042-2.547 2.8196-6.031 4.207-10.454 4.207-4.422 0-7.907-1.3874-10.453-4.207-2.546-2.7749-3.797-6.1763-3.797-10.2042v-17.23079h3.976z"/>     <path d="m149.875.35791h20.549v3.84895h-20.549z" fill-opacity=".25"/>     <path d="m110 .35791h29.8v3.84895h-12.906v27.47974h-3.988v-27.47974h-12.906z"/>     <path d="m84.9238 31.6864 2.0764-3.849h21.4878l2.086 3.849z"/>     <path       d="m110.575 31.6867-2.085-3.8489-10.7392-19.82662-10.7395 19.82662-2.0869 3.8489h-4.6236l17.45-31.6867 17.4502 31.6867z"/>     <path d="m70.303 27.8374v3.849h-26.6741v-3.849z" fill-opacity=".25"/>     <path       d="m43.5781 6.71316v21.12444 3.849h-3.9785v-31.32869h3.621l13.679 16.82799 13.6791-16.82799h3.6209v31.32869h-3.9785v-3.849-21.12444l-13.3215 16.33564z"/>     <path       d="m29.811.35791h4.689l-15.214 23.27269v8.056h-3.9825v-8.056l-15.3035-23.27269h4.6537l12.574 19.28949 10.068-15.44054z"/>     <path d="m29.8175.35791-2.5157 3.84895h-11.2784l2.4616-3.84895z" fill-opacity=".25"/>   </g> </svg> </a>
+  <nav aria-label="Основные категории">
+    <a class="is-active" href="/">главная</a>
+    <a href="/tag/development/">разработка</a>
+    <a href="/tag/non-development/">не разработка</a>
+    <a href="/projects/">проекты</a>
+    <a href="/tags/">теги</a>
+  </nav>
+  <div class="bar__right">
+    <a href="https://github.com/ymatuhin">гитхаб</a>
+    <a href="https://t.me/ymatuhin">телега</a>
+    <a href="/feed.xml">рсс</a>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <h1>Юра Матюхин.<br>Фронтенд <em>и всё подряд</em>.</h1>
+  <div>
+    <p class="hero__lede">Фронтенд-лид в <a href="https://lifehacker.ru/">lifehacker.ru</a> и <a href="https://burninghut.ru">burninghut.ru</a>. Иногда нахожу что-то интересное и хочу этим поделиться — про код, инструменты, привычки и жизнь в Брянской области.</p>
+    <div class="hero__facts">
+      <div><b>93 заметки</b>с 2013 года</div>
+      <div><b>Vue · Nuxt · CSS</b>рабочий стек</div>
+      <div><b>ЛоЛ и аниме</b>после работы</div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>фронтенд 51</span><span>инструменты 27</span><span>css 21</span><span>не разработка 19</span><span>javascript 15</span><span>саморазвитие 9</span><span>редакторы 8</span><span>macos 6</span><span>лайфхаки 6</span><span>отзывы 6</span><span>привычки 5</span><span>нейросети</span><span>vue</span><span>nuxt</span>
+    <span>фронтенд 51</span><span>инструменты 27</span><span>css 21</span><span>не разработка 19</span><span>javascript 15</span><span>саморазвитие 9</span><span>редакторы 8</span><span>macos 6</span><span>лайфхаки 6</span><span>отзывы 6</span><span>привычки 5</span><span>нейросети</span><span>vue</span><span>nuxt</span>
+  </div>
+</div>
+
+<article class="feat">
+  <img src="/assets/img-optimized/e8lTHxkEP6-1672.avif" alt="">
+  <div class="feat__body wrap">
+    <div>
+      <div class="feat__kicker"><b>свежая заметка</b><time>15 июня 2026</time><span>4 мин чтения</span></div>
+      <h2><a href="/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a></h2>
+    </div>
+    <div>
+      <p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.</p>
+      <a class="btn" href="/posts/session-storage-use-cases/">Читать →</a>
+    </div>
+  </div>
+</article>
+
+<section class="sec wrap" aria-label="Недавние заметки">
+  <div class="sec__head"><h2>недавнее</h2><a href="/posts/">все записи →</a></div>
+  <div class="fresh">
+    <article class="post">
+      <a class="post__cover" href="/posts/claude-ai-easier-to-sign-up/"><img src="/assets/img-optimized/q8ROhnA4Zy-1200.avif" alt=""></a>
+      <time>26 февраля 2026</time>
+      <h3><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></h3>
+      <p>Пару месяцев назад я хотел потестить Claude AI, но не смог: при регистрации нужен был номер не из РФ.</p>
+      <div class="tags"><a href="#">не разработка</a><a href="#">нейросети</a></div>
+    </article>
+    <article class="post">
+      <a class="post__cover" href="/posts/pingometr-swiftbar/"><img src="/assets/img-optimized/OScd2KQs3I-572.avif" alt=""></a>
+      <time>21 февраля 2026</time>
+      <h3><a href="/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar (macOS)</a></h3>
+      <p>Небольшой плагин для меню-бара: показывает стабильность сети, работает под VPN.</p>
+      <div class="tags"><a href="#">не разработка</a><a href="#">macOS</a><a href="#">сеть</a></div>
+    </article>
+    <article class="post">
+      <a class="post__cover" href="/posts/contenteditable-placeholder/"><img src="/assets/img-optimized/DOsl-Qqh8g-1200.avif" alt=""></a>
+      <time>24 ноября 2017</time>
+      <h3><a href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a></h3>
+      <p>Атрибут placeholder не работает с contenteditable, но есть простое CSS-решение.</p>
+      <div class="tags"><a href="#">разработка</a><a href="#">css</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap" aria-label="Архив">
+  <div class="arch">
+    <div class="arch__aside">
+      <h2>93 заметки за 13 лет</h2>
+      <p>Всё, что накопилось с 2013 года. Больше всего про фронтенд и инструменты, но встречается и жизнь.</p>
+      <div class="filters"><a class="is-active" href="#">все</a><a href="#">разработка</a><a href="#">не разработка</a><a href="#">css</a><a href="#">javascript</a><a href="#">инструменты</a><a href="#">саморазвитие</a></div>
+    </div>
+    <div class="list">
+      <a class="is-year" href="#">2026</a>
+      <a href="/posts/session-storage-use-cases/"><time>15 июня</time><b>Хороший случай для использования sessionStorage</b><span>разработка</span></a>
+      <a href="/posts/claude-ai-easier-to-sign-up/"><time>26 февраля</time><b>Claude AI убрал проверку телефона при регистрации</b><span>нейросети</span></a>
+      <a href="/posts/pingometr-swiftbar/"><time>21 февраля</time><b>Плагин Pingometr для SwiftBar (macOS)</b><span>macOS</span></a>
+      <a class="is-year" href="#">2017</a>
+      <a href="/posts/contenteditable-placeholder/"><time>24 ноября</time><b>Код. Плейсхолдер для [contenteditable]</b><span>css</span></a>
+      <a href="/posts/how-to-name-variables/"><time>7 августа</time><b>Как называть переменные</b><span>стиль кода</span></a>
+      <a href="/posts/smooth-native-scroll/"><time>5 августа</time><b>Плавный, нативный скролл</b><span>javascript</span></a>
+      <a href="/posts/text-decoration-skip/"><time>15 июля</time><b>Адекватное подчеркивание ссылок</b><span>css</span></a>
+      <a href="#"><time>19 апреля</time><b>Связывание текстового редактора с Git</b><span>инструменты</span></a>
+      <a href="#"><time>15 марта</time><b>Миграция на Visual Studio Code</b><span>редакторы</span></a>
+      <a href="#"><time>2 января</time><b>Челлендж JavaScript30</b><span>челленджи</span></a>
+      <div class="list__more"><a class="btn btn--ghost" href="/posts/">Показать ещё 83</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" aria-label="Проекты">
+  <div class="sec__head"><h2>проекты</h2><a href="/projects/">все проекты →</a></div>
+  <div class="projects">
+    <a class="proj" style="--c:var(--peach)" href="https://gothic-lockpick.com/"><small>сервис · 2026</small><div><b>Решатель замков для Gothic 1 Remake</b><span>Подбирает последовательность поворотов отмычки для сундуков.</span></div><i>gothic-lockpick.com ↗</i></a>
+    <a class="proj" style="--c:var(--green)" href="https://github.com/ymatuhin/swiftbar-pingometer"><small>плагин · macOS</small><div><b>Pingometr для SwiftBar</b><span>Задержка, потери пакетов и стабильность сети в меню-баре, в том числе через VPN.</span></div><i>github.com ↗</i></a>
+    <a class="proj" style="--c:var(--blue)" href="https://whataweek.ru/"><small>сервис</small><div><b>Какая сейчас неделя?</b><span>Чётная или нечётная — чтобы студенты не путались в расписании.</span></div><i>whataweek.ru ↗</i></a>
+    <a class="proj" style="--c:var(--mauve)" href="https://lines98.ru/"><small>игра</small><div><b>Lines98</b><span>Браузерная головоломка по мотивам классических Lines 98 с шариками и сериями.</span></div><i>lines98.ru ↗</i></a>
+    <a class="proj" style="--c:var(--yellow)" href="https://autoprefixer.github.io/"><small>сервис</small><div><b>Автопрефиксер онлайн</b><span>Вендорные префиксы в CSS прямо в браузере, без Node.js и сборщика.</span></div><i>autoprefixer.github.io ↗</i></a>
+  </div>
+</section>
+
+<section class="cta wrap">
+  <h2>Есть вопрос или идея? <a href="mailto:ym@ymatuhin.ru">Напишите.</a></h2>
+  <div class="cta__links">
+    <a href="mailto:ym@ymatuhin.ru">почта <span>ym@ymatuhin.ru</span></a>
+    <a href="https://t.me/ymatuhin">телеграм <span>@ymatuhin</span></a>
+    <a href="https://github.com/ymatuhin">гитхаб <span>@ymatuhin</span></a>
+    <a href="/feed.xml">рсс <span>feed.xml</span></a>
+  </div>
+</section>
+
+<footer class="foot wrap">
+  <span>Юрий Матюхин, фронтендер, обыкновенный © 2013–2026</span>
+  <span>Вдохновлено темой <a href="https://github.com/panr/hugo-theme-terminal">Terminal</a>, <a href="https://github.com/ymatuhin/ymatuhin.ru">под капотом</a> — <a href="https://www.11ty.dev/">11ty</a></span>
+</footer>
+</body>
+</html>

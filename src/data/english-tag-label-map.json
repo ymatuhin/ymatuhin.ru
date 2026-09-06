@@ -8,7 +8,7 @@
   "bugs": "баги",
   "build": "сборка",
   "challenges": "челленджи",
-  "code-style": "стиль-кода",
+  "code-style": "стиль кода",
   "conferences": "конференции",
   "debugging": "отладка",
   "development": "разработка",
@@ -30,7 +30,7 @@
   "interviews": "собеседования",
   "lifehacks": "лайфхаки",
   "links": "ссылки",
-  "media-queries": "медиа-запросы",
+  "media-queries": "медиазапросы",
   "migration": "миграция",
   "non-development": "не разработка",
   "optimization": "оптимизация",
@@ -50,5 +50,6 @@
   "books": "книги",
   "network": "сеть",
   "neural network": "нейросети",
-  "video": "видео"
+  "video": "видео",
+  "archive": "архив"
 }

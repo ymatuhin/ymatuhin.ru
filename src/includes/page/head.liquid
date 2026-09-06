@@ -1,43 +1,77 @@
 <head>
-  {% assign seoTitle = title | default: site.title %}
-  {% assign seoDescription = description | default: site.description %}
+  {% assign brandName = siteName | default: site.social.name %}
+  {% if page.url == "/" or title == blank or title == brandName %}
+    {% assign seoTitle = title | default: site.title %}
+    {% assign docTitle = seoTitle %}
+  {% else %}
+    {% assign seoTitle = title %}
+    {% assign docTitle = title | append: " — " | append: brandName %}
+  {% endif %}
+  {% assign seoDescription = description | default: site.description | strip_newlines | strip %}
   {% assign canonicalUrl = site.url | append: page.url %}
+  {% if image and image.path %}
+    {% assign ogImage = image.path | ogImage | prepend: site.url %}
+    {% assign ogImageAlt = image.alt | default: seoTitle %}
+    {% assign twitterCard = "summary_large_image" %}
+  {% else %}
+    {% assign ogImage = site.ogImage | ogImage | prepend: site.url %}
+    {% assign ogImageAlt = site.social.name %}
+    {% assign twitterCard = "summary" %}
+  {% endif %}
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ seoTitle | escape }}</title>
+  <title>{{ docTitle | escape }}</title>
   <meta name="description" content="{{ seoDescription | escape }}">
+  <meta name="author" content="{{ authorName | default: site.social.name | escape }}">
   <meta name="robots" content="{{ robots | default: 'index,follow' }}">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0F1219">
   <link rel="canonical" href="{{ canonicalUrl }}">
+  {%- if page.url == '/' or page.url == '/en/' %}
+  <link rel="alternate" hreflang="ru" href="{{ site.url }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+  {%- endif %}
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
   <meta property="og:locale" content="{{ ogLocale | default: 'ru_RU' }}">
-  <meta property="og:site_name" content="{{ siteName | default: site.title | escape }}">
+  <meta property="og:site_name" content="{{ brandName | escape }}">
   <meta property="og:type" content="{% if layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ seoTitle | escape }}">
   <meta property="og:description" content="{{ seoDescription | escape }}">
   <meta property="og:url" content="{{ canonicalUrl }}">
-  <meta name="twitter:card" content="{% if image and image.path %}summary_large_image{% else %}summary{% endif %}">
+  <meta property="og:image" content="{{ ogImage }}">
+  <meta property="og:image:alt" content="{{ ogImageAlt | escape }}">
+  {% if layout == 'post' %}
+    <meta property="article:published_time" content="{{ page.date | date: '%Y-%m-%dT%H:%M:%SZ' }}">
+    <meta property="article:modified_time" content="{{ updated | default: page.date | date: '%Y-%m-%dT%H:%M:%SZ' }}">
+    <meta property="article:author" content="{{ site.url }}/">
+    {% for itemTag in tags %}
+      <meta property="article:tag" content="{{ itemTag | tagLabel | escape }}">
+    {% endfor %}
+  {% endif %}
+  <meta name="twitter:card" content="{{ twitterCard }}">
+  <meta name="twitter:site" content="@ymatuhin">
+  <meta name="twitter:creator" content="@ymatuhin">
   <meta name="twitter:title" content="{{ seoTitle | escape }}">
   <meta name="twitter:description" content="{{ seoDescription | escape }}">
-  {% if image and image.path %}
-    <meta property="og:image" content="{{ site.url }}/assets/img/{{ image.path }}">
-    <meta property="og:image:alt" content="{{ image.alt | default: seoTitle | escape }}">
-    <meta name="twitter:image" content="{{ site.url }}/assets/img/{{ image.path }}">
-  {% endif %}
+  <meta name="twitter:image" content="{{ ogImage }}">
+  <meta name="twitter:image:alt" content="{{ ogImageAlt | escape }}">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 
   <style>
-    @layer base, content, layout, components;
-
     {% include "styles/fonts.css" %}
     {% include "styles/base.css" %}
-
-    {% include "styles/content.liquid", contentHtml: content %}
-
+    {% if content contains "language-" %}
+      {% include "styles/prism.css" %}
+    {% endif %}
     {% getBundle "css" %}
   </style>
 

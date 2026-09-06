@@ -3,13 +3,14 @@ layout: post
 title: Исключаем папки из обычного и Fuzzy поиска в Atom
 description: >-
   Порой, чтобы открыть нужный файл, нужно знать все его название. А все из-за того, что у нас
-  очень много файлов в папках nodemodules и bowercomponents и они мешают открытию написанных нами
+  очень много файлов в папках node_modules и bower_components и они мешают открытию написанных нами
   файлов.
 tags:
   - development
   - tools
   - editors
   - atom
+  - archive
 redirects:
   - /tools/atom_exclude_foilder/
   - /posts/atom_exclude_foilder/

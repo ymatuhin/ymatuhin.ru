@@ -3,12 +3,13 @@ layout: post
 title: 'Фронтенд дайджест #2 — БЭМ, CSS матрицы, SVG логотипы, Vivaldi, Bootstrap, Canvas'
 description: >-
   Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в
-  Wunderlist, а когда набирается 15, публикую в дайджесте. Презентации «Пишем БЭМ правильно»
+  Wunderlist, а когда набирается 15, публикую в дайджесте. Презентация «Пишем БЭМ правильно»
   показывает как надо.
 tags:
   - development
   - frontend
   - digest
+  - archive
 redirects:
   - /front-end/frontend_diegest_2/
   - /posts/frontend_diegest_2/
@@ -35,16 +36,16 @@ redirects:
 * Новая сборка [Vivaldi 1.0.249.12](https://vivaldi.net/ru/blogs/featured-blogs/entry/vivaldi-1-0-249-12). Добавили веб
   панели, **кнопки для расширений**, прогресс загрузки в адресной строке и другое.
 
-* [Paste App](http://pasteapp.me/) — клипбоард менеджер для Mac OS с поиском по истории. Сохраняет в истории не только
+* [Paste App](http://pasteapp.me/) — клипборд-менеджер для Mac OS с поиском по истории. Сохраняет в истории не только
   текст, но и **файлы**.
 
-* Вчера вышел [Bootstrap v4.0.0-alpha](http://v4-alpha.getbootstrap.com) переписанный на Sass. Мне сложно запомнить
+* Вчера вышел [Bootstrap v4.0.0-alpha](http://v4-alpha.getbootstrap.com), переписанный на Sass. Мне сложно запомнить
   элементы из этого фреймворка, поэтому я нашел [страницу с элементами](http://www.taesup.com/bootstrap/). Открываем
   инспектор, копируем код к себе, наслаждаемся.
 
 * Библиотека для 2D векторов — [VictorJS](http://victorjs.org).
 
-* Кроссплатформенные приложения на web стеке? Github [Electron](http://electron.atom.io) поможет. На нем написан Atom,
+* Кроссплатформенные приложения на web стеке? GitHub [Electron](http://electron.atom.io) поможет. На нем написаны Atom,
   Slack, Avocode.
 
 * Рассуждения Максима Ильяхова

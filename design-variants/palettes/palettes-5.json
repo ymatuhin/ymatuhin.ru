@@ -1,0 +1,82 @@
+{
+ "32-mid": {
+  "bg": "#0F1219",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#242C38",
+  "code-bg": "#181C24",
+  "accent": "#7F95F7",
+  "soft": "rgba(127,149,247,.3)"
+ },
+ "33-light-peri": {
+  "bg": "#0E1218",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#232C37",
+  "code-bg": "#171C23",
+  "accent": "#94A6FF",
+  "soft": "rgba(148,166,255,.3)"
+ },
+ "34-desat": {
+  "bg": "#11151B",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#262F3A",
+  "code-bg": "#1A1F26",
+  "accent": "#8AA4F0",
+  "soft": "rgba(138,164,240,.3)"
+ },
+ "35-same-bg": {
+  "bg": "#0D1117",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#222B36",
+  "code-bg": "#161B22",
+  "accent": "#86A0FF",
+  "soft": "rgba(134,160,255,.3)"
+ },
+ "36-cool-lean": {
+  "bg": "#101319",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#252D38",
+  "code-bg": "#191D24",
+  "accent": "#6F9BF0",
+  "soft": "rgba(111,155,240,.3)"
+ },
+ "37-lighter-peri": {
+  "bg": "#13161C",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#28303B",
+  "code-bg": "#1C2027",
+  "accent": "#8A9DFF",
+  "soft": "rgba(138,157,255,.3)"
+ },
+ "38-very-light": {
+  "bg": "#0F1219",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#242C38",
+  "code-bg": "#181C24",
+  "accent": "#A0B0FF",
+  "soft": "rgba(160,176,255,.3)"
+ },
+ "39-darker": {
+  "bg": "#0C0F16",
+  "text": "#E6EDF3",
+  "muted": "#8B98A8",
+  "faint": "#4A5563",
+  "rule": "#212935",
+  "code-bg": "#151921",
+  "accent": "#8A9DFF",
+  "soft": "rgba(138,157,255,.3)"
+ }
+}

@@ -2,8 +2,8 @@
 layout: post
 title: Код. Плейсхолдер для [contenteditable]
 description: >-
-  Я уже сильно привык к атрибуту placeholder, и немного грустил зная что не работает с
-  placeholder. Но чутка погуглив я нашел интересное решение, которым хочу поделиться с вами.
+  Я уже сильно привык к атрибуту placeholder и немного грустил, зная, что contenteditable не работает с
+  placeholder. Но, чутка погуглив, я нашел интересное решение, которым хочу поделиться с вами.
 tags:
   - development
   - frontend
@@ -17,8 +17,8 @@ redirects:
 
 {% mediaImage image.path, image.alt, "eager" %}
 
-Я уже сильно привык к атрибуту `placeholder`, и немного грустил зная что `<pre contenteditable></pre>` не работает с
-`placeholder`. Но чутка погуглив я нашел интересное решение, которым хочу поделиться с вами.
+Я уже сильно привык к атрибуту `placeholder` и немного грустил, зная, что `<pre contenteditable></pre>` не работает с
+`placeholder`. Но, чутка погуглив, я нашел интересное решение, которым хочу поделиться с вами.
 
 ```css
 [contenteditable]:empty:before {
@@ -32,7 +32,7 @@ redirects:
 
 <script async src="//jsfiddle.net/414ced8v/3/embed/html,css,result/"></script>
 
-На случай если вы не видите примера выше &mdash; [ссылка на JS Fiddle](http://jsfiddle.net/414ced8v/3/).
+На случай, если вы не видите примера выше &mdash; [ссылка на JS Fiddle](http://jsfiddle.net/414ced8v/3/).
 
-Будьте осторожны с `contenteditable`, его поведение разнится в браузерах. В сафари если удалить весь текст
-в поле все равно остается `<br>` и `:empty` не срабатывает.
+Будьте осторожны с `contenteditable`, его поведение разнится в браузерах. В сафари, если удалить весь текст
+в поле, все равно остается `<br>`, и `:empty` не срабатывает.

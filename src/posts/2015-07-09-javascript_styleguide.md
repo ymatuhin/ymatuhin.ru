@@ -2,16 +2,17 @@
 layout: post
 title: Гайд по стилю кода на JavaScript от AirBnB
 description: >-
-  Стиль вашего кода, может сказать о вас достаточно много. Это один из показателей опытного
+  Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного
   разработчика.
 tags:
   - development
   - frontend
   - javascript
   - code-style
-image: null
-path: styleguide/styleguide.jpg
-alt: Гайд по стилю кода на JavaScript от AirBnB
+  - archive
+image:
+  path: styleguide/styleguide.jpg
+  alt: Гайд по стилю кода на JavaScript от AirBnB
 redirects:
   - /front-end/javascript_styleguide/
 ---
@@ -24,11 +25,11 @@ redirects:
       rel="nofollow" href="https://habrahabr.ru/company/uprock/blog/204848/">хабре</a>.</p>
 </blockquote>
 
-<p>Стиль вашего кода, может сказать о вас достаточно много. Это один из показателей опытного разработчика. Помимо
+<p>Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного разработчика. Помимо
   исключительно визуальной составляющей, в переводе содержатся бенчмарки и рекомендации по производительности. А в
-  некоторых случаях, использование такого кодстайла, может избавить вас он проблем связанных с тонкостями языка. Статья
+  некоторых случаях, использование такого кодстайла, может избавить вас от проблем, связанных с тонкостями языка. Статья
   является отличным дополнением к [вопросам для
-    собеседования кандидату на должность Front-end разработчика](/frontend/front_end_developer_interview_questions/) и к вашему скиллу как разработчика 😉</p>
+    собеседования кандидату на должность Front-end разработчика](/posts/front_end_developer_interview_questions/) и к вашему скиллу как разработчика 😉</p>
 
 <h2><a id="Оглавление" class="anchor" href="#Оглавление" aria-hidden="true"><span
 class="octicon octicon-link"></span></a>Оглавление</h2>
@@ -44,7 +45,7 @@ class="octicon octicon-link"></span></a>Оглавление</h2>
   <li>[Области видимости](#hoisting)</li>
   <li>[Условные выражения и равенства](#conditionals)</li>
   <li>[Блоки кода](#blocks)</li>
-  <li>[Комментарии](#comments)</li>
+  <li>[Комментарии](#comments-rules)</li>
   <li>[Пробелы](#whitespace)</li>
   <li>[Запятые](#commas)</li>
   <li>[Точки с запятой](#semicolons)</li>
@@ -87,7 +88,7 @@ bar <span class="k">=</span> <span class="c1">9</span>;
 class="c">// =&gt; 1, 9. foo не изменился</span></pre>
 </div>
   </li>
-  <li><p><strong>Сложные типы</strong>: Когда вы взаимодействуете со сложным типом, вы взаимодействуете с ссылкой на его
+  <li><p><strong>Сложные типы</strong>: Когда вы взаимодействуете со сложным типом, вы взаимодействуете со ссылкой на его
       значение в памяти.</p>
 
     <ul>
@@ -675,7 +676,7 @@ class="pds">'</span></span>);
 }</pre>
 </div>
   </li>
-  <li><p>Объявления функции поднимают на верх текущей области видимости и имя, и свое значение.</p>
+  <li><p>Объявления функции поднимают наверх текущей области видимости и имя, и свое значение.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">function</span> <span class="en">example</span>() {
 
@@ -789,9 +790,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 
 </ul>
 
-<h2><a id="Комментарии" class="anchor" href="#Комментарии" aria-hidden="true"><span class="octicon octicon-link"></span></a><
-a
-id="comments">Комментарии</a></h2>
+<h2><a id="Комментарии" class="anchor" href="#Комментарии" aria-hidden="true"><span class="octicon octicon-link"></span></a><a id="comments-rules">Комментарии</a></h2>
 
 <ul>
   <li><p>Используйте <code>/** ... */</code> для многострочных комментариев. Включите описание, опишите типы и значения
@@ -800,7 +799,7 @@ id="comments">Комментарии</a></h2>
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
 <span class="c">// make() возвращает новый элемент</span>
-<span class="c">// основываясь на получаемом имени тэга</span>
+<span class="c">// основываясь на получаемом имени тега</span>
 <span class="c">//</span>
 <span class="c">// @param &lt;String&gt; tag</span>
 <span class="c">// @return &lt;Element&gt; element</span>
@@ -814,7 +813,7 @@ id="comments">Комментарии</a></h2>
 <span class="c">// хорошо</span>
 <span class="c">/**</span>
 <span class="c"> * make() возвращает новый элемент</span>
-<span class="c"> * основываясь на получаемом имени тэга</span>
+<span class="c"> * основываясь на получаемом имени тега</span>
 <span class="c"> *</span>
 <span class="c"> * <span class="k">@param</span> &lt;String&gt; tag</span>
 <span class="c"> * <span class="k">@return</span> &lt;Element&gt; element</span>
@@ -1206,7 +1205,7 @@ class="c1">0</span>;</pre>
 2147483649 &gt;&gt; 0 //=&gt; -2147483647
 </code></pre>
   </li>
-  <li><p>логические типы(Boolean):</p>
+  <li><p>логические типы (Boolean):</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">var</span> age <span class="k">=</span> <span
           class="c1">0</span>;
@@ -1372,7 +1371,7 @@ dragon.age(<span class="c1">25</span>);
 dragon.setAge(<span class="c1">25</span>);</pre>
 </div>
   </li>
-  <li><p>Если свойство является логическим(boolean), используйте isVal() или hasVal()</p>
+  <li><p>Если свойство является логическим (boolean), используйте isVal() или hasVal()</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 

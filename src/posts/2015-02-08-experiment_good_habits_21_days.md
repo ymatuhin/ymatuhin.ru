@@ -10,6 +10,7 @@ tags:
   - self-improvement
   - habits
   - experiments
+  - archive
 redirects:
   - /blog/experiment_good_habits_21_days/
 ---

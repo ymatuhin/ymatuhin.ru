@@ -1,0 +1,68 @@
+/* ---------- shell: layout, sidebar, topbar, footer ---------- */
+body{min-height:100vh;display:grid;grid-template-columns:280px minmax(0,1fr);background:var(--mantle)}
+a{text-underline-offset:2px}
+.main a:not([class]):hover,.main a:not([class]):focus-visible{color:var(--accent);text-shadow:0 0 .5rem color-mix(in srgb,currentColor 50%,transparent)}
+
+/* sidebar */
+.side{position:sticky;top:0;height:100vh;height:100dvh;display:flex;flex-direction:column;border-right:var(--line);background:var(--crust);overflow-y:auto;scrollbar-width:none}
+.side__logo{display:flex;align-items:center;gap:12px;padding:20px 24px;border-bottom:var(--line);flex-shrink:0}
+.side__logo svg{height:16px;width:auto}
+.side__logo svg path{fill:var(--accent)}
+.side__dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);margin-left:auto}
+.side h2{font-size:14px;line-height:20px;font-weight:400;color:var(--overlay0);padding:20px 24px 6px}
+.side nav div{display:flex;justify-content:space-between;align-items:baseline;padding:8px 24px}
+.side nav div:hover{background:var(--base)}
+.side nav div:hover a{color:var(--accent)}
+.side nav a{color:var(--text)}
+.side nav div.is-active{box-shadow:inset 3px 0 0 var(--accent)}
+.side nav div.is-active a{color:var(--accent)}
+.side nav span{font-size:14px;color:var(--overlay0)}
+.side__now{margin-top:auto;padding:20px 24px;border-top:var(--line);font-size:14px;line-height:22px;color:var(--subtext)}
+.side__now dt{color:var(--overlay0)}
+.side__now dd{margin-bottom:8px;color:var(--text)}
+.side__stamp{padding:14px 24px;border-top:var(--line);font-size:13px;line-height:18px;color:var(--overlay0)}
+.side__close,.backdrop{display:none}
+
+/* main + topbar */
+.main{min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:20px;height:57px;padding:0 32px;border-bottom:var(--line);background:color-mix(in srgb,var(--mantle) 88%,transparent);backdrop-filter:blur(10px);position:sticky;top:0;z-index:2}
+.top__crumb{color:var(--subtext);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.top__crumb b{color:var(--text);font-weight:400}
+.top__crumb a{color:var(--subtext)}
+.top__social{margin-left:auto;display:flex;gap:20px;color:var(--subtext);flex-shrink:0}
+.top__logo,.burger{display:none}
+
+/* shared bits */
+.label{font-size:14px;line-height:20px;color:var(--overlay0);margin-bottom:14px;display:flex;justify-content:space-between;gap:12px}
+.label a{color:var(--subtext)}
+.chip{display:inline-block;padding:1px 8px;border:var(--line);border-radius:999px;color:var(--subtext);font-size:14px;line-height:20px}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;line-height:20px;color:var(--overlay0);align-items:center}
+.cell{background:var(--mantle);padding:28px 32px;min-width:0}
+.cell--base{background:var(--base)}
+
+/* footer */
+.foot{margin-top:auto;display:flex;justify-content:space-between;gap:24px;padding:24px 32px;font-size:14px;line-height:22px;color:var(--overlay0);border-top:var(--line)}
+.foot a{color:var(--subtext)}
+
+/* ---------- mobile: off-canvas sidebar ---------- */
+@media (max-width:1100px){
+  body{grid-template-columns:1fr}
+  .side{position:fixed;inset:0 auto 0 0;width:min(320px,86vw);z-index:20;transform:translateX(-100%);transition:transform .25s ease;box-shadow:24px 0 48px rgba(0,0,0,.5)}
+  .side.is-open{transform:none}
+  .side__close{display:block;margin-left:auto;background:none;border:0;color:var(--subtext);font:inherit;cursor:pointer;padding:4px 8px}
+  .side__dot{display:none}
+  .side__now{margin-top:auto}
+  .backdrop{display:block;position:fixed;inset:0;background:rgba(17,17,27,.6);z-index:19;opacity:0;pointer-events:none;transition:opacity .25s}
+  .backdrop.is-open{opacity:1;pointer-events:auto}
+  .top{padding:0 20px;gap:16px}
+  .top__logo{display:flex;align-items:center}
+  .top__logo svg{height:14px;width:auto}
+  .top__logo svg path{fill:var(--accent)}
+  .top__crumb{display:none}
+  .burger{display:inline-flex;align-items:center;gap:10px;margin-left:auto;background:none;border:var(--line);border-radius:6px;padding:6px 12px;color:var(--text);font:inherit;font-size:15px;cursor:pointer}
+  .burger i{display:block;width:16px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+  .top__social{display:none}
+  .cell,.foot{padding-inline:20px}
+  .foot{flex-direction:column;gap:8px}
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage — Юра Матюхин</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,8..30,300..700;1,8..30,300..700&family=Ubuntu+Sans+Mono:wght@400;500&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+
+:root{
+  --bg:#F1F0EA;--text:#1C211D;--muted:#6A7068;--faint:#B5B9B0;--rule:#D2D4CB;--code:#E6E6DE;
+  --field:#24492F;--field-text:#F1EFE4;--field-muted:#A7C0AD;--field-rule:#3C6248;
+  --accent:#2C6C3E;
+  --serif:"Piazzolla",Georgia,"Times New Roman",serif;--mono:"Ubuntu Sans Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#151815;--text:#E4E2D9;--muted:#8D928B;--faint:#43483F;--rule:#2B2F2B;--code:#1D211E;
+  --field:#1D3A27;--field-text:#F1EFE4;--field-muted:#9EB8A4;--field-rule:#2F5039;
+  --accent:#8FC79C;
+}}
+html{background:var(--bg);color:var(--text);font:400 19px/1.55 var(--serif);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1360px;margin:0 auto;padding-left:clamp(20px,4vw,64px);padding-right:clamp(20px,4vw,64px)}
+
+/* поле */
+.field{background:var(--field);color:var(--field-text)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px;font-size:17px}
+.top .name{font-weight:500}
+.top nav{display:flex;gap:24px;flex-wrap:wrap}
+.top a:hover{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}
+.hero{padding-top:clamp(56px,11vh,132px);padding-bottom:clamp(48px,9vh,104px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:36px}
+.hero h1{grid-column:1/-1;font-style:italic;font-weight:400;font-size:clamp(42px,6.6vw,108px);line-height:1;letter-spacing:-.015em;text-wrap:balance}
+.nb{white-space:nowrap}
+.hero h1 a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.09em;text-decoration-color:var(--field-muted)}
+.hero h1 a:hover{text-decoration-color:currentColor}
+.hero p{grid-column:1/-1;font-size:clamp(19px,1.6vw,23px);line-height:1.45;max-width:34em;color:var(--field-text)}
+.hero p span{color:var(--field-muted)}
+@media (min-width:900px){.hero p{grid-column:1/8}}
+@media (min-width:1300px){.hero p{grid-column:1/7}}
+
+/* секции */
+.sec{padding:clamp(40px,7vh,80px) 0 0}
+.sec:last-of-type{padding-bottom:clamp(48px,8vh,96px)}
+.sec>h2{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;font-size:17px;font-weight:500;padding-bottom:12px;border-bottom:1px solid var(--text)}
+.sec>h2 a{color:var(--muted)}
+.sec>h2 a:hover{color:var(--accent)}
+.sec>h2 span{font-weight:400;color:var(--muted)}
+
+/* список заметок в две колонки */
+.notes{columns:1;column-gap:64px;padding-top:6px}
+@media (min-width:760px){.notes{columns:2}}
+.notes li{break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--rule)}
+.notes .t{font-size:22px;line-height:1.25;font-weight:500;letter-spacing:-.005em;text-wrap:pretty}
+.notes .t:hover{color:var(--accent)}
+.notes .m{display:block;margin-top:5px;font-size:16px;color:var(--muted);font-variant-numeric:tabular-nums}
+.notes .m a:hover{color:var(--accent)}
+.more{padding-top:22px;font-size:17px;color:var(--muted)}
+.more a{color:var(--text);text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+.more a:hover{color:var(--accent);text-decoration-color:currentColor}
+
+/* проекты */
+.projects li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 40px;padding:18px 0;border-bottom:1px solid var(--rule)}
+@media (min-width:860px){.projects li{grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,3fr);align-items:baseline}}
+.projects .t{font-size:22px;line-height:1.25;font-weight:500;letter-spacing:-.005em}
+.projects .t:hover{color:var(--accent)}
+.projects p{font-size:17px;line-height:1.45;color:var(--muted)}
+.projects .d{font-size:16px;color:var(--muted)}
+@media (min-width:860px){.projects .d{text-align:right}}
+.projects .d:hover{color:var(--accent)}
+
+/* подвал */
+footer .wrap{border-top:1px solid var(--text);padding-top:26px;padding-bottom:44px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:16px;color:var(--muted)}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a:hover{color:var(--accent)}
+
+/* страница заметки */
+.post{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:clamp(40px,7vh,88px) 0 clamp(48px,8vh,96px)}
+.post>*{grid-column:1/-1}
+@media (min-width:1000px){.post>*{grid-column:2/11}}
+@media (min-width:1400px){.post>*{grid-column:2/10}}
+.post header{margin-bottom:clamp(32px,5vh,56px)}
+.post h1{font-size:clamp(36px,4.8vw,72px);line-height:1.02;font-weight:500;letter-spacing:-.02em;text-wrap:balance;max-width:16em}
+.post .meta{margin-top:22px;font-size:17px;color:var(--muted);font-variant-numeric:tabular-nums}
+.post .meta a{color:var(--text)}
+.post .meta a:hover{color:var(--accent)}
+.body{max-width:37em}
+.body>*+*{margin-top:1.15em}
+.body p:first-child{font-size:1.1em;line-height:1.5}
+.body h2,.body h3{margin-top:1.9em;line-height:1.2;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+.body h2{font-size:1.55em}
+.body h3{font-size:1.25em}
+.body h2+*,.body h3+*{margin-top:.7em}
+.body pre{overflow:auto;padding:22px 26px;line-height:1.5;font-size:15.5px;background:var(--code);-webkit-text-size-adjust:none;max-width:none}
+.body code{font-family:var(--mono);font-size:.86em}
+.body pre code{font-size:inherit}
+.body :not(pre)>code{padding:.08em .35em;background:var(--code);border-radius:2px}
+.body ul,.body ol{padding-left:1.4em}
+.body ul{list-style:disc}
+.body ol{list-style:decimal}
+.body li+li{margin-top:.35em}
+.body blockquote{padding-left:1.2em;border-left:2px solid var(--field);color:var(--muted)}
+.body img{margin:2em 0;width:100%;background:var(--code)}
+.body p a,.body li a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+.body p a:hover,.body li a:hover{color:var(--accent);text-decoration-color:currentColor}
+.rel{margin-top:clamp(48px,8vh,88px);padding-top:18px;border-top:1px solid var(--text)}
+.rel h2{font-size:17px;font-weight:500;margin-bottom:6px}
+.rel .notes{columns:1}
+@media (min-width:760px){.rel .notes{columns:2}}
+.turn{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:clamp(36px,6vh,56px);padding-top:22px;border-top:1px solid var(--rule);font-size:17px}
+.turn span{display:block;color:var(--muted);font-size:16px;margin-bottom:4px}
+.turn a{display:block;font-weight:500;font-size:19px;line-height:1.3}
+.turn a:hover{color:var(--accent)}
+.turn .n{text-align:right}
+@media (max-width:560px){.turn{grid-template-columns:1fr}.turn .n{text-align:left}}
+@media (min-width:1000px){.body pre{width:calc(100% + 8em)}}
+@media (prefers-reduced-motion:no-preference){a{transition:color .12s}}
+
+</style>
+</head>
+<body>
+
+<div class="field"><header class="top wrap"><a class="name" href="./">Юра Матюхин</a><nav><a href="/posts/">Заметки</a><a href="/projects/">Проекты</a><a href="/about/">Обо мне</a><a href="/feed.xml">RSS</a></nav></header></div>
+<main class="wrap">
+  <article class="post">
+    <header>
+      <h1>Хороший случай для использования sessionStorage</h1>
+      <p class="meta"><time datetime="2026-06-15">15 июня 2026</time>, 1 мин чтения. Теги: <a href="/tag/sessionstorage/">sessionStorage</a>, <a href="/tag/localstorage/">localStorage</a></p>
+    </header>
+    <div class="body"><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<img src="../home-7-ledger/img/session-storage-use-cases.png" alt="" width="1200">
+<h2>Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+</div>
+    <aside class="rel" aria-label="Похожие заметки">
+      <h2>Заметки с такими же тегами</h2>
+      <ul class="notes"><li><a class="t" href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a><span class="m"><time datetime="2026-02-26">26 февраля 2026</time>, <a href="/tag/non-development/">не разработка</a>, <a href="/tag/claude ai/">Claude AI</a></span></li><li><a class="t" href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a><span class="m"><time datetime="2017-11-24">24 ноября 2017</time>, <a href="/tag/frontend/">фронтенд</a>, <a href="/tag/css/">css</a></span></li><li><a class="t" href="/posts/how-to-name-variables/">Как называть переменные</a><span class="m"><time datetime="2017-08-07">7 августа 2017</time>, <a href="/tag/javascript/">javascript</a>, <a href="/tag/code-style/">стиль-кода</a></span></li><li><a class="t" href="/posts/smooth-native-scroll/">Плавный, нативный скролл</a><span class="m"><time datetime="2017-08-05">5 августа 2017</time>, <a href="/tag/frontend/">фронтенд</a>, <a href="/tag/javascript/">javascript</a></span></li></ul>
+    </aside>
+    <nav class="turn" aria-label="Соседние заметки">
+      <div class="p"><span>Раньше</span><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></div>
+      <div class="n"></div>
+    </nav>
+  </article>
+</main>
+<footer><div class="wrap"><span>Брянская область, 2015–2026</span><nav><a href="https://github.com/ymatuhin">github.com/ymatuhin</a><a href="https://t.me/ymatuhin">t.me/ymatuhin</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a></nav></div></footer>
+</body>
+</html>

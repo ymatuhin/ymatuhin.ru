@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вариант Swiss · ymatuhin.ru</title>
+<link rel="stylesheet" href="/design-variants/_tokens.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --sans:"Ubuntu Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --pad:clamp(20px,3vw,48px);
+  --gap:24px;
+  --row:8px;
+  --cell-y:24px;
+}
+html{background:var(--mantle);font-family:var(--sans);font-size:17px;line-height:26px}
+body{min-height:100vh;display:flex;flex-direction:column}
+.mono{font-family:var(--mono);font-size:14px;line-height:20px;color:var(--subtext);letter-spacing:0}
+a:hover,a:focus-visible{color:var(--accent)}
+a:focus-visible{outline:1px solid var(--accent);outline-offset:3px}
+
+/* 12-col grid, full width */
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding-inline:var(--pad)}
+.c1-2{grid-column:1/3}.c1-7{grid-column:1/8}.c1-8{grid-column:1/9}.c3-8{grid-column:3/8}.c8-11{grid-column:8/11}.c8-13{grid-column:8/13}.c9-13{grid-column:9/13}.c11-13{grid-column:11/13}.c1-13{grid-column:1/-1}.c1-3{grid-column:1/4}.c4-10{grid-column:4/10}.c1-10{grid-column:1/10}.c10-13{grid-column:10/13}
+
+/* ---------- top ---------- */
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 40px;min-height:64px;padding:8px var(--pad);border-bottom:var(--line);position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--mantle) 88%,transparent);backdrop-filter:blur(10px)}
+.top__contacts{margin-left:auto}
+.top__logo{display:block}
+.top__logo svg{display:block;height:14px;width:auto}
+.top__logo svg path{fill:var(--text)}
+.top__logo:hover svg path{fill:var(--accent)}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:16px}
+.top nav a{white-space:nowrap;padding-block:6px}
+.top nav a{color:var(--subtext)}
+.top nav a:hover,.top nav a[aria-current]{color:var(--text)}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(56px,9vw,128px) clamp(40px,5vw,72px);border-bottom:var(--line);align-items:end;row-gap:32px}
+.hero h1{font-size:clamp(44px,6.6vw,104px);line-height:.96;font-weight:500;letter-spacing:-.035em;text-wrap:balance;margin-inline-start:-.04em}
+.hero h1 a{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.1em;text-decoration-color:var(--surface1)}
+.hero h1 a:hover{text-decoration-color:var(--accent)}
+.facts{display:grid;grid-template-columns:auto 1fr;column-gap:20px;row-gap:6px;font-size:16px;line-height:24px;align-self:end}
+.facts dt{color:var(--subtext);font-family:var(--mono);font-size:14px;line-height:24px}
+.facts dd{color:var(--text)}
+.facts dd a{border-bottom:1px solid var(--surface1)}
+.facts dd a:hover{border-color:var(--accent)}
+
+/* ---------- section heading row ---------- */
+.sh{align-items:baseline;padding-block:clamp(40px,5vw,72px) 20px;border-bottom:var(--line)}
+.sh h2{font-size:clamp(26px,2.4vw,34px);line-height:1.1;font-weight:500;letter-spacing:-.025em;color:var(--text)}
+.sh .more{justify-self:end;font-family:var(--mono);font-size:14px;color:var(--subtext)}
+.sh .more:hover{color:var(--accent)}
+
+/* ---------- feature: two latest posts ---------- */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:var(--line)}
+.feat__item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap);padding:var(--cell-y) var(--pad)}
+.feat__body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0}
+.feat__item:last-child{border-left:var(--line)}
+.feat__img{display:block;align-self:start}
+.feat img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--base);border:var(--line)}
+.feat h2{font-size:clamp(26px,2.2vw,36px);line-height:1.05;font-weight:500;letter-spacing:-.03em;text-wrap:balance;max-width:20ch}
+.feat p{max-width:52ch;color:var(--subtext);font-size:17px;line-height:26px}
+.feat__meta{display:flex;flex-wrap:wrap;gap:6px 20px}
+.feat__meta a:hover{color:var(--accent)}
+.feat__item:hover h2 a{color:var(--accent)}
+
+/* ---------- ledger: cells own the rules, rules run edge to edge ---------- */
+.ledger{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap);padding:var(--cell-y) var(--pad);border-bottom:var(--line)}
+.card:nth-child(2n){border-left:var(--line)}
+.card__img{display:block;align-self:start}
+.card__img img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--base);border:var(--line)}
+.card__body{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.card h3{font-size:clamp(22px,1.6vw,28px);line-height:1.15;font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+.card p{color:var(--subtext);font-size:16px;line-height:24px;max-width:48ch}
+.card .tags{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:auto;padding-top:4px}
+.card .tags a,.feat__meta a{padding-block:4px}
+.card .tags a:hover{color:var(--accent)}
+.card:hover h3 a{color:var(--accent)}
+@media (min-width:1600px){
+  .ledger{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .card:nth-child(n){border-left:0}
+  .card:not(:nth-child(3n+1)){border-left:var(--line)}
+}
+
+/* ---------- projects ---------- */
+.projects{border-bottom:var(--line)}
+.proj{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.proj a{display:flex;flex-direction:column;gap:12px;padding:var(--cell-y) var(--pad);min-height:100%}
+.proj a+a{border-left:var(--line)}
+.proj h3{font-size:22px;line-height:28px;font-weight:500;letter-spacing:-.02em}
+.proj p{color:var(--subtext);font-size:15px;line-height:22px;flex-grow:1}
+.proj .dom{font-family:var(--mono);font-size:14px;line-height:20px;color:var(--subtext)}
+.proj a:hover h3{color:var(--accent)}
+
+/* ---------- topics ---------- */
+.topics{padding-block:var(--cell-y);border-bottom:var(--line)}
+.topics ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px}
+.topics li a{display:inline-flex;gap:8px;align-items:baseline;font-size:16px;line-height:24px}
+.topics li a b{font-weight:400;font-family:var(--mono);font-size:14px;color:var(--subtext)}
+.topics li a:hover{color:var(--accent)}
+.topics li a:hover b{color:var(--accent)}
+
+/* ---------- footer ---------- */
+.foot{padding-block:28px 40px;font-size:15px;line-height:22px;color:var(--subtext);margin-top:auto;row-gap:16px}
+.foot a{border-bottom:1px solid var(--surface0)}
+.foot a:hover{border-color:var(--accent)}
+.foot .c9-13{display:flex;gap:20px;justify-self:end}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .ledger{grid-template-columns:1fr}
+  .card:nth-child(n){border-left:0;grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+  .proj{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proj a:nth-child(n){border-left:0;border-top:var(--line)}
+  .proj a:nth-child(even){border-left:var(--line)}
+  .proj a:nth-child(-n+2){border-top:0}
+}
+@media (max-width:840px){
+  .g>*{grid-column:1/-1}
+  .top{padding-block:12px;gap:2px 24px}
+  .top__logo{flex-basis:100%;margin-bottom:6px}
+  .top__contacts{margin-left:0;flex-basis:100%}
+  .hero h1{font-size:clamp(40px,11vw,64px)}
+  .feat{grid-template-columns:1fr}
+  .feat__item{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+  .feat__item:nth-child(n){border-left:0}
+  .feat__item:last-child{border-top:var(--line)}
+  .card:nth-child(n),.feat__item{grid-template-columns:1fr;gap:16px}
+  .proj{grid-template-columns:1fr}
+  .proj a:nth-child(n){border-left:0;border-top:var(--line)}
+  .proj a:first-child{border-top:0}
+  .foot .c9-13{justify-self:start;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="top__logo" href="/" aria-label="Юра Матюхин — главная"><!--LOGO--></a>
+  <nav aria-label="Разделы">
+    <a href="/tag/development/">разработка</a>
+    <a href="/tag/non-development/">не разработка</a>
+    <a href="/projects/">проекты</a>
+    <a href="/tags/">теги</a>
+  </nav>
+  <nav class="top__contacts" aria-label="Контакты">
+    <a href="https://github.com/ymatuhin">гитхаб</a>
+    <a href="https://t.me/ymatuhin">телега</a>
+    <a href="mailto:ym@ymatuhin.ru">почта</a>
+    <a href="/feed.xml">рсс</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero g" aria-label="Обо мне">
+  <h1 class="c1-10">Юра Матюхин, фронтенд&#8209;лид в&nbsp;<a href="https://lifehacker.ru/">Лайфхакере</a>. Пишу о&nbsp;CSS, JS и&nbsp;обо всём, что&nbsp;цепляет.</h1>
+  <dl class="facts c10-13">
+    <dt>работа</dt><dd><a href="https://lifehacker.ru/">lifehacker.ru</a>, <a href="https://burninghut.ru">burninghut.ru</a></dd>
+    <dt>где</dt><dd>Брянская область</dd>
+    <dt>пишу</dt><dd>с 2013 года, 93 заметки</dd>
+    <dt>кроме кода</dt><dd>ЛоЛ, аниме, дом и участок</dd>
+  </dl>
+</section>
+
+<section class="feat" aria-label="Свежее">
+  <article class="feat__item">
+    <a class="feat__img" href="/posts/session-storage-use-cases/" tabindex="-1" aria-hidden="true"><img src="/assets/img/session-storage-use-cases.png" alt=""></a>
+    <div class="feat__body">
+      <div class="feat__meta mono"><span>свежее</span><time datetime="2026-06-15">15 июня 2026</time></div>
+      <h2><a href="/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a></h2>
+      <p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.</p>
+      <div class="feat__meta mono"><a href="/tag/development/">разработка</a><a href="/tag/sessionstorage/">sessionStorage</a><a href="/tag/localstorage/">localStorage</a></div>
+    </div>
+  </article>
+  <article class="feat__item">
+    <a class="feat__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/claude.png" alt=""></a>
+    <div class="feat__body">
+      <div class="feat__meta mono"><time datetime="2026-02-26">26 февраля 2026</time></div>
+      <h2><a href="#">Claude AI убрал проверку телефона при регистрации</a></h2>
+      <p>Пару месяцев назад я хотел потестить Claude AI, но не смог: при регистрации нужен был номер телефона не с территории РФ.</p>
+      <div class="feat__meta mono"><a href="#">не разработка</a><a href="#">Claude AI</a><a href="#">нейросети</a></div>
+    </div>
+  </article>
+</section>
+
+<section aria-label="Заметки">
+  <div class="sh g"><h2 class="c1-8">Заметки</h2><a class="more c9-13" href="/posts/">все 93 →</a></div>
+  <div class="ledger">
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/swiftbar-pingometr.png" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2026-02-21">21 февраля 2026</time>
+        <h3><a href="#">Плагин Pingometr для SwiftBar (macOS)</a></h3>
+        <p>Небольшой плагин для меню-бара macOS: показывает стабильность сети, задержку и потери пакетов, работает под VPN.</p>
+        <div class="tags mono"><a href="#">не разработка</a><a href="#">macOS</a><a href="#">network</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/contenteditable.jpg" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2017-11-24">24 ноября 2017</time>
+        <h3><a href="#">Код. Плейсхолдер для [contenteditable]</a></h3>
+        <p>Я сильно привык к атрибуту placeholder и немного грустил, что он не работает с contenteditable. Нашлось интересное решение.</p>
+        <div class="tags mono"><a href="#">разработка</a><a href="#">css</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/variables/variables.jpg" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2017-08-07">7 августа 2017</time>
+        <h3><a href="#">Как называть переменные</a></h3>
+        <p>Основной критерий хорошего кода — читаемость. Поэтому важно, чтобы переменные, функции и методы легко читались и понимались.</p>
+        <div class="tags mono"><a href="#">разработка</a><a href="#">javascript</a><a href="#">code-style</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/scroll/scrollbar-windows.jpg" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2017-08-05">5 августа 2017</time>
+        <h3><a href="#">Плавный, нативный скролл</a></h3>
+        <p>О плавной прокрутке внутри страницы без JavaScript-библиотек: современный подход на CSS и браузерном API.</p>
+        <div class="tags mono"><a href="#">разработка</a><a href="#">javascript</a><a href="#">scroll</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/text-decoration/preview.png" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2017-07-15">15 июля 2017</time>
+        <h3><a href="#">Адекватное подчеркивание ссылок</a></h3>
+        <p>Стандартное подчеркивание — ад перфекциониста: перекрывает висячие символы, текст сложнее читать.</p>
+        <div class="tags mono"><a href="#">разработка</a><a href="#">css</a><a href="#">links</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="card__img" href="#" tabindex="-1" aria-hidden="true"><img src="/assets/img/vscode/icon-dribbble.png" alt="" loading="lazy"></a>
+      <div class="card__body">
+        <time class="mono" datetime="2017-03-15">15 марта 2017</time>
+        <h3><a href="#">Миграция на Visual Studio Code</a></h3>
+        <p>Почему я ушёл с WebStorm на VS Code, что пришлось настроить и каких расширений не хватало на старте.</p>
+        <div class="tags mono"><a href="#">разработка</a><a href="#">tools</a><a href="#">editors</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="projects" aria-label="Проекты">
+  <div class="sh g"><h2 class="c1-8">Проекты</h2><a class="more c9-13" href="/projects/">все проекты →</a></div>
+  <div class="proj">
+    <a href="https://gothic-lockpick.com/"><span class="mono">01 · сервис</span><h3>Решатель замков для Gothic 1 Remake</h3><p>Подбирает последовательность поворотов отмычки для сундуков.</p><span class="dom">gothic-lockpick.com</span></a>
+    <a href="https://github.com/ymatuhin/swiftbar-pingometer"><span class="mono">02 · сервис</span><h3>Pingometr для SwiftBar</h3><p>Задержка, потери пакетов и стабильность сети в меню-баре macOS, в том числе через VPN.</p><span class="dom">github.com</span></a>
+    <a href="https://whataweek.ru/"><span class="mono">03 · сервис</span><h3>Какая сейчас неделя?</h3><p>Подсказывает студентам, чётная сейчас неделя или нет.</p><span class="dom">whataweek.ru</span></a>
+    <a href="https://lines98.ru/"><span class="mono">04 · игра</span><h3>Lines98</h3><p>Браузерная головоломка по мотивам классических Lines 98.</p><span class="dom">lines98.ru</span></a>
+    <a href="https://autoprefixer.github.io/"><span class="mono">05 · сервис</span><h3>Автопрефиксер онлайн</h3><p>Вендорные префиксы в CSS прямо в браузере, без Node.js и сборщика.</p><span class="dom">autoprefixer.github.io</span></a>
+  </div>
+</section>
+
+<section class="topics g" aria-label="Темы">
+  <ul class="c1-13">
+    <li><a href="#">frontend <b>51</b></a></li>
+    <li><a href="#">tools <b>27</b></a></li>
+    <li><a href="#">css <b>20</b></a></li>
+    <li><a href="#">javascript <b>15</b></a></li>
+    <li><a href="#">self-improvement <b>9</b></a></li>
+    <li><a href="#">editors <b>8</b></a></li>
+    <li><a href="#">reviews <b>6</b></a></li>
+    <li><a href="#">lifehacks <b>6</b></a></li>
+    <li><a href="#">macos <b>5</b></a></li>
+    <li><a href="#">habits <b>5</b></a></li>
+    <li><a href="#">digest <b>5</b></a></li>
+    <li><a href="/tags/">все теги →</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot g">
+  <p class="c1-8">Юрий Матюхин, фронтендер, обыкновенный © <a href="https://web.archive.org/web/20260000000000*/http://ymatuhin.ru/">2013–2026</a>. Вдохновлено темой <a href="https://github.com/panr/hugo-theme-terminal">Terminal</a>, <a href="https://github.com/ymatuhin/ymatuhin.ru">под капотом</a> работает на <a href="https://www.11ty.dev/">11ty</a>.</p>
+  <div class="c9-13"><a href="https://github.com/ymatuhin">гитхаб</a><a href="https://t.me/ymatuhin">телега</a><a href="mailto:ym@ymatuhin.ru">почта</a><a href="/feed.xml">рсс</a></div>
+</footer>
+
+</body>
+</html>

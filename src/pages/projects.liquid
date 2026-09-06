@@ -1,32 +1,18 @@
 ---
-layout: blocks
+layout: default
 title: Проекты
-description: Мои небольшие веб-проекты и инструменты.
+description: Небольшие веб-проекты Юрия Матюхина — Pingometr для SwiftBar, «Какая сейчас неделя?», Lines98, Автопрефиксер онлайн и решатель замков для Gothic 1 Remake.
 permalink: /projects/
 ---
 
-<div class="typo">
-  <h1>{{ title }}</h1>
-</div>
+{% css %}{% include "styles/sec.css" %}{% endcss %}
 
-<div class="projects">
-  {% for project in featuredProjects %}
-    {% assign projectDomain = project.link | replace: "https://", "" | replace: "http://", "" | replace: "/", "" %}
-    {% assign projectCategory = project.category | tagLabel %}
-    <article class="project">
-      <div class="project__index" aria-hidden="true">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</div>
-      <div class="project__body">
-        <h2 class="project__title">
-          <a href="{{ project.link }}">{{ project.name }}</a>
-        </h2>
-        <p class="project__summary">{{ project.summary }}</p>
-        <p class="project__domain">{{ projectDomain }}</p>
-      </div>
-      <p class="project__category">{{ projectCategory }}</p>
-    </article>
-  {% endfor %}
-</div>
-
-{% css %}
-  {% include "styles/projects.css" %}
-{% endcss %}
+<section class="sec sec_first">
+  <h1>
+    <span>Проекты<span class="n">{{ featuredProjects.size }}</span></span>
+    <small>Небольшие сервисы и игры, которые живут сами по себе.</small>
+  </h1>
+  <div>
+    {% include "page/projects.liquid" %}
+  </div>
+</section>

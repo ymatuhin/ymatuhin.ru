@@ -1,11 +1,11 @@
 import fs from 'fs';
 import markdownIt from 'markdown-it';
 import markdownItAttrs from 'markdown-it-attrs';
-import { IdAttributePlugin } from '@11ty/eleventy';
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
-import { idAttributeFilter } from './config/plugins.js';
-import { mediaImageShortcode } from './config/shortcodes.js';
+import { mediaImageShortcode, ogImageFilter } from './config/shortcodes.js';
 import {
+  buildArchivePostsCollection,
+  buildFreshPostsCollection,
   buildFrontmatterRedirectsCollection,
   buildPostsCollection,
   buildPostTypesCollection,
@@ -19,7 +19,7 @@ import {
 } from './config/transforms.js';
 import { buildRelatedPosts } from './config/relatedPosts.js';
 import { toTagLabel, toTagSlug } from './config/tag-utils.js';
-import { findMaxLevelHeading } from './config/findMaxLevelHeading.js';
+import { blockAnchorsPlugin } from './config/markdown-block-anchors.js';
 import siteData from './config/site.js';
 
 export default function (eleventyConfig) {
@@ -37,31 +37,49 @@ export default function (eleventyConfig) {
 
   // Markdown
   const mdOptions = { html: true, breaks: false, linkify: false };
-  eleventyConfig.setLibrary('md', markdownIt(mdOptions).use(markdownItAttrs));
+  const md = markdownIt(mdOptions).use(markdownItAttrs).use(blockAnchorsPlugin);
+  eleventyConfig.setLibrary('md', md);
 
   // Plugins
-  eleventyConfig.addPlugin(IdAttributePlugin, { filter: idAttributeFilter });
   eleventyConfig.addPlugin(syntaxHighlight);
 
   // Filters
   eleventyConfig.addFilter('tagSlug', toTagSlug);
   eleventyConfig.addFilter('tagLabel', toTagLabel);
   eleventyConfig.addFilter('relatedPosts', buildRelatedPosts);
-  eleventyConfig.addFilter('maxLevelHeading', findMaxLevelHeading);
+  eleventyConfig.addAsyncFilter('ogImage', ogImageFilter);
   eleventyConfig.addFilter('json', (value) => JSON.stringify(value));
-  eleventyConfig.addFilter('pageCount', (total, pageSize) => Math.ceil(total / pageSize));
+  // Markdown из фронтматтера (upd и т.п.); без env.layout якоря блоков не ставятся
+  eleventyConfig.addFilter('markdown', (value) => (value ? md.render(String(value)) : ''));
+  eleventyConfig.addFilter('dateISO', (date) => new Date(date).toISOString().slice(0, 10));
+  eleventyConfig.addFilter('dateNum', (date) => {
+    const d = new Date(date);
+    const dd = String(d.getUTCDate()).padStart(2, '0');
+    const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
+    return `${dd}.${mm}.${d.getUTCFullYear()}`;
+  });
+  eleventyConfig.addFilter('dateRu', (date, withYear = false) => {
+    const d = new Date(date);
+    const months = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+    const base = `${d.getUTCDate()} ${months[d.getUTCMonth()]}`;
+    return withYear ? `${base} ${d.getUTCFullYear()}` : base;
+  });
 
   // Shortcodes
   eleventyConfig.addAsyncShortcode('mediaImage', mediaImageShortcode);
-  eleventyConfig.addAsyncShortcode('modified', function () {
-    return this.page?.inputPath ? fs.statSync(this.page.inputPath).mtime.toJSON() : undefined;
-  });
   // Passthrough copy
   eleventyConfig.addPassthroughCopy({ public: '/' });
-  eleventyConfig.addPassthroughCopy({ './.cache/eleventy-img': '/assets/img-optimized/' });
+  // Копируем после сборки: passthrough стартует до того, как шорткод сгенерирует картинки
+  eleventyConfig.on('eleventy.after', ({ dir }) => {
+    const from = './.cache/eleventy-img';
+    if (!fs.existsSync(from)) return;
+    fs.cpSync(from, `${dir.output}/assets/img-optimized`, { recursive: true });
+  });
 
   // Collections
   eleventyConfig.addCollection('posts', buildPostsCollection);
+  eleventyConfig.addCollection('freshPosts', buildFreshPostsCollection);
+  eleventyConfig.addCollection('archivePosts', buildArchivePostsCollection);
   eleventyConfig.addCollection('tags', buildTagsCollection);
   eleventyConfig.addCollection('postTypes', buildPostTypesCollection);
   eleventyConfig.addCollection('tagPages', buildTagPagesCollection);

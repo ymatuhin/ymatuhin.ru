@@ -1,91 +1,71 @@
-/**
- * Prism.js compatible theme based on Catppuccin Mocha
- */
+/* Prism.js: палитра в духе GitHub Dark под фон #0F1219 */
 code[class*=language-],
 pre[class*=language-] {
-  color: #cdd6f4;
-  background: none;
   text-align: left;
   white-space: pre;
   word-spacing: normal;
   word-break: normal;
   word-wrap: normal;
-  line-height: 1.5;
   hyphens: none;
-}
-
-/* Code blocks */
-pre[class*=language-] {
-  overflow: auto;
-  background: #1e1e2e;
-}
-
-:not(pre) > code[class*=language-],
-pre[class*=language-] {
-  background: #1e1e2e;
-}
-
-/* Inline code */
-:not(pre) > code[class*=language-] {
-  white-space: normal;
 }
 
 .token.comment,
 .token.doctype {
-  color: #9399b2;
+  color: #8B949E;
   font-style: italic;
 }
 
 .token.punctuation {
-  color: #cdd6f4;
+  color: #C9D1D9;
 }
 
 .namespace {
-  opacity: 0.7;
+  opacity: .7;
 }
 
 .token.property,
-.token.tag,
 .token.boolean,
 .token.number,
-.token.constant {
-  color: #f38ba8;
+.token.constant,
+.token.attr-name {
+  color: #79C0FF;
 }
 
-.token.selector,
-.token.attr-name,
+.token.tag,
+.token.selector {
+  color: #7EE787;
+}
+
 .token.string,
-.token.builtin {
-  color: #a6e3a1;
+.token.builtin,
+.token.attr-value {
+  color: #A5D6FF;
 }
 
 .token.operator,
 .token.entity,
-.token.url,
-.language-css .token.string,
-.style .token.string {
-  color: #cdd6f4;
+.token.url {
+  color: #C9D1D9;
 }
 
 .token.atrule,
-.token.attr-value,
 .token.keyword {
-  color: #cba6f7;
+  color: #FF7B72;
 }
 
 .token.function,
 .token.class-name {
-  color: #89b4fa;
+  color: #D2A8FF;
 }
 
 .token.regex,
 .token.important,
 .token.variable {
-  color: #fab387;
+  color: #FFA657;
 }
 
 .token.important {
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .token.entity {

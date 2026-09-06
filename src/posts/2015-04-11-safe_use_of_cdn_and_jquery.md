@@ -2,18 +2,19 @@
 layout: post
 title: Безопасное использование CDN для jQuery, Angular, Bootstrap и других библиотек
 description: >-
-  Один из главных советов для оптимизации скорости загрузки сайтов является использование
+  Одним из главных советов для оптимизации скорости загрузки сайтов является использование
   публичных CDN с популярными библиотеками, такими как jQuery или AngularJS.
 tags:
   - development
   - frontend
   - javascript
   - cdn
+  - archive
 redirects:
   - /front-end/safe_use_of_cdn_and_jquery/
 ---
 
-Один из главных советов для оптимизации скорости загрузки сайтов является использование
+Одним из главных советов для оптимизации скорости загрузки сайтов является использование
 публичных <abbr title="Content Delivery Network">CDN</abbr> с популярными библиотеками, такими как jQuery или
 AngularJS.
 
@@ -70,7 +71,7 @@ require(['jquery'], function ($) { /* Ваш код тут */
 1. [Google CDN](https://developers.google.com/speed/libraries/) поддерживает Angular JS, Angular Material,
    Dojo, Ext JS, jQuery, jQuery Mobile, MooTools, Prototype, SWFObject, three.js, SPF и Web Font Loader;
 1. [Yandex CDN](https://tech.yandex.ru/jslibs/) (RU), из доступных библиотек AngularJS, Backbone.js,
-   Bootstrap, D3.js, Dojo, Highlight.js,jQuery, jQuery UI, Lo-Dash, Modernizr, Raphaël, SWFObject, Underscore.js;
+   Bootstrap, D3.js, Dojo, Highlight.js, jQuery, jQuery UI, Lo-Dash, Modernizr, Raphaël, SWFObject, Underscore.js;
 1. [jQuery CDN](http://code.jquery.com/) (только для jQuery);
 1. [Microsoft CDN](https://www.asp.net/ajax/cdn) поддерживает jQuery/UI/Mobile, Modernizr, JSHint, Bootstrap,
    ASP.NET Web Forms and Ajax и другие;
@@ -84,6 +85,6 @@ require(['jquery'], function ($) { /* Ваш код тут */
 очень популярный бутстрап. Для которого можно также воспользоваться [Bootstrap
 CDN](https://www.bootstrapcdn.com/).
 
-Если вы пишите свой, публичный скрипт, то его можно загрузить в jsDelivr/CDNjs/osscdn и пользоваться им через CDN.
+Если вы пишете свой публичный скрипт, то его можно загрузить в jsDelivr/CDNjs/osscdn и пользоваться им через CDN.
 
 А вы используете CDN для загрузки библиотек на своих проектах?

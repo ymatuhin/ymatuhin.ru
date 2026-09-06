@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage · ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400;500;700&family=Onest:wght@400;500&family=Inter:wght@400;500&family=Manrope:wght@400;500&family=Golos+Text:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Literata:opsz,wght@7..72,400;7..72,500&family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;700&family=Ubuntu+Sans+Mono:wght@400;500;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%}
+ul{list-style:none}
+
+:root,[data-theme=light]{--bg:#F5F7FA;--text:#0E1626;--muted:#5D6A80;--faint:#A7B0C0;--accent:#1F4BFF;--rule:#D8DEE8;--soft:rgba(31,75,255,.25)}
+[data-theme=dark]{--bg:#0D1117;--text:#E6EDF3;--muted:#8B98A8;--faint:#4A5563;--accent:#6D8CFF;--rule:#222B36;--soft:rgba(109,140,255,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#0D1117;--text:#E6EDF3;--muted:#8B98A8;--faint:#4A5563;--accent:#6D8CFF;--rule:#222B36;--soft:rgba(109,140,255,.3)}}
+/* шрифты: стандартные стеки + веб-шрифты */
+:root{
+--sys:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;
+--sys-serif:Georgia,"Times New Roman",Times,serif;
+--sys-mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+--head:Unbounded,var(--sys);--hw:400;--h1w:200;--h1w2:200;
+--body:Onest,var(--sys);--mono:"JetBrains Mono",var(--sys-mono);--bs:18px;--col:clamp(140px,13vw,300px);--gap:clamp(24px,3.2vw,64px);--yc:clamp(96px,8.5vw,150px);--dc:88px;--dg:12px;--yo:8px;--px:clamp(16px,4.5vw,180px);--pt:clamp(20px,2.2vh,36px);--pb:clamp(40px,6vh,96px);--hero-t:clamp(56px,11vh,168px);--hero-b:clamp(44px,9vh,140px);--sec-t:clamp(28px,4.5vh,72px);--sec-b:clamp(44px,7vh,116px);--row:clamp(16px,2.2vh,34px);--post-t:clamp(40px,7vh,104px);--post-b:clamp(48px,7vh,112px)}
+[data-head=system]{--head:var(--sys);--hw:600;--h1w:300;--h1w2:300;--yo:6px}
+[data-head=serif]{--head:var(--sys-serif);--hw:700;--h1w:400;--h1w2:400}
+[data-font=system]{--body:var(--sys)}
+[data-font=sys-serif]{--body:var(--sys-serif);--bs:18px}
+[data-font=onest]{--body:Onest,var(--sys)}
+[data-font=inter]{--body:Inter,var(--sys)}
+[data-font=manrope]{--body:Manrope,var(--sys)}
+[data-font=golos]{--body:"Golos Text",var(--sys)}
+[data-font=plex]{--body:"IBM Plex Sans",var(--sys)}
+[data-font=literata]{--body:Literata,var(--sys-serif);--bs:18px}
+[data-mono=system]{--mono:var(--sys-mono)}
+[data-mono=jetbrains]{--mono:"JetBrains Mono",var(--sys-mono)}
+[data-mono=plex]{--mono:"IBM Plex Mono",var(--sys-mono)}
+[data-mono=ubuntu]{--mono:"Ubuntu Sans Mono",var(--sys-mono)}
+@font-face{font-family:"Monaspace Neon";src:url(../fonts/MonaspaceNeon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Argon";src:url(../fonts/MonaspaceArgon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Xenon";src:url(../fonts/MonaspaceXenon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Radon";src:url(../fonts/MonaspaceRadon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Krypton";src:url(../fonts/MonaspaceKrypton.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+[data-mono=neon]{--mono:"Monaspace Neon",var(--sys-mono)}
+[data-mono=argon]{--mono:"Monaspace Argon",var(--sys-mono)}
+[data-mono=xenon]{--mono:"Monaspace Xenon",var(--sys-mono)}
+[data-mono=radon]{--mono:"Monaspace Radon",var(--sys-mono)}
+[data-mono=krypton]{--mono:"Monaspace Krypton",var(--sys-mono)}
+[data-font=mono-neon]{--body:"Monaspace Neon",var(--sys-mono);--bs:17px}
+[data-font=mono-argon]{--body:"Monaspace Argon",var(--sys-mono);--bs:17px}
+[data-font=mono-xenon]{--body:"Monaspace Xenon",var(--sys-mono);--bs:17px}
+:root{--mff:normal;--bff:normal}
+[data-mono=neon],[data-mono=argon],[data-mono=xenon],[data-mono=radon],[data-mono=krypton]{--mff:"calt","liga","ss01","ss02","ss03","ss04","ss05","ss06","ss07","ss08","ss09"}
+[data-font=mono-neon],[data-font=mono-argon],[data-font=mono-xenon]{--bff:"calt","liga","ss01","ss02","ss03","ss04","ss05","ss06","ss07","ss08","ss09"}
+html{background:var(--bg);color:var(--text);font:400 var(--bs)/1.6 var(--body);font-feature-settings:var(--bff);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{padding:var(--pt) var(--px) var(--pb);margin:0 auto;max-width:var(--max,none)}
+[data-max="1440"]{--max:1440px}[data-max="1600"]{--max:1600px}[data-max="1760"]{--max:1760px}[data-max="1920"]{--max:1920px}
+/* шапка */
+header{display:flex;align-items:center;justify-content:space-between;gap:32px;height:44px;border-bottom:1px solid var(--rule)}
+.logo{display:inline-flex;align-items:baseline;gap:.5em;font:500 16px/1 var(--mono);color:var(--text);white-space:nowrap}
+.logo .a{color:var(--accent);font-weight:700}
+.logo:hover{color:var(--accent)}
+header .links{display:flex;gap:20px;font:400 13px/1 var(--mono);color:var(--muted)}
+@media (max-width:820px){header{height:auto;flex-wrap:wrap;gap:10px 20px;padding:10px 0}header .links{flex-wrap:wrap;gap:8px 16px;font-size:12px}}
+header .links a:hover{color:var(--accent)}
+/* хиро */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);padding:var(--hero-t) 0 var(--hero-b);align-items:end}
+.hero h1{font:var(--h1w) clamp(32px,4.4vw,60px)/1.08 var(--head);letter-spacing:0;text-transform:uppercase}
+.hero h1 span{display:block;font-weight:var(--h1w2);color:var(--accent)}
+.hero .lede{display:none;font-size:20px;line-height:1.55;max-width:33em}
+.hero .lede a{border-bottom:1px solid var(--soft)}
+.hero .lede a:hover{color:var(--accent);border-color:var(--accent)}
+[data-copy=a] .lede-a,[data-copy=b] .lede-b,[data-copy=c] .lede-c{display:block}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:24px;padding:56px 0 44px}
+.wrap{padding-top:24px}}
+/* секции */
+.sec{display:grid;grid-template-columns:var(--col) 1fr;gap:16px var(--gap);padding:var(--sec-t) 0 var(--sec-b);border-top:1px solid var(--rule)}
+.sec>h2{align-self:start;position:sticky;top:24px;display:grid;gap:8px;font:var(--hw) 15px/1.4 var(--head);letter-spacing:0}
+.sec>h2 .n{font:400 13px/1 var(--mono);color:var(--accent);margin-left:10px}
+.sec>h2 small{font:400 14px/1.5 var(--body);color:var(--muted);max-width:22em;text-wrap:balance}
+@media (max-width:900px){.sec{grid-template-columns:1fr;gap:14px;padding:32px 0 48px}.sec>h2{position:static}}
+/* заметки: год в левом поле, список в две колонки */
+.year{display:grid;grid-template-columns:var(--yc) minmax(0,1fr);gap:12px var(--gap);align-items:start;padding:var(--row) 0;border-top:1px solid var(--rule)}
+.year:first-child{border-top:0;padding-top:0}
+/* --yo: сдвиг года, чтобы верх цифр совпал с верхом первой строки списка */
+.year h3{font:var(--h1w2) 40px/1 var(--head);color:var(--faint);font-variant-numeric:tabular-nums;letter-spacing:0;margin-top:var(--yo)}
+.year h3.hot{color:var(--accent)}
+.list{columns:2 560px;column-gap:var(--gap)}
+.list li{break-inside:avoid;display:grid;grid-template-columns:var(--dc) minmax(0,1fr);column-gap:var(--dg);align-items:baseline;padding:6px 0}
+.list time{font:400 14px/1.6 var(--body);color:var(--muted);text-align:right}
+.list .t{font-weight:500}
+.list .t:hover{color:var(--accent)}
+.badge{font:400 11px/1 var(--mono);padding:4px 6px 3px;margin-left:8px;white-space:nowrap;vertical-align:1px;border:1px solid var(--accent);color:var(--accent)}
+.badge.fill{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+/* теги — атомарный inline-flex: не влезли в строку — переносятся вместе, без висячего тега с отступом */
+.list .tags{display:inline-flex;flex-wrap:wrap;gap:0 10px;margin-left:10px;font:400 12px/1.6 var(--mono);color:var(--faint)}
+.list .tags a:hover{color:var(--accent)}
+@media (max-width:900px){.year{grid-template-columns:1fr;gap:6px}.year h3{font-size:30px;margin-top:0}}
+@media (max-width:560px){.list li{grid-template-columns:1fr;gap:2px;padding:8px 0}.list time{text-align:left}}
+/* архив: варианты подачи, переключаются в панели */
+.arch-note{font-size:15px;line-height:1.55;color:var(--muted);max-width:46em}
+.arch-note a{color:var(--text);border-bottom:1px solid var(--soft)}
+.arch-note a:hover{color:var(--accent);border-color:var(--accent)}
+.arch-f{margin-top:.7em}
+.arch-f a{color:var(--text);border-bottom:1px solid var(--soft);white-space:nowrap}
+.arch-f a:hover{color:var(--accent);border-color:var(--accent)}
+.arch-b .t:hover{color:var(--accent)}
+.more{display:grid;grid-template-columns:var(--yc) minmax(0,1fr);gap:12px var(--gap);padding-top:20px;border-top:1px solid var(--rule);font:400 14px/1.5 var(--body);color:var(--muted)}
+.more a{color:var(--text);border-bottom:1px solid var(--soft)}
+.more a:hover{color:var(--accent);border-color:var(--accent)}
+.arch-c{border-top:0;padding-top:6px}
+.arch-d{font:400 14px/1.5 var(--body);color:var(--muted);border-bottom:1px solid var(--soft)}
+.arch-d:hover{color:var(--accent);border-color:var(--accent)}
+.arch{display:none}
+[data-arch=e] .arch-e,[data-arch=c] .arch-c{display:grid}
+[data-arch=f] .arch-f{display:block}
+[data-arch=g] .arch-g,[data-arch=d] .arch-d{display:inline-block}
+@media (max-width:900px){.more{grid-template-columns:1fr}}
+/* проекты */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px 32px}
+.projects li{display:grid;gap:8px;grid-template-rows:auto auto 1fr auto;align-content:start}
+.projects .i{font:400 12px/1 var(--mono);color:var(--accent)}
+.projects .t{font:var(--hw) 17px/1.3 var(--head)}
+.projects li:hover .t{color:var(--accent)}
+.projects p{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.projects .d{font:400 12px/1.6 var(--mono);color:var(--faint);margin-top:8px;overflow-wrap:anywhere}
+.projects .d:hover{color:var(--accent)}
+/* теги */
+.tags-all{display:flex;flex-wrap:wrap;gap:8px}
+.tags-all a{font:400 13px/1 var(--mono);padding:9px 12px;border:1px solid var(--rule);color:var(--muted)}
+.tags-all a b{font-weight:400;color:var(--accent);margin-left:8px}
+.tags-all a:hover{border-color:var(--accent);color:var(--accent)}
+/* подвал */
+footer{padding-top:18px;border-top:1px solid var(--rule);display:flex;align-items:center;gap:32px;font:400 13px/1 var(--mono);color:var(--muted)}
+footer .end{display:inline-flex;align-items:center;gap:.5em;color:var(--text);font-weight:500}
+footer .end .a{color:var(--accent);font-weight:700}
+footer .end .c{width:.55em;height:1em;background:var(--accent);animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){footer .end .c{animation:none;opacity:.6}}
+footer .copy{margin-left:auto}
+footer a:hover{color:var(--accent)}
+@media (max-width:600px){footer{flex-wrap:wrap;gap:12px 24px}}
+/* переключатель */
+.sw{position:fixed;right:16px;bottom:16px;z-index:9;background:var(--bg);color:var(--text);border:1px solid var(--text);padding:12px 14px;font:400 13px/1.5 var(--sys);display:grid;gap:8px;max-width:340px;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.sw label{display:grid;grid-template-columns:74px 1fr;align-items:center;gap:8px}
+.sw select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);padding:4px 6px;min-width:0}
+.sw .cur{color:var(--muted);font-family:var(--sys-mono);font-size:11px}
+.sw button{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;text-align:right;padding:0}
+.sw.min label,.sw.min .cur{display:none}
+
+html,.sec>h2 small,.list time,.more,.arch-d{font-feature-settings:var(--bff)}
+.logo,header .links,.sec>h2 .n,.badge,/* теги — атомарный inline-flex: не влезли в строку — переносятся вместе, без висячего тега с отступом */
+.list .tags,.projects .i,.projects .d,.tags-all a,/* подвал */
+footer{font-feature-settings:var(--mff)}
+/* пост: слева служебная колонка, справа текст */
+.post{display:grid;grid-template-columns:var(--col) minmax(0,1040px);gap:24px var(--gap);padding:var(--post-t) 0 var(--post-b)}
+.post__body{min-width:0}
+.post__meta{align-content:start;position:sticky;top:24px;font:400 12.5px/1.6 var(--mono);color:var(--muted)}
+.post__meta>*+*{margin-top:14px;padding-top:14px;border-top:1px solid var(--rule)}
+.post__meta .back{display:block;color:var(--text)}
+.post__meta .back:hover{color:var(--accent)}
+.post__meta .m{display:grid;gap:2px}
+.post__meta .m time{color:var(--text)}
+.post__meta .tags{display:grid;gap:2px;justify-items:start}
+.post__meta .tags a{color:var(--faint)}
+.post__meta .tags a:hover{color:var(--accent)}
+@media (max-width:900px){.post{grid-template-columns:minmax(0,1fr);gap:20px;padding:32px 0 48px}
+.post__meta{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}
+.post__meta>*+*{margin:0;padding:0;border:0}
+.post__meta .m,.post__meta .tags{display:flex;flex-wrap:wrap;gap:6px 20px}}
+/* текст */
+.post__body h1{font:var(--hw) clamp(30px,3.2vw,44px)/1.14 var(--head);letter-spacing:-.01em;margin-bottom:22px;max-width:20ch;text-wrap:balance}
+.post__body p{margin:0 0 1.15em;max-width:68ch}
+.post__body>p:first-of-type{font-size:1.1em;line-height:1.55;margin-bottom:1.4em}
+.post__body h2{font:var(--hw) clamp(20px,1.6vw,25px)/1.25 var(--head);margin:2.4em 0 .7em;max-width:24ch;text-wrap:balance}
+.post__body h3{font:var(--hw) 18px/1.3 var(--head);margin:1.9em 0 .5em;max-width:28ch;text-wrap:balance}
+.post__body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:var(--soft)}
+.post__body a:hover{text-decoration-color:var(--accent)}
+.post__body strong{font-weight:600}
+.post__body code{font:400 .85em/1.5 var(--mono);border:1px solid var(--rule);padding:.08em .3em}
+.post__body pre{margin:1.6em 0;padding:18px 20px;border:1px solid var(--rule);background:color-mix(in srgb,var(--text) 4%,transparent);overflow:auto;font:400 13.5px/1.65 var(--mono)}
+.post__body pre code{border:0;padding:0;background:none;font:inherit}
+.post__body img,.post__body video,.post__body iframe{display:block;width:100%;height:auto;margin:1.8em 0;border:1px solid var(--rule)}
+.post__body figure{margin:1.8em 0}
+.post__body figure img{margin:0}
+.post__body figcaption{margin-top:10px;font:400 13px/1.5 var(--mono);color:var(--faint)}
+.post__body ul,.post__body ol{margin:0 0 1.15em;padding-left:1.3em;max-width:68ch}
+.post__body li{margin-bottom:.35em}
+.post__body li::marker{color:var(--faint)}
+.post__body blockquote{margin:1.6em 0;padding:2px 0 2px 18px;border-left:2px solid var(--accent);color:var(--muted);max-width:64ch}
+.post__body hr{border:0;border-top:1px solid var(--rule);margin:2.4em 0}
+/* похожие и комментарии */
+.post__foot{display:grid;grid-template-columns:var(--col) minmax(0,720px);gap:20px var(--gap);padding:clamp(28px,4vh,56px) 0 clamp(40px,6vh,84px);border-top:1px solid var(--rule)}
+@media (max-width:900px){.post__foot{grid-template-columns:minmax(0,1fr)}}
+.post__foot h2{align-self:start;font:var(--hw) 15px/1.4 var(--head)}
+.post__foot h2 .n{font:400 13px/1 var(--mono);color:var(--accent);margin-left:10px}
+/* «Похожие»: заголовок по базовой линии первой строки списка */
+#related{align-items:baseline}#related h2{align-self:baseline}.related li:first-child{padding-top:0}
+.related li{display:grid;grid-template-columns:136px minmax(0,1fr);column-gap:var(--dg);padding:7px 0;align-items:baseline}
+.related time{font:400 14px/1.6 var(--body);color:var(--muted);text-align:right;white-space:nowrap}
+.related a:hover{color:var(--accent)}
+@media (max-width:560px){.related li{grid-template-columns:1fr;gap:2px}.related time{text-align:left}}
+.comments{border:1px solid var(--rule);padding:26px 24px;font:400 13px/1.6 var(--mono);color:var(--faint)}
+
+/* B: обложка над статьёй, на всю ширину страницы */
+.post-b .cover{margin:clamp(20px,3vh,40px) 0 0}
+.post-b .cover img{display:block;width:100%;height:auto;max-height:72vh;object-fit:cover;border:1px solid var(--rule)}
+.post-b .post{padding-top:clamp(28px,4vh,56px)}
+/* C: заголовок во всю ширину, как хиро; медиа наезжают на служебную колонку */
+.post-c .post{grid-template-columns:var(--col) minmax(0,1040px);grid-template-areas:"h h" "m m" ". b";row-gap:0}
+.post-c .post__head{grid-area:h;padding-bottom:clamp(20px,3vh,40px)}
+.post-c .post__head h1{font:var(--h1w) clamp(28px,4.8vw,68px)/1.06 var(--head);text-transform:uppercase;max-width:18ch;text-wrap:balance}
+.post-c .post__meta{grid-area:m;position:static;display:grid;grid-template-columns:var(--col) auto auto minmax(0,1fr);gap:8px var(--gap);align-items:baseline;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:clamp(36px,5vh,64px)}
+.post-c .post__meta>*+*{margin:0;padding:0;border:0}
+.post-c .post__meta .m{display:contents}
+.post-c .post__meta .tags{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:end}
+.post-c .post__body{grid-area:b}
+.post-c .post__body>img,.post-c .post__body>video,.post-c .post__body>figure,.post-c .post__body>iframe{max-width:none;margin-left:calc(-1*(var(--col) + var(--gap)));width:calc(100% + var(--col) + var(--gap))}
+@media (max-width:900px){.post-c .post{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "m" "b"}
+.post-c .post__head{padding-bottom:12px}
+.post-c .post__meta{display:flex;flex-wrap:wrap;gap:6px 20px}
+.post-c .post__meta .m{display:flex;flex-wrap:wrap;gap:6px 20px}
+.post-c .post__meta .tags{justify-content:start}
+.post-c .post__body>img,.post-c .post__body>video,.post-c .post__body>figure,.post-c .post__body>iframe{margin-left:0;width:100%}}
+/* D: одна колонка по центру, мета строкой под заголовком, медиа вылезают за колонку */
+:root{--measure:660px;--wide:1100px}
+.post-d .post{display:block;max-width:var(--measure);margin:0 auto}
+.post-d .post__head h1{font:var(--hw) clamp(30px,3.2vw,44px)/1.14 var(--head);letter-spacing:-.01em;margin-bottom:18px;text-wrap:balance}
+.post-d .post__meta{position:static;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;margin-bottom:clamp(28px,4vh,44px);padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.post-d .post__meta>*+*{margin:0;padding:0;border:0}
+.post-d .post__meta .m{display:flex;flex-wrap:wrap;gap:6px 20px}
+.post-d .post__meta .tags{display:flex;flex-wrap:wrap;gap:4px 14px;margin-left:auto}
+.post-d .post__body p,.post-d .post__body ul,.post-d .post__body ol,.post-d .post__body blockquote{max-width:none}
+.post-d .post__body>img,.post-d .post__body>video,.post-d .post__body>figure,.post-d .post__body>iframe{max-width:none;width:min(var(--wide),calc(100vw - 2*var(--px)));margin-left:50%;transform:translateX(-50%)}
+.post-d .post__foot{max-width:var(--measure);margin:0 auto;grid-template-columns:minmax(0,1fr);gap:12px}
+/* E: мета одной строкой-леджером, текст сдвинут вправо, медиа от края до края окна */
+.post-e .post{display:block}
+.post-e .post__meta{position:static;display:grid;grid-template-columns:var(--col) auto auto minmax(0,1fr);gap:8px var(--gap);align-items:baseline;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:clamp(40px,6vh,80px)}
+.post-e .post__meta>*+*{margin:0;padding:0;border:0}
+.post-e .post__meta .m{display:contents}
+.post-e .post__meta .tags{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:end}
+.post-e .post__body{margin-left:calc(var(--col) + var(--gap));max-width:1040px}
+.post-e .post__body>img,.post-e .post__body>video,.post-e .post__body>figure,.post-e .post__body>iframe{max-width:none;margin-left:calc(-1*(var(--px) + var(--col) + var(--gap)));width:100vw;border-left:0;border-right:0}
+.post-e .post__body figure img{width:100%;border-left:0;border-right:0}
+.post-e .post__body figcaption{padding:0 var(--px)}
+@media (max-width:900px){.post-e .post__meta{display:flex;flex-wrap:wrap;gap:6px 20px}
+.post-e .post__meta .m{display:flex;flex-wrap:wrap;gap:6px 20px}
+.post-e .post__meta .tags{justify-content:start}
+.post-e .post__body{margin-left:0}
+.post-e .post__body>img,.post-e .post__body>video,.post-e .post__body>figure,.post-e .post__body>iframe{margin-left:calc(-1*var(--px))}}
+/* C6: как C, плюс счётчик блоков 01, 02… в пустой левой колонке */
+.post-c6 .post__body{counter-reset:blk}
+.post-c6 .post__body>*{position:relative}
+/* line-height номера = строке абзаца (1.6rem), чтобы центры совпадали */
+.post-c6 .post__body>:not(hr)::before{counter-increment:blk;content:counter(blk,decimal-leading-zero);position:absolute;left:calc(-1*(var(--col) + var(--gap)));top:0;font:400 12px/1.6rem var(--mono);color:var(--faint);font-variant-numeric:tabular-nums}
+.post-c6 .post__body>:hover::before{color:var(--accent)}
+/* у кода верхний margin pre схлопывается с обёрткой, поэтому отступ = только padding pre */
+.post-c6 .post__body>.code::before{top:15px}
+.post-c6 .post__body>figure{margin-left:0;width:100%}
+.post-c6 .post__body>figure::before{top:0}
+@media (max-width:900px){.post-c6 .post__body>*::before{display:none}}
+/* W: заголовок и мета во всю ширину страницы (третья пустая колонка 1fr); на широких (≥1700px) шрифт и колонка текста растут с окном */
+.post-w .post{grid-template-columns:var(--col) minmax(0,1040px) 1fr;grid-template-areas:"h h h" "m m m" ". b ."}
+@media (max-width:900px){.post-w .post{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "m" "b"}}
+@media (min-width:1700px){
+.post-w{font-size:calc(var(--bs) + min(4px,(100vw - 1700px)*.005))}
+.post-w .post{grid-template-columns:var(--col) minmax(0,54em) 1fr}
+.post-w .post__head h1{font-size:clamp(34px,3.4vw,84px);max-width:22ch}
+.post-w .post__body h1,.post-w .post__body h2,.post-w .post__body h3{font-size:1.45em}
+.post-w .post__body p,.post-w .post__body ul,.post-w .post__body ol{max-width:66ch}
+.post-w .post__body pre{font-size:.82em}
+.post-w .post__foot{grid-template-columns:var(--col) minmax(0,54em)}
+}
+/* C2–C5: заголовок во всю ширину как в C, служебная колонка слева как сайдбар */
+.post-side .post{grid-template-columns:var(--col) minmax(0,1040px);grid-template-areas:"h h" "m b";row-gap:0}
+.post-side .post__head{grid-area:h;padding-bottom:clamp(20px,3vh,40px);margin-bottom:clamp(28px,4vh,48px);border-bottom:1px solid var(--rule)}
+.post-side .post__head h1{font:var(--h1w) clamp(28px,4.8vw,68px)/1.06 var(--head);text-transform:uppercase;max-width:18ch;text-wrap:balance}
+.post-side .post__meta{grid-area:m}
+.post-side .post__body{grid-area:b}
+.post-side .post__meta h4{font:400 11px/1 var(--mono);color:var(--faint);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.post-side .post__meta .m .badge{margin:4px 0 0;justify-self:start}
+.post-side .post__meta .toc,.post-side .post__meta .share,.post-side .post__meta .src{display:grid;gap:3px;justify-items:start}
+.post-side .post__meta .toc a,.post-side .post__meta .share a,.post-side .post__meta .src a{color:var(--muted)}
+.post-side .post__meta .toc a:hover,.post-side .post__meta .share a:hover,.post-side .post__meta .src a:hover{color:var(--accent)}
+.post-side .post__meta .toc .h3{padding-left:12px}
+.post-side .post__meta .toc .n{color:var(--accent);margin-left:6px}
+.post-side .post__meta .nb{display:grid;gap:10px}
+.post-side .post__meta .nb a{display:grid;gap:2px;color:var(--faint)}
+.post-side .post__meta .nb a b{font:400 13px/1.45 var(--body);color:var(--text)}
+.post-side .post__meta .nb a:hover b{color:var(--accent)}
+.post-side .post__meta .disc{color:var(--text)}
+.post-side .post__meta .disc:hover{color:var(--accent)}
+.post-c5 .post__meta{position:static}
+@media (max-width:900px){.post-side .post{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "m" "b"}
+.post-side .post__head{padding-bottom:12px;margin-bottom:16px}
+.post-side .post__meta .x{display:none}}
+
+</style>
+</head>
+<body class="post-d ">
+<div class="wrap">
+<header>
+<a class="logo" href="/"><span class="a">$</span>ymatuhin</a>
+<nav class="links"><a href="https://github.com/ymatuhin">github.com/ymatuhin</a><a href="https://t.me/ymatuhin">t.me/ymatuhin</a><a class="arch arch-g" href="/archive/">архив</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a><a href="/feed.xml">feed.xml</a></nav>
+</header>
+<main>
+<article class="post"><div class="post__head"><h1>Хороший случай для использования sessionStorage</h1></div><aside class="post__meta">
+<a class="back" href="./">← все заметки</a>
+<div class="m"><time datetime="2026-06-15">15 июня 2026</time><span>1 мин чтения</span></div>
+<div class="tags"><a href="/tag/development/">разработка</a><a href="/tag/sessionstorage/">sessionStorage</a><a href="/tag/localstorage/">localStorage</a></div>
+</aside><div class="post__body"><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<img src="img/session-storage-use-cases.png" alt="" width="1200">
+<h2 id="s1">Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+</div></article>
+<section class="post__foot" id="related">
+<h2>Похожие</h2>
+<ul class="related"><li><time datetime="2026-02-26">26 февраля 2026</time><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></li><li><time datetime="2017-11-24">24 ноября 2017</time><a href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a></li><li><time datetime="2017-08-07">7 августа 2017</time><a href="/posts/how-to-name-variables/">Как называть переменные</a></li><li><time datetime="2017-08-05">5 августа 2017</time><a href="/posts/smooth-native-scroll/">Плавный, нативный скролл</a></li><li><time datetime="2017-07-15">15 июля 2017</time><a href="/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a></li></ul>
+</section>
+<section class="post__foot" id="comments">
+<h2>Комментарии</h2>
+<div class="comments">здесь будет виджет комментариев</div>
+</section>
+<script>for (const a of document.querySelectorAll('[data-copy]')) a.onclick = (e) => { e.preventDefault(); navigator.clipboard.writeText(location.href); a.textContent = 'скопировано'; };</script>
+</main>
+<footer><span class="end"><span class="a">$</span><span class="c"></span></span></footer>
+</div>
+<div class="sw" id="sw">
+<button id="sw-min" title="свернуть">свернуть</button>
+<label>Статья <select id="sw-post"><option value="post.html">a: служебная колонка слева</option><option value="post-b.html">b: обложка сверху</option><option value="post-c.html">c: заголовок во всю ширину</option><option value="post-d.html">d: одна колонка по центру</option><option value="post-e.html">e: мета строкой, медиа до краёв</option><option value="post-c6.html">c6: как c, счётчик блоков 01, 02… слева</option><option value="post-w.html">w: как c6, на широких шрифт и колонка растут</option><option value="post-c2.html">c2: как c, сайдбар: только мета</option><option value="post-c3.html">c3: как c, сайдбар: оглавление + поделиться</option><option value="post-c4.html">c4: как c, сайдбар: соседние заметки + исходник</option><option value="post-c5.html">c5: как c, сайдбар: всё вместе</option></select></label>
+<label>Палитра <select id="sw-theme">
+<option value="">авто (по системе)</option>
+<option value="light">светлая</option>
+<option value="dark">тёмная</option>
+</select></label>
+<label>Текст <select id="sw-font">
+<option value="system">системный (SF / Segoe / Roboto)</option>
+<option value="sys-serif">системный с засечками (Georgia)</option>
+<option value="onest">Onest</option>
+<option value="inter">Inter</option>
+<option value="manrope">Manrope</option>
+<option value="golos">Golos Text</option>
+<option value="plex">IBM Plex Sans</option>
+<option value="literata">Literata</option>
+<option value="mono-neon">Monaspace Neon (моно)</option>
+<option value="mono-argon">Monaspace Argon (моно)</option>
+<option value="mono-xenon">Monaspace Xenon (моно)</option>
+</select></label>
+<label>Заголовки <select id="sw-head">
+<option value="unbounded">Unbounded</option>
+<option value="system">системный (SF / Segoe / Roboto)</option>
+<option value="serif">системный с засечками (Georgia)</option>
+</select></label>
+<label>Моно <select id="sw-mono">
+<option value="system">системный (SF Mono / Menlo)</option>
+<option value="jetbrains">JetBrains Mono</option>
+<option value="plex">IBM Plex Mono</option>
+<option value="ubuntu">Ubuntu Sans Mono (как на сайте)</option>
+<option value="neon">Monaspace Neon</option>
+<option value="argon">Monaspace Argon</option>
+<option value="xenon">Monaspace Xenon</option>
+<option value="radon">Monaspace Radon</option>
+<option value="krypton">Monaspace Krypton</option>
+</select></label>
+<label>Архив <select id="sw-arch">
+<option value="f">фразой в описании секции</option>
+<option value="e">отдельной секцией «Архив 62»</option>
+<option value="g">ссылкой в шапке сайта</option>
+<option value="d">ссылкой под описанием секции</option>
+<option value="c">тихой припиской снизу</option>
+</select></label>
+<label>Ширина <select id="sw-max">
+<option value="">без ограничения</option>
+<option value="1440">до 1440px</option>
+<option value="1600">до 1600px</option>
+<option value="1760">до 1760px</option>
+<option value="1920">до 1920px</option>
+</select></label>
+<label>Хиро <select id="sw-copy">
+<option value="a">заметки и грабли</option>
+<option value="b">с цифрами</option>
+<option value="c">днём чиню, вечером пишу</option>
+</select></label>
+<div class="cur" id="sw-cur"></div>
+</div>
+<script>
+(() => {
+  const root = document.documentElement, KEY = 'ym-ledger-variant';
+  const el = (id) => document.getElementById(id);
+  const t = el('sw-theme'), f = el('sw-font'), h = el('sw-head'), m = el('sw-mono'), c = el('sw-copy'), ar = el('sw-arch'), mx = el('sw-max'), cur = el('sw-cur'), sw = el('sw');
+  const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+  const apply = () => {
+    if (t.value) root.dataset.theme = t.value; else delete root.dataset.theme;
+    root.dataset.font = f.value; root.dataset.head = h.value; root.dataset.mono = m.value; root.dataset.copy = c.value; root.dataset.arch = ar.value; if (mx.value) root.dataset.max = mx.value; else delete root.dataset.max;
+    cur.textContent = 'theme=' + (t.value || 'auto') + ' font=' + f.value + ' head=' + h.value + ' mono=' + m.value + (mx.value ? ' max=' + mx.value : '');
+    localStorage.setItem(KEY, JSON.stringify({ theme: t.value, font: f.value, head: h.value, mono: m.value, copy: c.value, arch: ar.value, max: mx.value, min: sw.classList.contains('min') }));
+  };
+  t.value = saved.theme ?? ''; f.value = saved.font || 'system'; h.value = saved.head || 'unbounded'; m.value = saved.mono || 'system'; c.value = saved.copy || 'a'; ar.value = saved.arch || 'f'; mx.value = saved.max || '';
+  if (saved.min) sw.classList.add('min');
+  t.onchange = f.onchange = h.onchange = m.onchange = c.onchange = ar.onchange = mx.onchange = apply; apply();
+  el('sw-min').onclick = () => { sw.classList.toggle('min'); el('sw-min').textContent = sw.classList.contains('min') ? 'настройки' : 'свернуть'; apply(); };
+  if (saved.min) el('sw-min').textContent = 'настройки';
+  const q = new URLSearchParams(location.search);
+  for (const [k, node] of [['theme', t], ['font', f], ['head', h], ['mono', m], ['copy', c], ['arch', ar], ['max', mx]]) if (q.has(k)) node.value = q.get(k);
+  if ([...q.keys()].length) apply();
+  const pv = el('sw-post');
+  if (pv) { pv.value = location.pathname.split('/').pop() || 'post.html'; pv.onchange = () => { location.href = pv.value + location.search; }; }
+})();
+</script>
+</body></html>

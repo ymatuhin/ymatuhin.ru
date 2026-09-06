@@ -12,6 +12,7 @@ tags:
   - javascript
   - jquery
   - plugins
+  - archive
 redirects:
   - /front-end/jquery-has-scroll/
 ---

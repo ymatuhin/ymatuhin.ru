@@ -9,29 +9,16 @@
 
   {% include "page/head.liquid" %}
 
-  <div class="layout{% if layoutClass %} {{ layoutClass }}{% endif %}">
-    <div class="layout__content">
-      {% if lang == "en" %}
-        {% include "page/header-en.liquid" %}
-      {% else %}
-        {% include "page/header.liquid" %}
-      {% endif %}
+  <body class="layout{% if layoutClass %} {{ layoutClass }}{% endif %}">
+    <div class="wrap">
+      {% include "page/header.liquid" %}
 
-      <main class="layout__main">{{ content }}</main>
+      <main>{{ content }}</main>
+
+      {% include "page/footer.liquid" %}
     </div>
 
-    {% if lang == "en" %}
-      {% include "page/footer-en.liquid", class: 'layout__footer' %}
-    {% else %}
-      {% include "page/footer.liquid", class: 'layout__footer' %}
-    {% endif %}
-  </div>
 
-  {% css %}
-    {% include "styles/layout.css" %}
-  {% endcss %}
-
-  <img src="https://mc.yandex.ru/watch/28017147" style="position:absolute; left:-9999px;" alt="" />
-
-  <script src="/assets/js/links-animation.js" type="module"></script>
+    <img src="https://mc.yandex.ru/watch/28017147" style="position:absolute; left:-9999px;" alt="" />
+  </body>
 </html>

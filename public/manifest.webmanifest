@@ -1,0 +1,12 @@
+{
+  "name": "Юрий Матюхин",
+  "short_name": "Матюхин",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0F1219",
+  "theme_color": "#0F1219",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

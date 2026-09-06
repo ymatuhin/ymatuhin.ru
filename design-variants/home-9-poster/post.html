@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage · ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+:root{--bg:#EBEBEA;--text:#0B0B0B;--muted:#6B6B69;--faint:#B0B0AD;--accent:#E8461B;--rule:#0B0B0B;--rule-soft:#CFCFCC;--code:#DFDFDC;--sans:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--px:clamp(16px,2.2vw,40px)}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--text:#F0F0EE;--muted:#8F8F8B;--faint:#4A4A47;--accent:#FF6A3D;--rule:#F0F0EE;--rule-soft:#2B2B29;--code:#1E1E1C}}
+html{background:var(--bg);color:var(--text);font:400 16px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;padding:0 var(--px)}
+.lab{font:400 12px/1.6 var(--mono);color:var(--muted);letter-spacing:.01em}
+header.top{height:60px;align-items:center;font-size:14px;font-weight:500}
+header.top .name{grid-column:1/3}
+header.top .tag{grid-column:3/9;color:var(--muted);font-weight:400}
+header.top nav{grid-column:9/13;display:flex;justify-content:flex-end;gap:24px}
+header.top a:hover{color:var(--accent)}
+@media (max-width:800px){header.top .tag{display:none}header.top .name{grid-column:1/5}header.top nav{grid-column:5/13;gap:14px;font-size:13px}}
+.hero{padding-top:clamp(56px,14vh,180px);padding-bottom:clamp(32px,6vh,72px);row-gap:40px;align-items:end}
+.hero h1{grid-column:1/13;font-size:clamp(56px,11.5vw,196px);line-height:.9;font-weight:700;letter-spacing:-.05em;text-wrap:balance}
+.hero .lab{grid-column:1/3;align-self:start}
+.hero .lede{grid-column:3/8;font-size:clamp(18px,1.6vw,24px);line-height:1.35;letter-spacing:-.01em;max-width:30em}
+.hero .lede a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+.hero .lede a:hover{color:var(--accent);text-decoration-color:currentColor}
+.hero .facts{grid-column:9/13;font-size:14px;display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-self:start;color:var(--muted)}
+.hero .facts b{font-weight:400;color:var(--text)}
+@media (max-width:900px){.hero .lede{grid-column:1/13}.hero .facts{grid-column:1/13}.hero .lab{grid-column:1/13}}
+.sec{border-top:1px solid var(--rule);padding-top:12px;padding-bottom:clamp(32px,7vh,96px);row-gap:16px}
+.sec>.lab{grid-column:1/3}
+.sec>.lab i{font-style:normal;color:var(--faint);margin-left:8px}
+.sec>.cnt{grid-column:3/13}
+@media (max-width:900px){.sec>.cnt{grid-column:1/13}}
+.year{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:20px}
+.year+.year{margin-top:24px}
+.year h3{font-size:clamp(28px,3vw,44px);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--faint);padding-top:16px;font-variant-numeric:tabular-nums}
+@media (max-width:700px){.year{grid-template-columns:1fr}.year h3{padding:0 0 6px}}
+.rows li{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,.55fr) 20px;column-gap:20px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule-soft)}
+.rows li:last-child{border-bottom:1px solid var(--rule-soft)}
+.rows time{font:400 13px/1.6 var(--mono);color:var(--muted);white-space:nowrap}
+.rows .t{font-size:clamp(20px,1.9vw,28px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
+.rows li:hover .t,.rows li:hover .arr{color:var(--accent)}
+.rows .s{font-size:14px;color:var(--muted);text-align:right}
+.rows .s a:hover{color:var(--accent)}
+.rows .arr{color:var(--faint);text-align:right}
+@media (max-width:700px){.rows li{grid-template-columns:minmax(0,1fr) 20px;row-gap:4px}.rows .s{text-align:left}.rows time{order:3;grid-column:1/-1}}
+.rows.compact .t{font-size:18px;font-weight:400}
+.rows.compact li{padding:9px 0}
+.rows.compact.wide li{grid-template-columns:auto minmax(0,1fr) minmax(0,.55fr) 20px}
+details.arch{margin-top:24px}
+details.arch summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:96px minmax(0,1fr) 20px;column-gap:20px;align-items:baseline;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.arch summary::-webkit-details-marker{display:none}
+details.arch summary .lab{grid-column:1}
+details.arch summary .t{font-size:clamp(20px,1.9vw,28px);font-weight:500;letter-spacing:-.025em}
+details.arch summary:hover .t,details.arch summary:hover .arr{color:var(--accent)}
+details.arch summary .arr{text-align:right;color:var(--faint);transition:transform .2s}
+details.arch[open] summary .arr{transform:rotate(180deg)}
+details.arch .year:first-of-type{margin-top:24px}
+@media (max-width:700px){details.arch summary{grid-template-columns:minmax(0,1fr) 20px}details.arch summary .lab{display:none}}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));border-top:1px solid var(--rule-soft);border-left:1px solid var(--rule-soft)}
+.projects li{padding:20px 20px 24px;border-right:1px solid var(--rule-soft);border-bottom:1px solid var(--rule-soft);display:grid;grid-template-rows:auto auto 1fr auto;gap:12px;min-height:220px}
+.projects .i{font:400 12px/1 var(--mono);color:var(--faint)}
+.projects .t{font-size:22px;font-weight:500;letter-spacing:-.025em;line-height:1.15}
+.projects li:hover .t{color:var(--accent)}
+.projects p{font-size:14px;color:var(--muted);line-height:1.45}
+.projects .d{font:400 12px/1.6 var(--mono);color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px}
+.tags a{color:var(--text)}
+.tags a:hover{color:var(--accent)}
+.tags b{font:400 12px/1 var(--mono);color:var(--faint);margin-left:6px}
+footer{border-top:1px solid var(--rule);padding-top:16px;padding-bottom:32px;row-gap:12px;font-size:14px;color:var(--muted)}
+footer .l{grid-column:1/3}
+footer .m{grid-column:3/8}
+footer nav{grid-column:8/13;display:flex;justify-content:flex-end;gap:24px;flex-wrap:wrap}
+footer a:hover{color:var(--accent)}
+@media (max-width:900px){footer .l,footer .m,footer nav{grid-column:1/13;justify-content:flex-start}}
+/* статья */
+.post-head{padding-top:clamp(40px,9vh,120px);padding-bottom:clamp(24px,4vh,48px);row-gap:28px;align-items:end}
+.post-head .lab{grid-column:1/3}
+.post-head h1{grid-column:1/12;font-size:clamp(40px,6.4vw,112px);line-height:.95;font-weight:700;letter-spacing:-.045em;text-wrap:balance}
+.post-meta{border-top:1px solid var(--rule);padding-top:12px;padding-bottom:12px;font-size:14px;color:var(--muted)}
+.post-meta>*{grid-column:span 2}
+.post-meta .tg{grid-column:span 4}
+.post-meta b{display:block;font:400 12px/1.6 var(--mono);color:var(--faint)}
+.post-meta a:hover{color:var(--accent)}
+@media (max-width:900px){.post-meta>*{grid-column:span 6}.post-meta .tg{grid-column:span 12}}
+.post-body{padding-top:clamp(32px,6vh,72px);padding-bottom:clamp(40px,7vh,96px)}
+.post-body .body{grid-column:3/10;font-size:clamp(18px,1.35vw,21px);line-height:1.55;max-width:38em}
+.post-body .side{grid-column:1/3;position:sticky;top:24px;align-self:start;display:grid;gap:14px}
+.post-body .side a{display:block;color:var(--muted);font-size:14px;line-height:1.35}
+.post-body .side a:hover{color:var(--accent)}
+.post-body .side .h3{padding-left:12px}
+@media (max-width:900px){.post-body .body{grid-column:1/13}.post-body .side{grid-column:1/13;position:static}}
+.body h2{font-size:clamp(28px,2.6vw,40px);letter-spacing:-.035em;font-weight:600;line-height:1.05}
+.body h3{font-size:24px;letter-spacing:-.02em;font-weight:600}
+.body pre{background:var(--code);font-family:var(--mono)}
+.body img{margin:2em calc(-1 * var(--px)) 2em -20px;max-width:none;width:calc(100% + 20px + var(--px))}
+@media (max-width:900px){.body img{margin:2em 0;width:100%}}
+.post-foot{border-top:1px solid var(--rule);padding-top:12px;padding-bottom:clamp(32px,6vh,72px);row-gap:16px}
+.post-foot>.lab{grid-column:1/3}
+.post-foot>.cnt{grid-column:3/13}
+@media (max-width:900px){.post-foot>.cnt{grid-column:1/13}}
+.nb{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.nb a{display:grid;gap:6px;padding:16px 0;border-top:1px solid var(--rule-soft)}
+.nb a small{font:400 12px/1.6 var(--mono);color:var(--muted)}
+.nb a b{font-weight:500;font-size:20px;letter-spacing:-.02em;line-height:1.2}
+.nb a:hover b{color:var(--accent)}
+.nb a.n{text-align:right}
+@media (max-width:700px){.nb{grid-template-columns:1fr}.nb a.n{text-align:left}}
+.comments{padding:40px;border:1px solid var(--rule-soft);color:var(--faint);text-align:center;font:400 12px/1.6 var(--mono)}
+
+.body>*+*{margin-top:1.15em}
+.body h2,.body h3{margin-top:2em;line-height:1.25;text-wrap:balance}
+.body h2+*,.body h3+*{margin-top:.8em}
+.body pre{overflow:auto;padding:20px 24px;line-height:1.55;font-size:.86em;-webkit-text-size-adjust:none}
+.body code{font-family:var(--mono);font-size:.92em}
+.body pre code{font-size:inherit}
+.body :not(pre)>code{padding:.1em .35em;background:var(--code)}
+.body ul,.body ol{padding-left:1.4em}
+.body ul{list-style:disc}
+.body ol{list-style:decimal}
+.body li+li{margin-top:.35em}
+.body blockquote{padding-left:1.2em;border-left:2px solid var(--rule);color:var(--muted)}
+.body img{margin:2em 0}
+.body p a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+.body p a:hover{color:var(--accent);text-decoration-color:currentColor}
+
+</style>
+</head>
+<body>
+
+<header class="top g"><a class="name" href="./">Юрий Матюхин</a><span class="tag">Фронтенд, заметки с 2013 года</span><nav><a href="https://github.com/ymatuhin">github.com/ymatuhin</a><a href="https://t.me/ymatuhin">t.me/ymatuhin</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a><a href="/feed.xml">rss</a></nav></header>
+<article>
+<header class="post-head g">
+<p class="lab"><a href="./">← Заметки</a></p>
+<h1>Хороший случай для использования sessionStorage</h1>
+</header>
+<div class="post-meta g">
+<div><b>Дата</b><time datetime="2026-06-15">15 июня 2026</time></div>
+<div><b>Чтение</b>1 мин</div>
+<div class="tg"><b>Теги</b><a href="/tag/development/">разработка</a>, <a href="/tag/sessionstorage/">sessionStorage</a>, <a href="/tag/localstorage/">localStorage</a></div>
+<div><b>Исходник</b><a href="https://github.com/ymatuhin/ymatuhin.ru/edit/master/src/posts/2026-06-15-session-storage-use-cases.md">поправить на GitHub</a></div>
+<div><b>Поделиться</b><a href="https://t.me/share/url?url=https://ymatuhin.ru/posts/session-storage-use-cases/">в телеграм</a></div>
+</div>
+<div class="post-body g">
+<aside class="side"><p class="lab">(На странице)</p><a class="h2" href="#s1">Отложенное действие после авторизации через редирект</a><a href="#related">Похожие</a><a href="#comments">Комментарии</a></aside>
+<div class="body"><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<img src="../home-7-ledger/img/session-storage-use-cases.png" alt="" width="1200">
+<h2 id="s1">Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+</div>
+</div>
+<section class="post-foot g" id="related"><p class="lab">(Рядом)</p><div class="cnt"><nav class="nb">
+<a class="p" href="#"><small>← раньше, 26 февраля 2026</small><b>Claude AI убрал проверку телефона при регистрации</b></a>
+
+</nav></div></section>
+<section class="post-foot g"><p class="lab">(Похожие)<i>4</i></p><div class="cnt"><ul class="rows compact wide"><li><time datetime="2026-02-26">26 февраля 2026</time><a class="t" href="post.html">Claude AI убрал проверку телефона при регистрации</a><span class="s"><a href="/tag/non-development/">не разработка</a>, <a href="/tag/development/">разработка</a></span><span class="arr">↗</span></li><li><time datetime="2017-11-24">24 ноября 2017</time><a class="t" href="post.html">Код. Плейсхолдер для [contenteditable]</a><span class="s"><a href="/tag/development/">разработка</a>, <a href="/tag/frontend/">фронтенд</a></span><span class="arr">↗</span></li><li><time datetime="2017-08-07">7 августа 2017</time><a class="t" href="post.html">Как называть переменные</a><span class="s"><a href="/tag/development/">разработка</a>, <a href="/tag/javascript/">javascript</a></span><span class="arr">↗</span></li><li><time datetime="2017-08-05">5 августа 2017</time><a class="t" href="post.html">Плавный, нативный скролл</a><span class="s"><a href="/tag/development/">разработка</a>, <a href="/tag/frontend/">фронтенд</a></span><span class="arr">↗</span></li></ul></div></section>
+<section class="post-foot g" id="comments"><p class="lab">(Комментарии)</p><div class="cnt"><div class="comments">здесь будет виджет комментариев</div></div></section>
+</article>
+<footer class="g"><span class="l">© 2013–2026</span><span class="m">Юрий Матюхин, Брянская область. Заметки о фронтенде и всём, что рядом.</span><nav><a href="https://github.com/ymatuhin">github.com/ymatuhin</a><a href="https://t.me/ymatuhin">t.me/ymatuhin</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a><a href="/feed.xml">rss</a></nav></footer>
+</body>
+</html>

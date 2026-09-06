@@ -11,7 +11,7 @@ tags:
   - links
 image:
   path: text-decoration/preview.png
-  alt: Пример css свойства text-decoration-skip
+  alt: Пример CSS-свойства text-decoration-skip
 redirects:
   - /front-end/text-decoration-skip/
 ---
@@ -22,7 +22,7 @@ redirects:
 читать, и это режет глаза.
 
 Для решения этой проблемы есть разные способы: SASS-миксины и JS-библиотеки. Эти методы не лишены недостатков, для
-миксинов нужен был однородный фон, а для библиотеки сами по себе большие и неудобные.
+миксинов нужен однородный фон, а библиотеки сами по себе большие и неудобные.
 
 Благо ребята из W3C стандартизировали
 свойство [text-decoration-skip](https://www.w3.org/TR/css-text-decor-3/#text-decoration-skip), указав которое, можно
@@ -36,9 +36,9 @@ a {
 }
 ```
 
-[Демка](https://codepen.io/ymatuhin/pen/rwRvQr?editors=1100){:class="bigger"} и поддержка браузерами.
+[Демка](https://codepen.io/ymatuhin/pen/rwRvQr?editors=1100){.bigger} и поддержка браузерами.
 
-{% mediaImage "text-decoration/support.png", "Данные о свойстве text-decoration-skip c сайта caniuse.com" %}
+{% mediaImage "text-decoration/support.png", "Данные о свойстве text-decoration-skip с сайта caniuse.com" %}
 
 ## Примечания
 

@@ -1,42 +1,13 @@
-<header class="header">
-  {% assign developmentTagSlug = "development" | tagSlug %}
-  {% assign nonDevelopmentTagSlug = "non-development" | tagSlug %}
-  {% assign developmentTagUrl = "/tag/" | append: developmentTagSlug | append: "/" %}
-  {% assign nonDevelopmentTagUrl = "/tag/" | append: nonDevelopmentTagSlug | append: "/" %}
-
-  <div class="header__inner">
-    <a class="header__logo" href="/" aria-label="Юра Матюхин — главная страница">
-      {% include "svg/logo.svg" %}
-    </a>
-  </div>
-
-  <div class="nav-container">
-    <nav aria-label="Основные категории">
-      {% if page.url == developmentTagUrl %}<b>разработка</b>
-      {% else %}<a href="{{ developmentTagUrl }}">разработка</a>{% endif %}
-
-      {% if page.url == nonDevelopmentTagUrl %}<b>не разработка</b>
-      {% else %}<a href="{{ nonDevelopmentTagUrl }}">не разработка</a>{% endif %}
-
-      {% if page.url == '/projects/' %}<b>проекты</b>
-      {% else %}<a href="/projects/">проекты</a>{% endif %}
-
-      {% if page.url == '/tags/' %}<b>теги</b>
-      {% else %}<a href="/tags/">теги</a>{% endif %}
-    </nav>
-    <nav aria-label="Социальные ссылки: GitHub, Telegram, почта и RSS">
-      <a href="https://github.com/ymatuhin">гитхаб</a>
-      <a href="https://t.me/ymatuhin">телега</a>
-      <a href="mailto:{{ site.email }}">почта</a>
-      {% if currentTagPage and currentTagPage.slug %}
-        <a href="/tag/{{ currentTagPage.slug }}/feed.xml">рсс тега</a>
-      {% else %}
-        <a href="{{ site.feed_url }}">рсс</a>
-      {% endif %}
-    </nav>
-  </div>
+<header class="top">
+  <a class="logo" href="/" aria-label="{% if lang == 'en' %}Yury Matuhin — home page{% else %}Юрий Матюхин — главная страница{% endif %}">ЮМ</a>
+  <nav class="links" aria-label="{% if lang == 'en' %}Site links{% else %}Ссылки сайта{% endif %}">
+    <a href="{{ site.social.githubUrl }}"><span class="full">github.com/ymatuhin</span><span class="short">github</span></a>
+    <a href="https://t.me/ymatuhin"><span class="full">t.me/ymatuhin</span><span class="short">telegram</span></a>
+    <a href="mailto:{{ site.email }}"><span class="full">{{ site.email }}</span><span class="short">email</span></a>
+    {% if currentTagPage and currentTagPage.slug %}
+      <a href="/tag/{{ currentTagPage.slug }}/feed.xml"><span class="full">feed.xml</span><span class="short">rss</span></a>
+    {% else %}
+      <a href="{{ site.feed_url }}"><span class="full">feed.xml</span><span class="short">rss</span></a>
+    {% endif %}
+  </nav>
 </header>
-
-{% css %}
-  {% include "styles/header.css" %}
-{% endcss %}

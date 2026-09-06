@@ -9,6 +9,7 @@ tags:
   - self-improvement
   - habits
   - experiments
+  - archive
 redirects:
   - /blog/good_habits_day_4/
 ---

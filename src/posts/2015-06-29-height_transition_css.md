@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Анимируем высоту c auto в CSS через transition
+title: Анимируем высоту с auto в CSS через transition
 description: >-
   Пытались ли вы анимировать высоту (height) через CSS? Если пытались, то скорее всего вы знаете,
   что через transition можно задать анимацию от одного значения, до другого.

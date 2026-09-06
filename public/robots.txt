@@ -1,6 +1,7 @@
 User-agent: *
-Allow: *
+Allow: /
 Disallow: /2ad9ee136246.html
+Disallow: /googlefc684a29cd61c2b8.html
 Disallow: /yandex_6ec6ff4e83690cb3.html
+
 Sitemap: https://ymatuhin.ru/sitemap.xml
-Host: ymatuhin.ru

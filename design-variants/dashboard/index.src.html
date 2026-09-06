@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вариант A — Панель · ymatuhin.ru</title>
+<link rel="stylesheet" href="/design-variants/_tokens.css">
+<link rel="stylesheet" href="/design-variants/dashboard/shell.css">
+<style>
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1px;background:var(--surface0);border-bottom:var(--line)}
+
+/* intro */
+.intro{grid-column:span 5;display:flex;flex-direction:column}
+.intro h1{font-size:34px;line-height:42px;font-weight:600;letter-spacing:-.01em;margin-bottom:16px;text-wrap:balance}
+.intro h1 a{color:var(--accent)}
+.intro p{color:var(--subtext);margin-bottom:24px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;font-size:15px;line-height:22px;margin-top:auto;padding-top:20px;border-top:var(--line)}
+.kv dt{color:var(--overlay0)}
+.kv dd a{color:var(--accent)}
+
+/* featured */
+.feat{grid-column:span 7;display:grid;grid-template-columns:1fr 1fr;gap:28px;position:relative;overflow:hidden}
+.feat::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 100% 0,rgba(180,190,254,.10),transparent 70%);pointer-events:none}
+.feat__cover{grid-column:2;grid-row:1/3;align-self:stretch;border:var(--line);border-radius:8px;overflow:hidden;background:var(--crust)}
+.feat__cover img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.feat h2{font-size:26px;line-height:34px;font-weight:600;margin-bottom:12px}
+.feat h2 a:hover{color:var(--accent)}
+.feat p{color:var(--subtext);font-size:16px;line-height:25px}
+.feat .meta{grid-column:1;margin-top:16px;align-self:end}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--surface0);border-bottom:var(--line)}
+.stat{background:var(--mantle);padding:18px 32px;display:flex;align-items:baseline;gap:12px}
+.stat b{font-size:28px;line-height:32px;font-weight:600;color:var(--text)}
+.stat span{font-size:14px;color:var(--overlay0)}
+.stat i{margin-left:auto;font-style:normal;font-size:14px;color:var(--green)}
+
+/* posts grid */
+.section-head{display:flex;align-items:baseline;justify-content:space-between;padding:32px 32px 16px}
+.section-head h2{font-size:20px;line-height:28px;font-weight:600}
+.section-head a{font-size:15px;color:var(--subtext)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--surface0);border-top:var(--line);border-bottom:var(--line)}
+.card{background:var(--mantle);padding:24px 32px 28px;display:flex;flex-direction:column;gap:14px;transition:background .15s}
+.card:hover{background:var(--base)}
+.card__cover{aspect-ratio:16/9;border:var(--line);border-radius:6px;overflow:hidden;background:var(--crust)}
+.card__cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card__cover img{transform:scale(1.03)}
+.card time{font-size:14px;line-height:20px;color:var(--overlay0)}
+.card h3{font-size:19px;line-height:27px;font-weight:600}
+.card:hover h3{color:var(--accent)}
+.card p{font-size:15px;line-height:23px;color:var(--subtext);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{margin-top:auto}
+
+/* projects + tags row */
+.row2{display:grid;grid-template-columns:7fr 5fr;gap:1px;background:var(--surface0)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.proj{border:var(--line);border-radius:8px;padding:16px 18px;background:var(--crust);display:flex;flex-direction:column;gap:6px;position:relative}
+.proj:hover{border-color:var(--accent)}
+.proj b{font-weight:600}
+.proj span{font-size:14px;line-height:21px;color:var(--subtext)}
+.proj::after{content:"↗";position:absolute;right:14px;top:12px;color:var(--overlay0)}
+.proj:hover::after{color:var(--accent)}
+.proj--wide{grid-column:span 2}
+.years{display:flex;align-items:flex-end;gap:6px;height:96px;margin-top:8px}
+.years div{flex:1;background:var(--surface1);border-radius:2px 2px 0 0;position:relative}
+.years div:last-child{background:var(--accent)}
+.years div::after{content:attr(data-y);position:absolute;top:100%;left:0;right:0;text-align:center;font-size:12px;color:var(--overlay0);margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tags a{font-size:14px;line-height:20px;padding:3px 10px;border:var(--line);border-radius:999px;color:var(--subtext)}
+.tags a b{font-weight:400;color:var(--overlay0);margin-left:6px}
+.tags a:hover{border-color:var(--accent);color:var(--accent)}
+
+@media (max-width:1100px){
+  .intro,.feat{grid-column:span 12}
+  .feat{grid-template-columns:1fr}.feat__cover{grid-column:1;grid-row:auto;aspect-ratio:16/9}
+  .stats{grid-template-columns:1fr 1fr}.stat i{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  .row2{grid-template-columns:1fr}
+  .card,.stat,.section-head{padding-inline:20px}
+}
+@media (max-width:640px){
+  .grid{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}.proj--wide{grid-column:span 1}
+  .intro h1{font-size:28px;line-height:36px}
+}
+</style>
+</head>
+<body>
+<!--CRUMB:ymatuhin.ru / <b>главная</b>-->
+<!--SIDE-->
+
+<div class="main">
+  <!--TOP-->
+
+  <section class="bento" aria-label="Обо мне и свежая запись">
+    <div class="cell cell--base intro">
+      <div class="label"><span>обо мне</span><a href="/about/">подробнее</a></div>
+      <h1>Юра Матюхин, фронтенд-лид в <a href="https://lifehacker.ru/">lifehacker.ru</a> и <a href="https://burninghut.ru">burninghut.ru</a></h1>
+      <p>Иногда нахожу что-то интересное и хочу этим поделиться. Про работу здесь будет больше, но пишу обо всём подряд.</p>
+      <dl class="kv">
+        <dt>стек</dt><dd>Vue, Nuxt, CSS, TypeScript</dd>
+        <dt>город</dt><dd>Брянская область</dd>
+        <dt>пишу с</dt><dd>2013 года, 93 заметки</dd>
+        <dt>написать</dt><dd><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a></dd>
+      </dl>
+    </div>
+
+    <article class="cell feat">
+      <div>
+        <div class="label"><span>свежее</span><time>15 июня 2026</time></div>
+        <h2><a href="/design-variants/dashboard/post.html">Хороший случай для использования sessionStorage</a></h2>
+        <p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.</p>
+      </div>
+      <div class="meta"><a class="chip" href="/tag/development/">разработка</a><a class="chip" href="#">sessionStorage</a><a class="chip" href="#">localStorage</a><span>4 мин</span></div>
+      <a class="feat__cover" href="/design-variants/dashboard/post.html"><img src="/assets/img-optimized/e8lTHxkEP6-1672.avif" alt=""></a>
+    </article>
+  </section>
+
+  <section class="stats" aria-label="Статистика">
+    <div class="stat"><b>93</b><span>заметки</span><i>+3 в этом году</i></div>
+    <div class="stat"><b>13</b><span>лет блогу</span></div>
+    <div class="stat"><b>51</b><span>тег</span></div>
+    <div class="stat"><b>5</b><span>проектов</span><i>1 новый</i></div>
+  </section>
+
+  <div class="section-head"><h2>Последние заметки</h2><a href="/posts/">все записи →</a></div>
+  <section class="grid" aria-label="Последние заметки">
+    <article class="card">
+      <a class="card__cover" href="/posts/claude-ai-easier-to-sign-up/"><img src="/assets/img-optimized/q8ROhnA4Zy-1200.avif" alt=""></a>
+      <time>26 февраля 2026</time>
+      <h3><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></h3>
+      <p>Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ.</p>
+      <div class="meta"><a class="chip" href="#">не разработка</a><a class="chip" href="#">нейросети</a></div>
+    </article>
+    <article class="card">
+      <a class="card__cover" href="/posts/pingometr-swiftbar/"><img src="/assets/img-optimized/OScd2KQs3I-572.avif" alt=""></a>
+      <time>21 февраля 2026</time>
+      <h3><a href="/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar (macOS)</a></h3>
+      <p>Мой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN.</p>
+      <div class="meta"><a class="chip" href="#">не разработка</a><a class="chip" href="#">macOS</a></div>
+    </article>
+    <article class="card">
+      <a class="card__cover" href="/posts/contenteditable-placeholder/"><img src="/assets/img-optimized/DOsl-Qqh8g-1200.avif" alt=""></a>
+      <time>24 ноября 2017</time>
+      <h3><a href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a></h3>
+      <p>Я уже сильно привык к атрибуту placeholder, и немного грустил зная что не работает с placeholder. Но чутка погуглив я нашел интересное решение.</p>
+      <div class="meta"><a class="chip" href="#">разработка</a><a class="chip" href="#">css</a></div>
+    </article>
+    <article class="card">
+      <a class="card__cover" href="/posts/how-to-name-variables/"><img src="/assets/img-optimized/xxRrU_qEiw-800.avif" alt=""></a>
+      <time>7 августа 2017</time>
+      <h3><a href="/posts/how-to-name-variables/">Как называть переменные</a></h3>
+      <p>Для меня основной критерий хорошего кода — его читаемость. Поэтому важно чтобы переменные, функции и методы легко читались и понимались.</p>
+      <div class="meta"><a class="chip" href="#">разработка</a><a class="chip" href="#">javascript</a></div>
+    </article>
+    <article class="card">
+      <a class="card__cover" href="/posts/smooth-native-scroll/"><img src="/assets/img-optimized/Ba4Ry3H24F-506.avif" alt=""></a>
+      <time>5 августа 2017</time>
+      <h3><a href="/posts/smooth-native-scroll/">Плавный, нативный скролл</a></h3>
+      <p>О нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API.</p>
+      <div class="meta"><a class="chip" href="#">фронтенд</a><a class="chip" href="#">javascript</a></div>
+    </article>
+    <article class="card">
+      <a class="card__cover" href="/posts/text-decoration-skip/"><img src="/assets/img-optimized/_jbN9wgPz1-1280.avif" alt=""></a>
+      <time>15 июля 2017</time>
+      <h3><a href="/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a></h3>
+      <p>Стандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза.</p>
+      <div class="meta"><a class="chip" href="#">фронтенд</a><a class="chip" href="#">css</a></div>
+    </article>
+  </section>
+
+  <section class="row2" aria-label="Проекты и теги">
+    <div class="cell">
+      <div class="label"><span>проекты</span><a href="/projects/">все проекты</a></div>
+      <div class="projects">
+        <a class="proj proj--wide" href="https://gothic-lockpick.com/"><b>Решатель замков для Gothic 1 Remake</b><span>Подбирает последовательность поворотов отмычки для сундуков.</span></a>
+        <a class="proj" href="https://github.com/ymatuhin/swiftbar-pingometer"><b>Pingometr для SwiftBar</b><span>Задержка, потери пакетов и стабильность сети в меню-баре macOS.</span></a>
+        <a class="proj" href="https://whataweek.ru/"><b>Какая сейчас неделя?</b><span>Чётная или нечётная — чтобы студенты не путались в расписании.</span></a>
+        <a class="proj" href="https://lines98.ru/"><b>Lines98</b><span>Браузерная головоломка по мотивам классических Lines 98.</span></a>
+        <a class="proj" href="https://autoprefixer.github.io/"><b>Автопрефиксер онлайн</b><span>Вендорные префиксы в CSS прямо в браузере, без Node.js.</span></a>
+      </div>
+    </div>
+    <div class="cell">
+      <div class="label"><span>заметки по годам</span><span>2013 → 2026</span></div>
+      <div class="years">
+        <div data-y="13" style="height:70%"></div><div data-y="14" style="height:100%"></div><div data-y="15" style="height:55%"></div><div data-y="16" style="height:45%"></div><div data-y="17" style="height:60%"></div><div data-y="18" style="height:20%"></div><div data-y="19" style="height:15%"></div><div data-y="20" style="height:10%"></div><div data-y="21" style="height:10%"></div><div data-y="22" style="height:8%"></div><div data-y="23" style="height:8%"></div><div data-y="24" style="height:12%"></div><div data-y="25" style="height:15%"></div><div data-y="26" style="height:25%"></div>
+      </div>
+      <div class="tags">
+        <a href="#">фронтенд<b>51</b></a><a href="#">инструменты<b>27</b></a><a href="#">css<b>21</b></a><a href="#">javascript<b>15</b></a><a href="#">саморазвитие<b>9</b></a><a href="#">редакторы<b>8</b></a><a href="#">macos<b>6</b></a><a href="#">лайфхаки<b>6</b></a><a href="#">отзывы<b>6</b></a><a href="#">привычки<b>5</b></a><a href="#">ещё 41 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!--FOOT-->
+</div>
+</body>
+</html>

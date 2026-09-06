@@ -11,6 +11,7 @@ tags:
   - tools
   - extensions
   - browsers
+  - archive
 redirects:
   - /blog/review_about_chrome_data_saver_extension/
 ---
@@ -23,7 +24,7 @@ Saver (beta)](https://chrome.google.com/webstore/detail/data-saver-beta/pfmgfdlg
 Я решил его протестировать, поскольку я расшариваю мобильный интернет с телефона на Mac и было бы неплохо уменьшить
 трафик (хоть у меня и безлимитный интернет). Тем более, что из-за этого (в теории) сайты должны загружаться быстрее.
 
-{% mediaImage "data_saver/rezult.png", " результаты работы расширения Data Saver от Google" %}
+{% mediaImage "data_saver/rezult.png", "Результаты работы расширения Data Saver от Google" %}
 
 Результаты тестирования получились не очень утешительными. Экономия (если это можно так назвать) составила **4.6%**. И
 это не один день тестирования, это месяц обычного использования браузера каждый день, в среднем по 8-9 часов.

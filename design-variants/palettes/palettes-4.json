@@ -1,0 +1,11 @@
+{
+  "0-current":      {"bg":"#0D1117","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#222B36","code-bg":"#161B22","accent":"#6D8CFF","soft":"rgba(109,140,255,.3)"},
+  "24-lighter-bg":  {"bg":"#12171E","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#26303B","code-bg":"#1A2029","accent":"#6D8CFF","soft":"rgba(109,140,255,.3)"},
+  "25-sky":         {"bg":"#0D1117","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#222B36","code-bg":"#161B22","accent":"#5AA9FF","soft":"rgba(90,169,255,.3)"},
+  "26-periwinkle":  {"bg":"#0F1219","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#242A35","code-bg":"#171B24","accent":"#8A9DFF","soft":"rgba(138,157,255,.3)"},
+  "27-navy-tint":   {"bg":"#0E1320","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#222B3E","code-bg":"#161C2B","accent":"#7C9BFF","soft":"rgba(124,155,255,.3)"},
+  "28-cyan-blue":   {"bg":"#10141A","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#242C36","code-bg":"#181D24","accent":"#5EC1E8","soft":"rgba(94,193,232,.3)"},
+  "29-lavender":    {"bg":"#0D1117","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#222B36","code-bg":"#161B22","accent":"#9D8CFF","soft":"rgba(157,140,255,.3)"},
+  "30-neutral-soft":{"bg":"#101418","text":"#E3E8EC","muted":"#8B98A8","faint":"#4A5563","rule":"#252C33","code-bg":"#181D22","accent":"#79A1F5","soft":"rgba(121,161,245,.3)"},
+  "31-navy-teal":   {"bg":"#0B1220","text":"#E6EDF3","muted":"#8B98A8","faint":"#4A5563","rule":"#1F2A3E","code-bg":"#131B2B","accent":"#5FD3C4","soft":"rgba(95,211,196,.3)"}
+}

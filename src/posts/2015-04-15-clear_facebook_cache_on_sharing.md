@@ -9,6 +9,7 @@ tags:
   - frontend
   - tools
   - social
+  - archive
 image:
   path: facebook_sharing_error/facebook_sharing_error.png
   alt: Ошибка при шаринге в Facebook — 404 Страница не найдена

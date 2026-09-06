@@ -1,0 +1,10 @@
+{
+  "16-gruvbox":    {"bg":"#282828","text":"#E4D8BC","muted":"#A89984","faint":"#665C54","rule":"#3C3836","code-bg":"#32302F","accent":"#E0A458","soft":"rgba(224,164,88,.3)"},
+  "17-kanagawa":   {"bg":"#1F1F28","text":"#DCD7BA","muted":"#9A9683","faint":"#625F52","rule":"#363646","code-bg":"#2A2A37","accent":"#7FB4CA","soft":"rgba(127,180,202,.3)"},
+  "18-everforest": {"bg":"#2D353B","text":"#D3C6AA","muted":"#859289","faint":"#56635F","rule":"#3D484D","code-bg":"#343F44","accent":"#A7C080","soft":"rgba(167,192,128,.3)"},
+  "19-rose-pine":  {"bg":"#191724","text":"#E0DEF4","muted":"#908CAA","faint":"#6E6A86","rule":"#26233A","code-bg":"#1F1D2E","accent":"#EBBCBA","soft":"rgba(235,188,186,.3)"},
+  "20-catppuccin": {"bg":"#1E1E2E","text":"#CDD6F4","muted":"#A6ADC8","faint":"#6C7086","rule":"#313244","code-bg":"#181825","accent":"#94E2D5","soft":"rgba(148,226,213,.3)"},
+  "21-tokyo-storm":{"bg":"#24283B","text":"#C0CAF5","muted":"#9AA5CE","faint":"#565F89","rule":"#3B4261","code-bg":"#1F2335","accent":"#FF9E64","soft":"rgba(255,158,100,.3)"},
+  "22-warm-paper": {"bg":"#232220","text":"#D9D4CB","muted":"#9C968C","faint":"#5F5A52","rule":"#35332F","code-bg":"#2B2A27","accent":"#C9A15C","soft":"rgba(201,161,92,.3)"},
+  "23-zenburn":    {"bg":"#3F3F3F","text":"#DCDCCC","muted":"#9F9F8F","faint":"#6F6F6F","rule":"#4F4F4F","code-bg":"#383838","accent":"#F0DFAF","soft":"rgba(240,223,175,.3)"}
+}

@@ -1,0 +1,14 @@
+{%- css %}{% include "styles/projects.css" %}{% endcss -%}
+<ul class="projects">
+  {% for project in featuredProjects %}
+    {% assign projectDomain = project.link | replace: "https://", "" | replace: "http://", "" %}
+    {% assign lastChar = projectDomain | slice: -1 %}
+    {% if lastChar == "/" %}{% assign projectDomain = projectDomain | remove_last: "/" %}{% endif %}
+    <li>
+      <span class="i">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span>
+      <a class="t" href="{{ project.link }}">{{ project.name }}</a>
+      <p>{{ project.summary }}</p>
+      <a class="d" href="{{ project.link }}">{{ projectDomain }}</a>
+    </li>
+  {% endfor %}
+</ul>

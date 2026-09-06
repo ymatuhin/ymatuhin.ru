@@ -1,15 +1,16 @@
 ---
 layout: post
-title: Фиксим Emmet под Atom для работы со Stylus файлами
+title: Фиксим Emmet под Atom для работы со Stylus-файлами
 description: >-
   Расширение Emmet отлично работает с html, css, sass, scss, less. Видимо из-за того, что этот
-  препроцессор не так распространен то в Emmet официально нет его поддержки.
+  препроцессор не так распространен, то в Emmet официально нет его поддержки.
 tags:
   - development
   - tools
   - editors
   - atom
   - stylus
+  - archive
 image:
   path: atom/atom_stylus_emmet.jpg
   alt: Atom + Emmet + Stylus
@@ -20,7 +21,7 @@ redirects:
 {% mediaImage image.path, image.alt, "eager" %}
 
 Расширение **Emmet** отлично работает с html, css, sass, scss, less. Но есть одна проблема — *Stylus*. Видимо из-за того,
-что этот препроцессор не так распространен то в Emmet официально нет его поддержки. То есть наши правила наподобие
+что этот препроцессор не так распространен, то в Emmet официально нет его поддержки. То есть наши правила наподобие
 `bd+` не раскрываются.
 
 Несмотря на то, что в дополнении Stylus уже идут многие сниппеты похожие на Emmet, но не все. А переучиваться не
@@ -38,7 +39,7 @@ redirects:
 
 Теперь все работает хорошо.
 
-<br><b>UPD #1</b> Добавляем поддержку Emmet для руби файлов `.erb`. Код который поможет:
+<br><b>UPD #1</b> Добавляем поддержку Emmet для Ruby-файлов `.erb`. Код который поможет:
 
 ```bash
 'atom-text-editor[data-grammar="text html erb"]:not([mini])':

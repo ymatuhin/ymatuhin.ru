@@ -1,0 +1,27 @@
+/* Теги */
+.tags-all {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags-all a {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1;
+  padding: 9px 12px;
+  margin: 0;
+  border: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+.tags-all b {
+  font-weight: 400;
+  color: var(--accent);
+  margin-left: 8px;
+}
+
+.tags-all a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

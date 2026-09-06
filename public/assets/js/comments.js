@@ -56,7 +56,7 @@ function renderTelegramWidget(container) {
   script.src = 'https://telegram.org/js/telegram-widget.js?22';
   script.setAttribute('data-telegram-discussion', 'yury_matuhin');
   script.setAttribute('data-comments-limit', '5');
-  script.setAttribute('data-color', 'b4befe');
+  script.setAttribute('data-color', '6D8CFF');
   script.setAttribute('data-dark', '1');
   container.appendChild(script);
 }

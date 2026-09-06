@@ -12,6 +12,7 @@ tags:
   - frontend
   - interviews
   - self-improvement
+  - archive
 redirects:
   - /front-end/what_front_end_developer_need_to_know_in_2015-2016/
 ---
@@ -71,11 +72,11 @@ redirects:
 * **3** — БЭМ (BEM)
 * **1** — SMACSS, OOCSS
 
-## JS библиотеки
+## JS-библиотеки
 
 * **20** — JQuery
 * **3** — underscore.js
-* **2** у Lo-Dash, MooTools, Prototype
+* **2** — Lo-Dash, MooTools, Prototype
 
 ## JS фреймворки
 
@@ -85,7 +86,7 @@ redirects:
 * **7** — React.js
 * **7** — Ember.js
 * **4** — Knockout
-* **2** у cordova, extJS
+* **2** — cordova, extJS
 
 ## Модульность
 
@@ -130,5 +131,5 @@ redirects:
 на [электропочту](mailto:ymatuhin@yandex.ru?subject=Вакансия для дополнения статьи) или дайте ссылку на неё в
 комментариях, чтобы я обновил эту заметку.
 
-В следующей статье, я выберу то, что подучить мне и дам ссылки на обучающие материалы, которыми буду пользоваться, пока
+В следующей статье я выберу то, что подучить мне и дам ссылки на обучающие материалы, которыми буду пользоваться, пока
 буду изучать каждый из пунктов.

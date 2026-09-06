@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage · ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=PT+Mono&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+@font-face{font-family:"Monaspace Neon";src:url(../fonts/MonaspaceNeon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Argon";src:url(../fonts/MonaspaceArgon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Xenon";src:url(../fonts/MonaspaceXenon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Radon";src:url(../fonts/MonaspaceRadon.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Monaspace Krypton";src:url(../fonts/MonaspaceKrypton.woff2) format("woff2");font-weight:200 800;font-stretch:100% 125%;font-display:swap}
+:root{--bg:#FFFFFF;--text:#1A1A1A;--muted:#7A7A7A;--faint:#C4C4C4;--accent:#E0431C;--mark:#FFEDE6;--rule:#E6E6E6;--code:#F4F4F4;--gut:4ch;--mff:"calt","liga","ss01","ss02","ss03","ss04","ss05","ss06","ss07","ss08","ss09";--mono:"Monaspace Neon",ui-monospace,monospace;--sans:"IBM Plex Sans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0F10;--text:#E4E4E2;--muted:#8A8A88;--faint:#3E3E3D;--accent:#FF7A50;--mark:#3A1D14;--rule:#242425;--code:#1A1A1B}}
+[data-mono=neon]{--mono:"Monaspace Neon",ui-monospace,monospace}
+[data-mono=argon]{--mono:"Monaspace Argon",ui-monospace,monospace}
+[data-mono=xenon]{--mono:"Monaspace Xenon",ui-monospace,monospace}
+[data-mono=radon]{--mono:"Monaspace Radon",ui-monospace,monospace}
+[data-mono=krypton]{--mono:"Monaspace Krypton",ui-monospace,monospace}
+@font-face{font-family:"iA Writer Duo";src:url(../fonts/iAWriterDuoV.ttf) format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:"iA Writer Quattro";src:url(../fonts/iAWriterQuattroV.ttf) format("truetype");font-weight:400 700;font-display:swap}
+[data-mono=plex]{--mono:"IBM Plex Mono",ui-monospace,monospace;--mff:normal}
+[data-mono=duo]{--mono:"iA Writer Duo",ui-monospace,monospace;--mff:normal}
+[data-mono=quattro]{--mono:"iA Writer Quattro",ui-monospace,monospace;--mff:normal}
+[data-mono=ptmono]{--mono:"PT Mono",ui-monospace,monospace;--mff:normal}
+[data-mono=jetbrains]{--mono:"JetBrains Mono",ui-monospace,monospace;--mff:normal}
+html{background:var(--bg);color:var(--text);font:400 17px/1.65 var(--mono);font-feature-settings:var(--mff);-webkit-font-smoothing:antialiased}
+.sw{position:fixed;right:12px;bottom:12px;font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center;background:var(--bg);padding:6px 8px;border:1px solid var(--rule)}
+.sw select{font:inherit;color:inherit;background:var(--bg);border:0}
+@media (max-width:600px){html{font-size:15px}}
+.col{box-sizing:content-box;max-width:56em;margin:0 auto;padding-right:6vw;padding-left:calc(6vw + var(--gut))}
+@media (max-width:600px){.col{padding-right:5vw;padding-left:calc(5vw + var(--gut))}}
+.txt{max-width:44em}
+::selection{background:var(--mark)}
+.crumbs{padding-top:clamp(28px,6vh,72px);display:flex;gap:24px;flex-wrap:wrap;color:var(--muted)}
+.crumbs a{color:var(--text)}
+.crumbs a:first-child{color:var(--accent);font-weight:500}
+.crumbs a:hover,.hero a:hover,footer a:hover,.rows a:hover,.kv a:hover{color:var(--accent);background:var(--mark)}
+.crumbs .dot::before{content:'·';color:var(--faint)}
+.hero{padding-top:clamp(56px,12vh,140px);padding-bottom:clamp(40px,8vh,96px)}
+.hero h1{font:500 17px/1.65 var(--mono);color:var(--accent)}
+.hero .sub{color:var(--muted)}
+.hero p.lede{margin-top:28px;max-width:44em}
+.hero p.lede a,.kv a{color:var(--accent);text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;text-decoration-color:var(--accent)}
+.kv{margin-top:32px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 28px}
+.kv dt{color:var(--muted)}
+.kv dd b{font-weight:400}
+.sec{padding-top:clamp(28px,6vh,72px);padding-bottom:clamp(28px,6vh,72px)}
+.sec h2{font:500 17px/1.65 var(--mono);color:var(--muted);margin-bottom:28px}
+.sec h2 b{font-weight:400;color:var(--faint);margin-left:10px}
+.rows li{position:relative;padding:0 0 clamp(28px,4vh,48px)}
+.rows li::before{content:'#';position:absolute;left:calc(-1 * var(--gut));top:0;color:var(--accent)}
+.rows .t{font-weight:500;display:inline}
+.rows p{color:var(--text);margin-top:6px;max-width:44em}
+.rows p a{color:var(--accent)}
+.rows .m{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+.rows .m a{color:var(--muted)}
+.rows.compact li{padding:0 0 6px;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:baseline}
+.rows.compact li::before{content:none}
+.rows.compact .t{font-weight:400}
+.rows.compact time{color:var(--muted);font-size:13px;white-space:nowrap}
+.year{margin-top:20px;color:var(--muted)}
+.year:first-child{margin-top:0}
+details.arch summary{list-style:none;cursor:pointer;color:var(--muted);padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.arch summary::-webkit-details-marker{display:none}
+details.arch summary:hover{color:var(--accent)}
+details.arch summary::after{content:' — показать ↓'}
+details.arch[open] summary::after{content:' — свернуть ↑'}
+details.arch>div{padding-top:24px}
+.projects li{padding:0 0 clamp(20px,3vh,32px);position:relative}
+.projects li::before{content:'#';position:absolute;left:calc(-1 * var(--gut));top:0;color:var(--accent)}
+.projects .t{font-weight:500}
+.projects .t:hover{color:var(--accent);background:var(--mark)}
+.projects p{margin-top:4px;max-width:44em}
+.projects .d{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px 20px}
+.tags a{color:var(--muted)}
+.tags a:hover{color:var(--accent);background:var(--mark)}
+.tags b{font-weight:400;color:var(--faint);margin-left:6px;font-size:13px}
+footer{padding-top:clamp(48px,8vh,96px);padding-bottom:48px;color:var(--muted);display:flex;gap:24px;flex-wrap:wrap}
+footer a{color:var(--text)}
+footer a:hover{color:var(--accent)}
+/* статья */
+.post{padding-top:clamp(40px,8vh,96px)}
+.post .k{color:var(--muted);font-size:13px;display:flex;gap:20px;flex-wrap:wrap}
+.post .k a{color:var(--muted)}
+.post .k a:hover{color:var(--accent);background:var(--mark)}
+.post h1{font:500 17px/1.65 var(--mono);margin-top:36px;position:relative}
+.post h1::before{content:'#';position:absolute;left:calc(-1 * var(--gut));color:var(--accent)}
+.post .body{margin-top:28px}
+.body p,.body ul,.body ol,.body blockquote{max-width:44em}
+.post .body{font-family:var(--mono)}
+.body h2,.body h3{font-size:17px;font-weight:500;position:relative}
+.body h2::before{content:'##';position:absolute;left:calc(-1 * var(--gut));color:var(--accent)}
+.body h3::before{content:'###';position:absolute;left:calc(-1 * var(--gut));color:var(--accent)}
+.body pre{font-family:var(--mono);background:var(--code);border-left:2px solid var(--accent);font-size:15px;padding:16px 20px}
+.body :not(pre)>code{background:var(--mark);color:var(--text)}
+.body img{border:1px solid var(--rule)}
+.body p a{color:var(--accent);text-decoration-color:var(--accent)}
+.body p a:hover{background:var(--mark)}
+.post .foot{margin-top:clamp(48px,8vh,96px)}
+.nb{display:grid;gap:14px;padding:20px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);color:var(--muted);font-size:13px}
+.nb a{display:block;color:var(--muted)}
+.nb a b{display:block;font-weight:400;color:var(--text);font-size:17px}
+.nb a:hover b{color:var(--accent);background:var(--mark)}
+.comments{padding:28px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);color:var(--faint);font-size:13px}
+
+.body>*+*{margin-top:1.15em}
+.body h2,.body h3{margin-top:2em;line-height:1.25;text-wrap:balance}
+.body h2+*,.body h3+*{margin-top:.8em}
+.body pre{overflow:auto;padding:20px 24px;line-height:1.55;font-size:.86em;-webkit-text-size-adjust:none}
+.body code{font-family:var(--mono);font-size:.92em}
+.body pre code{font-size:inherit}
+.body :not(pre)>code{padding:.1em .35em;background:var(--code)}
+.body ul,.body ol{padding-left:1.4em}
+.body ul{list-style:disc}
+.body ol{list-style:decimal}
+.body li+li{margin-top:.35em}
+.body blockquote{padding-left:1.2em;border-left:2px solid var(--rule);color:var(--muted)}
+.body img{margin:2em 0}
+.body p a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;text-decoration-color:var(--faint)}
+.body p a:hover{color:var(--accent);text-decoration-color:currentColor}
+
+html,.hero h1,.sec h2,.post h1{font-feature-settings:var(--mff)}
+</style>
+</head>
+<body>
+
+<nav class="crumbs col"><a href="./">ymatuhin</a><span class="dot"></span><a href="./">заметки</a></nav>
+<article class="post col">
+<p class="k"><time datetime="2026-06-15">15 июня 2026</time><span>1 мин чтения</span><span><a href="/tag/development/">разработка</a>, <a href="/tag/sessionstorage/">sessionStorage</a>, <a href="/tag/localstorage/">localStorage</a></span></p>
+<h1>Хороший случай для использования sessionStorage</h1>
+<div class="body"><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<img src="../home-7-ledger/img/session-storage-use-cases.png" alt="" width="1200">
+<h2 id="s1">Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+</div>
+<div class="foot">
+<nav class="nb">
+<a href="#">← раньше, 26 февраля 2026<b>Claude AI убрал проверку телефона при регистрации</b></a>
+
+</nav>
+<section class="sec" id="related">
+<h2>похожие<b>4</b></h2>
+<ul class="rows compact"><li><a class="t" href="post.html">Claude AI убрал проверку телефона при регистрации</a><time datetime="2026-02-26">26 февраля 2026</time></li><li><a class="t" href="post.html">Код. Плейсхолдер для [contenteditable]</a><time datetime="2017-11-24">24 ноября 2017</time></li><li><a class="t" href="post.html">Как называть переменные</a><time datetime="2017-08-07">7 августа 2017</time></li><li><a class="t" href="post.html">Плавный, нативный скролл</a><time datetime="2017-08-05">5 августа 2017</time></li></ul>
+</section>
+<section class="sec" id="comments" style="padding-top:0">
+<h2>комментарии</h2>
+<div class="comments">здесь будет виджет комментариев</div>
+</section>
+</div>
+</article>
+<footer class="col"><span>2013–2026</span><a href="https://github.com/ymatuhin">github.com/ymatuhin</a><a href="https://t.me/ymatuhin">t.me/ymatuhin</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a><a href="/feed.xml">rss</a></footer>
+<div class="sw">моно <select id="sw-mono"><option value="neon">Monaspace Neon</option><option value="argon">Monaspace Argon</option><option value="xenon">Monaspace Xenon</option><option value="radon">Monaspace Radon</option><option value="krypton">Monaspace Krypton</option><option value="plex">IBM Plex Mono</option><option value="ptmono">PT Mono</option><option value="jetbrains">JetBrains Mono</option><option value="duo">iA Writer Duo (duospace)</option><option value="quattro">iA Writer Quattro (duospace)</option></select></div>
+<script>(()=>{const r=document.documentElement,k='ym-quiet-mono',s=document.getElementById('sw-mono');const q=new URLSearchParams(location.search).get('mono');s.value=q||localStorage.getItem(k)||'neon';const a=()=>{r.dataset.mono=s.value;localStorage.setItem(k,s.value)};s.onchange=a;a()})();</script>
+</body>
+</html>

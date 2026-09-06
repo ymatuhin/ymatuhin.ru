@@ -1,0 +1,17 @@
+{%- comment -%}
+  Список заметок по годам в стиле реестра.
+  Параметры: posts (массив), archiveBadge (показывать бейдж «архив»).
+{%- endcomment -%}
+{%- css %}{% include "styles/list.css" %}{% endcss -%}
+{%- assign nowYear = "now" | date: "%Y" -%}
+{%- assign prevYear = "" -%}
+{%- for post in posts -%}
+  {%- assign postYear = post.date | date: "%Y" -%}
+  {%- if postYear != prevYear -%}
+    {%- unless forloop.first %}</ul></div>{% endunless -%}
+    <div class="year"><h3{% if postYear == nowYear %} class="hot"{% endif %}>{{ postYear }}</h3><ul class="list">
+  {%- endif -%}
+  {%- include "posts/post-item.liquid", post: post, archiveBadge: archiveBadge -%}
+  {%- assign prevYear = postYear -%}
+{%- endfor -%}
+{%- if posts.size > 0 %}</ul></div>{% endif -%}

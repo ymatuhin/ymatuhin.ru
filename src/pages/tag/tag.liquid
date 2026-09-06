@@ -4,51 +4,27 @@ pagination:
   data: collections.tagPages
   size: 1
   alias: currentTagPage
+  addAllPagesToCollections: true
 permalink: "/tag/{{ currentTagPage.slug }}/index.html"
 eleventyComputed:
-  title: "Тег: {{ currentTagPage.name }}"
-  description: "Публикации Юрия Матюхина по тегу «{{ currentTagPage.name }}»."
+  title: "Заметки с тегом «{{ currentTagPage.name }}»"
+  description: "Все заметки Юрия Матюхина с тегом «{{ currentTagPage.name }}»: фронтенд-разработка, инструменты и практические приёмы, проверенные в работе."
 ---
-
 
 {% html "head" %}
   <link rel="alternate" href="/tag/{{ currentTagPage.slug }}/feed.xml" type="application/rss+xml" title="{{ site.title }} — {{ currentTagPage.name }}">
 {% endhtml %}
 
-<h1>Тег: {{ currentTagPage.name }}</h1>
+{% css %}{% include "styles/sec.css" %}{% endcss %}
 
-<div class="cards cards--list">
-  {% assign isFirstTagCard = true %}
-  {% for post in collections.posts %}
-    {% assign showPost = false %}
-    {% assign currentTagKey = currentTagPage.key %}
-    {% for postTag in post.data.tags %}
-      {% assign postTagNormalized = postTag | tagSlug %}
-      {% if postTagNormalized == currentTagKey %}
-        {% assign showPost = true %}
-      {% endif %}
-    {% endfor %}
-
-    {% if showPost %}
-      {% assign cardImageLoading = "lazy" %}
-      {% if isFirstTagCard %}
-        {% assign cardImageLoading = "eager" %}
-        {% assign isFirstTagCard = false %}
-      {% endif %}
-      {% include "posts/post-card.liquid"
-        tag: "h2",
-        tags: post.data.tags,
-        date: post.date,
-        imagePath: post.data.image.path,
-        imageAlt: post.data.image.alt,
-        imageLoading: cardImageLoading,
-        link: post.url,
-        title: post.data.title,
-        description: post.data.description %}
-    {% endif %}
-  {% endfor %}
-</div>
-
-{% css %}
-  {% include "styles/cards.css" %}
-{% endcss %}
+<section class="sec sec_first">
+  <h1>
+    <span>{{ currentTagPage.name }}<span class="n">{{ currentTagPage.count }}</span></span>
+    <small>{% if currentTagPage.key == "archive" %}Обзоры, дайджесты и инструменты прошлых лет: писал их для себя и коллег, сейчас это скорее срез времени.{% else %}Заметки с тегом «{{ currentTagPage.name }}». <a href="/tags/">Все теги</a>.{% endif %}</small>
+  </h1>
+  <div>
+    {% assign showArchiveBadge = true %}
+    {% if currentTagPage.key == "archive" %}{% assign showArchiveBadge = false %}{% endif %}
+    {% include "posts/post-list.liquid", posts: currentTagPage.posts, archiveBadge: showArchiveBadge %}
+  </div>
+</section>

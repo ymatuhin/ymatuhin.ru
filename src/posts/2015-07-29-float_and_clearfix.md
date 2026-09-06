@@ -8,6 +8,7 @@ tags:
   - development
   - frontend
   - css
+  - archive
 image:
   path: clearfix/clearfix.png
   alt: Как работает Clearfix CSS
@@ -60,5 +61,5 @@ Clearfix — вспомогательный класс в css, с помощью
 тех же результатов.
 А вы используете clearfix css в своих проектах? 😉
 
-**UPD #1:** Хорошая статья про виды clearfix и их работе можно прочитать
+**UPD #1:** Про виды clearfix и их работу можно прочитать
 в [этой статье](http://css-live.ru/tricks/novaya-alternativa-clearfix-u-i-overflowhidden.html).

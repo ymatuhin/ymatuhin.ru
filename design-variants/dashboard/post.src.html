@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage · ymatuhin.ru</title>
+<link rel="stylesheet" href="/design-variants/_tokens.css">
+<link rel="stylesheet" href="/design-variants/dashboard/shell.css">
+<style>
+/* ---------- page grid: [rail-left] [article] [rail-right] ---------- */
+.page{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto auto 1fr auto auto;align-content:start}
+.phead{grid-column:1/-1;display:grid;grid-template-columns:subgrid;background:var(--base);border-bottom:var(--line)}
+.phead__side{padding:36px 32px;font-size:14px;line-height:20px;color:var(--overlay0);display:flex;flex-direction:column;gap:6px}
+.phead__side--l{display:none}
+.phead__side a{color:var(--subtext)}
+.phead__main{padding:36px 40px 32px}
+.phead__main h1{font-size:38px;line-height:46px;font-weight:600;letter-spacing:-.015em;text-wrap:balance;max-width:24ch;margin-bottom:18px}
+.phead__main .lede{font-size:18px;line-height:28px;color:var(--subtext);max-width:60ch}
+
+.article{grid-column:1;grid-row:2/span 2;padding:40px 40px 56px;min-width:0;border-right:var(--line)}
+.content{max-width:none}
+
+.rail{padding:32px;font-size:15px;line-height:22px}
+.rail__sticky{display:flex;flex-direction:column;gap:36px}
+.rail--right{grid-column:2;grid-row:2}
+.rail--left{grid-column:2;grid-row:3;border-top:var(--line)}
+.rail--left .rail__sticky{position:sticky;top:89px}
+
+.spec dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px}
+.spec dt{color:var(--overlay0)}
+.spec dd{color:var(--text)}
+.spec dd .chip{margin:0 4px 4px 0}
+.toc ol{list-style:none;display:flex;flex-direction:column;gap:8px;border-left:var(--line)}
+.toc a{display:block;padding:2px 0 2px 16px;color:var(--subtext);margin-left:-1px;border-left:1px solid transparent}
+.toc a.is-current{color:var(--text);border-color:var(--accent)}
+.toc a:hover{color:var(--accent)}
+.progress{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--overlay0)}
+.progress i{flex:1;height:2px;background:var(--surface0);position:relative}
+.progress i::after{content:"";position:absolute;inset:0;width:var(--p,0%);background:var(--accent)}
+.related ul{list-style:none;display:flex;flex-direction:column}
+.related li{border-top:var(--line);padding:10px 0}
+.related li:last-child{border-bottom:var(--line)}
+.related a{color:var(--text);display:block}
+.related a:hover{color:var(--accent)}
+.related small{display:block;color:var(--overlay0);font-size:13px;line-height:18px;margin-top:2px}
+.share{display:flex;gap:8px;flex-wrap:wrap}
+.share a{padding:5px 12px;border:var(--line);border-radius:6px;color:var(--subtext);font-size:14px}
+.share a:hover{border-color:var(--accent);color:var(--accent)}
+
+.after{grid-column:1/-1;grid-row:4}
+.comments{grid-column:1/-1;grid-row:5}
+
+/* широкие экраны: оглавление слева, мета справа, статья по центру */
+@media (min-width:1600px){
+  .page{grid-template-columns:minmax(260px,1fr) minmax(0,60rem) minmax(340px,1fr);grid-template-rows:auto 1fr auto auto}
+  .phead__side--l{display:flex}
+  .phead__main{grid-column:2;padding-inline:48px}
+  .rail--left{grid-column:1;grid-row:2;border-top:0;border-right:var(--line)}
+  .article{grid-column:2;grid-row:2;padding-inline:48px}
+  .rail--right{grid-column:3;grid-row:2}
+  .rail--right .rail__sticky{position:sticky;top:89px}
+  .after{grid-column:2;grid-row:3;border-inline:var(--line)}
+  .comments{grid-column:2;grid-row:4;border-inline:var(--line);border-bottom:var(--line)}
+}
+
+
+/* ---------- content typography ---------- */
+.content{max-width:52rem}
+.content>*+*{margin-top:1.25rem}
+.content p{color:var(--text)}
+.content a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.content a:hover{text-decoration-color:currentColor}
+.content h2{font-size:24px;line-height:34px;font-weight:600;margin-top:2.75rem;scroll-margin-top:80px}
+.content h3{font-size:21px;line-height:30px;font-weight:600;margin-top:2rem}
+.content :is(h2,h3) a.anchor{color:var(--overlay0);text-decoration:none;margin-left:.4em;opacity:0}
+.content :is(h2,h3):hover a.anchor{opacity:1}
+.content ul,.content ol{padding-left:1.4em}
+.content li+li{margin-top:.4rem}
+.content li::marker{color:var(--overlay0)}
+.content figure{margin:2rem 0}
+.content figure img{border:var(--line);border-radius:8px;background:var(--base);width:100%;height:auto}
+.content figcaption{font-size:14px;line-height:20px;color:var(--overlay0);margin-top:10px}
+.content figcaption:empty{display:none}
+.content blockquote{border-left:2px solid var(--accent);padding:4px 0 4px 20px;color:var(--subtext)}
+.content code{font-size:.94em;background:var(--base);border:var(--line);border-radius:4px;padding:1px 6px 2px;white-space:nowrap}
+.content pre{position:relative;background:var(--base);border:var(--line);border-radius:8px;padding:44px 20px 18px;overflow-x:auto;font-size:15px;line-height:23px;tab-size:2}
+.content pre code{background:none;border:0;padding:0;white-space:pre;font-size:inherit}
+.content pre::before{content:attr(data-lang);position:absolute;left:0;top:0;right:0;height:32px;border-bottom:var(--line);padding:0 16px;display:flex;align-items:center;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--overlay0)}
+.content pre .copy{position:absolute;right:8px;top:5px;height:22px;padding:0 8px;border:var(--line);border-radius:4px;background:var(--mantle);color:var(--subtext);font:12px/20px var(--mono);cursor:pointer}
+.content pre .copy:hover{color:var(--accent);border-color:var(--accent)}
+.content hr{border:0;border-top:var(--line);margin:2.5rem 0}
+.content table{border-collapse:collapse;font-size:15px;line-height:22px;width:100%}
+.content th,.content td{text-align:left;padding:8px 12px;border-bottom:var(--line)}
+.content th{color:var(--overlay0);font-weight:400;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+
+/* prism, catppuccin */
+.token.comment{color:#9399b2;font-style:italic}
+.token.punctuation{color:#cdd6f4}
+.token.property,.token.number,.token.constant,.token.boolean{color:#f38ba8}
+.token.string,.token.selector{color:#a6e3a1}
+.token.operator{color:#cdd6f4}
+.token.keyword,.token.atrule{color:#cba6f7}
+.token.function,.token.class-name{color:#89b4fa}
+
+/* ---------- after article ---------- */
+.after{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--surface0);border-bottom:var(--line)}
+.after a{background:var(--mantle);padding:24px 32px;display:flex;flex-direction:column;gap:6px;color:var(--text)}
+.after a:hover{background:var(--base)}
+.after a:hover b{color:var(--accent)}
+.after small{font-size:14px;color:var(--overlay0)}
+.after b{font-weight:600;font-size:18px;line-height:26px}
+.after a:last-child{text-align:right;align-items:flex-end}
+
+.comments{padding:32px 40px 48px}
+.comments__head{display:flex;align-items:baseline;gap:20px;margin-bottom:20px}
+.comments__head h2{font-size:20px;line-height:28px;font-weight:600;margin-right:auto}
+.tabs{display:flex;border:var(--line);border-radius:6px;overflow:hidden;font-size:14px}
+.tabs label{padding:5px 14px;cursor:pointer;color:var(--subtext)}
+.tabs label:has(input:checked){background:var(--base);color:var(--text)}
+.tabs input{position:absolute;opacity:0}
+.comments__box{border:1px dashed var(--surface1);border-radius:8px;min-height:160px;display:grid;place-items:center;color:var(--overlay0);font-size:15px}
+
+@media (max-width:1100px){
+  .page{grid-template-columns:1fr;grid-template-rows:none}
+  .page>*{grid-column:1;grid-row:auto}
+  .phead{grid-template-columns:1fr}
+  .phead__side{display:none}
+  .phead__main{padding:28px 20px 24px}
+  .phead__main h1{font-size:30px;line-height:38px}
+  .article{padding:28px 20px 40px;border-right:0}
+  .rail{padding-inline:20px}
+  .rail--left{display:none}
+  .rail--right{border-top:var(--line)}
+  .comments{padding-inline:20px}
+  .after{grid-template-columns:1fr}
+  .after a:last-child{text-align:left;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<!--CRUMB:<a href="/design-variants/dashboard/">ymatuhin.ru</a> / <a href="/posts/">заметки</a> / <b>sessionStorage</b>-->
+<!--SIDE-->
+
+<div class="main">
+  <!--TOP-->
+
+  <div class="page">
+  <header class="phead">
+    <div class="phead__side phead__side--l"><span>заметка</span><span>№ 93 из 93</span></div>
+    <div class="phead__main">
+      <h1>Хороший случай для использования sessionStorage</h1>
+      <p class="lede">Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.</p>
+    </div>
+    <div class="phead__side"><span><a href="/tag/development/">разработка</a></span><time datetime="2026-06-15">15 июня 2026</time></div>
+  </header>
+
+  <aside class="rail rail--left" aria-label="Оглавление">
+    <div class="rail__sticky">
+      <nav class="toc">
+        <div class="label"><span>оглавление</span></div>
+        <ol>
+          <li><a class="is-current" href="#redirect">Отложенное действие после редиректа</a></li>
+          <li><a href="#why-not-local">Почему не localStorage</a></li>
+        </ol>
+      </nav>
+      <div class="progress"><span>прочитано</span><i></i><span class="js-pct">0%</span></div>
+    </div>
+  </aside>
+
+  <article class="article">
+          <div class="content js-content">
+          <p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p><figure><img src="/assets/img-optimized/e8lTHxkEP6-1660.avif" alt="" width="1672" height="941"></figure><h2 id="redirect">Отложенное действие после авторизации через редирект <a class="anchor" href="#redirect">#</a></h2><p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p><p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p><pre class="language-js" data-lang="js"><button class="copy" type="button">копировать</button><code class="language-js"><span class="token comment">// Перед редиректом на авторизацию</span>
+  sessionStorage<span class="token punctuation">.</span><span class="token function">setItem</span><span class="token punctuation">(</span><span class="token string">'pendingAction'</span><span class="token punctuation">,</span> <span class="token constant">JSON</span><span class="token punctuation">.</span><span class="token function">stringify</span><span class="token punctuation">(</span><span class="token punctuation">{</span> <span class="token literal-property property">type</span><span class="token operator">:</span> <span class="token string">'subscribe'</span><span class="token punctuation">,</span> <span class="token literal-property property">id</span><span class="token operator">:</span> <span class="token number">42</span> <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+  
+  <span class="token comment">// После успешной авторизации</span>
+  <span class="token keyword">const</span> action <span class="token operator">=</span> <span class="token constant">JSON</span><span class="token punctuation">.</span><span class="token function">parse</span><span class="token punctuation">(</span>sessionStorage<span class="token punctuation">.</span><span class="token function">getItem</span><span class="token punctuation">(</span><span class="token string">'pendingAction'</span><span class="token punctuation">)</span> <span class="token operator">??</span> <span class="token string">'null'</span><span class="token punctuation">)</span>
+  sessionStorage<span class="token punctuation">.</span><span class="token function">removeItem</span><span class="token punctuation">(</span><span class="token string">'pendingAction'</span><span class="token punctuation">)</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>action<span class="token punctuation">)</span> <span class="token function">handleAction</span><span class="token punctuation">(</span>action<span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre><p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+        </div>
+      </article>
+
+  <aside class="rail rail--right" aria-label="Дополнительно">
+    <div class="rail__sticky">
+      <div class="spec">
+        <div class="label"><span>о заметке</span></div>
+        <dl>
+          <dt>опубликовано</dt><dd><time datetime="2026-06-15">15 июня 2026</time></dd>
+          <dt>чтение</dt><dd>2 минуты, 260 слов</dd>
+          <dt>теги</dt><dd><a class="chip" href="#">разработка</a><a class="chip" href="#">sessionStorage</a><a class="chip" href="#">localStorage</a></dd>
+        </dl>
+      </div>
+      <div class="related">
+        <div class="label"><span>с такими же тегами</span></div>
+        <ul>
+          <li><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации<small>26 февраля 2026</small></a></li>
+          <li><a href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]<small>24 ноября 2017</small></a></li>
+          <li><a href="/posts/how-to-name-variables/">Как называть переменные<small>7 августа 2017</small></a></li>
+          <li><a href="/posts/smooth-native-scroll/">Плавный, нативный скролл<small>5 августа 2017</small></a></li>
+        </ul>
+      </div>
+      <div class="share-wrap">
+        <div class="label"><span>поделиться</span></div>
+        <div class="share"><a href="#">телеграм</a><a href="#">вк</a><a href="#">скопировать ссылку</a></div>
+      </div>
+    </div>
+  </aside>
+
+  <nav class="after" aria-label="Соседние заметки">
+    <a href="/posts/claude-ai-easier-to-sign-up/"><small>← предыдущая</small><b>Claude AI убрал проверку телефона при регистрации</b></a>
+    <a href="/design-variants/dashboard/"><small>следующая →</small><b>Пока это самая свежая заметка</b></a>
+  </nav>
+
+  <section class="comments" aria-label="Комментарии">
+    <div class="comments__head">
+      <h2>Комментарии</h2>
+      <div class="tabs">
+        <label><input type="radio" name="cs" checked>Телеграм</label>
+        <label><input type="radio" name="cs">Вконтакте</label>
+      </div>
+    </div>
+    <div class="comments__box">здесь загрузится виджет комментариев</div>
+  </section>
+  </div>
+
+  <!--FOOT-->
+</div>
+
+<script type="module">
+  // прогресс чтения + подсветка текущего раздела в оглавлении
+  const content = document.querySelector('.js-content');
+  const bar = document.querySelector('.top');
+  const pbar = document.querySelector('.progress i');
+  const pct = document.querySelector('.js-pct');
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const heads = [...content.querySelectorAll('h2')];
+  addEventListener('scroll', () => {
+    const r = content.getBoundingClientRect();
+    const p = Math.min(100, Math.max(0, Math.round((-r.top + innerHeight * .6) / r.height * 100)));
+    bar.style.setProperty('--p', p + '%'); pbar.style.setProperty('--p', p + '%'); pct.textContent = p + '%';
+    const cur = heads.filter(h => h.getBoundingClientRect().top < 120).pop();
+    tocLinks.forEach(a => a.classList.toggle('is-current', cur && a.getAttribute('href') === '#' + cur.id));
+  }, { passive: true });
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    await navigator.clipboard.writeText(b.nextElementSibling.textContent);
+    b.textContent = 'скопировано'; setTimeout(() => b.textContent = 'копировать', 1500);
+  }));
+</script>
+</body>
+</html>

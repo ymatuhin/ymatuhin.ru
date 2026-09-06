@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage · ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400;500;700&family=Onest:wght@400;500;700&family=Inter:wght@400;500;700&family=Manrope:wght@400;500;700&family=Golos+Text:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Commissioner:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Literata:opsz,wght@7..72,400;7..72,600&family=PT+Serif:wght@400;700&family=Jost:wght@200;300;400;500&family=JetBrains+Mono&family=IBM+Plex+Mono&family=Fira+Code&family=PT+Mono&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img{display:block;max-width:100%}
+ul{list-style:none}
+
+:root,[data-theme=mono]{--bg:#F7F7F5;--text:#141414;--muted:#6B6B6B;--faint:#B0B0AC;--accent:#141414;--rule:#DCDCD8;--soft:rgba(20,20,20,.25)}
+[data-theme=blue]{--bg:#F5F7FA;--text:#0E1626;--muted:#5D6A80;--faint:#A7B0C0;--accent:#1F4BFF;--rule:#D8DEE8;--soft:rgba(31,75,255,.25)}
+[data-theme=paper]{--bg:#FAF7F1;--text:#1C1A17;--muted:#6E675D;--faint:#B3ACA0;--accent:#B5442B;--rule:#E4DED2;--soft:rgba(181,68,43,.25)}
+[data-theme=orange]{--bg:#FAF8F4;--text:#1A1714;--muted:#6F675E;--faint:#B3ABA0;--accent:#E0541F;--rule:#E6E0D6;--soft:rgba(224,84,31,.3)}
+[data-theme=lime]{--bg:#F4F6F0;--text:#171A14;--muted:#6B7060;--faint:#A9AF9E;--accent:#3E7A00;--rule:#DCE0D3;--soft:rgba(62,122,0,.25)}
+[data-theme=dark]{--bg:#111111;--text:#EDEDEA;--muted:#8E8E8A;--faint:#4E4E4B;--accent:#EDEDEA;--rule:#2A2A2A;--soft:rgba(237,237,234,.25)}
+[data-theme=dark-blue]{--bg:#0D1117;--text:#E6EDF3;--muted:#8B98A8;--faint:#3F4A58;--accent:#6D8CFF;--rule:#222B36;--soft:rgba(109,140,255,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#111111;--text:#EDEDEA;--muted:#8E8E8A;--faint:#4E4E4B;--accent:#EDEDEA;--rule:#2A2A2A;--soft:rgba(237,237,234,.25)}}
+:root{--head:Unbounded,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--hw:400;--body:Onest,system-ui,sans-serif;--bs:17px}
+[data-font=onest]{--body:Onest,system-ui,sans-serif}
+[data-font=inter]{--body:Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+[data-font=manrope]{--body:Manrope,system-ui,sans-serif}
+[data-font=golos]{--body:"Golos Text",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+[data-font=plex]{--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+[data-font=commissioner]{--body:Commissioner,system-ui,sans-serif;--mono:"Fira Code",ui-monospace,monospace}
+[data-font=source-serif]{--body:"Source Serif 4",Georgia,serif;--bs:18px}
+[data-font=literata]{--body:Literata,Georgia,serif;--bs:18px}
+[data-font=pt-serif]{--body:"PT Serif",Georgia,serif;--mono:"PT Mono",ui-monospace,monospace;--bs:18px}
+[data-font=jost]{--head:Jost,system-ui,sans-serif;--body:Manrope,system-ui,sans-serif;--hw:500}
+html{background:var(--bg);color:var(--text);font:400 var(--bs)/1.6 var(--body)}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{padding:32px clamp(16px,4vw,64px) 64px}
+.lab{font:var(--hw) 12px/1.4 var(--head);text-transform:uppercase;letter-spacing:.18em}
+.num{font:400 12px/1 var(--mono);color:var(--faint);letter-spacing:0}
+/* шапка */
+header{display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;padding-bottom:24px;border-bottom:1px solid var(--rule)}
+.logo svg{display:none}
+header .links{display:flex;gap:18px;font:400 13px/1 var(--mono);color:var(--muted)}
+header .links a:hover{color:var(--accent)}
+
+.logo{color:var(--text);display:inline-block;font:400 16px/1 var(--mono);letter-spacing:0;white-space:nowrap}
+.logo:hover{color:var(--accent)}
+.logo .a{color:var(--accent)}
+.logo .f{color:var(--faint)}
+.logo .m{color:var(--muted)}
+.logo .h{font-weight:700}
+.logo.l-bold{font-weight:700}
+.logo.l-caps{text-transform:uppercase;letter-spacing:.2em;font-size:14px}
+.logo.l-big{font-size:18px}
+.logo.l-cursor .c{display:inline-block;width:.6em;height:1em;background:var(--accent);vertical-align:-.15em;margin-left:.15em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.logo.l-box{border:1px solid var(--rule);padding:6px 9px 5px;font-size:14px}
+.logo.l-box:hover{border-color:var(--accent)}
+.logo.l-fill{background:var(--text);color:var(--bg);padding:6px 9px 5px;font-size:14px}
+.logo.l-fill:hover{background:var(--accent);color:#fff}
+.logo.l-under{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.logo.l-unb{font:200 22px/1 var(--head)}
+
+/* интро */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:96px 0 96px;align-items:end}
+.hero h1{font:200 clamp(32px,4.4vw,60px)/1.08 var(--head);letter-spacing:0;text-transform:uppercase}
+.hero h1 b{font-weight:400}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:19px;line-height:1.55;max-width:34em;color:var(--text)}
+.hero p a{border-bottom:1px solid var(--soft)}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:24px;padding:48px 0 40px}}
+/* секции */
+.sec{display:grid;grid-template-columns:220px 1fr;gap:24px 48px;padding:56px 0 80px;border-top:1px solid var(--rule)}
+.sec.wide{grid-template-columns:1fr;gap:32px}
+.sec.wide h2 small{width:auto;margin:0 0 0 16px}
+.sec h2{display:flex;align-items:baseline;gap:10px;align-self:flex-start}
+.sec h2 .num{color:var(--accent)}
+.sec h2 small{display:block;width:100%;margin-top:10px;font:400 14px/1.5 var(--body);color:var(--muted);text-transform:none;letter-spacing:0}
+.sec h2{flex-wrap:wrap}
+@media (max-width:900px){.sec{grid-template-columns:1fr;gap:16px}}
+/* проекты */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px 32px}
+.projects li{padding:0;display:grid;gap:8px;grid-template-rows:auto auto 1fr auto}
+.projects .i{font:400 12px/1 var(--mono);color:var(--accent)}
+.projects .t{font:var(--hw) 17px/1.3 var(--head);letter-spacing:.01em}
+.projects p{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.projects .d{font:400 12px/1 var(--mono);color:var(--faint);margin-top:8px}
+.projects li:hover .t{color:var(--accent)}
+/* заметки */
+.year{display:grid;grid-template-columns:160px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--rule)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:32px 24px}
+.cards li{display:grid;gap:10px;align-content:start}
+.cards .cover{aspect-ratio:16/10;overflow:hidden;background:color-mix(in srgb,var(--text) 5%,transparent);border:1px solid var(--rule)}
+.cards .cover img{width:100%;height:100%;object-fit:cover;display:block;}
+.cards .t{font-weight:500;line-height:1.35}
+.cards .t:hover{color:var(--accent)}
+.cards .m{font:400 12px/1.5 var(--mono);color:var(--faint)}
+.cards .m time{color:var(--accent);margin-right:10px}
+.cards .m a:hover{color:var(--accent)}
+.list.thumbs li{grid-template-columns:56px auto 1fr;align-items:center;padding:6px 0}
+.list.thumbs .th{width:64px;height:40px;object-fit:cover;border:1px solid var(--rule);display:block}
+.list.thumbs .th.none{display:none}
+.list.thumbs li.no-th{grid-template-columns:56px 1fr}
+.year:first-child{border-top:0;padding-top:0}
+.year h3{font:200 40px/1 var(--head);letter-spacing:-.02em;color:var(--faint);font-variant-numeric:tabular-nums;position:relative;align-self:start}
+.year h3.hot{color:var(--accent)}
+@media (max-width:700px){.year{grid-template-columns:1fr;gap:8px}.year h3{font-size:30px}}
+.list{columns:2;column-gap:48px}
+@media (max-width:1100px){.list{columns:1}}
+.list li{break-inside:avoid;display:grid;grid-template-columns:56px 1fr;column-gap:12px;padding:6px 0;align-items:baseline}
+.list time{font:400 13px/1.6 var(--mono);color:var(--muted)}
+.year h3.hot ~ .list time,.year h3.hot ~ .cards time{color:var(--accent)}
+.list .t{color:var(--text);font-weight:500}
+.list .t:hover{color:var(--accent)}
+.list .tags{font:400 12px/1.4 var(--mono);color:var(--faint);margin-left:10px;white-space:nowrap}
+.list .tags a:hover{color:var(--accent)}
+/* теги */
+.tags-all{display:flex;flex-wrap:wrap;gap:8px}
+.tags-all a{font:400 13px/1 var(--mono);padding:9px 12px;border:1px solid var(--rule);color:var(--text)}
+.tags-all a b{font:400 12px/1 var(--mono);color:var(--faint);margin-left:8px}
+.tags-all a.big{border-color:var(--text)}
+.tags-all a:hover{border-color:var(--accent);color:var(--accent)}
+/* подвал */
+footer{margin-top:0;padding-top:32px;border-top:1px solid var(--rule);display:flex;align-items:center;gap:32px;font:400 13px/1 var(--mono);color:var(--muted)}
+footer>a{margin-left:auto}
+footer .logo-close{display:none;color:var(--text);font:400 16px/1 var(--mono)}
+footer .logo-close .f{color:var(--faint)}
+[data-logo=tag] footer .logo-close{display:inline-block}
+footer a:hover{color:var(--accent)}
+.logos .logo{display:none}
+[data-logo=home] .logos [data-logo-key=home],[data-logo=homea] .logos [data-logo-key=homea],[data-logo=plain] .logos [data-logo-key=plain],[data-logo=bold] .logos [data-logo-key=bold],[data-logo=prompt] .logos [data-logo-key=prompt],[data-logo=chevron] .logos [data-logo-key=chevron],[data-logo=cursor] .logos [data-logo-key=cursor],[data-logo=chevcur] .logos [data-logo-key=chevcur],[data-logo=domain] .logos [data-logo-key=domain],[data-logo=slash] .logos [data-logo-key=slash],[data-logo=at] .logos [data-logo-key=at],[data-logo=hash] .logos [data-logo-key=hash],[data-logo=comment] .logos [data-logo-key=comment],[data-logo=tag] .logos [data-logo-key=tag],[data-logo=tagself] .logos [data-logo-key=tagself],[data-logo=braces] .logos [data-logo-key=braces],[data-logo=ym] .logos [data-logo-key=ym],[data-logo=caps] .logos [data-logo-key=caps],[data-logo=under] .logos [data-logo-key=under],[data-logo=box] .logos [data-logo-key=box],[data-logo=fill] .logos [data-logo-key=fill],[data-logo=unb] .logos [data-logo-key=unb]{display:inline-block}
+/* переключатель */
+.sw{position:fixed;right:16px;bottom:16px;z-index:9;background:var(--bg);color:var(--text);border:1px solid var(--text);padding:12px 14px;font:400 13px/1.5 system-ui,sans-serif;display:grid;gap:8px;max-width:320px;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.sw label{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:8px}
+.sw select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);padding:4px 6px}
+.sw .cur{color:var(--muted);font-family:ui-monospace,monospace;font-size:11px}
+.sw button{font:inherit;background:none;border:0;color:var(--muted);cursor:pointer;text-align:right;padding:0}
+.sw.min label,.sw.min .cur{display:none}
+
+.post{display:grid;grid-template-columns:220px minmax(0,720px);gap:24px 48px;padding:72px 0 80px}
+@media (max-width:900px){.post{grid-template-columns:1fr;gap:24px;padding:40px 0 56px}}
+.post__meta{display:grid;gap:14px;align-content:start;position:sticky;top:32px;font:400 13px/1.6 var(--mono);color:var(--muted)}
+.post__meta .back{color:var(--text)}
+.post__meta .back:hover{color:var(--accent)}
+.post__meta .tags{display:flex;flex-wrap:wrap;gap:4px 10px}
+.post__meta .tags a{color:var(--faint)}
+.post__meta .tags a:hover{color:var(--accent)}
+@media (max-width:900px){.post__meta{position:static;grid-template-columns:auto 1fr;gap:8px 24px}}
+.post__body h1{font:400 clamp(28px,3vw,38px)/1.2 var(--head);letter-spacing:-.005em;margin-bottom:28px;text-wrap:balance}
+.post__body .lede{font-size:1.1em;color:var(--muted);margin-bottom:28px}
+.post__body p{margin:0 0 1.1em;max-width:68ch}
+.post__body h2{font:400 20px/1.3 var(--head);margin:2.2em 0 .8em}
+.post__body h3{font:400 17px/1.3 var(--head);margin:1.8em 0 .6em}
+.post__body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--soft)}
+.post__body a:hover{text-decoration-color:var(--accent)}
+.post__body code{font:400 .88em/1.5 var(--mono);background:color-mix(in srgb,var(--text) 6%,transparent);padding:.1em .35em}
+.post__body pre{margin:1.4em 0;padding:20px 24px;background:color-mix(in srgb,var(--text) 5%,transparent);overflow:auto;font:400 14px/1.6 var(--mono)}
+.post__body pre code{background:none;padding:0;font:inherit}
+.post__body img{margin:1.6em 0;border:1px solid var(--rule)}
+.post__body ul,.post__body ol{margin:0 0 1.1em 1.2em;max-width:68ch}
+.post__body li{margin-bottom:.3em}
+.post__body blockquote{margin:1.4em 0;padding-left:20px;border-left:2px solid var(--soft);color:var(--muted)}
+.post__foot{display:grid;grid-template-columns:220px minmax(0,720px);gap:24px 48px;padding:48px 0 64px;border-top:1px solid var(--rule)}
+@media (max-width:900px){.post__foot{grid-template-columns:1fr}}
+.post__foot h2{align-self:flex-start}
+.related{display:grid;gap:10px;margin:0}
+.related li{display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:baseline}
+.related time{font:400 13px/1.6 var(--mono);color:var(--muted)}
+.related a{font-weight:500}
+.related a:hover{color:var(--accent)}
+.comments{border:1px dashed var(--rule);padding:32px;text-align:center;font:400 13px/1.6 var(--mono);color:var(--faint)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logos"><a class="logo " data-logo-key="home" href="/"><span class="m">~/</span>ymatuhin</a><a class="logo " data-logo-key="homea" href="/"><span class="a">~/</span>ymatuhin</a><a class="logo " data-logo-key="plain" href="/">ymatuhin</a><a class="logo l-bold" data-logo-key="bold" href="/">ymatuhin</a><a class="logo " data-logo-key="prompt" href="/"><span class="a">$</span> ymatuhin</a><a class="logo " data-logo-key="chevron" href="/"><span class="a">&gt;</span> ymatuhin</a><a class="logo l-cursor" data-logo-key="cursor" href="/">ymatuhin<span class="c"></span></a><a class="logo l-cursor" data-logo-key="chevcur" href="/"><span class="a">&gt;</span> ymatuhin<span class="c"></span></a><a class="logo " data-logo-key="domain" href="/">ymatuhin<span class="f">.ru</span></a><a class="logo " data-logo-key="slash" href="/"><span class="f">/</span>ymatuhin</a><a class="logo " data-logo-key="at" href="/"><span class="a">@</span>ymatuhin</a><a class="logo " data-logo-key="hash" href="/"><span class="a">#</span> ymatuhin</a><a class="logo " data-logo-key="comment" href="/"><span class="f">//</span> ymatuhin</a><a class="logo " data-logo-key="tag" href="/"><span class="f">&lt;</span>ymatuhin<span class="f">&gt;</span></a><a class="logo " data-logo-key="tagself" href="/"><span class="f">&lt;</span>ymatuhin<span class="f"> /&gt;</span></a><a class="logo " data-logo-key="braces" href="/"><span class="f">{</span> ymatuhin <span class="f">}</span></a><a class="logo " data-logo-key="ym" href="/"><span class="h">ym</span>atuhin</a><a class="logo l-caps" data-logo-key="caps" href="/">ymatuhin</a><a class="logo l-under" data-logo-key="under" href="/">ymatuhin</a><a class="logo l-box" data-logo-key="box" href="/">ymatuhin</a><a class="logo l-fill" data-logo-key="fill" href="/">ymatuhin</a><a class="logo l-unb" data-logo-key="unb" href="/">ymatuhin</a></div>
+<div class="links"><a href="https://github.com/ymatuhin">github</a><a href="https://t.me/ymatuhin">telegram</a><a href="mailto:ym@ymatuhin.ru">почта</a><a href="/feed.xml">rss</a></div>
+</header>
+<main>
+<article class="post">
+<aside class="post__meta">
+<a class="back" href="./">← все заметки</a>
+<time datetime="2026-06-15">15 июн 2026</time>
+<div class="tags"><a href="/tag/development/">разработка</a><a href="/tag/sessionstorage/">sessionStorage</a><a href="/tag/localstorage/">localStorage</a></div>
+<span>1 мин чтения</span>
+</aside>
+<div class="post__body">
+<h1>Хороший случай для использования sessionStorage</h1>
+<p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<img src="img/session-storage-use-cases.png" alt="" width="1200">
+<h2>Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и других подобных кейсов. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки и в целом не нужно хранить это действие, оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом, localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+
+</div>
+</article>
+<section class="post__foot">
+<h2><span class="lab">Похожие</span><span class="num">5</span></h2>
+<ul class="related"><li><time>26.02.26</time><a href="/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></li><li><time>24.11.17</time><a href="/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a></li><li><time>07.08.17</time><a href="/posts/how-to-name-variables/">Как называть переменные</a></li><li><time>05.08.17</time><a href="/posts/smooth-native-scroll/">Плавный, нативный скролл</a></li><li><time>15.07.17</time><a href="/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a></li></ul>
+</section>
+<section class="post__foot">
+<h2><span class="lab">Комментарии</span></h2>
+<div class="comments">здесь будет виджет комментариев</div>
+</section>
+</main>
+<footer><span class="logo-close"><span class="f">&lt;/</span>ymatuhin<span class="f">&gt;</span></span><span>Брянская область · 2013–2026</span><a href="https://github.com/ymatuhin/ymatuhin.ru">под капотом</a></footer>
+</div>
+<div class="sw" id="sw">
+<button id="sw-min" title="свернуть">свернуть</button>
+<label>Палитра <select id="sw-theme">
+<option value="">auto (mono / dark)</option>
+<option value="mono">mono: без акцента</option>
+<option value="blue">blue: синий</option>
+<option value="paper">paper: терракота</option>
+<option value="orange">orange: оранжевый</option>
+<option value="lime">lime: зелёный</option>
+<option value="dark">dark: без акцента</option>
+<option value="dark-blue">dark-blue: голубой</option>
+</select></label>
+<label>Шрифты <select id="sw-font">
+<option value="onest">Unbounded + Onest</option>
+<option value="inter">Unbounded + Inter</option>
+<option value="manrope">Unbounded + Manrope</option>
+<option value="golos">Unbounded + Golos Text</option>
+<option value="plex">Unbounded + IBM Plex Sans</option>
+<option value="commissioner">Unbounded + Commissioner</option>
+<option value="source-serif">Unbounded + Source Serif 4</option>
+<option value="literata">Unbounded + Literata</option>
+<option value="pt-serif">Unbounded + PT Serif</option>
+<option value="jost">Jost + Manrope (для сравнения)</option>
+</select></label>
+<label>Лого <select id="sw-logo"><option value="home">~/ymatuhin (текущий)</option><option value="homea">~/ymatuhin, путь акцентом</option><option value="plain">ymatuhin без всего</option><option value="bold">ymatuhin жирный</option><option value="prompt">$ ymatuhin, промпт</option><option value="chevron">> ymatuhin</option><option value="cursor">ymatuhin с мигающим курсором</option><option value="chevcur">> ymatuhin с курсором</option><option value="domain">ymatuhin.ru, домен бледный</option><option value="slash">/ymatuhin, корень</option><option value="at">@ymatuhin, как ник</option><option value="hash"># ymatuhin, как заголовок</option><option value="comment">// ymatuhin, как комментарий</option><option value="tag">&lt;ymatuhin&gt;, тег, закрывается в футере</option><option value="tagself">&lt;ymatuhin /&gt;, самозакрывающийся</option><option value="braces">{ ymatuhin }</option><option value="ym">ym жирно + atuhin</option><option value="caps">YMATUHIN с разрядкой</option><option value="under">подчёркнутый акцентом</option><option value="box">в рамке</option><option value="fill">плашкой, инверсия</option><option value="unb">Unbounded 200, для сравнения</option></select></label>
+<div class="cur" id="sw-cur"></div>
+</div>
+<script>
+(() => {
+  const root = document.documentElement, KEY = 'ym-logo-variant-' + location.pathname.split('/')[1];
+  const t = document.getElementById('sw-theme'), f = document.getElementById('sw-font'), l = document.getElementById('sw-logo'), cur = document.getElementById('sw-cur'), sw = document.getElementById('sw');
+  const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+  const apply = () => {
+    if (t.value) root.dataset.theme = t.value; else delete root.dataset.theme;
+    root.dataset.font = f.value; root.dataset.logo = l.value;
+    cur.textContent = 'theme=' + (t.value || 'auto') + ' font=' + f.value + ' logo=' + l.value;
+    localStorage.setItem(KEY, JSON.stringify({ theme: t.value, font: f.value, logo: l.value, min: sw.classList.contains('min') }));
+  };
+  t.value = saved.theme ?? ''; f.value = saved.font || 'onest'; l.value = saved.logo || 'tag'; if (saved.min) sw.classList.add('min');
+  t.onchange = f.onchange = l.onchange = apply; apply();
+  document.getElementById('sw-min').onclick = () => { sw.classList.toggle('min'); document.getElementById('sw-min').textContent = sw.classList.contains('min') ? 'настройки' : 'свернуть'; apply(); };
+  if (saved.min) document.getElementById('sw-min').textContent = 'настройки';
+  const q = new URLSearchParams(location.search);
+  if (q.has('theme') || q.has('font') || q.has('logo')) { if (q.has('theme')) t.value = q.get('theme'); if (q.has('font')) f.value = q.get('font'); if (q.has('logo')) l.value = q.get('logo'); apply(); }
+})();
+</script>
+</body></html>

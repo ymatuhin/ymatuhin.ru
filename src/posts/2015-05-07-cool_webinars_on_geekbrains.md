@@ -8,6 +8,7 @@ tags:
   - development
   - reviews
   - education
+  - archive
 image:
   path: geekbrains/logo.png
   alt: Geekbrains

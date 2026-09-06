@@ -3,48 +3,67 @@ layout: default
 layoutClass: layout_post
 ---
 
-{% include "posts/post-card.liquid",
-  tag: "h1",
-  tags: tags,
-  date: page.date,
-  title: title,
-  in-post: true %}
+{% assign words = content | strip_html | split: " " | size %}
+{% assign minutes = words | plus: 90 | divided_by: 180 | floor | at_least: 1 %}
 
 <article class="post">
-  <heading-anchors position="afterbegin" class="post__content">
+  <div class="post__head">
+    <h1>{{ title }}</h1>
+  </div>
+
+  <aside class="post__meta">
+    <a class="back" href="/">← на главную</a>
+    <div class="m">
+      <time datetime="{{ page.date | dateISO }}">{{ page.date | dateRu: true }}</time>
+      {% if updated %}<span class="upd-m">обновлено <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time></span>{% endif %}
+      <span>{{ minutes }} мин чтения</span>
+    </div>
+    <div class="tags">
+      {% for itemTag in tags %}
+        {% assign tagKey = itemTag | tagSlug %}
+        {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
+        {% if tagPageData %}
+          <a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>
+        {% else %}
+          <span>{{ itemTag | tagLabel }}</span>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </aside>
+
+  <div class="post__body">
+    {% if upd %}
+      <aside class="upd" aria-label="Обновление">
+        <p class="upd__h">UPD{% if updated %} · <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time>{% endif %}</p>
+        {{ upd | markdown }}
+      </aside>
+    {% endif %}
     {{ content }}
-  </heading-anchors>
+  </div>
 </article>
 
 {% assign relatedPosts = collections.posts | relatedPosts: page, tags %}
 {% if relatedPosts.size > 0 %}
-  <hr class="post__divider-after / divider">
-
-  <aside aria-label="Похожие статьи">
-    <h{{ content | maxLevelHeading | plus: 1 }}>
-      Статьи с такими же тегами
-    </h{{ content | maxLevelHeading | plus: 1 }}>
-    <ul>
-      {% for post in relatedPosts %}
-        <li>
-          <a href="{{ post.url }}">{{ post.data.title | default: post.fileSlug }}</a>
-        </li>
-      {% endfor %}
+  <section class="post__foot related-section" id="related" aria-label="Похожие заметки">
+    <h2>Похожие</h2>
+    <ul class="list related">
+      {%- for post in relatedPosts -%}
+        {%- include "posts/post-item.liquid", post: post, withYear: true, archiveBadge: true -%}
+      {%- endfor -%}
     </ul>
-  </aside>
+  </section>
 {% endif %}
 
 {% if comments != false %}
-  <hr class="post__divider-after / divider">
-  {% include "page/comments.liquid" %}
+  <section class="post__foot" id="comments">
+    <h2>Комментарии</h2>
+    {% include "page/comments.liquid" %}
+  </section>
 {% endif %}
 
-{% css %}
-  {% include "styles/post.css" %}
-  {% include "styles/posts-pagination.css" %}
-{% endcss %}
+{% css %}{% include "styles/list.css" %}{% endcss %}
+{% css %}{% include "styles/post.css" %}{% endcss %}
 
 {% html "head" %}
   {% include "page/schema-post.liquid" %}
-  <script type="module" src="/assets/js/heading-anchors.js"></script>
 {% endhtml %}

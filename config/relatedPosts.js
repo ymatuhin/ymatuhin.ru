@@ -8,7 +8,7 @@ export function buildRelatedPosts(allPosts, page, tags) {
     (Array.isArray(tags) ? tags : [])
       .filter(Boolean)
       // optional: ignore common meta tags
-      .filter((t) => !['post', 'posts', 'all'].includes(t)),
+      .filter((t) => !['post', 'posts', 'all', 'archive'].includes(t)),
   );
 
   if (currentTags.size === 0) return [];

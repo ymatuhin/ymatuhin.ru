@@ -8,6 +8,7 @@ tags:
   - development
   - frontend
   - digest
+  - archive
 redirects:
   - /front-end/frontend_diegest_1/
   - /posts/frontend_diegest_1/

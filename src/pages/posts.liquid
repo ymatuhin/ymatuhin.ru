@@ -1,48 +1,21 @@
 ---
 layout: default
-pagination:
-  data: collections.posts
-  size: 12
-  alias: postsPage
-permalink: "/posts/{% if pagination.pageNumber > 0 %}{{ pagination.pageNumber | plus: 1 }}/{% endif %}index.html"
-eleventyComputed:
-  title: "Все заметки, страница #{{ pagination.pageNumber | plus: 1 }}"
-  description: "Архив публикаций Юрия Матюхина о фронтенд-разработке и технологиях. Страница {{ pagination.pageNumber | plus: 1 }}."
+permalink: /posts/
+title: Все заметки
+description: Все публикации Юрия Матюхина о фронтенд-разработке и технологиях, включая архив.
 ---
 
-<h1>Все заметки</h1>
+{% assign archiveCount = collections.archivePosts.size %}
+{% assign archiveTag = collections.tagPages | where: "key", "archive" | first %}
 
-<div class="cards cards--list">
-  {% for post in postsPage %}
-    {% assign cardImageLoading = "lazy" %}
-    {% if forloop.first %}
-      {% assign cardImageLoading = "eager" %}
-    {% endif %}
-    {% include "posts/post-card.liquid"
-      tag: "h2",
-      tags: post.data.tags,
-      date: post.date,
-      imagePath: post.data.image.path,
-      imageAlt: post.data.image.alt,
-      imageLoading: cardImageLoading,
-      link: post.url,
-      title: post.data.title,
-      description: post.data.description %}
-  {% endfor %}
-</div>
+{% css %}{% include "styles/sec.css" %}{% endcss %}
 
-<hr class="divider">
-
-<nav class="posts-pagination" aria-label="Предыдущая и следующая страница">
-  {% if pagination.href.next %}
-    <a class="posts-pagination__older / button" href="{{ pagination.href.next }}"> « Старее</a>
-  {% endif %}
-  {% if pagination.href.previous %}
-    <a class="posts-pagination__newer / button" href="{{ pagination.href.previous }}">Новее »</a>
-  {% endif %}
-</nav>
-
-{% css %}
-  {% include "styles/cards.css" %}
-  {% include "styles/posts-pagination.css" %}
-{% endcss %}
+<section class="sec sec_first">
+  <h1>
+    <span>Все заметки<span class="n">{{ collections.posts.size }}</span></span>
+    <small>Всё, что написано с 2015 года.{% if archiveCount > 0 and archiveTag %} Заметки с пометкой <a href="/tag/{{ archiveTag.slug }}/">архив</a> устарели, но пусть лежат.{% endif %}</small>
+  </h1>
+  <div>
+    {% include "posts/post-list.liquid", posts: collections.posts, archiveBadge: true %}
+  </div>
+</section>

@@ -8,13 +8,14 @@ description: >-
 tags:
   - development
   - tools
+  - archive
 redirects:
   - /tools/punto_switcher_to_developers/
 ---
 
 Сегодня, я хочу рассказать вам о популярной программе Punto Switcher. Если вы разрабатываете что-либо, пробовали
-использовать Punto Switcher и вам он не очень понравился, то не спешите закрывать вкладку. Возможно, вы просто не
-правильно его готовите :-)
+использовать Punto Switcher и вам он не очень понравился, то не спешите закрывать вкладку. Возможно, вы просто
+неправильно его готовите :-)
 
 {% mediaImage "punto/logo-punto-switcher.gif", "Punto Switcher — Логотип" %}
 

@@ -2,7 +2,13 @@
 layout: default
 ---
 
-<article class="typo white-content">
-  <h1>{{ title }}</h1>
-  {{ content }}
+<article class="post post_page">
+  <div class="post__head">
+    <h1>{{ title }}</h1>
+  </div>
+  <div class="post__body">
+    {{ content }}
+  </div>
 </article>
+
+{% css %}{% include "styles/post.css" %}{% endcss %}

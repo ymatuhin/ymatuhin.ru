@@ -2,23 +2,29 @@ import { toLegacyTagSlug, toTagLabel, toTagSlug, toUniqueTagSlug } from './tag-u
 
 const postsGlob = 'src/posts/*.{md,html}';
 const postTypeTags = new Set(['blog', 'frontend', 'tools', 'books']);
+const archiveTag = 'archive';
+// Пагинации больше нет: старые /pageN/ (Jekyll) и /posts/N/ ведут на общий список
 const staticLegacyRedirects = [
-  { from: '/page2/', to: '/posts/2/' },
-  { from: '/page3/', to: '/posts/3/' },
-  { from: '/page4/', to: '/posts/4/' },
-  { from: '/page5/', to: '/posts/5/' },
-  { from: '/page6/', to: '/posts/6/' },
-  { from: '/page7/', to: '/posts/7/' },
-  { from: '/page8/', to: '/posts/8/' },
-  { from: '/page9/', to: '/posts/8/' },
+  ...Array.from({ length: 8 }, (_, i) => ({ from: `/page${i + 2}/`, to: '/posts/' })),
+  ...Array.from({ length: 7 }, (_, i) => ({ from: `/posts/${i + 2}/`, to: '/posts/' })),
 ];
 const extractPostTags = (item) => {
   if (!item?.data?.tags) return [];
   return Array.isArray(item.data.tags) ? item.data.tags : [item.data.tags];
 };
 
+const hasArchiveTag = (item) => extractPostTags(item).some((tag) => toTagSlug(tag) === archiveTag);
+
 export function buildPostsCollection(collectionApi) {
   return collectionApi.getFilteredByGlob(postsGlob).sort((a, b) => b.date - a.date);
+}
+
+export function buildFreshPostsCollection(collectionApi) {
+  return buildPostsCollection(collectionApi).filter((item) => !hasArchiveTag(item));
+}
+
+export function buildArchivePostsCollection(collectionApi) {
+  return buildPostsCollection(collectionApi).filter(hasArchiveTag);
 }
 
 export function buildTagsCollection(collectionApi) {
@@ -40,7 +46,7 @@ export function buildPostTypesCollection(collectionApi) {
 }
 
 export function buildTagPagesCollection(collectionApi) {
-  const posts = collectionApi.getFilteredByGlob(postsGlob);
+  const posts = buildPostsCollection(collectionApi);
   const pages = [];
   const usedKeys = new Set();
   const usedSlugs = new Set();
@@ -69,7 +75,10 @@ export function buildTagPagesCollection(collectionApi) {
     const name = toTagLabel(key);
     const legacySlug = toLegacyTagSlug(name);
     usedSlugs.add(slug);
-    pages.push({ name, slug, legacySlug, count, key });
+    const tagPosts = posts.filter((post) =>
+      extractPostTags(post).some((postTag) => toTagSlug(postTag) === key),
+    );
+    pages.push({ name, slug, legacySlug, count, key, posts: tagPosts });
   }
 
   return pages.sort((a, b) => {

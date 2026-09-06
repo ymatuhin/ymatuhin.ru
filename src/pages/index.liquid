@@ -3,38 +3,42 @@ layout: default
 permalink: /
 ---
 
-<h1 class="visually-hidden">Юрий Матюхин, фронтенд разработчик</h1>
+{% assign archiveCount = collections.archivePosts.size %}
+{% assign archiveTag = collections.tagPages | where: "key", "archive" | first %}
 
-{% include "page/intro.liquid" %}
+{% css %}{% include "styles/hero.css" %}{% endcss %}
+{% css %}{% include "styles/sec.css" %}{% endcss %}
 
-<div class="cards cards--home">
-  {% for post in collections.posts limit: 7 %}
-    {% assign cardImageLoading = "lazy" %}
-    {% if forloop.first %}
-      {% assign cardImageLoading = "eager" %}
-    {% endif %}
-    {% include "posts/post-card.liquid"
-      tag: "h2",
-      tags: post.data.tags,
-      date: post.date,
-      imagePath: post.data.image.path,
-      imageAlt: post.data.image.alt,
-      imageLoading: cardImageLoading,
-      link: post.url,
-      title: post.data.title,
-      description: post.data.description %}
-  {% endfor %}
-</div>
+<section class="hero">
+  <h1>Юрий<br>Матюхин<span>фронтендер<br>обыкновенный</span></h1>
+  <div>
+    <p class="lede">Веду фронтенд в <a href="https://lifehacker.ru/">lifehacker.ru</a> и <a href="https://burninghut.ru">burninghut.ru</a>. Здесь складываю заметки: приёмы, которые пригодились в работе, и грабли, на которые уже наступил. Пишу с 2013 года, живу в Брянской области.</p>
+  </div>
+</section>
 
-<hr class="divider">
+<section class="sec">
+  <h2>
+    <span><a href="/posts/">Заметки</a></span>
+    <small>Те, что не устарели: приёмы и подходы, которые работают до сих пор.<span class="arch"><a href="/posts/">Полный список</a> — на отдельной странице{% if archiveCount > 0 and archiveTag %}, устаревшие — <a href="/tag/{{ archiveTag.slug }}/">в архиве</a>{% endif %}.</span></small>
+  </h2>
+  <div>
+    {% include "posts/post-list.liquid", posts: collections.freshPosts %}
+  </div>
+</section>
 
-{% if collections.posts.size > 7 %}
-  <nav class="posts-pagination" aria-label="Posts pagination">
-    <a class="posts-pagination__older / button" href="/posts/">Все записи</a>
-  </nav>
-{% endif %}
+<section class="sec">
+  <h2>
+    <span><a href="/projects/">Проекты</a></span>
+    <small>Небольшие сервисы и игры, которые живут сами по себе.</small>
+  </h2>
+  <div>
+    {% include "page/projects.liquid" %}
+  </div>
+</section>
 
-{% css %}
-  {% include "styles/cards.css" %}
-  {% include "styles/posts-pagination.css" %}
-{% endcss %}
+<section class="sec">
+  <h2><span><a href="/tags/">Теги</a></span></h2>
+  <div>
+    {% include "page/tags-all.liquid" %}
+  </div>
+</section>

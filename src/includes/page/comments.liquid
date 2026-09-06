@@ -1,17 +1,13 @@
 <div class="comments / js-comments">
   <div class="comments__headline">
-    <h{{ content | maxLevelHeading | plus: 2 }}>
-      Комментарии
-    </h{{ content | maxLevelHeading | plus: 2 }}>
+    <span>виджет</span>
     <label>
       <input type="radio" name="comments-system" value="telegram">
-      <span class="full">Телеграм</span>
-      <span class="short">TG</span>
+      Телеграм
     </label>
     <label>
       <input type="radio" name="comments-system" value="vk">
-      <span class="full">Вконтакте</span>
-      <span class="short">VK</span>
+      Вконтакте
     </label>
   </div>
 
@@ -19,6 +15,4 @@
   <script src="/assets/js/comments.js" type="module"></script>
 </div>
 
-{% css %}
-  {% include "styles/comments.css" %}
-{% endcss %}
+{% css %}{% include "styles/comments.css" %}{% endcss %}

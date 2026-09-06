@@ -9,6 +9,7 @@ tags:
   - frontend
   - css
   - typography
+  - archive
 image:
   path: letter-spacing/table_of_contents.gif
   alt: Виллу Тоотс. Современный шрифт.

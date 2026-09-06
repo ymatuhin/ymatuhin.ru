@@ -10,6 +10,7 @@ tags:
   - editors
   - plugins
   - atom
+  - archive
 description: >-
   Подборка лучших плагинов для Atom: от линтера и автодополнения до удобной навигации по проекту.
   Кратко описаны задачи каждого пакета и сценарии, где он реально помогает в работе.
@@ -18,7 +19,7 @@ redirects:
 ---
 
 Вчера я писал про текстовый редактор
-*Atom* ([Все еще сидите на Sublime? Тогда мы, вместе с Atom, идем к вам!](/blog/sublime_vs_atom/)), а сегодня хочу
+*Atom* ([Все еще сидите на Sublime? Тогда мы, вместе с Atom, идем к вам!](/posts/sublime_vs_atom/)), а сегодня хочу
 продолжить о нем разговор и рассказать о лучших дополнениях к этому текстовому редактору.
 
 ## Список лучших плагинов для Atom
@@ -70,12 +71,12 @@ redirects:
       {% mediaImage "atom/atom_file-icons.jpg", "File icons — плагин для Atom, который меняет иконки в сайдбаре" %}
     </li>
     <li><strong>jekyll</strong> (~1 500)
-        <br>Добавляет снипеты для работы с jekyll и некоторые функции (но я редко им пользуюсь, думаю удалить)
+        <br>Добавляет сниппеты для работы с jekyll и некоторые функции (но я редко им пользуюсь, думаю удалить)
         <br>
         <br>
     </li>
     <li><strong>angularjs</strong> (~26 000)
-        <br>Добавляет снипеты для angularjs в html и js
+        <br>Добавляет сниппеты для angularjs в html и js
         <br>
         <br>
     </li>
@@ -107,8 +108,8 @@ redirects:
 
 </ol>
 
-Если вы очень скучаете по этому чудесному окошку в Sublime Text, которое выскакивает на каждое 20е сохранение, то для
-Atom есть дополнение для этого - [unregistered](https://github.com/thiagopnts/unregistered).
+Если вы очень скучаете по этому чудесному окошку в Sublime Text, которое выскакивает на каждое 20-е сохранение, то для
+Atom есть дополнение для этого — [unregistered](https://github.com/thiagopnts/unregistered).
 
 {% mediaImage "atom/atom_unregistered.jpg", "Unregistered — плагин для Atom" %}
 

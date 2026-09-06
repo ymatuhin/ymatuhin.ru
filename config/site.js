@@ -8,6 +8,7 @@ export default {
   baseurl: '',
   url: 'https://ymatuhin.ru',
   logo: '/apple-touch-icon.png',
+  ogImage: 'me.jpg',
   social: {
     name: 'Юрий Матюхин',
     githubUrl: 'https://github.com/ymatuhin',

@@ -1,10 +1,11 @@
 ---
 layout: null
+eleventyExcludeFromCollections: true
 pagination:
   data: collections.redirects
   size: 1
   alias: redirect
-permalink: "{{ redirect.from }}index.html"
+permalink: "{% if redirect.from contains '.html' %}{{ redirect.from }}{% else %}{{ redirect.from }}index.html{% endif %}"
 ---
 <!doctype html>
 <html lang="ru">

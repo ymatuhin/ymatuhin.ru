@@ -3,23 +3,23 @@ layout: post
 title: Английский как по нотам (krutopridumal)
 description: >-
   Если вы изучаете английский язык, и еще не видели этот видеокурс, то я рекомендую посмотреть
-  его. Представляю вам youtube канал — «Английский как по нотам » (* krutopridumal*). У этого
+  его. Представляю вам youtube канал — «Английский как по нотам» (*krutopridumal*). У этого
   проекта также есть группа Вконтакте.
 tags:
   - non-development
   - self-improvement
   - english
+  - archive
 has_youtube: true
 redirects:
   - /blog/english_as_the_notes/
 ---
 
 Если вы изучаете английский язык, и еще не видели этот видеокурс, то я рекомендую посмотреть его. Представляю вам
-_youtube_ канал — «[Английский как по нотам](https://www.youtube.com/user/krutopridumal/featured){:rel='nofollow'}»  (*
-*krutopridumal**). У этого проекта также есть группа [Вконтакте](http://vk.com/krutopridumal){:rel='nofollow'}.
+_youtube_ канал — «[Английский как по нотам](https://www.youtube.com/user/krutopridumal/featured){rel="nofollow"}» (**krutopridumal**). У этого проекта также есть группа [Вконтакте](http://vk.com/krutopridumal){rel="nofollow"}.
 
 В скором будущем у них появится сайт, который сейчас находится «в
-разработке» — [krutopridumal](http://krutopridumal.ru/){:rel='nofollow'}. Там уже есть крутое пианино. Угадаете что за
+разработке» — [krutopridumal](http://krutopridumal.ru/){rel="nofollow"}. Там уже есть крутое пианино. Угадаете что за
 мелодию предлагают сыграть на нем?)
 
 О чем этот канал? Да все о том же английском, но увлекательная его особенность в том, что все примеры из английского

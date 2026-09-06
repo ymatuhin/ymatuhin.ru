@@ -1,45 +1,30 @@
 ---
 permalink: /sitemap.xml
 layout: null
+eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {%- assign static_pages = "/,/about/,/autoprefixer_instruction/,/en/,/posts/,/projects/,/resume/,/tags/" | split: "," -%}
-
-  {%- for page_url in static_pages -%}
-    <url>
-      <loc>{{ site.url }}{{ page_url }}</loc>
-    </url>
-  {%- endfor -%}
-
-  {%- for post in collections.posts -%}
-    {%- unless post.sitemap_ignore == true -%}
-    <url>
-      <loc>{{ site.url }}{{ post.url }}</loc>
-      {%- if post.last_modified_at -%}
-        <lastmod>{{ post.last_modified_at | date_to_xmlschema }}</lastmod>
-      {%- elsif post.date -%}
-        <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-      {%- endif -%}
-    </url>
-    {%- endunless -%}
-  {%- endfor -%}
-
-  {%- assign posts_per_page = 12 -%}
-  {%- assign posts_total = collections.posts.size -%}
-  {%- assign posts_pages = posts_total | pageCount: posts_per_page -%}
-
-  {%- if posts_pages > 1 -%}
-    {%- for page_num in (2..posts_pages) -%}
-    <url>
-      <loc>{{ site.url }}/posts/{{ page_num }}/</loc>
-    </url>
-    {%- endfor -%}
+{%- for item in collections.all -%}
+  {%- assign robots = item.data.robots | default: "" -%}
+  {%- assign isPost = false -%}
+  {%- if item.data.layout == "post" -%}{%- assign isPost = true -%}{%- endif -%}
+  {%- if item.url and item.url != false and item.data.sitemap_ignore != true -%}
+  {%- unless robots contains "noindex" -%}
+  {%- assign lastUrl = item.url | slice: -1 -%}
+  {%- if lastUrl == "/" -%}
+  <url>
+    <loc>{{ site.url }}{{ item.url }}</loc>
+    {%- if item.data.updated %}
+    <lastmod>{{ item.data.updated | dateISO }}</lastmod>
+    {%- elsif isPost %}
+    <lastmod>{{ item.date | dateISO }}</lastmod>
+    {%- elsif item.data.currentTagPage and item.data.currentTagPage.posts.size > 0 %}
+    <lastmod>{{ item.data.currentTagPage.posts[0].date | dateISO }}</lastmod>
+    {%- endif %}
+  </url>
   {%- endif -%}
-
-  {%- for tag_page in collections.tagPages -%}
-    <url>
-      <loc>{{ site.url }}/tag/{{ tag_page.slug }}/</loc>
-    </url>
-  {%- endfor -%}
+  {%- endunless -%}
+  {%- endif -%}
+{%- endfor %}
 </urlset>

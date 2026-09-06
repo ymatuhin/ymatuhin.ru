@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Список статичных HTTP серверов для терминала
+title: Список статичных HTTP-серверов для терминала
 description: >-
   На основании списка web-servers
   Вильяма Боверса (William Bowers).
@@ -9,6 +9,7 @@ tags:
   - tools
   - http
   - servers
+  - archive
 image:
   path: server/http-server.png
   alt: Http-server статики в терминале
@@ -18,8 +19,8 @@ redirects:
 
 {% mediaImage image.path, image.alt, "eager" %}
 
-Каждая из нижеприведенных команд запускает статичный http сервер в текущей директории. Сервер будет доступен по
-адресу [http://localhost:8000](http://localhost:8000){:rel="nofollow"}
+Каждая из нижеприведенных команд запускает статичный http-сервер в текущей директории. Сервер будет доступен по
+адресу [http://localhost:8000](http://localhost:8000){rel="nofollow"}
 
 ## Python 2.x
 

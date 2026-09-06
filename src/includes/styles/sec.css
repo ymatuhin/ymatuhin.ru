@@ -1,0 +1,75 @@
+/* Секции: заголовок в левой колонке, содержимое справа */
+.sec {
+  display: grid;
+  grid-template-columns: var(--col) 1fr;
+  gap: 16px var(--gap);
+  padding: clamp(28px, 4.5vh, 72px) 0 clamp(44px, 7vh, 116px);
+  border-top: 1px solid var(--rule);
+}
+
+.sec_first {
+  border-top: 0;
+}
+
+.sec > :is(h1, h2) {
+  align-self: start;
+  position: sticky;
+  top: 24px;
+  display: grid;
+  gap: 8px;
+  font: var(--hw) 15px / 1.4 var(--head);
+}
+
+.sec .n {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1;
+  font-weight: 400;
+  color: var(--accent);
+  margin-left: 10px;
+}
+
+.sec > :is(h1, h2) a:hover {
+  color: var(--accent);
+}
+
+.sec small {
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--muted);
+  max-width: 22em;
+  text-wrap: balance;
+}
+
+.sec small a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--soft);
+  white-space: nowrap;
+}
+
+.sec small a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.sec .arch {
+  display: block;
+  margin-top: .7em;
+}
+
+@media (max-width: 900px) {
+  .sec {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 48px 0 64px;
+  }
+
+  .sec > :is(h1, h2) {
+    position: static;
+  }
+}

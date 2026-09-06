@@ -9,6 +9,7 @@ tags:
   - tools
   - browsers
   - extensions
+  - archive
 image:
   path: flickr_extension/new_tab_by_flickr_1.png
   alt: 'Расширение для Google Chrome — Flickr Tab'
@@ -23,8 +24,7 @@ redirects:
 > Flickr — фотохостинг, предназначенный для хранения и дальнейшего использования пользователем цифровых фотографий и
 > видеороликов. Один из самых популярных сайтов среди блогеров для размещения фотографий.
 
-У него недавно появилось новое расширение — **Flickr Tab
-** ([посмотреть](https://chrome.google.com/webstore/detail/flickr-tab/bhnpmdabjgpimmnbmhefncbghknfegog) в
+У него недавно появилось новое расширение — **Flickr Tab** ([посмотреть](https://chrome.google.com/webstore/detail/flickr-tab/bhnpmdabjgpimmnbmhefncbghknfegog) в
 магазине расширений Google Chrome). Оно добавляет в наши пустые и белые вкладки красивые фотографии, неизвестных нам
 фотографов, которые поделились своими фотографиями на фотохостинге Flickr.
 

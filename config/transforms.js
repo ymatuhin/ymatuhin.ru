@@ -1,13 +1,25 @@
 import { minify } from 'html-minifier-terser';
 import Typograf from 'typograf';
 
-const typograf = new Typograf({
-  locale: ['ru', 'en-US'],
-});
+// Первая локаль — основная: от неё зависят кавычки («» для ru, “” для en) и правила тире
+const typografOptions = {
+  htmlEntity: { type: 'name', onlyInvisible: true },
+  enableRule: ['common/nbsp/afterNumber'],
+  disableRule: ['common/symbols/cf', 'ru/other/phone-number'],
+};
+const typografByLang = {
+  ru: new Typograf({ ...typografOptions, locale: ['ru', 'en-US'] }),
+  en: new Typograf({ ...typografOptions, locale: ['en-US', 'ru'] }),
+};
+
+function detectPageLang(html) {
+  const lang = html.match(/<html\b[^>]*\blang\s*=\s*["']?([a-z]{2})/i)?.[1]?.toLowerCase();
+  return lang && typografByLang[lang] ? lang : 'ru';
+}
 
 export function applyTypography(content) {
   if (!this.outputPath || !this.outputPath.endsWith('.html')) return content;
-  return typograf.execute(content);
+  return typografByLang[detectPageLang(content)].execute(content);
 }
 
 export function addExternalLinkSecurityAttrs(content) {
@@ -39,8 +51,16 @@ export async function minifyHtmlAndInlineCss(content) {
 
   return minify(content, {
     collapseWhitespace: true,
+    conservativeCollapse: false,
     removeComments: true,
+    removeRedundantAttributes: true,
+    removeScriptTypeAttributes: true,
+    removeStyleLinkTypeAttributes: true,
+    useShortDoctype: true,
+    sortAttributes: true,
+    sortClassName: true,
     minifyCSS: true,
+    minifyJS: true,
     continueOnParseError: true,
   });
 }

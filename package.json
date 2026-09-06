@@ -2,7 +2,7 @@
   "type": "module",
   "name": "ymatuhin.ru",
   "version": "1.0.0",
-  "description": "Hi, it's my Jekyll powered website — <a href=\"https://ymatuhin.ru\">ymatuhin.ru</a>",
+  "description": "Personal website and blog built with Eleventy — https://ymatuhin.ru",
   "scripts": {
     "start": "rm -rf _site && NODE_ENV=development eleventy --serve",
     "build": "rm -rf _site && NODE_ENV=production eleventy",
@@ -17,14 +17,6 @@
   "bugs": {
     "url": "https://github.com/ymatuhin/ymatuhin.ru/issues"
   },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "sharp"
-    ],
-    "ignoredBuiltDependencies": [
-      "@parcel/watcher"
-    ]
-  },
   "homepage": "https://github.com/ymatuhin/ymatuhin.ru#readme",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",
@@ -34,8 +26,6 @@
     "markdown-it": "^14.1.1",
     "markdown-it-attrs": "^4.3.1",
     "prettier": "^3.8.1",
-    "purgecss": "^8.0.0",
-    "sass": "^1.97.3",
     "typograf": "^7.6.0"
   }
 }
