@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Гайд по стилю кода на JavaScript от AirBnB
+title: Гайд по стилю кода на JavaScript от Airbnb
 description: >-
   Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного
   разработчика.
@@ -12,7 +12,7 @@ tags:
   - archive
 image:
   path: styleguide/styleguide.jpg
-  alt: Гайд по стилю кода на JavaScript от AirBnB
+  alt: Гайд по стилю кода на JavaScript от Airbnb
 redirects:
   - /front-end/javascript_styleguide/
 ---
@@ -20,16 +20,16 @@ redirects:
 {% mediaImage image.path, image.alt, "eager" %}
 
 <blockquote>
-  <p>Перевод AirBnB Style Guide — [Airbnb JavaScript Style
+  <p>Перевод Airbnb Style Guide — [Airbnb JavaScript Style
       Guide](https://github.com/airbnb/javascript) (en) на русский язык от команды Uprock. За что им огромное спасибо! Подробнее о переводе на <a
       rel="nofollow" href="https://habrahabr.ru/company/uprock/blog/204848/">хабре</a>.</p>
 </blockquote>
 
 <p>Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного разработчика. Помимо
   исключительно визуальной составляющей, в переводе содержатся бенчмарки и рекомендации по производительности. А в
-  некоторых случаях, использование такого кодстайла, может избавить вас от проблем, связанных с тонкостями языка. Статья
+  некоторых случаях использование такого кодстайла может избавить вас от проблем, связанных с тонкостями языка. Статья
   является отличным дополнением к [вопросам для
-    собеседования кандидату на должность Front-end разработчика](/posts/front_end_developer_interview_questions/) и к вашему скиллу как разработчика 😉</p>
+    собеседования кандидату на должность Front-end-разработчика](/posts/front_end_developer_interview_questions/) и к вашему скиллу как разработчика 😉</p>
 
 <h2><a id="Оглавление" class="anchor" href="#Оглавление" aria-hidden="true"><span
 class="octicon octicon-link"></span></a>Оглавление</h2>
@@ -400,7 +400,7 @@ class="pds">'</span></span>);
 }</pre>
 </div>
   </li>
-  <li><p>Никогда не используйте аргумент функции <code>arguments</code>, он будет более приоритетным над объектом <code>arguments</code>,
+  <li><p>Никогда не используйте аргумент функции <code>arguments</code>, он будет более приоритетным, чем объект <code>arguments</code>,
       который доступен без объявления для каждой функции.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
@@ -477,7 +477,7 @@ superPower <span class="k">=</span> <span class="k">new</span> <span class="en">
 class="en">SuperPower</span>();</pre>
 </div>
   </li>
-  <li><p>Используйте одно <code>var</code> объявление переменных для всех переменных, и объявляйте каждую переменную на
+  <li><p>Используйте одно <code>var</code> объявление переменных для всех переменных и объявляйте каждую переменную на
       новой строке.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
@@ -676,7 +676,7 @@ class="pds">'</span></span>);
 }</pre>
 </div>
   </li>
-  <li><p>Объявления функции поднимают наверх текущей области видимости и имя, и свое значение.</p>
+  <li><p>Объявления функций поднимают наверх текущей области видимости и имя, и свое значение.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">function</span> <span class="en">example</span>() {
 
@@ -1572,8 +1572,8 @@ id="modules">Модули</a></h2>
   <li>Модуль должен начинаться с <code>!</code>. За счет этого даже некорректно сформированный модуль, в конце которого
     отсутствует точка с запятой, не вызовет ошибок при автоматической сборке скриптов. [Объяснение](https://github.com/airbnb/javascript/issues/44#issuecomment-13063933)
   </li>
-  <li>Файл должен быть именован с camelCase, находиться в папке с тем же именем, и совпадать с именем экспортируемой
-    переменной.
+  <li>Имя файла должно быть записано в camelCase и совпадать с именем экспортируемой
+    переменной. Файл должен находиться в папке с тем же именем.
   </li>
   <li>Добавьте метод noConflict(), устанавливающий экспортируемый модуль в состояние предыдущей версии.</li>
   <li><p>Всегда объявляйте <code>'use strict';</code> в начале модуля.</p>
@@ -1756,7 +1756,7 @@ id="resources">Ресурсы</a></h2>
   </li>
   <li>[Conditional Callbacks](https://github.com/airbnb/javascript/issues/52)</li>
   <li>[Popular JavaScript Coding Conventions
-      on Github](http://sideeffect.kr/popularconvention/#javascript)</li>
+      on GitHub](http://sideeffect.kr/popularconvention/#javascript)</li>
 </ul>
 
 <p><strong>Дальнейшее прочтение</strong></p>
@@ -1829,7 +1829,7 @@ id="resources">Ресурсы</a></h2>
 <h2><a id="В-реальном-мире" class="anchor" href="#В-реальном-мире" aria-hidden="true"><span
 class="octicon octicon-link"></span></a><a id="in-the-wild">В реальном мире</a></h2>
 
-<p>Вот неполный список организаций, которые опираются на оригинальное руководство от AirBnB. Если вы собираетесь
+<p>Вот неполный список организаций, которые опираются на оригинальное руководство от Airbnb. Если вы собираетесь
   использовать это переведенное руководство, сделайте pull request, и мы сможем начать отдельный список компаний,
   использующих данный перевод.</p>
 

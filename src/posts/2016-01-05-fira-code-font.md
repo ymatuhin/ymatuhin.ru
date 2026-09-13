@@ -61,7 +61,7 @@ redirects:
  **GNOME Builder**                                                                                                                         |
  **Leafpad**                                                                                                                               |
  **Notepad** (Win)                                                                                                                         |
- Возможно работает: **Geany, gEdit, Smultron, Vico**                                                                                       |
+ Возможно, работает: **Geany, gEdit, Smultron, Vico**                                                                                       |
 
 > Поддержка постоянно меняется, актуальную таблицу можно найти в [репозитории](https://github.com/tonsky/FiraCode){rel="nofollow"}.
 

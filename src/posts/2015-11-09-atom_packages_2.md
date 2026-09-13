@@ -49,21 +49,21 @@ redirects:
 
   {% mediaImage "atom/plugins_2/jump.gif", "Jumpy" %}
 
-* [Minimap find and replace][minimap]{rel="nofollow"} — подсвечивает найденные в поиске слова на миникарте.
+* [Minimap find and replace][minimap]{rel="nofollow"} — подсвечивает найденные в поиске слова на мини-карте.
 
 * [Pigments][pigments]{rel="nofollow"} — отображает цвета в файлах.
 
   {% mediaImage "atom/plugins_2/colors.gif", "Pigments" %}
 
-* [Regex Railroad Diagram][regex]{rel="nofollow"} — гениальный плагин для регулярных выражений. Показывает графически
+* [Regex Railroad Diagram][regex]{rel="nofollow"} — гениальный плагин для регулярных выражений. Показывает графически,
   как работают регулярные выражения.
 
   {% mediaImage "atom/plugins_2/regex.png", "Regex Railroad Diagram" %}
 
 * [Space Tab][space-tab]{rel="nofollow"} — конвертирование пробелов в табы и наоборот.
 * [Symbols Tree View][tree]{rel="nofollow"} — панелька со списком функций и переменных, как в WebStorm. Для удобства
-  советую включить все галочки, и написать в AutoHiddenTypes `"variable class", Var, Vars, var`. Это исключит переменные
-  из панели и сама панель будет появляться только при наведении на неё.
+  советую включить все галочки и написать в AutoHiddenTypes `"variable class", Var, Vars, var`. Это исключит переменные
+  из панели, и сама панель будет появляться только при наведении на неё.
 
   {% mediaImage "atom/plugins_2/tree.gif", "Symbols Tree View" %}
 

@@ -46,7 +46,7 @@ Hibbert ([@joshnh](http://codepen.io/joshnh)) on CodePen'
 1. 🇺🇸  [Путь React.js: руководство по началу работы][2]{rel="nofollow"}
 1. 🇺🇸  [Руководство по Canvas][6]{rel="nofollow"}
 1. 🇺🇸  [Awesome Frontend Development][8]{rel="nofollow"}
-1. 🇺🇸  [Возможно вам не нужен jQuery][11]{rel="nofollow"}
+1. 🇺🇸  [Возможно, вам не нужен jQuery][11]{rel="nofollow"}
 1. 🇺🇸  [HTML5 кроссбраузерные полифилы][7]{rel="nofollow"}
 1. 🇺🇸  [Как должно выглядеть хорошее резюме][26]{rel="nofollow"}
 1. 🇺🇸  [Вопросы по JS на собеседовании][35]{rel="nofollow"}
@@ -66,10 +66,10 @@ Hibbert ([@joshnh](http://codepen.io/joshnh)) on CodePen'
 
 ## Библиотеки и фреймворки
 
-1. 🇺🇸  [Garlicjs][9]{rel="nofollow"} — сохраняет введенные пользователем данные в формы
+1. 🇺🇸  [Garlicjs][9]{rel="nofollow"} — сохраняет данные, введенные пользователем в формы
 1. 🇺🇸  [Барон][12]{rel="nofollow"} — нативный скролл с кастомным скроллбаром
 1. 🇺🇸  [Email-фреймворк][5]{rel="nofollow"} — шаблон для email-писем
-1. 🇺🇸  [jQuery Aim][15]{rel="nofollow"} — гениальный плагин, жаль под jQuery и возможно будет тормозить, но идея очень
+1. 🇺🇸  [jQuery Aim][15]{rel="nofollow"} — гениальный плагин, жаль под jQuery и, возможно, будет тормозить, но идея очень
    крутая
 1. 🇺🇸  [jQuery Dot Dot Dot][22]{rel="nofollow"} — обрезает текст по высоте блока и ставит многоточие
 1. 🇺🇸  [Полифил для flexbox][32]{rel="nofollow"}
@@ -85,7 +85,7 @@ Hibbert ([@joshnh](http://codepen.io/joshnh)) on CodePen'
 1. [Это кеш. Определенно, кеш][21]{rel="nofollow"} — куда посылать клиентов, которые не видят правок.
 1. 🇺🇸  [Inline-css][4]{rel="nofollow"} — сервис для заинлайнивания CSS-свойств. Нужен для email-рассылок.
 1. 🇺🇸  [Instacode][42]{rel="nofollow"} — генератор изображений с кодом, пример в шапке
-   статьи «[Что нужно знать и уметь front end разработчику в 2015/2016](/posts/what_front_end_developer_need_to_know_in_2015-2016/)».
+   статьи «[Что нужно знать и уметь front-end-разработчику в 2015/2016](/posts/what_front_end_developer_need_to_know_in_2015-2016/)».
 1. 🇺🇸  [Баг-репортинг для интернета][20]{rel="nofollow"}
 1. 🇺🇸  [Анимированные визуализации структур данных][25]{rel="nofollow"}
 1. 🇺🇸 Букмарклет для [тестирования сайта по медиавыражениям][27]{rel="nofollow"}
