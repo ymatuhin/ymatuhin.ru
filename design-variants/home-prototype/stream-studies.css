@@ -1,0 +1,128 @@
+/* U/V/W: three composition studies on the same route, using the content of S.
+   Palette: paper #fff, ink #24323c, secondary #62717c, blue #006da5, mist #edf4f8.
+   Type: system sans throughout; reading text 17–18px, quiet metadata 12–13px.
+   U: compact author → one chronology. V: author → articles | shorts.
+   W: author band → shorts | article index and projects. */
+:root[data-stream-study]:not([data-stream-study=""]) {
+  --paper: oklch(100% 0 none);
+  --ink: oklch(30% .024 240);
+  --muted: oklch(49% .025 240);
+  --accent: oklch(49% .125 240);
+  --line: color-mix(in oklch, var(--accent) 16%, var(--paper));
+  --wash: color-mix(in oklch, var(--accent) 6%, var(--paper));
+  --s-gap: clamp(2rem, 1rem + 3vw, 4rem);
+  --s-space: clamp(2rem, 1rem + 3vw, 4rem);
+  background: var(--paper);
+}
+[data-stream-study]:not([data-stream-study=""]) body > .shell { display: none; }
+.study { inline-size: min(100% - 2 * var(--gutter), 72rem); margin-inline: auto; padding-block-end: 6rem; line-height: 1.65; }
+.study h1 { font-size: clamp(2rem, 1.7rem + 1.3vw, 3rem); font-weight: 650; letter-spacing: -.045em; line-height: 1.12; margin: 0; }
+.study h2 { font-size: 1.5rem; font-weight: 620; line-height: 1.25; letter-spacing: -.035em; }
+.study h3 { font-weight: 600; letter-spacing: -.025em; line-height: 1.3; }
+.study a { text-decoration-thickness: 1px; }
+.s-header { padding-block: var(--s-space) 0; }
+.s-intro { display: flex; align-items: start; gap: 1.75rem; }
+.s-intro > div { max-inline-size: 37rem; }
+.s-avatar { flex: none; inline-size: 4.75rem; block-size: auto; aspect-ratio: 88 / 104; object-fit: cover; object-position: 50% 40%; filter: grayscale(1); border-radius: 45% 45% 35% 35%; }
+.s-intro p, .s-welcome p { margin-block-start: .75rem; color: var(--muted); font-size: 1rem; max-inline-size: 36rem; }
+.s-intro p a, .s-welcome p a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
+.s-social { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-block-start: .5rem; font-size: .8125rem; color: var(--accent); }
+.s-social a { display: inline-flex; align-items: center; min-block-size: 2.5rem; }
+.s-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; padding-block: .75rem; margin-block-start: 1.75rem; border-block-end: 1px solid var(--line); font-size: .875rem; }
+.s-nav a { display: inline-flex; align-items: center; min-block-size: 2.5rem; }
+.s-nav [aria-current] { color: var(--accent); font-weight: 600; }
+.s-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.25rem; }
+.s-heading > a { margin-inline-start: auto; font-size: .8125rem; color: var(--accent); }
+.s-heading > span { color: var(--muted); font-size: .8125rem; }
+.s-meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; color: var(--muted); font-size: .75rem; }
+.s-meta time, .s-index-item time { font-variant-numeric: tabular-nums; }
+.s-short { padding-block: 1.75rem; }
+.s-prose { margin-block-start: .75rem; font-size: 1.0625rem; line-height: 1.7; }
+.s-prose p + p { margin-block-start: .875em; }
+.s-prose code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .82em; overflow-wrap: anywhere; }
+.s-actions { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-block-start: .65rem; font-size: .8125rem; color: var(--muted); }
+.s-actions :is(button, a) { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding: 0; background: transparent; border: 0; }
+.s-actions button[aria-pressed="true"] { color: var(--accent); }
+.s-article { padding-block: 1.75rem 2rem; }
+.s-article h3 { font-size: clamp(1.25rem, 1.1rem + .4vw, 1.5rem); margin-block: .625rem .75rem; }
+.s-article > p { color: var(--muted); font-size: 1rem; }
+.s-projects { margin-block-start: var(--s-space); padding-block-start: 1.5rem; border-block-start: 1px solid var(--line); }
+.s-project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1.5rem 2rem; margin-block-start: 1.5rem; }
+.s-project-grid h3 { font-size: 1rem; }
+.s-project-grid p { color: var(--muted); font-size: .875rem; margin-block-start: .5rem; }
+.s-footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; margin-block-start: var(--s-space); padding-block: 1.5rem; font-size: .75rem; color: var(--muted); }
+.s-footer a { color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  .study a:hover { text-decoration: underline; color: var(--accent); }
+  .s-actions button:hover { color: var(--accent); }
+  .s-tabs button:hover { background: var(--wash); }
+}
+
+/* U: one reading column; articles are brief blue inserts among complete shorts. */
+[data-stream-study="U"] .study { max-inline-size: 48rem; }
+[data-stream-study="U"] .s-header { padding-block-start: clamp(2rem, 1rem + 4vw, 5rem); }
+[data-stream-study="U"] .s-intro { flex-direction: row-reverse; justify-content: space-between; }
+[data-stream-study="U"] .s-intro > div { max-inline-size: 34rem; }
+[data-stream-study="U"] .s-avatar { inline-size: 3.75rem; }
+.s-timeline-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding-block: 1.75rem .5rem; }
+.s-tabs { display: flex; gap: .25rem; }
+.s-tabs button { min-block-size: 2.75rem; padding-inline: .75rem; border: 0; background: transparent; border-radius: .4rem; color: var(--muted); font-size: .8125rem; }
+.s-tabs [aria-pressed="true"] { color: var(--accent); background: var(--wash); }
+.s-tabs button:active { background: var(--line); }
+.s-timeline .s-short { padding-block: 1.75rem; }
+.s-timeline .s-short + .s-short { border-block-start: 1px solid var(--line); }
+.s-timeline .s-prose { font-size: 1.125rem; }
+.s-timeline .s-article { background: var(--wash); padding: 1.5rem; margin-block: 1rem; border-radius: .625rem; }
+.s-timeline .s-article h3 { font-size: 1.3125rem; }
+
+/* V: no permanent author sidebar. Articles and short posts have their own rhythm. */
+[data-stream-study="V"] .s-header { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 1rem 2rem; border-block-end: 1px solid var(--line); padding-block-end: 1.5rem; }
+[data-stream-study="V"] .s-intro { flex: 1 1 34rem; }
+[data-stream-study="V"] .s-nav { margin: 0; padding: 0; border: 0; gap: .25rem 1.25rem; }
+[data-stream-study="V"] .s-intro h1 { font-size: 2rem; }
+.s-columns { display: flex; flex-wrap: wrap; gap: var(--s-gap); margin-block-start: 2.5rem; }
+.s-writing { flex: 999 1 0; min-inline-size: min(100%, 28rem); }
+.s-columns .s-stream { flex: 1 1 22rem; }
+.s-columns .s-stream .s-heading { display: block; }
+.s-columns .s-stream .s-heading > span { display: block; margin-block-start: .4rem; }
+.s-columns .s-stream { padding-inline-start: 1.75rem; border-inline-start: 1px solid var(--line); }
+.s-columns .s-short { padding-block: 1.5rem; }
+.s-columns .s-short + .s-short, .s-writing .s-article + .s-article { border-block-start: 1px solid var(--line); }
+.s-columns .s-prose { font-size: .9375rem; }
+.s-writing .s-article { padding-block: 2rem; }
+.s-writing .s-heading { margin-block-end: .5rem; }
+
+/* W: the stream is the homepage; long reads are a compact library alongside it. */
+[data-stream-study="W"] .study { max-inline-size: 66rem; }
+.s-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 2rem; padding-block: 1.25rem; }
+.s-home { color: var(--accent); font-size: 1rem; font-weight: 600; }
+.s-top .s-nav { margin: 0; padding: 0; border: 0; }
+.s-welcome { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 1rem + 2vw, 3rem); background: var(--wash); border-radius: 1rem; }
+.s-welcome .s-avatar { inline-size: clamp(4rem, 2rem + 6vw, 7rem); }
+.s-welcome h1 { font-size: clamp(1.875rem, 1.4rem + 1.5vw, 2.75rem); }
+.s-workbench { display: flex; flex-wrap: wrap; align-items: start; gap: var(--s-gap); margin-block-start: 2.5rem; }
+.s-workbench > .s-stream { flex: 999 1 0; min-inline-size: min(100%, 30rem); }
+.s-library { flex: 1 1 16rem; }
+.s-workbench .s-short + .s-short { border-block-start: 1px solid var(--line); }
+.s-workbench .s-heading { display: block; }
+.s-workbench .s-heading > span { display: block; margin-block-start: .5rem; }
+.s-library h2 { font-size: 1.125rem; }
+.s-caption { color: var(--muted); font-size: .8125rem; margin-block-start: .5rem; }
+.s-index-item { margin-block-start: 1.5rem; }
+.s-index-item time { color: var(--muted); font-size: .75rem; }
+.s-index-item h3 { margin-block-start: .3rem; font-size: 1rem; line-height: 1.5; }
+.s-archive { display: inline-flex; align-items: center; min-block-size: 2.75rem; margin-block-start: 1rem; color: var(--accent); font-size: .875rem; }
+.s-library .s-projects { margin-block-start: 2rem; }
+.s-library .s-projects .s-heading { display: block; }
+.s-library .s-projects .s-heading > a { display: inline-flex; margin-block-start: .5rem; }
+.s-library .s-project-grid { display: flex; flex-direction: column; gap: 1.5rem; }
+@media (width < 48rem) {
+  .s-columns .s-stream { padding-inline-start: 0; border-inline-start: 0; }
+  .s-welcome { align-items: start; }
+  .s-welcome .s-avatar { inline-size: 3.25rem; }
+  .s-intro { gap: 1rem; }
+  .s-intro .s-avatar { inline-size: 3.25rem; }
+}
+@media (width < 30rem) {
+  .s-welcome { flex-direction: column-reverse; gap: 1rem; }
+}

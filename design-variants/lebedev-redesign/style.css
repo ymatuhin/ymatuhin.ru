@@ -1,0 +1,137 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #111; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+.v { display: none; }
+body[data-v="a"] #va, body[data-v="b"] #vb, body[data-v="c"] #vc { display: block; }
+
+/* Переключатель вариантов */
+.sw { position: fixed; z-index: 10; left: 50%; bottom: 16px; translate: -50% 0; width: max-content; max-width: calc(100% - 24px);
+  display: flex; flex-wrap: wrap; gap: 2px; padding: 4px; background: #111; border-radius: 10px; font: 500 13px/1 system-ui, sans-serif; box-shadow: 0 6px 24px #0003; }
+.sw button { font: inherit; color: #aaa; background: none; border: 0; padding: 8px 12px; border-radius: 7px; cursor: pointer; }
+.sw button:hover { color: #fff; }
+.sw button.on { color: #111; background: #fff; }
+.sw .why { color: #fff; border: 1px solid #555; padding: 7px 11px; }
+.sw .note { flex-basis: 100%; width: 0; margin: 0; padding: 10px 12px 8px; color: #ddd; font: 14px/1.45 Georgia, serif; }
+
+/* ============ А. Ководство ============ */
+#va { --red: #d0021b; --m: 150px; max-width: calc(var(--m) + 680px); margin: 0 auto; padding: 72px 24px 120px;
+  font: 18px/1.55 "PT Serif", Georgia, serif; }
+#va a { color: inherit; text-decoration: underline; text-decoration-color: #0003; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+#va a:hover { color: var(--red); text-decoration-color: currentColor; }
+#va header { display: grid; grid-template-columns: var(--m) 1fr; margin-bottom: 64px; }
+#va header img { width: 104px; filter: grayscale(1) contrast(1.05); }
+#va h1 { margin: 0; font-size: 40px; line-height: 1.1; letter-spacing: -.01em; }
+#va .sub { margin: 4px 0 20px; font-style: italic; color: #666; }
+#va header p { margin: 0 0 16px; }
+#va nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 16px; }
+#va h2 { margin: 56px 0 8px var(--m); font-size: 14px; font-weight: 400; letter-spacing: .12em; text-transform: uppercase; color: #888; }
+#va section { display: grid; grid-template-columns: var(--m) 1fr; border-top: 1px solid #e5e5e5; padding: 14px 0 10px; }
+#va h3 { margin: 0; grid-row: span 3; font-size: 22px; font-weight: 400; color: var(--red); font-variant-numeric: oldstyle-nums; }
+#va ol { list-style: none; margin: 0; padding: 0; grid-column: 2; }
+#va li { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 24px; padding: 5px 0; }
+#va li .n { position: absolute; right: calc(100% + 16px); top: 9px; font-size: 13px; color: #aaa; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#va li time { font-size: 14px; color: #999; white-space: nowrap; padding-top: 3px; }
+#va li p { grid-column: 1 / -1; margin: 2px 0 8px; font-size: 16px; color: #555; }
+#va li.old a { color: #777; }
+#va details { grid-column: 2; }
+#va summary { cursor: pointer; padding: 6px 0; font-size: 15px; font-style: italic; color: #888; list-style: none; }
+#va summary::before { content: '+ '; color: var(--red); font-style: normal; }
+#va details[open] summary::before { content: '− '; }
+#va .gap h3 { font-size: 15px; padding-top: 3px; }
+#va .gap p { grid-column: 2; margin: 0; font-style: italic; color: #888; }
+#va footer { display: grid; grid-template-columns: var(--m) 1fr; margin-top: 64px; padding-top: 16px; border-top: 1px solid #111; font-size: 14px; color: #666; }
+#va footer p { margin: 0; }
+@media (max-width: 720px) {
+  #va { --m: 0px; padding-top: 32px; font-size: 17px; }
+  #va header img { width: 72px; margin-bottom: 16px; }
+  #va header, #va section, #va footer { grid-template-columns: 1fr; }
+  #va h3, #va ol, #va details, #va .gap p { grid-column: 1; }
+  #va li .n { display: none; }
+}
+
+/* ============ Б. Студия ============ */
+#vb { --red: #e30613; padding: 0 32px 120px; font: 16px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+#vb a { color: inherit; text-decoration: none; }
+#vb header { display: flex; align-items: center; gap: 32px; padding: 24px 0; }
+#vb .logo { display: grid; place-items: center; width: 44px; height: 44px; background: #000; color: #fff; font-weight: 700; font-size: 15px; letter-spacing: -.02em; }
+#vb nav { display: flex; gap: 24px; flex: 1; flex-wrap: wrap; }
+@media (hover: hover) and (pointer: fine) {
+  #vb nav a:hover, #vb .lang:hover, #vb h2 a:hover, #vb .more a:hover { color: var(--red); }
+}
+#vb .lede { max-width: 640px; margin-block: 48px 64px; margin-inline: 0; font-size: 22px; line-height: 1.35; }
+#vb .lede a { border-bottom: 1px solid #0004; }
+#vb h2 { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 20px; padding-top: 8px; border-top: 3px solid #000; font-size: 44px; letter-spacing: -.03em; }
+#vb h2 a { font-size: 16px; letter-spacing: 0; font-weight: 400; }
+#vb .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 40px 20px; margin-bottom: 48px; }
+#vb .tile { display: flex; flex-direction: column; gap: 8px; }
+#vb .art { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 12px 14px; background: #f2f2f2; transition: background .15s, color .15s; }
+#vb .art small { font-size: 12px; color: #888; }
+#vb .art small:last-child { align-self: flex-end; }
+#vb .art b { align-self: center; margin-block: auto; font-size: clamp(56px, 6vw, 88px); font-weight: 300; letter-spacing: -.04em; white-space: nowrap; }
+#vb .tile:hover .art { background: #000; color: #fff; }
+#vb .tile.hero { grid-column: span 2; grid-row: span 2; }
+#vb .tile.hero .art { background: var(--red); color: #fff; }
+#vb .tile.hero .art small { color: #fff9; }
+#vb .tile.hero .art b { font-size: clamp(120px, 14vw, 220px); }
+#vb .tile.hero .cap { font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
+#vb .cap { font-weight: 700; font-size: 15px; line-height: 1.3; }
+#vb .tile:hover .cap { color: var(--red); }
+#vb .tile time { font-size: 13px; color: #888; }
+#vb .proj .art { background: #000; color: #fff; }
+#vb .proj .art b { align-self: flex-start; font-size: 28px; font-weight: 700; line-height: 1.1; white-space: normal; }
+#vb .proj .cap { font-weight: 400; color: #555; }
+#vb .proj:hover .art { background: var(--red); }
+#vb .more { max-width: 640px; margin: -8px 0 96px; font-size: 18px; }
+#vb .more a { border-bottom: 1px solid; }
+#vb footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 3px solid #000; font-size: 14px; }
+@media (max-width: 560px) {
+  #vb { padding-inline: 16px; }
+  #vb .tile.hero { grid-column: auto; grid-row: auto; }
+}
+
+/* ============ В. Справочник ============ */
+#vc { --blue: #0033cc; --red: #d0021b; max-width: 1240px; margin: 0 auto; padding: 32px 32px 120px; font: 16px/1.45 Arial, "Helvetica Neue", Helvetica, sans-serif; }
+#vc a { color: var(--blue); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--blue) 30%, transparent); text-underline-offset: .18em; }
+#vc a:hover { color: var(--red); text-decoration-color: currentColor; }
+#vc header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 40px; margin-bottom: 28px; }
+#vc .name { color: #000; text-decoration: none; font: 700 30px/1 Arial, sans-serif; letter-spacing: -.02em; }
+#vc nav { display: flex; gap: 20px; }
+#vc .cols { display: grid; grid-template-columns: 1fr 260px; gap: 56px; }
+#vc .q { width: 100%; padding: 12px 16px; border: 2px solid #ffcc00; border-radius: 0; font: 20px Arial, sans-serif; outline: none; }
+#vc .q:focus { border-color: #f0b400; }
+#vc .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 14px 0 36px; font-size: 14px; color: #666; }
+#vc .tabs { display: flex; gap: 4px; }
+#vc .tabs button { font: inherit; font-size: 15px; color: var(--blue); background: none; border: 0; padding: 4px 10px; cursor: pointer; border-radius: 4px; }
+#vc .tabs button.on { color: #000; background: #f0f0f0; }
+#vc label { cursor: pointer; }
+#vc .fresh { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid #ddd; }
+#vc .fresh a { font-size: 22px; line-height: 1.2; font-weight: 700; }
+#vc .fresh p { margin: 8px 0 6px; font-size: 15px; color: #444; }
+#vc .fresh time { font-size: 13px; color: #999; }
+#vc .cat { columns: 3 230px; column-gap: 40px; }
+#vc .grp { break-inside: avoid; margin-bottom: 32px; }
+#vc h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -.01em; }
+#vc h3 small { font-size: 14px; font-weight: 400; color: #999; }
+#vc ul { list-style: none; margin: 0; padding: 0; }
+#vc .cat li { margin: 0 0 7px; font-size: 15px; line-height: 1.3; }
+#vc .cat li small { color: #aaa; font-size: 12px; white-space: nowrap; }
+#vc .cat li.old a { color: #6b7cb3; }
+#vc .empty { font-size: 18px; }
+#vc .proj { margin-top: 24px; padding-top: 24px; border-top: 1px solid #ddd; }
+#vc .proj ul { columns: 2 300px; column-gap: 40px; }
+#vc .proj li { break-inside: avoid; margin-bottom: 10px; font-size: 15px; color: #555; }
+#vc aside { font-size: 15px; }
+#vc aside img { width: 120px; margin-bottom: 14px; }
+#vc aside p { margin: 0 0 24px; }
+#vc h4 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: #999; }
+#vc aside ul { margin-bottom: 20px; }
+#vc aside li { margin-bottom: 4px; }
+#vc footer { margin-top: 56px; padding-top: 14px; border-top: 1px solid #ddd; font-size: 13px; color: #999; }
+@media (max-width: 860px) {
+  #vc { padding-inline: 16px; }
+  #vc .cols { grid-template-columns: 1fr; gap: 32px; }
+  #vc aside { order: -1; display: grid; grid-template-columns: 80px 1fr; gap: 0 16px; }
+  #vc aside img { width: 80px; grid-row: span 2; }
+  #vc aside h4, #vc aside ul { display: none; }
+}

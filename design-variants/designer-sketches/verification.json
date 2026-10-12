@@ -1,0 +1,111 @@
+{
+  "views": [
+    {
+      "file": "index",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "atelier",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "atelier",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "atelier",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "atelier",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "atelier",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "margins",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "margins",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "margins",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "margins",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "margins",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    }
+  ],
+  "interactions": "All 5 filters on all 3 pages; 30 archive links on each; variant navigation; gallery deep link; no-JS content passed.",
+  "errors": []
+}

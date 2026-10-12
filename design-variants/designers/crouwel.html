@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вим Краувел — ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;600&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%;display:block}
+.who-tag{position:fixed;right:8px;bottom:8px;z-index:99;font:11px/1.3 system-ui,sans-serif;background:#fff;color:#000;border:1px solid #000;padding:4px 7px;text-decoration:none}
+
+:root{--u:24px}
+body{font:400 14px/var(--u) Inter,sans-serif;color:#111;background:#fff;padding:calc(var(--u)*2);text-transform:lowercase;
+  background-image:linear-gradient(#e2ecf7 1px,transparent 1px),linear-gradient(90deg,#e2ecf7 1px,transparent 1px);background-size:var(--u) var(--u)}
+a{color:inherit;text-decoration:none}
+header{display:grid;grid-template-columns:repeat(8,1fr);gap:var(--u);margin-bottom:calc(var(--u)*4)}
+h1{grid-column:1/9;font:400 calc(var(--u)*7)/calc(var(--u)*6) "Russo One",sans-serif;margin:0;color:#e2501c;letter-spacing:-.02em}
+.lede{grid-column:1/4;margin:0}
+.lede a{background:#111;color:#fff;padding:0 3px}
+nav{grid-column:6/9;display:grid;grid-template-columns:1fr 1fr}
+nav a::before{content:"→ "}
+.list{display:grid;grid-template-columns:repeat(8,1fr);gap:var(--u);margin-bottom:calc(var(--u)*3)}
+.list h2{grid-column:1/3;font:400 calc(var(--u)*2)/calc(var(--u)*2) "Russo One",sans-serif;margin:0}
+.list ol{grid-column:3/9;list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:3fr 1fr 1fr;gap:var(--u);background:#fff;margin-bottom:var(--u)}
+.list li a{font-weight:600}
+.list li a:hover{color:#e2501c}
+.list li span{color:#777}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>юрий<br>матюхин</h1>
+  <p class="lede">Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru">Burning Hut</a>. Здесь складываю приёмы, которые пригодились в работе, и грабли, на которые уже наступил.</p>
+  <nav><a href="#">Заметки</a> <a href="#">Проекты</a> <a href="#">Обо мне</a> <a href="https://t.me/ymatuhin">Телеграм</a> <a href="#">English</a></nav>
+</header>
+<section class="list"><h2>заметки</h2><ol><li><a href="https://ymatuhin.ru/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a><span>sessionstorage</span><span>15.06.2026</span></li><li><a href="https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a><span>claude ai</span><span>26.02.2026</span></li><li><a href="https://ymatuhin.ru/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar (macOS)</a><span>macos</span><span>21.02.2026</span></li><li><a href="https://ymatuhin.ru/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a><span>фронтенд</span><span>24.11.2017</span></li><li><a href="https://ymatuhin.ru/posts/how-to-name-variables/">Как называть переменные</a><span>javascript</span><span>07.08.2017</span></li><li><a href="https://ymatuhin.ru/posts/smooth-native-scroll/">Плавный, нативный скролл</a><span>фронтенд</span><span>05.08.2017</span></li><li><a href="https://ymatuhin.ru/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a><span>фронтенд</span><span>15.07.2017</span></li><li><a href="https://ymatuhin.ru/posts/git-default-editor/">Связывание текстового редактора с Git</a><span>инструменты</span><span>19.04.2017</span></li><li><a href="https://ymatuhin.ru/posts/detect-page-lang-in-css/">Определяем язык страницы в CSS</a><span>фронтенд</span><span>08.12.2016</span></li><li><a href="https://ymatuhin.ru/posts/remove-duplicates-from-array/">Код. Удаляем дубликаты из массива</a><span>фронтенд</span><span>30.11.2016</span></li><li><a href="https://ymatuhin.ru/posts/logs-in-javascript/">Логирование в JavaScript</a><span>фронтенд</span><span>04.06.2016</span></li><li><a href="https://ymatuhin.ru/posts/lifehack-phone-number/">Лайфхак. Номер телефона на сайте</a><span>фронтенд</span><span>26.03.2016</span></li><li><a href="https://ymatuhin.ru/posts/styling-broken-images-user-care-or-not/">За и против. Оформление незагруженных изображений.</a><span>фронтенд</span><span>22.03.2016</span></li><li><a href="https://ymatuhin.ru/posts/detect-adblock/">Проверка на блокировку рекламы, или «Пожалуйста, отключите AdBlock»</a><span>фронтенд</span><span>01.02.2016</span></li></ol></section>
+<section class="list"><h2>проекты</h2><ol><li><a href="https://github.com/ymatuhin/swiftbar-pingometer">Pingometr для SwiftBar</a><span>service</span><span></span></li><li><a href="https://whataweek.ru/">Какая сейчас неделя?</a><span>service</span><span></span></li><li><a href="https://lines98.ru/">Lines98</a><span>game</span><span></span></li><li><a href="https://autoprefixer.github.io/">Автопрефиксер онлайн</a><span>service</span><span></span></li><li><a href="https://gothic-lockpick.com/">Решатель замков для Gothic 1 Remake</a><span>service</span><span></span></li></ol></section>
+<a class="who-tag" href="./">← Вим Краувел</a>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!doctype html>
+<!-- Направления оформления поверх выбранной структуры: ?d=hyper|sheets|thread&page=home|short|article.
+     Общее: светлая палитра, системный шрифт, синие ссылки, портрет, фильтры, Поток, проекты после заметок.
+     Короткие записи и ответ читателя — примеры, формы ничего не отправляют. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Юрий Матюхин — направления оформления</title>
+  <style>
+    :root {
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      --gutter: clamp(1.25rem, .5rem + 3vw, 3.5rem);
+      color-scheme: light;
+      font-family: var(--sans);
+      font-synthesis: none;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+      scrollbar-gutter: stable;
+      line-height: 1.6;
+    }
+    *, *::before, *::after { box-sizing: border-box; min-inline-size: 0; }
+    body { margin: 0; padding-block-end: 7rem; background: var(--paper); color: var(--ink); }
+    h1, h2, h3, p, ul, ol, figure, pre { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    h1, h2, h3 { text-wrap: balance; line-height: 1.2; }
+    a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    img { display: block; max-inline-size: 100%; block-size: auto; }
+    code { font-family: var(--mono); font-size: .875em; overflow-wrap: anywhere; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 3px; }
+    [hidden] { display: none !important; }
+    .visually-hidden { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    time { font-variant-numeric: tabular-nums; }
+
+    /* Общие элементы */
+    .nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; font-size: .9375rem; }
+    .nav a { display: inline-flex; align-items: center; min-block-size: 2.5rem; text-decoration: none; }
+    .nav a:hover { color: var(--blue); }
+    .nav [aria-current] { color: var(--blue); font-weight: 600; }
+    .contacts { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: .875rem; }
+    .contacts a { display: inline-flex; align-items: center; min-block-size: 2rem; color: var(--blue); text-decoration: none; }
+    .contacts a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: .8125rem; color: var(--muted); }
+
+    .filters { display: flex; flex-wrap: wrap; gap: .25rem; font-size: .875rem; }
+    .filter { min-block-size: 2.25rem; padding-inline: .75rem; border: 0; border-radius: 8px; background: none; color: var(--muted); }
+    .filter small { margin-inline-start: .375rem; font-size: .75rem; font-variant-numeric: tabular-nums; opacity: .7; }
+    .filter[aria-pressed="true"] { background: var(--wash); color: var(--blue); font-weight: 600; }
+    .tools { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+    .search { margin-inline-start: auto; inline-size: min(100%, 14rem); min-block-size: 2.25rem; padding-inline: .75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-size: .875rem; }
+    .search::placeholder { color: var(--muted); }
+    .empty { padding-block: 1.5rem; color: var(--muted); }
+    .more { margin-block-start: 1rem; padding: 0; border: 0; background: none; color: var(--blue); font-size: .9375rem; }
+
+    .prose { font-size: 1.0625rem; line-height: 1.7; }
+    .prose > * + * { margin-block-start: 1.1em; }
+    .prose h2 { margin-block-start: 2em; font-size: 1.375rem; letter-spacing: -.02em; }
+    .prose a { color: var(--blue); text-decoration: underline; }
+    .prose :not(pre) > code { padding: .1em .3em; border-radius: 4px; background: var(--wash); }
+    .prose pre { overflow-x: auto; padding: 1.25rem 1.5rem; border-radius: 10px; background: var(--code-bg); color: var(--code-ink); font-size: .9375rem; line-height: 1.6; }
+    .prose pre code { font-size: .875rem; }
+    .tok-c { color: var(--code-muted); } .tok-s { color: #9ED9A0; } .tok-k { color: #F2A7C3; } .tok-n { color: #F5C67A; }
+
+    .react, .ghost, .btn { display: inline-flex; align-items: center; gap: .5rem; min-block-size: 2.5rem; padding-inline: 1rem; border-radius: 999px; font-size: .9375rem; }
+    .react { border: 1px solid var(--line); background: var(--paper); }
+    .react::before { content: ""; inline-size: .75rem; block-size: .75rem; border: 1.5px solid currentColor; border-radius: 50%; }
+    .react[aria-pressed="true"] { border-color: var(--blue); color: var(--blue); font-weight: 600; }
+    .react[aria-pressed="true"]::before { background: currentColor; }
+    .ghost { border: 0; background: none; color: var(--blue); }
+    .btn { justify-content: center; border: 0; background: var(--blue); color: #fff; font-weight: 600; }
+    .fb-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+    .reply-form { display: grid; gap: 1rem; margin-block-start: 1.25rem; }
+    .reply-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+    .field { display: grid; gap: .375rem; font-size: .875rem; color: var(--muted); }
+    .field input, .field textarea, .sub input { inline-size: 100%; min-block-size: 2.75rem; padding: .625rem .75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 1rem; }
+    .field textarea { min-block-size: 7rem; resize: vertical; }
+    .reply-form .btn { justify-self: start; }
+    .done { font-size: .875rem; color: var(--blue); }
+    .sub { display: grid; gap: .75rem; }
+    .sub-label { font-weight: 600; }
+    .sub-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .sub-row input { flex: 1 1 14rem; inline-size: auto; }
+    .sub-alt { font-size: .875rem; color: var(--muted); }
+    .sub-alt a { color: var(--blue); }
+
+    /* Переключатель макета */
+    .switch { position: fixed; inset-block-end: 1rem; inset-inline: 0; z-index: 10; display: flex; justify-content: center; pointer-events: none; }
+    .switch nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem; max-inline-size: calc(100% - 2rem); padding: .375rem; border-radius: 14px; background: #1d1d1f; pointer-events: auto; font-size: .8125rem; }
+    .switch a { padding: .375rem .75rem; border-radius: 9px; color: #c7c7cc; text-decoration: none; }
+    .switch a[aria-current] { background: #fff; color: #1d1d1f; font-weight: 600; }
+    .switch span { inline-size: 1px; margin: .25rem .25rem; background: #48484a; }
+
+    /* ───────── Гипертекст ───────── */
+    [data-d="hyper"] {
+      --paper: #FFFFFF; --ink: #1F2328; --muted: #646A73; --blue: #1450D8; --visited: #6A3BB0;
+      --line: #DCE3F1; --wash: #EDF2FD; --code-bg: #1C2333; --code-ink: #E6EAF2; --code-muted: #8A94A8;
+    }
+    .hy { inline-size: min(100% - 2 * var(--gutter), 68rem); margin-inline: auto; }
+    .hy-duo { flex: none; inline-size: var(--size, 112px); aspect-ratio: 4 / 5; overflow: hidden; border-radius: 4px; background: var(--blue); }
+    .hy-duo img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 50% 35%; filter: grayscale(1) contrast(1.25) brightness(1.08); mix-blend-mode: screen; }
+    .hy-top { display: flex; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: end; padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2.5rem, 5vw, 4rem); }
+    @media (max-width: 40rem) { .hy-top { flex-direction: column; align-items: start; } .hy-top .hy-duo { inline-size: 88px; } }
+    .hy-name { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); font-weight: 700; letter-spacing: -.04em; line-height: 1; }
+    .hy-bio { max-inline-size: 36rem; margin-block: .75rem .25rem; color: var(--muted); }
+    .hy-bio a, [data-d="hyper"] a.u { color: var(--blue); text-decoration: underline; }
+    .hy-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; padding-block: 1.25rem; }
+    .hy-bar .me { display: flex; align-items: center; gap: .75rem; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
+    .hy-sec { padding-block: clamp(2.5rem, 5vw, 4.5rem); border-block-start: 1px solid var(--line); }
+    .hy-h { margin-block-end: 1.5rem; font-size: 1.375rem; letter-spacing: -.025em; }
+    .hy-h + .hy-lead { margin-block: -1rem 1.75rem; max-inline-size: 36rem; color: var(--muted); font-size: .9375rem; }
+    .hy-fresh { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2.5rem clamp(2rem, 4vw, 3.5rem); }
+    .hy-fresh h3 { margin-block: .375rem .625rem; font-size: 1.375rem; letter-spacing: -.025em; }
+    .hy-fresh p { color: var(--muted); font-size: .9375rem; }
+    [data-d="hyper"] a.t { color: var(--blue); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--blue) 40%, transparent); }
+    [data-d="hyper"] a.t:hover { text-decoration-color: currentColor; }
+    [data-d="hyper"] a.t:visited, [data-d="hyper"] a.u:visited { color: var(--visited); text-decoration-color: color-mix(in srgb, var(--visited) 40%, transparent); }
+    .hy-shorts { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 2.5rem clamp(2rem, 4vw, 3.5rem); }
+    .hy-short { display: grid; gap: .75rem; align-content: start; }
+    .hy-short .txt { display: grid; gap: .75rem; font-size: 1rem; }
+    .hy-short .txt :not(pre) > code { padding: .1em .3em; border-radius: 4px; background: var(--wash); }
+    .hy-short .ctx { font-size: .875rem; color: var(--muted); }
+    .hy-short .row { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .875rem; }
+    .hy-short .row a { color: var(--blue); text-decoration: none; }
+    .hy-arch .tools { margin-block-end: .5rem; }
+    .hy-note { margin-block-end: 1.5rem; font-size: .8125rem; color: var(--muted); }
+    .hy-note i { font-style: normal; color: var(--visited); }
+    .hy-cols { columns: 3 18rem; column-gap: clamp(2rem, 4vw, 3.5rem); }
+    .hy-year { display: block; break-inside: avoid; margin-block: 0 .375rem; padding-block-start: 1.25rem; font-size: 1rem; font-weight: 700; }
+    .hy-cols > :first-child { padding-block-start: 0; }
+    .hy-item { display: grid; grid-template-columns: 3.25rem 1fr; gap: .75rem; break-inside: avoid; padding-block: .3125rem; font-size: .9375rem; line-height: 1.45; }
+    .hy-item time { padding-block-start: .1em; font-size: .8125rem; color: var(--muted); }
+    .hy-proj { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 2rem clamp(2rem, 4vw, 3.5rem); }
+    .hy-proj p { margin-block-start: .375rem; font-size: .9375rem; color: var(--muted); }
+    .hy-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 2rem; border-block-start: 1px solid var(--line); font-size: .875rem; color: var(--muted); }
+    .hy-read { inline-size: min(100% - 2 * var(--gutter), 40rem); margin-inline: auto; }
+    .hy-read .breakout { margin-inline: calc(min(0px, (40rem - 100vw) / 2 + var(--gutter)) / 1); }
+    @media (min-width: 60rem) { .hy-read .breakout { margin-inline: -8rem; } }
+    .hy-read .breakout img { border-radius: 6px; }
+    .hy-head { padding-block: clamp(2rem, 5vw, 4rem) 2rem; }
+    .hy-head h1 { font-size: clamp(1.875rem, 1.4rem + 1.8vw, 2.625rem); letter-spacing: -.035em; line-height: 1.1; }
+    .hy-head .meta { margin-block-start: 1rem; font-size: .875rem; }
+    .hy-short-page { padding-block: clamp(2rem, 5vw, 4rem) 0; }
+    .hy-short-page .txt { display: grid; gap: 1em; font-size: clamp(1.1875rem, 1.1rem + .4vw, 1.375rem); line-height: 1.55; letter-spacing: -.01em; }
+    .hy-short-page .txt :not(pre) > code { padding: .1em .3em; border-radius: 4px; background: var(--wash); }
+    .hy-short-page .meta { margin-block-start: 1.5rem; font-size: .875rem; }
+    .hy-after { display: grid; gap: 2.5rem; margin-block-start: 3rem; padding-block-start: 2rem; border-block-start: 1px solid var(--line); }
+    .hy-after h2 { font-size: 1.125rem; }
+    .hy-rel li { padding-block: .375rem; }
+
+    /* ───────── Листы ───────── */
+    [data-d="sheets"] {
+      --paper: #FFFFFF; --field: #ECEFF3; --ink: #1E2430; --muted: #5D6575; --blue: #2156C8;
+      --line: #DBE0E7; --wash: #EEF3FC; --inset: #F5F7FA; --code-bg: #1E2430; --code-ink: #E7EAF0; --code-muted: #8B94A6;
+      background: var(--field);
+    }
+    .sh { display: grid; gap: 1rem; inline-size: min(100% - 2 * clamp(.75rem, 2vw, 2rem), 72rem); margin-inline: auto; padding-block: clamp(.75rem, 2vw, 2rem); }
+    @media (min-width: 60rem) { .sh { grid-template-columns: 17.5rem minmax(0, 1fr); gap: 1.25rem; align-items: start; } }
+    .sheet { padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: 18px; background: var(--paper); }
+    .sh-main { display: grid; gap: 1rem; }
+    .sh-me { display: grid; gap: 1rem; }
+    @media (min-width: 60rem) { .sh-me { position: sticky; inset-block-start: 1.25rem; } }
+    .sh-me .portrait { inline-size: 72px; aspect-ratio: 1; border-radius: 14px; object-fit: cover; object-position: 50% 35%; }
+    .sh-name { font-size: 1.5rem; font-weight: 700; letter-spacing: -.035em; line-height: 1.1; text-decoration: none; }
+    .sh-bio { font-size: .9375rem; color: var(--muted); }
+    .sh-bio a { color: var(--ink); }
+    @media (min-width: 60rem) { .sh-me .nav { display: grid; gap: 0; } }
+    .sh-me .contacts { padding-block-start: .75rem; border-block-start: 1px solid var(--line); }
+    .sh-ask { padding: 1rem; border-radius: 12px; background: var(--wash); font-size: .875rem; }
+    .sh-ask a { color: var(--blue); font-weight: 600; }
+    .sh-post h3 { margin-block: .5rem .625rem; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.625rem); letter-spacing: -.03em; }
+    .sh-post h3 a { text-decoration: none; }
+    .sh-post h3 a:hover { color: var(--blue); }
+    .sh-post p { color: var(--muted); }
+    .sh-post .go { display: inline-block; margin-block-start: 1rem; color: var(--blue); font-size: .9375rem; text-decoration: none; }
+    .sh-by { display: flex; align-items: center; gap: .625rem; font-size: .875rem; }
+    .sh-by img { inline-size: 32px; aspect-ratio: 1; border-radius: 9px; object-fit: cover; object-position: 50% 35%; }
+    .sh-by b { font-weight: 600; }
+    .sh-short { display: grid; gap: 1rem; }
+    .sh-short .txt { display: grid; gap: .75rem; font-size: 1.0625rem; }
+    .sh-short .txt :not(pre) > code { padding: .1em .3em; border-radius: 4px; background: var(--inset); }
+    .sh-short .ctx { padding: .75rem 1rem; border-radius: 10px; background: var(--inset); font-size: .875rem; color: var(--muted); }
+    .sh-short .ctx a { color: var(--blue); }
+    .sh-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
+    .sh-pair .sheet { display: grid; gap: .875rem; align-content: start; }
+    .sh-pair .txt { font-size: 1rem; }
+    .sh-h { font-size: 1.125rem; letter-spacing: -.02em; }
+    .sh-arch .tools { margin-block: 1rem; }
+    .sh-row { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: baseline; padding-block: .75rem; border-block-start: 1px solid var(--line); text-decoration: none; }
+    .sh-row:hover span { color: var(--blue); }
+    .sh-row time { font-size: .8125rem; color: var(--muted); }
+    .sh-proj { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .75rem; margin-block-start: 1.25rem; }
+    .sh-proj a { display: grid; gap: .25rem; padding: 1rem 1.125rem; border-radius: 12px; background: var(--inset); text-decoration: none; }
+    .sh-proj a:hover b { color: var(--blue); }
+    .sh-proj span { font-size: .875rem; color: var(--muted); }
+    .sh-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: .5rem 1rem; font-size: .8125rem; color: var(--muted); }
+    .sh-article { padding: clamp(1.25rem, 4vw, 3.5rem); }
+    .sh-article > * { max-inline-size: 40rem; }
+    .sh-article h1 { margin-block: .75rem 0; font-size: clamp(1.875rem, 1.4rem + 1.6vw, 2.5rem); letter-spacing: -.035em; line-height: 1.1; }
+    .sh-article .prose { margin-block-start: 2rem; }
+    .sh-article .breakout { max-inline-size: none; }
+    .sh-article .breakout img { border-radius: 12px; }
+    .sh-example { max-inline-size: none !important; display: grid; gap: .75rem; padding: 1rem; border-radius: 14px; background: var(--inset); }
+    .sh-example figcaption { font-size: .875rem; color: var(--muted); }
+    .sh-example pre { margin: 0; }
+    .sh-short-page .txt { font-size: clamp(1.1875rem, 1.1rem + .4vw, 1.375rem); line-height: 1.55; }
+    .sh-rel a { display: block; padding-block: .625rem; border-block-start: 1px solid var(--line); text-decoration: none; }
+    .sh-rel a:hover { color: var(--blue); }
+    .sh-rel h2 { margin-block-end: .5rem; }
+
+    /* ───────── Разговор ───────── */
+    [data-d="thread"] {
+      --paper: #FFFFFF; --ink: #1D232B; --muted: #5F6773; --blue: #2B5BD7;
+      --line: #E1E6EE; --rail: #CCD8F4; --wash: #F1F5FD; --code-bg: #1D232B; --code-ink: #E7EAF0; --code-muted: #8B94A6;
+      --node: 40px;
+    }
+    .th { inline-size: min(100% - 2 * var(--gutter), 46rem); margin-inline: auto; }
+    .th-top { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: center; padding-block: clamp(2.5rem, 6vw, 4.5rem) 1.5rem; }
+    .th-top .portrait { inline-size: 88px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 35%; }
+    .th-name { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem); font-weight: 700; letter-spacing: -.04em; line-height: 1.05; text-decoration: none; }
+    .th-bio { grid-column: 1 / -1; max-inline-size: 36rem; color: var(--muted); }
+    .th-bio a { color: var(--ink); }
+    .th-top .nav { grid-column: 1 / -1; border-block: 1px solid var(--line); }
+    .th-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 2rem; padding-block: 1.25rem; border-block-end: 1px solid var(--line); }
+    .th-bar .me { display: flex; align-items: center; gap: .75rem; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
+    .th-bar .me img { inline-size: 32px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 35%; }
+
+    /* Нить: вертикальная линия с узлами — автор, читатель, вы */
+    .rail { position: relative; display: grid; }
+    .turn:not(:last-child)::before { content: ""; position: absolute; inset-block: calc(var(--node) / 2) 0; inset-inline-start: calc(var(--node) / 2 - 1px); inline-size: 2px; background: var(--rail); }
+    .turn { position: relative; display: grid; grid-template-columns: var(--node) 1fr; gap: 0 1rem; padding-block-end: 2rem; }
+    .turn:last-child { padding-block-end: 0; }
+    .node { position: relative; z-index: 1; inline-size: var(--node); block-size: var(--node); border-radius: 50%; background: var(--paper); }
+    .node img { inline-size: 100%; block-size: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 35%; box-shadow: 0 0 0 4px var(--paper); }
+    .node.dot::after { content: ""; position: absolute; inset: 14px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 6px var(--paper); }
+    .node.reader { display: grid; place-items: center; background: #E9EDF3; box-shadow: 0 0 0 4px var(--paper); color: var(--muted); font-size: .875rem; font-weight: 600; }
+    .node.you { border: 2px dashed var(--rail); box-shadow: 0 0 0 4px var(--paper); }
+    .turn-body { display: grid; gap: .625rem; padding-block-start: .5rem; }
+    .turn-head { display: flex; flex-wrap: wrap; gap: .25rem .875rem; align-items: baseline; font-size: .875rem; color: var(--muted); }
+    .turn-head b { color: var(--ink); font-weight: 600; }
+    .turn .txt { display: grid; gap: .75rem; }
+    .turn .txt :not(pre) > code { padding: .1em .3em; border-radius: 4px; background: var(--wash); }
+    .turn h3 { font-size: 1.3125rem; letter-spacing: -.025em; }
+    .turn h3 a { text-decoration: none; }
+    .turn h3 a:hover { color: var(--blue); }
+    .turn .ex { color: var(--muted); }
+    .turn .ctx { font-size: .875rem; color: var(--muted); }
+    .turn .ctx a, .turn .acts a { color: var(--blue); text-decoration: none; }
+    .turn .acts { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .875rem; color: var(--muted); }
+    .turn.reply-ex .txt { padding: .875rem 1rem; border-radius: 4px 14px 14px 14px; background: #F4F5F7; }
+    .turn.author-reply .txt { padding: .875rem 1rem; border-radius: 4px 14px 14px 14px; background: var(--wash); }
+    .ex-tag { font-size: .75rem; padding: .0625rem .5rem; border-radius: 999px; background: #F4F5F7; color: var(--muted); }
+    .th-sec { padding-block: clamp(2.5rem, 5vw, 4rem); }
+    .th-sec + .th-sec { border-block-start: 1px solid var(--line); }
+    .th-h { margin-block-end: 1.75rem; font-size: 1.25rem; letter-spacing: -.025em; }
+    .th-arch .tools { margin-block-end: .75rem; }
+    .th-row { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding-block: .625rem; border-block-start: 1px solid var(--line); text-decoration: none; }
+    .th-row:hover span { color: var(--blue); }
+    .th-row time { font-size: .8125rem; color: var(--muted); padding-block-start: .15em; }
+    .th-proj li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .25rem 1.5rem; padding-block: .75rem; border-block-start: 1px solid var(--line); }
+    .th-proj a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .th-proj span { color: var(--muted); font-size: .9375rem; }
+    @media (max-width: 40rem) { .th-proj li { grid-template-columns: 1fr; } .th-row { grid-template-columns: 1fr; gap: 0; } }
+    .th-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 2rem; border-block-start: 1px solid var(--line); font-size: .875rem; color: var(--muted); }
+    .th-head { padding-block: clamp(2rem, 5vw, 3.5rem) 2rem; }
+    .th-head h1 { font-size: clamp(1.875rem, 1.4rem + 1.6vw, 2.5rem); letter-spacing: -.035em; line-height: 1.1; }
+    .th-head .meta { margin-block-start: 1rem; font-size: .875rem; }
+    .th .breakout img { border-radius: 8px; }
+    @media (min-width: 64rem) { .th .breakout { margin-inline: -6rem; } }
+    .th-convo { margin-block-start: 3rem; }
+    .th-convo:first-child { margin-block-start: clamp(2rem, 5vw, 3.5rem); }
+    .th-convo .reply-form { margin-block-start: 0; }
+    .th-short .txt { font-size: clamp(1.1875rem, 1.1rem + .4vw, 1.375rem); line-height: 1.55; letter-spacing: -.01em; }
+    .th-after { display: grid; gap: 2.5rem; margin-block-start: 3.5rem; padding-block-start: 2rem; border-block-start: 1px solid var(--line); }
+    .th-after h2 { font-size: 1.125rem; margin-block-end: .5rem; }
+    .th-after .th-row { grid-template-columns: 1fr; gap: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .react[aria-pressed="true"]::before { animation: pop .3s ease-out; }
+      @keyframes pop { 50% { transform: scale(1.5); } }
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div class="switch"><nav aria-label="Варианты макета" id="switch"></nav></div>
+  <script>
+    const POSTS = [["2026-06-15","session-storage-use-cases","Хороший случай для использования sessionStorage","dev","Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше."],["2026-02-26","claude-ai-easier-to-sign-up","Claude AI убрал проверку телефона при регистрации","dev","Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ."],["2026-02-21","pingometr-swiftbar","Плагин Pingometr для SwiftBar (macOS)","tools","Мой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN."],["2017-11-24","contenteditable-placeholder","Код. Плейсхолдер для [contenteditable]","dev","Я уже сильно привык к атрибуту placeholder и немного грустил, зная, что contenteditable не работает с placeholder. Но, чутка погуглив, я нашел…"],["2017-08-07","how-to-name-variables","Как называть переменные","dev","Для меня основной критерий хорошего кода — его читаемость. Поэтому важно, чтобы переменные, функции и методы легко читались и понимались."],["2017-08-05","smooth-native-scroll","Плавный, нативный скролл","dev","О нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который…"],["2017-07-15","text-decoration-skip","Адекватное подчеркивание ссылок","dev","Стандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза."],["2017-04-19","git-default-editor","Связывание текстового редактора с Git","tools","При редактировании сообщений коммита Git по умолчанию открывает Vim. Для тех, кто с ним не знаком, это может стать серьезной проблемой. Хорошо, что…"],["2017-03-15","migrate-to-vs-studio-code","Миграция на Visual Studio Code","tools","Уже 2 недели я использую Visual Studio Code для работы. Он пришел на замену моему любимому атому."],["2016-12-10","javascript-30","Челлендж JavaScript30","dev","Вы закончили пару курсов и прочитали пару книг о JavaScript, но еще не чувствуете себя уверенно? Wes Bos советует делать проекты и не останавливаться."],["2016-12-08","detect-page-lang-in-css","Определяем язык страницы в CSS","dev","Для многоязычных сайтов часто нужно переопределить стили блоков для определенной локали. Раньше я добавлял класс с названием языка тегу body или…"],["2016-11-30","remove-duplicates-from-array","Код. Удаляем дубликаты из массива","dev","Короткая заметка по теме «Код. Удаляем дубликаты из массива» с основными выводами."],["2016-11-29","jquery-width","jQuery.width без округления","dev","Я обнаружил, что jQuery.width округляет значения. Из-за этого у меня была проблема в 1px при некоторых разрешениях."],["2016-11-03","amp","Accelerated Mobile Pages","dev","Последнюю неделю я переделывал блог с использованием Google Accelerated Mobile Pages Project (далее АМП). И теперь готов рассказать вам об этом…"],["2016-06-04","logs-in-javascript","Логирование в JavaScript","dev","Логирование — незаменимый инструмент в отладке JS-кода. Оставьте логи в критических местах, и при возникновении ошибки вы сможете посмотреть, что…"],["2016-03-28","blocking-incoming-calls-on-your-iphone","Лайфхак. Блокировка входящих без дисконнектов на iPhone","misc","У меня мобильный оператор YOTA с безлимитным 4G-интернетом, который я раздаю себе на Mac. Я писал об этом в статье «Как снять ограничения Yota на…"],["2016-03-26","lifehack-phone-number","Лайфхак. Номер телефона на сайте","dev","Простой способ показывать номер телефона на сайте только в рабочие часы. Решение помогает сократить ночные звонки клиентам без сложной интеграции и…"],["2016-03-22","styling-broken-images-user-care-or-not","За и против. Оформление незагруженных изображений.","dev","Разбор подходов к оформлению незагруженных изображений и их реальной пользы для интерфейса. Сравниваю аргументы «за» и «против» и показываю, на чем…"],["2016-03-21","migrate-to-jekyll-3","Обновляемся до Jekyll v3.x","tools","Релиз третьей версии генератора статических сайтов Jekyll прошел 27 октября 2015 года. А 1 февраля 2016 года GitHub Pages официально поддерживают…"],["2016-02-08","flux-challenge","На чем тестировать JavaScript-фреймворки","dev","Вы увидели новый фреймворк, который, конечно, в миллион раз лучше текущего. Заманчиво, но использовать его в боевом проекте еще рано. А что тогда…"],["2016-02-01","detect-adblock","Проверка на блокировку рекламы, или «Пожалуйста, отключите AdBlock»","dev","Сравнить блокировщики можно на сайте с рекламой. На рекламе зарабатывают популярные интернет-ресурсы, такие как Хабрахабр, Лайфхакер и множество…"],["2016-01-30","read-on-weekend-3","Что почитать фронтендеру на выходных — 3","dev","Горячие новости 🔥 — Sublime Text жив! И хорошее видео Андрея Листочкина с KharkivJS — Как не гнаться за технологиями и начать жить."],["2016-01-22","read-on-weekend-2","Что почитать фронтендеру на выходных — 2","dev","Подборка для фронтендера: JSMentor, чек-лист оптимизации скорости загрузки, Redux по-русски, размеры картинок для соцсетей, Nativefier и другие…"],["2016-01-21","scalable-pixel-art","Масштабируемый пиксель-арт","dev","Только взгляните на этот предмет искусства выше. Восьмибитная ностальгия, красота и простота."],["2016-01-20","emoji-fallback","Фоллбэчим Emoji","dev","Показываю, как проверять поддержку emoji и подключать fallback для разных платформ. Так смайлы отображаются предсказуемо и не ломают дизайн на старых…"],["2016-01-09","read-on-weekend","Что почитать фронтендеру на выходных — 1","dev","Я читал на этой неделе Оруэлла — 1984. Давно собирался и вот, к Новому году, приобрел себе книженцию и прочитал."],["2016-01-05","fira-code-font","Fira Code: шрифт с лигатурами для кода","tools","В языках программирования много составных операторов, таких как :=, >=, <=, ===, !==. Это одна логическая единица, но она занимает 2 или 3 символа."],["2015-12-20","font-display","Управляем поведением font-face в CSS","dev","Когда вы загружаете шрифт через font-face, браузер решает, что отобразить, пока шрифт загружается. Браузеры ждут некоторое время перед тем, как…"],["2015-12-02","html5-link-prefetch","Ускоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…","dev","Сегодня мы рассмотрим «HTML5 Link Prefetch», а именно dns-prefetch, prefetch, preconnect, subresource, prerender и еще неработающий preload."],["2015-11-14","mac-os-confirm-from-keyboard","Подтверждение диалогов через клавиатуру в Mac OS","tools","При появлении диалога по умолчанию у нас нет возможности переключить фокус на другую кнопку с помощью клавиатуры, только мышкой или трекпадом."],["2015-11-13","three-plugins-for-single-page","Три плагина, которые сделают Single Page Application лучше","tools","Три плагина для SPA, которые улучшают опыт пользователей с медленным интернетом и на мобильных устройствах. В статье разобраны Pace.js, Offline.js и…"],["2015-11-12","favicons","Продвинутые favicon для сайта","dev","Это такая штука, которой всегда нет. За свою карьеру я встречал иконку только в 3-4 проектах."],["2015-11-09","atom_packages_2","Плагины для Atom #2","tools","Продолжение статьи «Лучшие плагины для текстового редактора Atom». Я расскажу о новых плагинах, которые часто мне помогают."],["2015-11-01","partisan-refactoring","Партизанский рефакторинг. Как улучшить проект, чтобы заказчик этого не понял.","dev","В следующих статьях мы обсудим архитектуру, но знание, как построить «хорошую» архитектуру, может разбиться о рабочие будни."],["2015-10-23","smartjs_started_a_course_on_architecture","Старт курса по архитектуре JavaScript-приложений в SmartJS академии","dev","Вчера, 22 октября 2015 года, начался второй курс по архитектуре современных JavaScript-приложений в SmartJS академии."],["2015-10-22","margin-align-right","CSS. Выравнивание блочного элемента по правому краю.","dev","Разбираю способ выравнивания блочных элементов по правому краю и по центру с помощью CSS. Подход подходит для типовых макетов и избавляет от лишних…"],["2015-10-16","11grade","Одиннадцатиклассница, или фиксим баги с длинным текстом","dev","Эта статья — логическое продолжение статьи «Одиннадцатиклассница, или тестируем баги вёрстки». В ней говорится о тестировании верстки с…"],["2015-10-05","front-talks","Видео и презентации с конференции «FrontTalks» 2015","dev","Конференция «FrontTalks» в 2015 году проходила в Екатеринбурге. На ней выступало 10 человек. Двое из них — англоговорящие и выступали на английском."],["2015-10-03","be_better","А ты хочешь быть лучшей версией себя?","misc","Как вы, возможно, догадались, речь идет о книге Дэна Вальдшмидта — «Будь лучшей версией себя». А рассказать об этой книге я решил потому, что она…"],["2015-09-22","convert_photoshop_letter_spacing_to_css","Переносим межбуквенный интервал из Фотошопа в CSS","dev","Объясняю, как корректно переносить значение межбуквенного интервала из Photoshop в CSS. Разбираю формулу перевода в letter-spacing, чтобы текст в…"],["2015-09-21","list_http_static_servers","Список статичных HTTP-серверов для терминала","tools","На основании списка web-servers Вильяма Боверса (William Bowers)."],["2015-09-17","speed_up_jekyll_server","Ускоряем сборку блога на Jekyll","tools","Jekyll — генератор статических сайтов. Чаще всего используется для блогов как альтернатива WordPress."],["2015-08-27","media_queries_breakpoints","Контрольные точки медиавыражений Bootstrap","dev","Twitter Bootstrap — самый популярный CSS-фреймворк. У него более 85 495 звезд и 35 055 форков на GitHub."],["2015-08-24","upgrade_quicklook","Улучшаем «быстрый просмотр» (Quick Look) в Mac OS","tools","Quick Look — незаменимая вещь для маководов, жаль, что она не работает с некоторыми файлами, которые относятся к веб-разработке."],["2015-08-21","frontend_digest_2","Фронтенд-дайджест #2 — БЭМ, CSS-матрицы, SVG-логотипы, Vivaldi, Bootstrap, Canvas","dev","Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается 15, публикую в дайджесте.…"],["2015-08-19","t_rex_runner_google_chrome","Динозавр T-Rex — пасхалочка в Google Chrome","tools","Бегущий динозавр, перепрыгивающий через кактусы, — пасхалка в хроме с 2014 года, о которой я узнал только вчера."],["2015-08-18","retina_media_queries","Правильный сниппет медиавыражений для retina","dev","Я видел разные способы определения мониторов retina. Разберемся, какие из media queries использовать."],["2015-08-11","frontend_digest_1","Фронтенд-дайджест #1 — Awesome lists, bower, regexp, RSS, Git","dev","Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается 15, публикую в дайджесте."],["2015-08-07","restful_api_for_frontender","RESTful API для фронтенд-разработчика","dev","В двух из трех вакансий для фронтенда требуют знания **REST / RESTful API**. Разберемся, что это и в чем разница."],["2015-08-04","plan_for_frontend_developer","План развития для фронтенд-разработчика","dev","После анализа требований к front-end-разработчикам в топовых компаниях расставим приоритеты, накидаем план действий, добавим полезные ссылки и советы."],["2015-07-30","what_front_end_developer_need_to_know_in_2015-2016","Что нужно знать и уметь front-end-разработчику в 2015/2016","dev","Вчера в твиттере я выяснял, какие скиллы нужны суперкрутому фронту. Но, кроме пары полезных ссылок и рекомендаций, я ничего не нашел."],["2015-07-29","float_and_clearfix","Время обновить clearfix","dev","Clearfix — вспомогательный класс в css, с помощью которого мы исправляем схлопывающиеся размеры контейнера у плавающих элементов."],["2015-07-23","frontend_interview_answers","Вопросы и ответы на собеседовании разработчика интерфейсов #1","dev","Это первый пост из серии ответов на вопросы, которые задают разработчикам интерфейсов на собеседованиях."],["2015-07-21","using_san_francisco_font","Используем системный шрифт San Francisco на Mac OS","tools","Вместе с выпуском Apple Watch компания представила новый шрифт San Francisco, который теперь будет использоваться во всей экосистеме Apple."],["2015-07-20","good_dev_habits","Полезная привычка #1: Проверяй код перед коммитом","dev","Пару дней назад я прочел книгу «Цельная жизнь». В ней огромное внимание уделялось привычкам, в особенности полезным."],["2015-07-15","review_ios9_and_osx_el_capitan","Отзыв и мини-обзор iOS 9 и OS X El Capitan (public beta)","tools","Я прочитал кучу статей, хотел оставить здесь ссылки на них. Но потом нашел эти крутые короткие видосы с обзором новых OS."],["2015-07-09","javascript_styleguide","Гайд по стилю кода на JavaScript от Airbnb","dev","Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного разработчика."],["2015-06-29","height_transition_css","Анимируем высоту с auto в CSS через transition","dev","Пытались ли вы анимировать высоту (height) через CSS? Если пытались, то, скорее всего, вы знаете, что через transition можно задать анимацию от…"],["2015-06-01","font_smoothing_for_the_developer_and_user_on_mac_os","Сглаживание шрифтов для разработчика и пользователя на Mac OS","tools","Я давно интересовался сглаживанием шрифта для веб-страниц на CSS. Но «волшебные» свойства, такие как -webkit-font-smoothing, не работали на моем Win…"],["2015-05-28","problems_of_the_extensions","Проблема верстки под современные браузеры или борьба с расширениями","tools","Я думаю, для вас не секрет, что почти у всех современных и популярных браузеров есть дополнения, расширения, аддоны и прочее. С одной стороны,…"],["2015-05-22","solve_the_problem_of_basking_macbook","Решаем проблему греющихся MacBook Pro/Air","tools","Я обладатель MacBook Pro Mid 2012 уже более года и не понаслышке знаю о том, каким он бывает горячим. Но одно дело согревающая теплота зимой, другое…"],["2015-05-21","prepare_graphics_for_retina_displays","Оптимизация верстки под Retina-дисплеи","dev","Сейчас, с большой популярностью MacBook-ов, айфонов и других устройств с большим DPI, изображения на сайте нужно оптимизировать, чтобы они не были…"],["2015-05-17","see_into_gulp","Разбираемся со сборкой front end на Gulp","tools","В последнее время Gulp набирает большую популярность, и понятно почему. Он быстрее, красивее и проще, чем Grunt."],["2015-05-15","front_end_developer_interview_questions","Вопросы для собеседования кандидату на должность Front-end-разработчика","dev","*Это перевод популярного репозитория от html5bp — Front-end Job Interview Questions (en), который существует с 2009 года."],["2015-05-12","faster_debug_css_with_pesticide","Быстрый дебаг CSS слоев с Pesticide","tools","Показываю, как быстро находить проблемы в верстке с помощью Pesticide и похожих инструментов. Инструмент подсвечивает границы элементов и ускоряет…"],["2015-05-07","cool_webinars_on_geekbrains","Вебинары от Geekbrains (ранее Школа Программирования)","dev","Хочу поделиться вебинарами от Geekbrains (Школа Программирования). Я недавно нашел эти вебинары, поэтому успел посмотреть только несколько записей."],["2015-05-06","styling_chrome_dev_tools","Стилизуем инструменты разработчика (dev tools) в Google Chrome","tools","Совсем недавно я узнал, что Chrome поддерживает темы для dev tools. Мне сразу же захотелось попробовать это."],["2015-05-03","auto_generate_gitignore","Создаем и настраиваем файл .gitignore в git","tools","Каждый раз создавать новый файл gitignore немного непрофессионально. Особенно когда ты что-то забываешь и ненужные файлы вываливаются в общий…"],["2015-05-01","git_guidelines_in_russian","Руководства по GIT на русском языке","tools","Собрал проверенные русскоязычные руководства по Git для тех, кто хочет уверенно работать в терминале. В списке есть и короткие гайды для старта, и…"],["2015-04-30","atom_exclude_folder","Исключаем папки из обычного и Fuzzy поиска в Atom","tools","Порой, чтобы открыть нужный файл, нужно знать все его название. А все из-за того, что у нас очень много файлов в папках node_modules и…"],["2015-04-27","atom_emmet_with_stylus","Фиксим Emmet под Atom для работы со Stylus-файлами","tools","Расширение Emmet отлично работает с html, css, sass, scss, less. Видимо, из-за того, что этот препроцессор не так распространен, в Emmet официально…"],["2015-04-26","atom_packages_1","Лучшие плагины для текстового редактора Atom","tools","Подборка лучших плагинов для Atom: от линтера и автодополнения до удобной навигации по проекту. Кратко описаны задачи каждого пакета и сценарии, где…"],["2015-04-25","sublime_vs_atom","Все еще сидите на Sublime? Тогда мы вместе с Atom идем к вам!","tools","В пятницу я пробовал в работе разные текстовые редакторы. Тот же Brackets от Adobe — вообще не изменился, те же проблемы, в том числе со шрифтами и…"],["2015-04-23","extension_for_google_chrome_flickr_tab","Добавляем красоты в наш Google Chrome с расширением Flickr Tab","tools","Вот такой милый пес появился у меня при открытии новой вкладки в Google Chrome. И про это я хочу сегодня рассказать вам."],["2015-04-22","rem_vs_em","Еще одна статья про REM vs EM","dev","Сравниваю единицы REM и EM на практическом примере из реального проекта. Показываю, где каждая единица уместнее и как перейти на REM без боли."],["2015-04-19","tricks_with_svg_and_safe_use","Трюки с SVG и поддержка старыми браузерами","dev","Раньше я не использовал SVG, поскольку рабочие проекты были с поддержкой Internet Explorer 6/7. Да и не требовалось поддержки ретины."],["2015-04-18","better_box_sizing","Международный день box-sizing и лучшие практики","dev","Недавно я использовал в проекте CSS-свойство box-sizing: border-box. В процессе этого я узнал про «Международный день box-sizing» (International…"],["2015-04-15","clear_facebook_cache_on_sharing","Очищаем кэш ВКонтакте и Facebook при шаринге","tools","Иногда Facebook не желает расшаривать наши страницы, по крайней мере, у меня так бывает часто. После нажатия на кнопку «поделиться» Facebook сообщает…"],["2015-04-14","jquery-has-scroll","Минималистичный jQuery-плагин, который проверяет элемент на наличие полосы прокрутки","tools","Сегодня столкнулся с задачей, в которой нужно было определить, есть ли полоса прокрутки (скролл) у элемента или нет. Немного погуглив, нашел…"],["2015-04-13","review_about_chrome_data_saver_extension","Отзыв о расширении для экономии трафика Data Saver от Google","tools","Я решил его протестировать, поскольку я расшариваю мобильный интернет с телефона на Mac и было бы неплохо уменьшить трафик (хоть у меня и безлимитный…"],["2015-04-11","safe_use_of_cdn_and_jquery","Безопасное использование CDN для jQuery, Angular, Bootstrap и других библиотек","dev","Одним из главных советов для оптимизации скорости загрузки сайтов является использование публичных CDN с популярными библиотеками, такими как jQuery…"],["2015-04-09","punto_switcher_to_developers","Punto Switcher для разработчиков","tools","Сегодня, я хочу рассказать вам о популярной программе Punto Switcher. Если вы разрабатываете что-либо, пробовали использовать Punto Switcher и вам он…"],["2015-04-07","how_to_share_yota_mobile_internet","Как снять ограничения Yota на раздачу интернета","misc","В моем городе стал доступен для подключения мобильный оператор — Yota. Цена 240 рублей в месяц и безлимитный мобильный интернет с поддержкой 4G."],["2015-04-05","find_the_best_dns","Ищем самый быстрый DNS-сервер","tools","Раньше сотрудникам корпорации Google разрешалось тратить 20% рабочего времени на собственные проекты. Сейчас, к сожалению, это уже не так. Но…"],["2015-04-04","typograf","Типограф Лебедева. Готовим текст к публикации в интернете.","tools","Возможность создать сайт или страничку в интернете есть практически у каждого человека. Не нужно знать различных языков ( HTML, CSS ) и особенностей…"],["2015-04-03","good_habits_end","Итоги формирования полезных привычек за 21 день спустя 2 месяца","misc","Прошло почти два месяца с моего последнего отчета. Искал работу, работал, переделывал этот сайт и много ленился. Но я чувствовал, что с ленью пора…"],["2015-02-13","good_habits_day_4","Четвертый день эксперимента по формированию хороших привычек","misc","Прошло еще три дня с моего последнего отчета, и вот я пишу очередной. Самочувствие хорошее, раньше очень часто хотелось спать в течение дня, но…"],["2015-02-10","good_habits_day_1","Первый день эксперимента по формированию хороших привычек","misc","Вот и закончился первый день, время подвести итог предыдущего дня:-) День вчера был невероятно длинный из-за дополнительных 5 часов времени,…"],["2015-02-08","experiment_good_habits_21_days","Эксперимент по формированию полезных привычек за 21 день","misc","Прочитав вчера вечером статью на лайфхакере про привычки, я всерьез задумался о том, что есть много вещей, которые вроде бы было бы неплохо делать,…"],["2015-02-05","english_as_the_notes","Английский как по нотам (krutopridumal)","misc","Если вы изучаете английский язык и еще не видели этот видеокурс, то я рекомендую посмотреть его. Представляю вам YouTube-канал — «Английский как по…"],["2015-02-01","vadim_makishvili_36","Доклад-интрига 36. Выступление Вадима Макишвили на FrontTalks.","dev","Хочу поделиться с теми, кто, возможно, еще не видел этот доклад от Вадима, особенно он касается айтишников, но и людям других профессий, я думаю,…"],["2015-01-28","vivaldi_browser_review","Обзор нового интернет-браузера Vivaldi","tools","Обзор браузера Vivaldi, который многие считают духовным продолжением старой Opera. Разбираю ключевые возможности, интерфейс и личные впечатления…"]].map(([date, slug, title, topic, text]) => ({date, slug, title, topic, text}));
+    const TOPICS = {dev: 'Разработка', tools: 'Инструменты', misc: 'Разное'};
+    const ARTICLE = 'session-storage-use-cases';
+    const PORTRAIT = '../home-directions/portrait.jpg';
+    const FIGURE = '../home-directions/article.jpg';
+    const PROJECTS = [
+      {name: 'Pingometr для SwiftBar', text: 'Плагин для меню-бара macOS: показывает задержку, потери пакетов и стабильность сети, в том числе через VPN.', href: 'https://github.com/ymatuhin/swiftbar-pingometer'},
+      {name: 'Какая сейчас неделя?', text: 'Подсказывает студентам, чётная сейчас неделя или нет.', href: 'https://whataweek.ru/'},
+      {name: 'Lines98', text: 'Браузерная головоломка по мотивам классических Lines 98.', href: 'https://lines98.ru/'},
+      {name: 'Автопрефиксер онлайн', text: 'Расставляет вендорные префиксы в CSS прямо в браузере, без Node.js и сборщика.', href: 'https://autoprefixer.github.io/'},
+      {name: 'Решатель замков для Gothic 1 Remake', text: 'Подбирает последовательность поворотов отмычки для сундуков.', href: 'https://gothic-lockpick.com/'}
+    ];
+    // Примеры коротких записей. Текст составлен по старым заметкам, опубликованных оригиналов нет.
+    const SHORTS = [
+      {id: 'underline', date: '2026-06-20', source: 'Twitter', topic: 'dev',
+        text: ['В 2017 году я писал, как заставить подчёркивание обходить буквы с выносными элементами: у, р, д. Теперь браузеры делают это сами — <code>text-decoration-skip-ink: auto</code> включено по умолчанию.', 'Осталось настроить толщину и отступ линии: <code>text-decoration-thickness</code> и <code>text-underline-offset</code>. Две строки CSS, и ссылки в тексте читаются заметно легче.'],
+        context: {slug: 'text-decoration-skip', title: 'Адекватное подчеркивание ссылок', year: 2017}},
+      {id: 'session', date: '2026-06-14', source: 'Twitter', topic: 'dev',
+        text: ['У sessionStorage есть полезное свойство: данные живут в одной вкладке и переживают перезагрузку. Удобно, когда нужно запомнить действие пользователя перед редиректом на авторизацию.'],
+        context: {slug: ARTICLE, title: 'Хороший случай для использования sessionStorage', year: 2026}},
+      {id: 'git', date: '2026-05-12', source: 'Telegram', topic: 'tools',
+        text: ['<code>git config --global core.editor "code --wait"</code> — и сообщения коммитов открываются в VS Code, а не в Vim. Флаг <code>--wait</code> держит Git, пока вкладка не закрыта.'],
+        context: {slug: 'git-default-editor', title: 'Связывание текстового редактора с Git', year: 2017}},
+      {id: 'lang', date: '2026-04-28', source: 'Twitter', topic: 'dev',
+        text: ['<code>:lang(en)</code> учитывает атрибут <code>lang</code> у любого предка, поэтому класс с языком на body не нужен. Работает и для блоков на другом языке внутри страницы.'],
+        context: {slug: 'detect-page-lang-in-css', title: 'Определяем язык страницы в CSS', year: 2016}}
+    ];
+    const BIO = 'Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru/">Горящей избе</a>. Здесь пишу о том, что пробую, делаю и узнаю по пути.';
+    const CONTACTS = [['Telegram', 'https://t.me/ymatuhin'], ['Twitter', 'https://twitter.com/ymatuhin'], ['GitHub', 'https://github.com/ymatuhin'], ['RSS', 'https://ymatuhin.ru/feed.xml']];
+    const DIRECTIONS = [['hyper', 'Гипертекст'], ['sheets', 'Листы'], ['thread', 'Разговор']];
+    const PAGES = [['home', 'Главная'], ['short', 'Короткая запись'], ['article', 'Статья']];
+
+    const params = new URLSearchParams(location.search);
+    const pick = (list, key) => list.some(([k]) => k === params.get(key)) ? params.get(key) : list[0][0];
+    const state = {d: pick(DIRECTIONS, 'd'), page: pick(PAGES, 'page'), id: SHORTS.some(s => s.id === params.get('id')) ? params.get('id') : SHORTS[0].id};
+    const href = patch => {
+      const p = {...state, ...patch};
+      const q = new URLSearchParams({d: p.d, page: p.page});
+      if (p.page === 'short') q.set('id', p.id);
+      return `?${q}`;
+    };
+    const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const local = iso => new Date(`${iso}T12:00:00`);
+    const dFull = iso => new Intl.DateTimeFormat('ru', {day: 'numeric', month: 'long', year: 'numeric'}).format(local(iso)).replace(/\s?г\.$/, '');
+    const dShort = iso => new Intl.DateTimeFormat('ru', {day: '2-digit', month: '2-digit'}).format(local(iso));
+    const time = (iso, f = dFull) => `<time datetime="${iso}">${f(iso)}</time>`;
+    const postHref = slug => slug === ARTICLE ? href({page: 'article'}) : `https://ymatuhin.ru/posts/${slug}/`;
+    const shortHref = s => href({page: 'short', id: s.id});
+    const article = POSTS.find(p => p.slug === ARTICLE);
+    const fresh = POSTS.slice(0, 3);
+    const archive = POSTS.slice(3);
+    const current = () => SHORTS.find(s => s.id === state.id);
+    const others = () => SHORTS.filter(s => s.id !== state.id).slice(0, 2);
+    const related = topic => POSTS.filter(p => p.topic === topic && p.slug !== ARTICLE).slice(0, 4);
+    const counts = {all: archive.length, dev: archive.filter(p => p.topic === 'dev').length, tools: archive.filter(p => p.topic === 'tools').length};
+    const searchAttrs = p => `data-topic="${p.topic}" data-search="${esc(`${p.title} ${p.text}`.toLocaleLowerCase('ru'))}"`;
+    const texts = s => s.text.map(t => `<p>${t}</p>`).join('');
+
+    const nav = (cur = 'home') => `<nav class="nav" aria-label="Разделы">${[['Заметки', href({page: 'home'}), cur === 'home'], ['Поток', `${href({page: 'home'})}#stream`], ['Проекты', `${href({page: 'home'})}#projects`], ['Обо мне', 'https://ymatuhin.ru/resume/'], ['Написать мне', 'https://t.me/ymatuhin']]
+      .map(([label, url, on]) => `<a href="${url}"${on ? ' aria-current="page"' : ''}>${label}</a>`).join('')}</nav>`;
+    const contacts = () => `<p class="contacts">${CONTACTS.map(([t, u]) => `<a href="${u}">${t}</a>`).join('')}</p>`;
+    const tools = () => `<div class="tools"><div class="filters" role="group" aria-label="Тема">${[['all', 'Всё'], ['dev', 'Разработка'], ['tools', 'Инструменты']]
+      .map(([k, label]) => `<button class="filter" type="button" data-filter="${k}" aria-pressed="${k === 'all'}">${label}<small>${counts[k]}</small></button>`).join('')}</div>
+      <label class="visually-hidden" for="q">Поиск по заметкам</label><input class="search" id="q" type="search" placeholder="Поиск по заметкам" data-search autocomplete="off"></div>`;
+    const empty = '<p class="empty" data-empty hidden>Ничего не нашлось. Попробуйте другое слово или тему «Всё».</p>';
+    const react = () => '<button class="react" type="button" aria-pressed="false" data-react>Было полезно</button>';
+
+    let uid = 0;
+    const replyFields = (label = 'Ваш ответ') => `
+          <label class="field">${label}<textarea name="text" required></textarea></label>
+          <div class="reply-row">
+            <label class="field">Имя<input name="name" autocomplete="name"></label>
+            <label class="field">Почта, чтобы узнать об ответе автора<input type="email" name="email" autocomplete="email"></label>
+          </div>
+          <button class="btn" type="submit">Отправить ответ</button>
+          <p class="done" data-done hidden>Это макет: ответ никуда не отправлен.</p>`;
+    const feedback = () => {
+      const id = `reply-${++uid}`;
+      return `<div class="fb-actions">${react()}<button class="ghost" type="button" aria-expanded="false" aria-controls="${id}" data-reply-toggle>Ответить</button></div>
+        <form class="reply-form" id="${id}" hidden data-proto>${replyFields()}</form>`;
+    };
+    const subscribe = () => {
+      const id = `sub-${++uid}`;
+      return `<form class="sub" data-proto>
+          <label class="sub-label" for="${id}">Новые записи на почту</label>
+          <div class="sub-row"><input id="${id}" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><button class="btn" type="submit">Подписаться</button></div>
+          <p class="sub-alt">Или через <a href="https://ymatuhin.ru/feed.xml">RSS</a>. Письмо приходит, только когда выходит запись.</p>
+          <p class="done" data-done hidden>Это макет: адрес никуда не отправлен.</p>
+        </form>`;
+    };
+
+    const CODE = `<pre><code><span class="tok-c">// Перед редиректом на авторизацию</span>
+sessionStorage.setItem(<span class="tok-s">'pendingAction'</span>, JSON.stringify({ type: <span class="tok-s">'subscribe'</span>, id: <span class="tok-n">42</span> }))
+
+<span class="tok-c">// После успешной авторизации</span>
+<span class="tok-k">const</span> action = JSON.parse(sessionStorage.getItem(<span class="tok-s">'pendingAction'</span>) ?? <span class="tok-s">'null'</span>)
+sessionStorage.removeItem(<span class="tok-s">'pendingAction'</span>)
+<span class="tok-k">if</span> (action) handleAction(action);</code></pre>`;
+    const articleBody = (code = CODE) => `
+      <p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+      <figure class="breakout"><img src="${FIGURE}" width="1400" height="788" alt="Окно браузера, внутри которого хранится карточка пользователя"></figure>
+      <h2>Отложенное действие после авторизации через редирект</h2>
+      <p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и в других подобных случаях. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно: можно было отложить действие до момента авторизации и продолжить после.</p>
+      <p>Сейчас нужно переходить на авторизацию через редирект, и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки, и в целом не нужно хранить это действие долго: оно актуально только в текущей сессии.</p>
+      ${code}
+      <p>В целом localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>`;
+    const contextLine = s => `Подробнее в заметке ${s.context.year} года: <a class="t" href="${postHref(s.context.slug)}">${s.context.title}</a>`;
+
+    /* ───────── Гипертекст ─────────
+       Главное — ссылки: насыщенный синий, подчёркивание, посещённые фиолетовые.
+       Узнаваемая деталь — портрет, отпечатанный тем же синим. */
+    const duo = (size) => `<span class="hy-duo" style="--size:${size}px"><img src="${PORTRAIT}" alt="Юрий Матюхин"></span>`;
+    const hyBar = () => `<header class="hy hy-bar"><a class="me" href="${href({page: 'home'})}">${duo(32)}Юрий Матюхин</a>${nav('')}</header>`;
+    const hyAfter = (topic) => `<div class="hy-after">
+        <section aria-label="Реакция и ответ">${feedback()}</section>
+        ${subscribe()}
+        <section class="hy-rel"><h2>Ещё о теме «${TOPICS[topic]}»</h2><ul>${related(topic).map(p => `<li><a class="t" href="${postHref(p.slug)}">${p.title}</a></li>`).join('')}</ul></section>
+      </div>`;
+    const hyFoot = () => `<footer class="hy hy-foot"><span>© Юрий Матюхин, 2013–2026</span>${contacts()}</footer>`;
+    const hyper = {
+      home: () => {
+        const years = Object.entries(archive.reduce((acc, p) => ((acc[p.date.slice(0, 4)] ||= []).push(p), acc), {})).sort(([a], [b]) => b - a);
+        return `<header class="hy hy-top">${duo(112)}<div><h1 class="hy-name">Юрий Матюхин</h1><p class="hy-bio">${BIO}</p>${nav()}</div></header>
+        <main class="hy">
+          <section class="hy-sec" aria-labelledby="fresh-h"><h2 class="visually-hidden" id="fresh-h">Свежие заметки</h2>
+            <div class="hy-fresh">${fresh.map(p => `<article><p class="meta">${time(p.date)}<span>${TOPICS[p.topic]}</span></p><h3><a class="t" href="${postHref(p.slug)}">${p.title}</a></h3><p>${p.text}</p></article>`).join('')}</div>
+          </section>
+          <section class="hy-sec" id="stream" aria-labelledby="stream-h"><h2 class="hy-h" id="stream-h">Поток</h2>
+            <p class="hy-lead">Короткие записи из Twitter и Telegram. Здесь они хранятся целиком, чтобы читать без соцсетей.</p>
+            <div class="hy-shorts">${SHORTS.slice(0, 2).map(s => `<article class="hy-short">
+              <p class="meta">${time(s.date)}<span>${s.source}, пример</span></p>
+              <div class="txt">${texts(s)}</div>
+              <p class="ctx">${contextLine(s)}</p>
+              <p class="row"><a href="${shortHref(s)}">Ответить</a><a href="${shortHref(s)}">Постоянная ссылка</a></p>
+            </article>`).join('')}</div>
+          </section>
+          <section class="hy-sec hy-arch" aria-labelledby="arch-h"><h2 class="visually-hidden" id="arch-h">Архив</h2>
+            ${tools()}
+            <p class="hy-note">Прочитанные заметки отмечены <i>фиолетовым</i>.</p>
+            <div class="hy-cols" data-list>${years.map(([y, list]) => `<h3 class="hy-year" data-year>${y}</h3>${list.map(p => `<p class="hy-item" data-item ${searchAttrs(p)}>${time(p.date, dShort)}<a class="t" href="${postHref(p.slug)}">${p.title}</a></p>`).join('')}`).join('')}</div>
+            ${empty}
+          </section>
+          <section class="hy-sec" id="projects" aria-labelledby="proj-h"><h2 class="hy-h" id="proj-h">Проекты</h2>
+            <ul class="hy-proj">${PROJECTS.map(p => `<li><a class="u" href="${p.href}">${p.name}</a><p>${p.text}</p></li>`).join('')}</ul>
+          </section>
+        </main>${hyFoot()}`;
+      },
+      short: () => {
+        const s = current();
+        return `${hyBar()}<main class="hy-read hy-short-page">
+          <article><div class="txt">${texts(s)}</div>
+            <p class="meta">${time(s.date)}<span>Копия записи из ${s.source}, пример</span></p>
+            <p class="meta">${contextLine(s)}</p>
+          </article>${hyAfter(s.topic)}</main>${hyFoot()}`;
+      },
+      article: () => `${hyBar()}<main class="hy-read">
+          <header class="hy-head"><h1>${article.title}</h1><p class="meta">${time(article.date)}<span>${TOPICS[article.topic]}</span><span>3 минуты чтения</span></p></header>
+          <div class="prose">${articleBody()}</div>${hyAfter(article.topic)}</main>${hyFoot()}`
+    };
+
+    /* ───────── Листы ─────────
+       Главное — граница записи: каждая публикация лежит на отдельном белом листе на сером поле,
+       как примеры в perf.reviews. Тени нет, у вложенных блоков меньший радиус. */
+    const shMe = () => `<aside class="sheet sh-me">
+        <img class="portrait" src="${PORTRAIT}" alt="Юрий Матюхин">
+        <div><a class="sh-name" href="${href({page: 'home'})}">Юрий Матюхин</a><p class="sh-bio">${BIO}</p></div>
+        ${nav(state.page)}
+        <p class="sh-ask">Есть тема для заметки? <a href="https://t.me/ymatuhin">Напишите в Telegram</a></p>
+        ${contacts()}
+      </aside>`;
+    const shBy = (s) => `<p class="sh-by"><img src="${PORTRAIT}" alt=""><b>Юрий</b><span class="muted">${time(s.date)}, ${s.source}, пример</span></p>`;
+    const shFoot = () => `<footer class="sh-foot"><span>© Юрий Матюхин, 2013–2026</span><span>Пишу с 2013 года</span></footer>`;
+    const shAfter = (topic) => `
+        <section class="sheet" aria-labelledby="fb-h"><h2 class="sh-h" id="fb-h" style="margin-block-end:1rem">Было полезно? Ответьте автору</h2>${feedback()}</section>
+        <section class="sheet">${subscribe()}</section>
+        <section class="sheet sh-rel"><h2 class="sh-h">Ещё о теме «${TOPICS[topic]}»</h2>${related(topic).map(p => `<a href="${postHref(p.slug)}">${p.title}</a>`).join('')}</section>`;
+    const sheets = {
+      home: () => `<div class="sh">${shMe()}<main class="sh-main">
+          ${fresh.map(p => `<article class="sheet sh-post"><p class="meta">${time(p.date)}<span>${TOPICS[p.topic]}</span></p><h3><a href="${postHref(p.slug)}">${p.title}</a></h3><p>${p.text}</p><a class="go" href="${postHref(p.slug)}">Читать заметку</a></article>`).join('')}
+          <section id="stream" aria-labelledby="stream-h"><h2 class="visually-hidden" id="stream-h">Поток</h2>
+            <div class="sh-pair">${SHORTS.slice(0, 2).map(s => `<article class="sheet sh-short">${shBy(s)}<div class="txt">${texts(s)}</div><p class="meta"><a href="${shortHref(s)}" style="color:var(--blue);text-decoration:none">Ответить</a></p></article>`).join('')}</div>
+          </section>
+          <section class="sheet sh-arch" aria-labelledby="arch-h"><h2 class="sh-h" id="arch-h">Все заметки</h2>${tools()}
+            <div data-list data-limit="12">${archive.map(p => `<a class="sh-row" data-item ${searchAttrs(p)} href="${postHref(p.slug)}"><span>${p.title}</span>${time(p.date)}</a>`).join('')}</div>
+            <button class="more" type="button" data-more>Показать все ${archive.length}</button>${empty}
+          </section>
+          <section class="sheet" id="projects" aria-labelledby="proj-h"><h2 class="sh-h" id="proj-h">Проекты</h2>
+            <div class="sh-proj">${PROJECTS.map(p => `<a href="${p.href}"><b>${p.name}</b><span>${p.text}</span></a>`).join('')}</div>
+          </section>
+          ${shFoot()}
+        </main></div>`,
+      short: () => {
+        const s = current();
+        return `<div class="sh">${shMe()}<main class="sh-main">
+          <article class="sheet sh-short sh-short-page">${shBy(s)}<div class="txt">${texts(s)}</div><p class="ctx">${contextLine(s)}</p></article>
+          ${shAfter(s.topic)}${shFoot()}</main></div>`;
+      },
+      article: () => `<div class="sh">${shMe()}<main class="sh-main">
+          <article class="sheet sh-article"><p class="meta">${time(article.date)}<span>${TOPICS[article.topic]}</span><span>3 минуты чтения</span></p><h1>${article.title}</h1>
+            <div class="prose">${articleBody(`<figure class="sh-example">${CODE}<figcaption>Пример: действие сохраняется перед редиректом и выполняется один раз после возвращения.</figcaption></figure>`)}</div></article>
+          ${shAfter(article.topic)}${shFoot()}</main></div>`
+    };
+
+    /* ───────── Разговор ─────────
+       Главное — нить: запись автора, ответы и место для вашего ответа стоят на одной линии.
+       Поток на главной — та же нить, поэтому короткие записи читаются как реплики. */
+    const node = kind => kind === 'author' ? `<span class="node"><img src="${PORTRAIT}" alt=""></span>`
+      : kind === 'reader' ? '<span class="node reader" aria-hidden="true">А</span>'
+      : kind === 'you' ? '<span class="node you" aria-hidden="true"></span>' : '<span class="node dot" aria-hidden="true"></span>';
+    const thBar = () => `<header class="th th-bar"><a class="me" href="${href({page: 'home'})}"><img src="${PORTRAIT}" alt="">Юрий Матюхин</a>${nav('')}</header>`;
+    const thTurnShort = s => `<article class="turn">${node('author')}<div class="turn-body">
+        <p class="turn-head"><b>Юрий</b>${time(s.date)}<span>${s.source}</span><span class="ex-tag">пример</span></p>
+        <div class="txt">${texts(s)}</div>
+        <p class="acts"><a href="${shortHref(s)}">Ответить</a><a href="${shortHref(s)}">Постоянная ссылка</a></p></div></article>`;
+    const thTurnNote = p => `<article class="turn">${node('dot')}<div class="turn-body">
+        <p class="turn-head"><b>Заметка</b>${time(p.date)}<span>${TOPICS[p.topic]}</span></p>
+        <h3><a href="${postHref(p.slug)}">${p.title}</a></h3><p class="ex">${p.text}</p></div></article>`;
+    const thConvo = (topic, withExample, lead) => `<section class="th-convo" aria-labelledby="convo-h"><h2 class="visually-hidden" id="convo-h">Обсуждение</h2>
+        <div class="rail">${lead}
+          ${withExample ? `<div class="turn reply-ex">${node('reader')}<div class="turn-body"><p class="turn-head"><b>Алексей</b><span>2 дня назад</span><span class="ex-tag">пример ответа</span></p>
+            <div class="txt"><p>А в Safari толщина подчёркивания уже работает?</p></div></div></div>
+          <div class="turn author-reply">${node('author')}<div class="turn-body"><p class="turn-head"><b>Юрий</b><span>вчера</span></p>
+            <div class="txt"><p>Да, с версии 12.1. Только указывайте единицы: <code>text-underline-offset: 2</code> браузер проигнорирует, нужно <code>2px</code> или <code>.15em</code>.</p></div></div></div>` : ''}
+          <div class="turn">${node('you')}<div class="turn-body"><p class="turn-head"><b>Ваш ответ</b><span>Юрий получит уведомление</span></p>
+            <div class="fb-actions">${react()}</div>
+            <form class="reply-form" data-proto>${replyFields('Что думаете?')}</form></div></div>
+        </div></section>
+      <div class="th-after">${subscribe()}
+        <section><h2>Ещё о теме «${TOPICS[topic]}»</h2>${related(topic).map(p => `<a class="th-row" href="${postHref(p.slug)}"><span>${p.title}</span></a>`).join('')}</section></div>`;
+    const thFoot = () => `<footer class="th th-foot"><span>© Юрий Матюхин, 2013–2026</span>${contacts()}</footer>`;
+    const thread = {
+      home: () => {
+        const merged = [...SHORTS.map(s => ({...s, kind: 'short'})), ...fresh.map(p => ({...p, kind: 'note'}))].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+        return `<header class="th th-top"><img class="portrait" src="${PORTRAIT}" alt="Юрий Матюхин"><h1><a class="th-name" href="${href({page: 'home'})}">Юрий Матюхин</a></h1><p class="th-bio">${BIO}</p>${nav()}</header>
+        <main class="th">
+          <section class="th-sec" id="stream" aria-labelledby="stream-h"><h2 class="visually-hidden" id="stream-h">Последние записи</h2>
+            <div class="rail">${merged.map(i => i.kind === 'short' ? thTurnShort(i) : thTurnNote(i)).join('')}</div>
+          </section>
+          <section class="th-sec th-arch" aria-labelledby="arch-h"><h2 class="th-h" id="arch-h">Все заметки</h2>${tools()}
+            <div data-list data-limit="15">${archive.map(p => `<a class="th-row" data-item ${searchAttrs(p)} href="${postHref(p.slug)}">${time(p.date)}<span>${p.title}</span></a>`).join('')}</div>
+            <button class="more" type="button" data-more>Показать все ${archive.length}</button>${empty}
+          </section>
+          <section class="th-sec" id="projects" aria-labelledby="proj-h"><h2 class="th-h" id="proj-h">Проекты</h2>
+            <ul class="th-proj">${PROJECTS.map(p => `<li><a href="${p.href}">${p.name}</a><span>${p.text}</span></li>`).join('')}</ul>
+          </section>
+        </main>${thFoot()}`;
+      },
+      short: () => {
+        const s = current();
+        return `${thBar()}<main class="th">
+          ${thConvo(s.topic, s.id === 'underline', `<article class="turn th-short">${node('author')}<div class="turn-body">
+            <p class="turn-head"><b>Юрий Матюхин</b>${time(s.date)}<span>Копия из ${s.source}</span><span class="ex-tag">пример</span></p>
+            <div class="txt">${texts(s)}</div><p class="ctx">${contextLine(s).replace('class="t" ', '')}</p></div></article>`)}</main>${thFoot()}`;
+      },
+      article: () => `${thBar()}<main class="th">
+          <header class="th-head"><h1>${article.title}</h1><p class="meta">${time(article.date)}<span>${TOPICS[article.topic]}</span><span>3 минуты чтения</span></p></header>
+          <div class="prose">${articleBody()}</div>
+          ${thConvo(article.topic, false, `<div class="turn">${node('author')}<div class="turn-body"><p class="turn-head"><b>Юрий Матюхин</b><span>автор</span></p>
+            <div class="txt"><p>А вы где используете sessionStorage? Расскажите, если нашли случай, где он лучше localStorage.</p></div></div></div>`)}</main>${thFoot()}`
+    };
+
+    const VIEWS = {hyper, sheets, thread};
+    document.body.dataset.d = state.d;
+    document.getElementById('app').innerHTML = VIEWS[state.d][state.page]();
+    document.getElementById('switch').innerHTML = [
+      ...DIRECTIONS.map(([k, label]) => `<a href="${href({d: k})}"${k === state.d ? ' aria-current="true"' : ''}>${label}</a>`),
+      '<span></span>',
+      ...PAGES.map(([k, label]) => `<a href="${href({page: k})}"${k === state.page ? ' aria-current="true"' : ''}>${label}</a>`)
+    ].join('');
+
+    // Фильтры, поиск и «Показать все» работают по [data-item] в [data-list]
+    const ui = {topic: 'all', query: '', all: false};
+    const apply = () => {
+      const list = document.querySelector('[data-list]');
+      if (!list) return;
+      const limit = ui.all || ui.topic !== 'all' || ui.query ? Infinity : Number(list.dataset.limit) || Infinity;
+      let shown = 0;
+      list.querySelectorAll('[data-item]').forEach(el => {
+        const ok = (ui.topic === 'all' || el.dataset.topic === ui.topic) && (!ui.query || el.dataset.search.includes(ui.query));
+        el.hidden = !(ok && shown < limit);
+        if (ok) shown++;
+      });
+      list.querySelectorAll('[data-year]').forEach(h => {
+        let el = h.nextElementSibling, any = false;
+        while (el && !el.matches('[data-year]')) { any ||= !el.hidden; el = el.nextElementSibling; }
+        h.hidden = !any;
+      });
+      document.querySelector('[data-empty]').hidden = shown > 0;
+      const more = document.querySelector('[data-more]');
+      if (more) more.hidden = limit === Infinity || shown <= limit;
+    };
+    apply();
+    document.addEventListener('click', e => {
+      const f = e.target.closest('[data-filter]');
+      if (f) {
+        ui.topic = f.dataset.filter;
+        document.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', b === f));
+        apply();
+      }
+      if (e.target.closest('[data-more]')) { ui.all = true; apply(); }
+      const r = e.target.closest('[data-react]');
+      if (r) r.setAttribute('aria-pressed', r.getAttribute('aria-pressed') !== 'true');
+      const t = e.target.closest('[data-reply-toggle]');
+      if (t) {
+        const form = document.getElementById(t.getAttribute('aria-controls'));
+        const open = t.getAttribute('aria-expanded') !== 'true';
+        t.setAttribute('aria-expanded', open);
+        form.hidden = !open;
+        if (open) form.querySelector('textarea').focus();
+      }
+    });
+    document.addEventListener('input', e => {
+      if (e.target.matches('[data-search]')) { ui.query = e.target.value.trim().toLocaleLowerCase('ru'); apply(); }
+    });
+    document.addEventListener('submit', e => {
+      if (!e.target.matches('[data-proto]')) return;
+      e.preventDefault();
+      e.target.querySelector('[data-done]').hidden = false;
+    });
+  </script>
+</body>
+</html>

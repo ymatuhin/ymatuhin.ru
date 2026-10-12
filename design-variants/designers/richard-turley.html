@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ричард Тёрли — ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Oswald:wght@500;700&family=Inter:wght@400;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%;display:block}
+.who-tag{position:fixed;right:8px;bottom:8px;z-index:99;font:11px/1.3 system-ui,sans-serif;background:#fff;color:#000;border:1px solid #000;padding:4px 7px;text-decoration:none}
+
+body{font:400 15px/1.4 Inter,sans-serif;color:#000;background:#fff200;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.cover{padding:24px;position:relative}
+.cover h1{font:400 clamp(44px,11vw,170px)/.86 "Rubik Mono One",sans-serif;margin:0;letter-spacing:-.04em}
+.cover h1 span{background:#ff2fa6;color:#fff;padding:0 .08em}
+.sticker{position:absolute;right:5vw;top:30px;background:#000;color:#fff200;font:700 18px/1.1 Oswald,sans-serif;text-transform:uppercase;padding:18px;border-radius:50%;width:140px;height:140px;display:grid;place-items:center;text-align:center;transform:rotate(12deg)}
+.cover p{font:700 24px/1.2 Inter,sans-serif;max-width:24em;margin:24px 0 0}
+.cover p a{background:#fff;padding:0 4px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+nav a{background:#000;color:#fff;padding:6px 12px;font:700 15px Oswald,sans-serif;text-transform:uppercase}
+.feed{background:#fff;padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.feed h2{grid-column:1/-1;font:400 48px/1 "Rubik Mono One",sans-serif;margin:0}
+.card{border:4px solid #000;padding:14px;position:relative}
+.card:nth-child(3n){background:#00e0ff}
+.card:nth-child(4n){background:#ff2fa6;color:#fff}
+.card b{font:700 13px Oswald,sans-serif;text-transform:uppercase}
+.card a{display:block;font:700 26px/1 Oswald,sans-serif;text-transform:uppercase;margin-top:6px}
+.card i{position:absolute;right:-12px;top:-14px;background:#fff200;border:3px solid #000;font:700 12px Oswald,sans-serif;padding:2px 8px;transform:rotate(-6deg);font-style:normal}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="sticker">92 заметки за 11 лет!</div>
+  <h1>Юрий<br><span>Матюхин</span><br>верстает</h1>
+  <p>← Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru">Burning Hut</a>. Здесь складываю приёмы, которые пригодились в работе, и грабли, на которые уже наступил.</p>
+  <nav><a href="#">Заметки</a> <a href="#">Проекты</a> <a href="#">Обо мне</a> <a href="https://t.me/ymatuhin">Телеграм</a> <a href="#">English</a></nav>
+</div>
+<div class="feed">
+  <h2>Заметки →</h2>
+  <div class="card"><i>Новое!</i><b>sessionstorage · 2026</b><a href="https://ymatuhin.ru/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a></div><div class="card"><i>Новое!</i><b>claude ai · 2026</b><a href="https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></div><div class="card"><i>Новое!</i><b>macos · 2026</b><a href="https://ymatuhin.ru/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar (macOS)</a></div><div class="card"><b>фронтенд · 2017</b><a href="https://ymatuhin.ru/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a></div><div class="card"><b>javascript · 2017</b><a href="https://ymatuhin.ru/posts/how-to-name-variables/">Как называть переменные</a></div><div class="card"><b>фронтенд · 2017</b><a href="https://ymatuhin.ru/posts/smooth-native-scroll/">Плавный, нативный скролл</a></div><div class="card"><b>фронтенд · 2017</b><a href="https://ymatuhin.ru/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a></div><div class="card"><b>инструменты · 2017</b><a href="https://ymatuhin.ru/posts/git-default-editor/">Связывание текстового редактора с Git</a></div><div class="card"><b>фронтенд · 2016</b><a href="https://ymatuhin.ru/posts/detect-page-lang-in-css/">Определяем язык страницы в CSS</a></div><div class="card"><b>фронтенд · 2016</b><a href="https://ymatuhin.ru/posts/remove-duplicates-from-array/">Код. Удаляем дубликаты из массива</a></div><div class="card"><b>фронтенд · 2016</b><a href="https://ymatuhin.ru/posts/logs-in-javascript/">Логирование в JavaScript</a></div><div class="card"><b>фронтенд · 2016</b><a href="https://ymatuhin.ru/posts/lifehack-phone-number/">Лайфхак. Номер телефона на сайте</a></div>
+  <h2>Проекты →</h2>
+  <div class="card"><b>service</b><a href="https://github.com/ymatuhin/swiftbar-pingometer">Pingometr для SwiftBar</a></div><div class="card"><b>service</b><a href="https://whataweek.ru/">Какая сейчас неделя?</a></div><div class="card"><b>game</b><a href="https://lines98.ru/">Lines98</a></div><div class="card"><b>service</b><a href="https://autoprefixer.github.io/">Автопрефиксер онлайн</a></div><div class="card"><b>service</b><a href="https://gothic-lockpick.com/">Решатель замков для Gothic 1 Remake</a></div>
+</div>
+<a class="who-tag" href="./">← Ричард Тёрли</a>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Юрий Матюхин — семь типографических этюдов</title><style>/* Isolated exploratory styles; excluded from the Eleventy production input. */
+* { box-sizing: border-box; min-inline-size: 0; }
+:root { color-scheme: light; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; overflow-wrap: break-word; -webkit-font-smoothing: antialiased; --paper: oklch(100% 0 none); --ink: oklch(0% 0 none); --blue: oklch(47% .26 266); --red: oklch(57% .21 29); --yellow: oklch(92% .19 99); --gutter: clamp(1.25rem, .5rem + 3vw, 4rem); --space: clamp(3rem, 1rem + 5vw, 7rem); --display: clamp(3rem, 1.25rem + 7vw, 7.5rem); --large: clamp(2rem, 1rem + 4vw, 5rem); --body: clamp(1rem, .9rem + .35vw, 1.2rem); }
+body { margin: 0; background: var(--paper); color: var(--ink); padding-block-end: 7rem; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-decoration: none; text-underline-offset: .16em; }
+button, select { font: inherit; color: inherit; touch-action: manipulation; }
+button { cursor: pointer; }
+a:active, button:active { opacity: .6; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+p { font-size: var(--body); line-height: 1.5; max-inline-size: 60ch; }
+p a { text-decoration: underline; }
+time { font-size: .8rem; font-variant-numeric: tabular-nums; }
+h2 { font-size: 2rem; line-height: 1.05; letter-spacing: -.045em; }
+h3 { line-height: 1.13; font-weight: 500; letter-spacing: -.03em; }
+nav, .social { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+nav a, .social a { padding-block: .5rem; }
+.topbar { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; font-size: .95rem; }
+.topbar > a { padding-block: .5rem; }
+#page { max-inline-size: 100rem; margin-inline: auto; padding-inline: var(--gutter); }
+.section-head { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 1.5rem; margin-block-end: 2rem; }
+.archive { font-size: .95rem; text-decoration: underline; padding-block: .5rem; }
+.entry { display: flex; flex-direction: column; align-items: start; gap: .85rem; padding-block: 1.5rem; }
+.entry h3 { font-size: 1.65rem; }
+.entry p { font-size: 1rem; }
+.projects { margin-block-start: var(--space); padding-block-start: 1.5rem; border-block-start: 2px solid; }
+.project-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 2.5rem; }
+.project-list h3 { font-size: 1.45rem; margin-block-end: .75rem; }
+.project-list p { font-size: .95rem; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 2rem; padding-block: 2rem; margin-block-start: var(--space); border-block-start: 1px solid; font-size: .8rem; }
+.skip { position: fixed; inset-block-start: -10rem; inset-inline-start: 1rem; z-index: 20; background: var(--paper); padding: 1rem; }
+.skip:focus { inset-block-start: 1rem; }
+
+/* Jetset: continuous typographic block and an offset catalog. */
+[data-variant=jetset] { font-weight: 500; }
+.jet-hero { display: grid; grid-template-columns: 1.7fr 1fr; align-items: end; gap: 3rem; padding-block: 2rem var(--space); }
+.jet-hero h1 { font-size: var(--display); line-height: .88; letter-spacing: -.065em; font-weight: 700; }
+.jet-hero .amp { display: block; margin-block: .12em; }
+.jet-hero .occupation { display: block; font-size: .69em; line-height: .95; }
+.jet-intro { display: flex; flex-direction: column; gap: 2rem; padding-block-end: .3rem; }
+.jet-intro p { max-inline-size: 28ch; }
+.jet-intro .social { font-size: .85rem; }
+.jet-notes { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; border-block-start: 2px solid; padding-block-start: 1.5rem; }
+.jet-notes .section-head { display: flex; flex-direction: column; justify-content: space-between; }
+.jet-notes h2 { font-size: var(--large); }
+.jet-notes .entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.jet-notes .entry { border-block-end: 1px solid; }
+.jet-notes .entry h3 { font-size: 1.5rem; }
+
+/* SPIN: a monogram is the image, the rest is quiet. */
+[data-variant=spin] { color: var(--blue); }
+.spin-hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: var(--gutter); padding-block: 2rem 4rem; }
+.spin-mark { display: flex; flex-direction: column; align-items: center; font-family: 'Arial Black', 'Helvetica Neue', sans-serif; font-weight: 900; font-size: clamp(10rem, 5rem + 16vw, 25rem); letter-spacing: -.13em; line-height: .68; padding-block: .12em; padding-inline-end: .13em; }
+.spin-mark span:last-child { transform: scaleX(1.28); }
+.spin-intro { display: flex; flex-direction: column; align-items: start; gap: 2rem; }
+.spin-intro h1 { font-size: var(--large); font-weight: 500; line-height: .98; letter-spacing: -.06em; }
+.spin-intro p { max-inline-size: 32ch; }
+.spin-intro > a { text-decoration: underline; }
+.spin-notes { padding-block-start: 2rem; border-block-start: 1px solid; }
+.spin-feed { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space); }
+.spin-feature .entry h3 { font-size: var(--large); line-height: 1; }
+.spin-feature .entry { gap: 1.5rem; }
+.spin-feed > div + div .entry { border-block-end: 1px solid; }
+.spin-feed > div + div h3 { font-size: 1.35rem; }
+
+/* Borsche: compressed name and a band of typographic posters. */
+[data-variant=borsche] { --paper: oklch(96% .025 90); }
+[data-variant=borsche] .topbar { border-block-end: 1px solid; font-size: .8rem; }
+.borsche-hero { padding-block: 1.5rem 2.5rem; }
+.borsche-hero h1 { color: var(--red); font-family: 'Arial Black', 'Helvetica Neue', sans-serif; font-weight: 900; line-height: .79; letter-spacing: -.08em; font-size: clamp(5rem, 2rem + 14vw, 12.5rem); }
+.borsche-hero h1 span { display: block; }
+.borsche-hero h1 span:first-child { font-size: 1.5em; }
+.borsche-sub { display: grid; grid-template-columns: 1fr 1.3fr auto; align-items: start; gap: 2rem; margin-block-start: 2.5rem; }
+.borsche-sub strong { font-size: clamp(1.25rem, .8rem + 1.5vw, 2.25rem); line-height: 1; letter-spacing: -.05em; }
+.borsche-sub p { font-size: .95rem; max-inline-size: 45ch; }
+.borsche-stamp { border: 2px solid; border-radius: 50%; padding: 1rem; transform: rotate(-12deg); font-size: .85rem; font-weight: 700; text-align: center; }
+.borsche-notes { border-block-start: .7rem solid; padding-block-start: 1rem; }
+.borsche-feed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block-start: 1px solid; border-inline-start: 1px solid; }
+.poster { display: flex; flex-direction: column; gap: 2rem; min-block-size: 21rem; padding: 1.25rem; border-inline-end: 1px solid; border-block-end: 1px solid; }
+.poster h3 { font-weight: 800; font-size: clamp(1.65rem, 1.1rem + 1.5vw, 2.6rem); line-height: 1; letter-spacing: -.045em; }
+.poster-topic { margin-block-start: auto; font-size: .75rem; }
+.poster:nth-child(2) { background: var(--red); color: var(--paper); }
+.poster:nth-child(4) { background: var(--ink); color: var(--paper); }
+
+/* North: an institutional masthead, navigation as architecture. */
+[data-variant=north] #page { padding-inline: 0; }
+.north-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 2rem; background: var(--yellow); padding: var(--gutter); padding-block-end: 0; }
+.north-logo { font-size: 1.75rem; font-weight: 700; line-height: .95; letter-spacing: -.05em; }
+.north-header .social { font-size: .85rem; }
+.north-hero { background: var(--yellow); display: grid; grid-template-columns: 1.5fr 1fr; align-items: end; gap: 3rem; padding: var(--gutter); padding-block-start: 3rem; }
+.north-hero h1 { font-size: var(--display); font-weight: 700; line-height: .92; letter-spacing: -.065em; }
+.north-hero p { max-inline-size: 30ch; margin-block-start: 1.5rem; }
+.north-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.north-nav a { display: flex; justify-content: space-between; padding: 1.5rem; font-size: clamp(1.3rem, 1rem + 1.5vw, 2.5rem); font-weight: 500; background: var(--ink); color: var(--paper); }
+.north-nav a:nth-child(2) { background: var(--blue); }
+.north-nav a:nth-child(3) { background: oklch(91% 0 none); color: var(--ink); }
+.north-notes, [data-variant=north] .projects { padding: var(--gutter); }
+.north-feed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.north-feed .entry { border-block-start: 2px solid; }
+.north-feed h3 { font-size: 1.65rem; font-weight: 600; }
+[data-variant=north] .projects { background: var(--blue); color: var(--paper); border: 0; margin-block-start: 2rem; }
+[data-variant=north] footer { margin-inline: var(--gutter); }
+
+/* Müller-Brockmann: asymmetry and a single circular counterweight. */
+[data-variant=muller] { --paper: oklch(97% .008 85); }
+[data-variant=muller] .topbar { border-block-end: 1px solid; }
+.muller-hero { display: grid; grid-template-columns: 1fr 1.65fr; grid-template-rows: auto auto; gap: 3rem; align-items: start; padding-block: var(--space); }
+.muller-disc { inline-size: 85%; aspect-ratio: 1; border-radius: 50%; background: var(--red); align-self: center; }
+.muller-hero h1 { font-size: clamp(2.8rem, 1.4rem + 4.5vw, 6rem); font-weight: 500; line-height: 1; letter-spacing: -.06em; }
+.muller-hero p { grid-column: 2; max-inline-size: 38ch; }
+.muller-caption { grid-column: 1; grid-row: 2; font-size: .9rem; align-self: end; }
+.muller-notes { display: grid; grid-template-columns: 1fr 1.65fr; gap: 3rem; border-block-start: 2px solid; padding-block-start: 1.5rem; }
+.muller-notes .section-head { flex-direction: column; justify-content: start; }
+.muller-notes .entry { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; border-block-end: 1px solid; }
+.muller-notes h3 { font-size: 1.5rem; }
+.muller-notes time { line-height: 1.4; }
+
+/* Crouwel: modular lettering and a structured screen catalog. */
+[data-variant=crouwel] { --paper: oklch(92% .025 150); --ink: oklch(24% .075 154); }
+[data-variant=crouwel] #page { padding-block-start: 1.25rem; }
+.crouwel-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 1rem; border-block: 1px solid; font: .8rem 'Courier New', monospace; }
+.crouwel-hero { display: grid; grid-template-columns: 1.6fr 1fr; border-block-end: 1px solid; }
+.crouwel-identity { padding-block: 3rem; padding-inline-end: 3rem; border-inline-end: 1px solid; }
+.pixel-mark { display: grid; grid-template-columns: repeat(16, 1fr); gap: 2px; max-inline-size: 36rem; margin-block-end: 2rem; }
+.pixel-mark i { aspect-ratio: 1; background: color-mix(in oklch, var(--ink) 6%, transparent); }
+.pixel-mark .lit { background: var(--ink); }
+.crouwel-identity h1 { font-size: clamp(2rem, 1rem + 2.5vw, 4rem); font-weight: 400; letter-spacing: -.04em; }
+.crouwel-identity p { font: .85rem 'Courier New', monospace; margin-block-start: 1rem; }
+.crouwel-info { display: flex; flex-direction: column; gap: 2rem; padding: 2rem; }
+.crouwel-info > span, .crouwel-info nav, .crouwel-info .social { font: .8rem 'Courier New', monospace; }
+.crouwel-info p { font-size: 1rem; }
+.crouwel-info nav { margin-block-start: auto; }
+.crouwel-notes { padding-block-start: 2rem; }
+.crouwel-notes h2 { font-size: 1.5rem; font-weight: 400; }
+.crouwel-feed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block-start: 1px solid; border-inline-start: 1px solid; }
+.crouwel-feed .entry { padding: 1.25rem; border-inline-end: 1px solid; border-block-end: 1px solid; gap: 1.5rem; }
+.catalog-number { font: 2rem 'Courier New', monospace; }
+.crouwel-feed time { font-family: 'Courier New', monospace; }
+.crouwel-feed h3 { font-size: 1.6rem; }
+.crouwel-feed p { font-size: .9rem; }
+[data-variant=crouwel] .projects { border-block-start-width: 1px; }
+
+/* Vignelli: generous editorial measure and a disciplined hierarchy. */
+[data-variant=vignelli] #page { max-inline-size: 84rem; }
+.vignelli-header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem; padding-block: 3rem 1.5rem; border-block-end: .65rem solid; }
+.vignelli-header > a { color: var(--red); font-size: clamp(2rem, 1rem + 3vw, 4rem); font-weight: 700; letter-spacing: -.06em; }
+.vignelli-header > span { font-size: .85rem; line-height: 1.5; }
+.vignelli-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: .75rem; border-block-end: 1px solid; font-size: .85rem; }
+.vignelli-hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; padding-block: 4rem; }
+.vignelli-hero h1 { font-size: clamp(2.2rem, 1rem + 3.5vw, 5rem); font-weight: 500; line-height: 1.02; letter-spacing: -.06em; }
+.vignelli-hero p { font-family: Georgia, 'Times New Roman', serif; font-size: 1.1rem; line-height: 1.65; margin-block-end: 1rem; }
+.vignelli-notes { border-block-start: .45rem solid; padding-block-start: 1.1rem; }
+.vignelli-notes .section-head h2 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.02em; }
+.vignelli-feed { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; }
+.vignelli-feature h3 { font-size: clamp(2rem, 1rem + 2.5vw, 4rem); line-height: 1.08; }
+.vignelli-feed p { font-family: Georgia, 'Times New Roman', serif; line-height: 1.65; }
+.vignelli-feed > div + div .entry { border-block-end: 1px solid; }
+.vignelli-feed > div + div h3 { font-size: 1.4rem; font-weight: 500; }
+[data-variant=vignelli] .project-list p { font-family: Georgia, 'Times New Roman', serif; }
+
+/* Comparison controls belong to the prototype, never the production site. */
+.switcher { position: fixed; z-index: 10; inset-block-end: 1rem; inset-inline: 0; margin-inline: auto; inline-size: min(calc(100% - 1.5rem), 30rem); display: flex; align-items: center; gap: .25rem; padding: .5rem; border-radius: .8rem; background: oklch(18% 0 none); color: oklch(100% 0 none); box-shadow: 0 4px 24px oklch(0% 0 none / .2); font: 14px/1.3 'Helvetica Neue', Arial, sans-serif; }
+.switcher button { flex: none; inline-size: 44px; block-size: 44px; border: 0; background: transparent; border-radius: .4rem; font-size: 1.3rem; }
+.switcher-center { flex: 1; display: flex; flex-direction: column; gap: 1px; }
+.switcher label { color: oklch(78% 0 none); font-size: 10px; padding-inline-start: 3px; }
+.switcher select { inline-size: 100%; min-block-size: 32px; border: 0; background: oklch(18% 0 none); font-size: 14px; cursor: pointer; }
+.switcher #details { inline-size: 32px; font-family: Georgia, serif; }
+#concept { position: absolute; inset-inline: 0; inset-block-end: calc(100% + .6rem); padding: 1.25rem; background: oklch(18% 0 none); color: oklch(100% 0 none); border-radius: .8rem; box-shadow: 0 4px 24px oklch(0% 0 none / .2); }
+#concept p { font: 14px/1.5 'Helvetica Neue', Arial, sans-serif; margin-block-start: .75rem; }
+#concept .disclaimer { color: oklch(78% 0 none); font-size: 12px; }
+@media (hover: hover) and (pointer: fine) {
+  #page a:hover { text-decoration: underline; }
+  .switcher button:hover { background: oklch(35% 0 none); }
+}
+@media (width < 48rem) {
+  .jet-hero, .spin-hero, .north-hero, .muller-hero, .crouwel-hero, .vignelli-hero, .spin-feed, .vignelli-feed, .jet-notes, .muller-notes { grid-template-columns: 1fr; }
+  .jet-hero { gap: 2.5rem; }
+  .jet-intro p { max-inline-size: 48ch; }
+  .jet-notes .section-head { flex-direction: row; }
+  .jet-notes .entries { grid-template-columns: 1fr; }
+  .spin-hero { gap: 3rem; }
+  .spin-mark { font-size: 14rem; }
+  .spin-intro { gap: 1.25rem; }
+  .spin-feed, .vignelli-feed { gap: 1rem; }
+  .borsche-hero h1 { font-size: clamp(3rem, 1.2rem + 8vw, 6rem); }
+  .borsche-sub { grid-template-columns: 1fr auto; }
+  .borsche-sub p { grid-column: 1 / -1; grid-row: 2; }
+  .borsche-stamp { grid-column: 2; grid-row: 1; }
+  .borsche-feed, .north-feed, .crouwel-feed { grid-template-columns: 1fr; }
+  .poster { min-block-size: 15rem; }
+  .north-hero { gap: 1rem; }
+  .north-nav { grid-template-columns: 1fr; }
+  .north-nav a { padding-block: 1rem; }
+  .north-hero p { max-inline-size: 48ch; }
+  .muller-hero { grid-template-columns: 1fr 3fr; gap: 1.5rem; }
+  .muller-disc { inline-size: 100%; align-self: start; margin-block-start: .5rem; }
+  .muller-hero h1 { font-size: clamp(1.5rem, .5rem + 5vw, 2rem); }
+  .muller-hero p { grid-column: 1 / -1; }
+  .muller-caption { grid-column: 1 / -1; grid-row: auto; }
+  .muller-notes .entry { grid-template-columns: 1fr; }
+  .crouwel-identity { border-inline-end: 0; padding-inline-end: 0; border-block-end: 1px solid; }
+  .crouwel-info { padding-inline: 0; gap: 1.5rem; }
+  .vignelli-hero { gap: 2rem; padding-block: 2.5rem; }
+  .vignelli-header { padding-block-start: 2rem; }
+}
+@media print {
+  .switcher, .skip { display: none; }
+  body { padding-block-end: 0; }
+}
+</style></head>
+<body><a class="skip" href="#content">К содержанию</a><div id="page"></div>
+<aside class="switcher" aria-label="Варианты редизайна">
+<button id="previous" aria-label="Предыдущий вариант">←</button>
+<div class="switcher-center"><label for="variant">Семь интерпретаций</label><select id="variant" aria-label="Выбрать дизайнера"></select></div>
+<button id="next" aria-label="Следующий вариант">→</button>
+<button id="details" aria-label="О концепции" aria-expanded="false" aria-controls="concept">i</button>
+<div id="concept" hidden><strong id="concept-title"></strong><p id="concept-text"></p><p class="disclaimer">Независимый дизайн-этюд по мотивам подхода. Не работа указанного автора или студии.</p></div>
+</aside><noscript>Для переключения семи вариантов включите JavaScript.</noscript>
+<script>const DATA = {"posts":[{"title":"Хороший случай для использования sessionStorage","date":"2026-06-15","url":"https://ymatuhin.ru/posts/session-storage-use-cases/","description":"Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше."},{"title":"Claude AI убрал проверку телефона при регистрации","date":"2026-02-26","url":"https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/","description":"Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ."},{"title":"Плагин Pingometr для SwiftBar (macOS)","date":"2026-02-21","url":"https://ymatuhin.ru/posts/pingometr-swiftbar/","description":"Мой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN."},{"title":"Как называть переменные","date":"2017-08-07","url":"https://ymatuhin.ru/posts/how-to-name-variables/","description":"Для меня основной критерий хорошего кода — его читаемость. Поэтому важно, чтобы переменные, функции и методы легко читались и понимались."},{"title":"Плавный, нативный скролл","date":"2017-08-05","url":"https://ymatuhin.ru/posts/smooth-native-scroll/","description":"О нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который легче поддерживать."},{"title":"Код. Плейсхолдер для [contenteditable]","date":"2017-11-24","url":"https://ymatuhin.ru/posts/contenteditable-placeholder/","description":"Я уже сильно привык к атрибуту placeholder и немного грустил, зная, что contenteditable не работает с placeholder. Но, чутка погуглив, я нашел интересное решение, которым хочу поделиться с вами."}],"projects":[{"name":"Pingometr для SwiftBar","summary":"Плагин для меню-бара macOS: показывает задержку, потери пакетов и стабильность сети, в том числе при работе через VPN.","category":"service","link":"https://github.com/ymatuhin/swiftbar-pingometer"},{"name":"Какая сейчас неделя?","summary":"Подсказывает студентам, четная сейчас неделя или нет, и помогает не запутаться в расписании.","category":"service","cover":"projects/whataweek.png","link":"https://whataweek.ru/"},{"name":"Lines98","summary":"Небольшая браузерная игра-головоломка по мотивам классических Lines 98 с шариками и сериями.","category":"game","link":"https://lines98.ru/"},{"name":"Автопрефиксер онлайн","summary":"Расставляет вендорные префиксы в CSS прямо в браузере, без установки Node.js и сборщика.","category":"service","cover":"projects/autoprefixer.png","link":"https://autoprefixer.github.io/"},{"name":"Решатель замков для Gothic 1 Remake","summary":"Солвер замков сундуков для Gothic 1 Remake: подбирает последовательность поворотов отмычки.","category":"service","link":"https://gothic-lockpick.com/"}]};
+const variants = [
+  { id: 'jetset', name: 'Experimental Jetset', note: 'Чёрно-белый текстовый плакат. Имя и профессия образуют один крупный блок; заметки собраны в компактный двухколоночный каталог.' },
+  { id: 'spin', name: 'Tony Brook / SPIN', note: 'Монограмма ЮМ становится главным изображением. Синий, свободное поле и один крупный материал рядом с вертикальным списком остальных.' },
+  { id: 'borsche', name: 'Bureau Borsche', note: 'Плотная афиша: предельно крупное имя, красный, контраст сжатого заголовка и мелкого служебного текста. Заметки образуют полосу анонсов.' },
+  { id: 'north', name: 'North', note: 'Блог как культурная институция: жёлтый титульный блок, крупные рубрики-навигация и контрастные цветовые поля с чёткой иерархией.' },
+  { id: 'muller', name: 'Josef Müller-Brockmann', note: 'Асимметричная швейцарская сетка. Круг и типографика уравновешены по двум осям, даты вынесены в отдельную колонку.' },
+  { id: 'crouwel', name: 'Wim Crouwel', note: 'Экранный каталог: модульная монограмма, техническая сетка, моноширинные подписи и индекс материалов. Буквы построены из одной квадратной ячейки.' },
+  { id: 'vignelli', name: 'Massimo Vignelli', note: 'Редакционная система: красный логотип, сильные горизонтальные линии, антиква в тексте и спокойный ритм публикаций. Иерархия строится размером и пространством.' },
+];
+const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const { posts, projects } = DATA;
+const date = value => new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(value));
+const bio = `Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru/">Горящей избе</a>. Здесь складываю приёмы, которые пригодились в работе, и грабли, на которые уже наступил.`;
+const nav = () => `<nav aria-label="Разделы сайта"><a href="#notes">Заметки</a><a href="#projects">Проекты</a><a href="https://ymatuhin.ru/resume/">Обо мне</a></nav>`;
+const social = () => `<div class="social"><a href="https://github.com/ymatuhin">GitHub</a><a href="https://t.me/ymatuhin">Telegram</a><a href="mailto:ym@ymatuhin.ru">Почта</a><a href="https://ymatuhin.ru/feed.xml">RSS</a></div>`;
+const footer = () => `<footer><span>Юрий Матюхин<br>Брянская область, Россия</span>${social()}<span>Пишу с 2013 года</span></footer>`;
+const meta = p => `<time datetime="${p.date}">${date(p.date)}</time>`;
+const entry = (p, desc = true) => `<article class="entry">${meta(p)}<h3><a href="${p.url}">${esc(p.title)}</a></h3>${desc ? `<p>${esc(p.description)}</p>` : ''}</article>`;
+const projectList = () => `<section class="projects" id="projects"><div class="section-head"><h2>Проекты</h2><p>Небольшие сервисы и игры,<br>которые живут сами по себе.</p></div><div class="project-list">${projects.map(p => `<article><h3><a href="${p.link}">${esc(p.name)}</a></h3><p>${esc(p.summary)}</p></article>`).join('')}</div></section>`;
+const archive = () => `<a class="archive" href="https://ymatuhin.ru/posts/">Все заметки</a>`;
+
+function VariantJetset() {
+  return `<header class="topbar"><a href="https://ymatuhin.ru/">ymatuhin.ru</a>${nav()}</header><main id="content"><section class="jet-hero"><h1>Юрий<br>Матюхин<span class="amp">&</span><span class="occupation">фронтендер<br>обыкновенный.</span></h1><div class="jet-intro"><p>${bio}</p><p>Заметки о разработке,<br>инструментах и жизни.</p>${social()}</div></section><section id="notes" class="jet-notes"><div class="section-head"><h2>Написано<br>по делу.</h2>${archive()}</div><div class="entries">${posts.map(p => entry(p, false)).join('')}</div></section>${projectList()}</main>${footer()}`;
+}
+function VariantSpin() {
+  return `<header class="topbar"><a href="https://ymatuhin.ru/">Юрий Матюхин</a>${nav()}</header><main id="content"><section class="spin-hero"><div class="spin-mark" aria-hidden="true"><span>Ю</span><span>М</span></div><div class="spin-intro"><h1>Делаю сайты.<br>Пишу заметки.</h1><p>${bio}</p><a href="#notes">Читать заметки ↓</a></div></section><section id="notes" class="spin-notes"><div class="section-head"><h2>В работе<br>пригодилось.</h2>${archive()}</div><div class="spin-feed"><div class="spin-feature">${entry(posts[0])}</div><div>${posts.slice(1).map(p => entry(p, false)).join('')}</div></div></section>${projectList()}</main>${footer()}`;
+}
+function VariantBorsche() {
+  return `<header class="topbar"><a href="https://ymatuhin.ru/">ymatuhin.ru</a><span>Личный блог о разработке</span>${nav()}</header><main id="content"><section class="borsche-hero"><h1><span>ЮРИЙ</span><span>МАТЮХИН</span></h1><div class="borsche-sub"><strong>ФРОНТЕНДЕР<br>ОБЫКНОВЕННЫЙ</strong><p>${bio}</p><span class="borsche-stamp">ПИШУ<br>С 2013</span></div></section><section id="notes" class="borsche-notes"><div class="section-head"><h2>Заметки</h2>${archive()}</div><div class="borsche-feed">${posts.map((p, i) => `<article class="poster">${meta(p)}<h3><a href="${p.url}">${esc(p.title)}</a></h3><span class="poster-topic">${['JavaScript', 'Инструменты', 'macOS', 'Код', 'Браузер', 'CSS'][i]}</span></article>`).join('')}</div></section>${projectList()}</main>${footer()}`;
+}
+function VariantNorth() {
+  return `<header class="north-header"><a class="north-logo" href="https://ymatuhin.ru/">Юрий<br>Матюхин</a>${social()}</header><main id="content"><section class="north-hero"><h1>Фронтенд.<br>И всё, что<br>рядом.</h1><div><p>${bio}</p><p>Фронтендер обыкновенный.<br>Брянская область.</p></div></section><nav class="north-nav" aria-label="Разделы сайта"><a href="#notes">Заметки <span>↓</span></a><a href="#projects">Проекты <span>↓</span></a><a href="https://ymatuhin.ru/resume/">Обо мне <span>↗</span></a></nav><section class="north-notes" id="notes"><div class="section-head"><h2>Из практики</h2>${archive()}</div><div class="north-feed">${posts.map(p => entry(p)).join('')}</div></section>${projectList()}</main>${footer()}`;
+}
+function VariantMuller() {
+  return `<header class="topbar"><a href="https://ymatuhin.ru/">Юрий Матюхин<br>фронтенд-разработчик</a>${nav()}</header><main id="content"><section class="muller-hero"><div class="muller-disc" aria-hidden="true"></div><h1>Заметки<br>о фронтенде<br>и не только.</h1><p>${bio}</p><span class="muller-caption">Личный опыт<br>с 2013 года</span></section><section id="notes" class="muller-notes"><div class="section-head"><h2>Избранные<br>заметки</h2>${archive()}</div><div>${posts.map(p => entry(p, false)).join('')}</div></section>${projectList()}</main>${footer()}`;
+}
+function modularMark() {
+  const rows = ['1000111001000001','1001000101100011','1001000101010101','1111000101001001','1001000101000001','1001000101000001','1000111001000001'];
+  return `<div class="pixel-mark" aria-hidden="true">${rows.join('').split('').map(n => `<i${n === '1' ? ' class="lit"' : ''}></i>`).join('')}</div>`;
+}
+function VariantCrouwel() {
+  return `<header class="crouwel-header"><a href="https://ymatuhin.ru/">ymatuhin.ru</a><span>Разработка / Заметки / Инструменты</span><a href="https://ymatuhin.ru/feed.xml">RSS</a></header><main id="content"><section class="crouwel-hero"><div class="crouwel-identity">${modularMark()}<h1>Юрий Матюхин</h1><p>Фронтендер обыкновенный</p></div><div class="crouwel-info"><span>Личный сайт</span><p>${bio}</p>${nav()}${social()}</div></section><section id="notes" class="crouwel-notes"><div class="section-head"><h2>Каталог заметок</h2>${archive()}</div><div class="crouwel-feed">${posts.map((p, i) => `<article class="entry"><span class="catalog-number">${String(i + 1).padStart(2, '0')}</span>${meta(p)}<h3><a href="${p.url}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p></article>`).join('')}</div></section>${projectList()}</main>${footer()}`;
+}
+function VariantVignelli() {
+  return `<header class="vignelli-header"><a href="https://ymatuhin.ru/">Юрий Матюхин.</a><span>Личный сайт<br>фронтенд-разработчика</span></header><div class="vignelli-nav">${nav()}${social()}</div><main id="content"><section class="vignelli-hero"><h1>Фронтендер<br>обыкновенный.</h1><div><p>${bio}</p><p>Пишу с 2013 года.<br>Живу в Брянской области.</p></div></section><section class="vignelli-notes" id="notes"><div class="section-head"><h2>Заметки</h2>${archive()}</div><div class="vignelli-feed"><div class="vignelli-feature">${entry(posts[0])}</div><div>${posts.slice(1).map(p => entry(p)).join('')}</div></div></section>${projectList()}</main>${footer()}`;
+}
+const renderers = { jetset: VariantJetset, spin: VariantSpin, borsche: VariantBorsche, north: VariantNorth, muller: VariantMuller, crouwel: VariantCrouwel, vignelli: VariantVignelli };
+const select = document.querySelector('#variant');
+select.innerHTML = variants.map((v, i) => `<option value="${v.id}">${i + 1} / 7 — ${v.name}</option>`).join('');
+let current;
+function render(id, updateUrl = true) {
+  current = variants.find(v => v.id === id) || variants[0];
+  document.body.dataset.variant = current.id;
+  document.querySelector('#page').innerHTML = renderers[current.id]();
+  document.title = `${current.name} — Юрий Матюхин`;
+  select.value = current.id;
+  document.querySelector('#concept-title').textContent = current.name;
+  document.querySelector('#concept-text').textContent = current.note;
+  if (updateUrl) {
+    const url = new URL(location.href);
+    url.searchParams.set('variant', current.id);
+    url.hash = '';
+    history.pushState(null, '', url);
+  }
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+function cycle(direction) { render(variants[(variants.indexOf(current) + direction + variants.length) % variants.length].id); }
+document.querySelector('#previous').addEventListener('click', () => cycle(-1));
+document.querySelector('#next').addEventListener('click', () => cycle(1));
+select.addEventListener('change', () => render(select.value));
+document.querySelector('#details').addEventListener('click', event => {
+  const panel = document.querySelector('#concept');
+  panel.hidden = !panel.hidden;
+  event.currentTarget.setAttribute('aria-expanded', String(!panel.hidden));
+});
+document.addEventListener('keydown', event => {
+  if (event.target.closest('input, textarea, select, [contenteditable]') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') { event.preventDefault(); cycle(event.key === 'ArrowLeft' ? -1 : 1); }
+  if (event.key === 'Escape') { document.querySelector('#concept').hidden = true; document.querySelector('#details').setAttribute('aria-expanded', 'false'); }
+});
+window.addEventListener('popstate', () => render(new URLSearchParams(location.search).get('variant'), false));
+render(new URLSearchParams(location.search).get('variant'), false);
+</script></body></html>

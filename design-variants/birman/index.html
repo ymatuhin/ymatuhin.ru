@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Юрий Матюхин — редизайн глазами Ильи Бирмана</title>
+<style>
+*{box-sizing:border-box}
+html{hanging-punctuation:first last}
+body{margin:0}
+.v{display:none}
+.v.on{display:block}
+kbd{font:inherit;font-size:.78em;padding:.05em .4em;border:1px solid currentColor;border-radius:4px;opacity:.55;white-space:nowrap}
+.hang{margin-left:-.44em}
+
+/* Переключатель вариантов */
+#sw{position:fixed;inset:auto 0 0 0;z-index:9;display:flex;gap:16px;align-items:center;padding:10px 20px;background:#111;color:#bbb;font:13px/1.35 -apple-system,system-ui,sans-serif}
+#sw nav{display:flex;gap:4px;flex:none}
+#sw button{font:inherit;color:#fff;background:none;border:0;padding:5px 10px;border-radius:6px;cursor:pointer}
+#sw button[aria-current]{background:#fff;color:#111}
+#sw p{margin:0;max-width:80ch}
+
+/* ───────────── 1. Блог ───────────── */
+.v1{--text:#1b1b1b;--gray:#8c8c8c;--link:#0a5ac2;--line:rgba(10,90,194,.25);--hover:#d1340a;--paper:#f5f4f0;
+  font:19px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:var(--text);background:#fff;padding:0 24px 140px}
+.v1 a{color:var(--link);text-decoration:none;border-bottom:1px solid var(--line)}
+.v1 a:hover{color:var(--hover);border-color:rgba(209,52,10,.3)}
+.v1 .col{max-width:680px;margin:0 auto}
+.v1 header{display:flex;align-items:center;gap:14px;padding:36px 0 72px}
+.v1 header img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.v1 header a.me{border:0;color:var(--text)}
+.v1 header b{display:block;font-size:21px;line-height:1.15}
+.v1 header small{color:var(--gray);font-size:15px}
+.v1 header nav{margin-left:auto;display:flex;gap:20px;font-size:15px}
+.v1 article h1{font-size:46px;line-height:1.06;letter-spacing:-.022em;margin:0 0 14px}
+.v1 article h1 a{color:inherit;border:0}
+.v1 .meta{color:var(--gray);font-size:15px;margin:0 0 28px}
+.v1 .meta a{color:inherit;border-color:rgba(0,0,0,.15)}
+.v1 article h2{font-size:25px;line-height:1.2;margin:1.6em 0 .5em}
+.v1 p{margin:0 0 .8em}
+.v1 figure{margin:1.4em 0}
+.v1 figure img{display:block;width:100%;border-radius:4px}
+.v1 code{font:.84em ui-monospace,Menlo,monospace;background:var(--paper);padding:.1em .3em;border-radius:3px}
+.v1 pre{font:15px/1.55 ui-monospace,Menlo,monospace;background:var(--paper);padding:18px 22px;margin:1.3em -22px;border-radius:6px;overflow:auto}
+.v1 pre code{background:none;padding:0;font-size:inherit}
+.v1 pre i{font-style:normal;color:#8c8c8c}
+.v1 .reply{display:flex;gap:28px;align-items:baseline;margin:40px 0 0;padding:18px 0 0;border-top:1px solid #eee;font-size:16px}
+.v1 .reply span{color:var(--gray)}
+.v1 .stream{margin:96px 0 0}
+.v1 .stream article{margin:0 0 56px}
+.v1 .stream h1{font-size:30px;letter-spacing:-.015em;margin:0 0 8px}
+.v1 .stream .meta{margin:0 0 10px}
+.v1 .pause{display:flex;align-items:center;gap:16px;color:var(--gray);font-size:15px;margin:24px 0 48px}
+.v1 .pause:before,.v1 .pause:after{content:"";flex:1;border-top:1px solid #e6e6e6}
+.v1 ol.titles{list-style:none;margin:0;padding:0}
+.v1 ol.titles li{display:flex;gap:20px;align-items:baseline;margin:0 0 12px;font-size:21px;line-height:1.3}
+.v1 ol.titles time{flex:none;width:8.6em;white-space:nowrap;color:var(--gray);font-size:15px;font-variant-numeric:tabular-nums}
+.v1 .pages{display:flex;justify-content:space-between;margin:56px 0 0;font-size:17px;color:var(--gray)}
+.v1 footer{margin:96px 0 0;padding:20px 0 0;border-top:1px solid #eee;display:flex;gap:24px;flex-wrap:wrap;color:var(--gray);font-size:15px}
+.v1 footer span{margin-right:auto}
+
+/* ───────────── 2. Бюро ───────────── */
+.v2{--red:#e3001b;font:17px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;background:#fff;padding:44px 48px 150px}
+.v2 a{color:inherit;text-decoration:none}
+.v2 .row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.v2 .lab{grid-column:1/4;color:#888}
+.v2 .body{grid-column:4/13}
+.v2 header.row{align-items:end;padding:0 0 88px}
+.v2 header h1{grid-column:1/8;font-size:clamp(48px,7vw,104px);line-height:.92;letter-spacing:-.035em;font-weight:700;margin:0}
+.v2 header p{grid-column:8/13;margin:0;font-size:19px;line-height:1.35}
+.v2 header p a{border-bottom:1px solid rgba(0,0,0,.25)}
+.v2 header p a:hover{color:var(--red);border-color:var(--red)}
+.v2 header nav{grid-column:1/13;display:flex;gap:28px;margin:0 0 56px;font-size:15px;order:-1}
+.v2 header nav b{margin-right:auto}
+.v2 section{border-top:3px solid #000;padding:14px 0 72px}
+.v2 section>.row>.lab{font-size:15px;color:#000;font-weight:700}
+.v2 .year{display:grid;grid-template-columns:subgrid;grid-column:1/13;border-top:1px solid #000;padding:10px 0 26px}
+.v2 .year:first-child{border-top:0;padding-top:0}
+.v2 .year h3{grid-column:1/4;margin:0;font-size:40px;line-height:1;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.v2 .year ol{grid-column:4/13;list-style:none;margin:0;padding:0}
+.v2 .year li a{display:grid;grid-template-columns:4.2em 1fr 9em;gap:24px;padding:5px 0;border-bottom:1px solid #e8e8e8}
+.v2 .year li a:hover{color:var(--red)}
+.v2 .year time,.v2 .year small{color:#888;font-variant-numeric:tabular-nums}
+.v2 .year small{font-size:14px;text-align:right}
+.v2 .new{color:var(--red)}
+.v2 .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;grid-column:4/13}
+.v2 .projects a{display:block;border-top:1px solid #000;padding:8px 0 0}
+.v2 .projects a:hover b{color:var(--red)}
+.v2 .projects b{display:block;margin:0 0 4px}
+.v2 .projects span{color:#666;font-size:15px}
+.v2 footer .body{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.v2 footer a:hover{color:var(--red)}
+.v2 footer small{display:block;color:#888;font-size:13px}
+@media (max-width:820px){
+  .v2{padding:28px 20px 150px}
+  .v2 .lab,.v2 .body,.v2 header h1,.v2 header p,.v2 .year h3,.v2 .year ol,.v2 .projects{grid-column:1/13}
+  .v2 header p{margin-top:20px}
+  .v2 .projects,.v2 footer .body{grid-template-columns:1fr 1fr}
+  .v2 .year li a{grid-template-columns:3.6em 1fr}
+  .v2 .year small{display:none}
+}
+
+/* ───────────── 3. Справочник ───────────── */
+.v3{--gray:#8b8780;--link:#1f1f1f;--accent:#0b6b4f;
+  font:18px/1.5 "Iowan Old Style","Charter","Georgia",serif;color:#1f1f1f;background:#faf8f3;padding:0 32px 150px;min-height:100vh}
+.v3 a{color:var(--link);text-decoration:none;border-bottom:1px solid rgba(0,0,0,.18)}
+.v3 a:hover{color:var(--accent);border-color:rgba(11,107,79,.4)}
+.v3 .wrap{max-width:1040px;margin:0 auto}
+.v3 .sans{font-family:-apple-system,system-ui,sans-serif}
+.v3 header{display:flex;gap:20px;align-items:baseline;padding:28px 0 0;font-size:15px}
+.v3 header b{margin-right:auto}
+.v3 header a{border:0;color:var(--gray)}
+.v3 .lead{padding:88px 0 28px;max-width:760px}
+.v3 h1{font-size:44px;line-height:1.1;letter-spacing:-.01em;font-weight:400;margin:0 0 18px}
+.v3 .lead p{margin:0;color:#55524c;font-size:20px}
+.v3 label.find{display:flex;align-items:center;gap:12px;margin:0 0 56px;border-bottom:2px solid #1f1f1f;padding:8px 0}
+.v3 label.find input{flex:1;font:inherit;font-size:26px;background:none;border:0;outline:0;color:inherit;padding:0}
+.v3 label.find input::placeholder{color:#b4afa6}
+.v3 label.find kbd{font-size:13px}
+.v3 .topics{columns:2 420px;column-gap:64px}
+.v3 .topic{break-inside:avoid;margin:0 0 44px}
+.v3 .topic h2{font-size:15px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 12px;color:var(--accent)}
+.v3 .topic h2 sup{color:var(--gray);font-weight:400;letter-spacing:0;margin-left:4px}
+.v3 .topic ul{list-style:none;margin:0;padding:0}
+.v3 .topic li{display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:4px 0}
+.v3 .topic li small{flex:none;color:var(--gray);font-size:14px;font-variant-numeric:tabular-nums}
+.v3 mark{background:#f3e3a6;color:inherit;border-radius:2px}
+.v3 .empty{display:none;font-size:22px;margin:0 0 64px}
+.v3 .fresh{border-top:1px solid #ddd8ce;padding:28px 0 0;margin:24px 0 0;display:grid;grid-template-columns:200px 1fr;gap:24px}
+.v3 .fresh h2{margin:0;font-size:15px;font-weight:600}
+.v3 .fresh ol{list-style:none;margin:0;padding:0}
+.v3 .fresh li{margin:0 0 14px}
+.v3 .fresh li small{display:block;color:var(--gray);font-size:14px}
+.v3 .fresh .sub{grid-column:2;color:#55524c;font-size:15px}
+@media (max-width:700px){.v3{padding:0 18px 150px}.v3 h1{font-size:32px}.v3 .fresh{grid-template-columns:1fr}.v3 .fresh .sub{grid-column:1}}
+</style>
+</head>
+<body>
+
+<!-- ═════════════ 1. БЛОГ ═════════════ -->
+<div class="v v1" id="v1">
+  <div class="col">
+    <header>
+      <a class="me" href="#"><img src="../home-directions/portrait.jpg" alt=""></a>
+      <div><b>Юрий Матюхин</b><small>фронтендер обыкновенный</small></div>
+      <nav><a href="#">Проекты</a><a href="#">Обо&nbsp;мне</a><a href="https://ymatuhin.ru/feed.xml">РСС</a></nav>
+    </header>
+
+    <article>
+      <h1><a href="https://ymatuhin.ru/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a></h1>
+      <p class="meta">15&nbsp;июня 2026 &nbsp;·&nbsp; <a href="#">localStorage</a>, <a href="#">sessionStorage</a></p>
+      <p>Сессионное хранилище&nbsp;— странная штука: я&nbsp;много лет знаю о&nbsp;нём, но&nbsp;почти никогда не&nbsp;использовал. Просто потому, что почти всегда <code>localStorage</code> лучше. Но&nbsp;сегодня я&nbsp;нашёл ему хорошее применение.</p>
+      <figure><img src="../lebedev-school/session-storage-use-cases.png" alt=""></figure>
+      <h2>Отложенное действие после авторизации через редирект</h2>
+      <p>У&nbsp;меня была авторизация через попап с&nbsp;открытием новой вкладки и&nbsp;отправкой токенов через <code>postMessage</code>. К&nbsp;сожалению, этот способ плохо работает внутри Телеграма. Не&nbsp;говоря уже о&nbsp;случае, когда вкладка просто не&nbsp;открывается.</p>
+      <p>Сейчас нужно переходить на&nbsp;авторизацию через редирект, и&nbsp;нужно где-то хранить действие, чтобы вернуться к&nbsp;нему после входа. Тут отлично подходит <code>sessionStorage</code>:</p>
+<pre><code><i>// Перед редиректом на авторизацию</i>
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+<i>// После успешной авторизации</i>
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action)</code></pre>
+      <p>Можно было&nbsp;бы взять и&nbsp;<code>localStorage</code>, но&nbsp;тогда пришлось&nbsp;бы следить за&nbsp;устаревшими данными и&nbsp;пересечением между вкладками.</p>
+      <div class="reply"><a href="https://t.me/ymatuhin">Обсудить в&nbsp;Телеграме</a><a href="mailto:ym@ymatuhin.ru">Ответить письмом</a><span>Интересные ответы добавляю в&nbsp;заметку</span></div>
+    </article>
+
+    <div class="stream">
+      <article>
+        <h1><a href="https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a></h1>
+        <p class="meta">26&nbsp;февраля 2026</p>
+        <p>Пару месяцев назад я&nbsp;хотел потестить Claude AI, но&nbsp;не&nbsp;смог: при регистрации нужен был номер телефона не&nbsp;с&nbsp;территории РФ. <a href="https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/">Дальше&nbsp;→</a></p>
+      </article>
+      <article>
+        <h1><a href="https://ymatuhin.ru/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar</a></h1>
+        <p class="meta">21&nbsp;февраля 2026</p>
+        <p>Плагин для меню-бара макОС: показывает задержку, потери пакетов и&nbsp;стабильность сети, в&nbsp;том числе при работе через ВПН. <a href="https://ymatuhin.ru/posts/pingometr-swiftbar/">Дальше&nbsp;→</a></p>
+      </article>
+
+      <div class="pause">2017 — 2026: перерыв в&nbsp;восемь лет</div>
+
+      <ol class="titles" id="v1-old"></ol>
+
+      <div class="pages"><span>Позже</span><span><a href="#">Раньше</a> &nbsp;<kbd>Ctrl</kbd> <kbd>→</kbd></span></div>
+    </div>
+
+    <footer><span>© Юрий Матюхин, 2013—2026</span><a href="https://t.me/ymatuhin">Телеграм</a><a href="https://github.com/ymatuhin">Гитхаб</a><a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a></footer>
+  </div>
+</div>
+
+<!-- ═════════════ 2. БЮРО ═════════════ -->
+<div class="v v2" id="v2">
+  <header class="row">
+    <nav><b>ymatuhin.ru</b><a href="#notes">Заметки</a><a href="#projects">Проекты</a><a href="#contacts">Контакты</a><a href="#">English</a></nav>
+    <h1>Юрий<br>Матюхин</h1>
+    <p>Веду фронтенд в&nbsp;<a href="https://lifehacker.ru/">Лайфхакере</a> и&nbsp;<a href="https://burninghut.ru">Burning Hut</a>. Здесь&nbsp;— приёмы, которые пригодились в&nbsp;работе, и&nbsp;грабли, на&nbsp;которые уже наступил. Пишу с&nbsp;2013&nbsp;года, живу в&nbsp;Брянской области.</p>
+  </header>
+
+  <section id="notes">
+    <div class="row"><div class="lab">Заметки</div><div class="body" style="color:#888;font-size:15px;margin:0 0 28px">Только актуальные. Устаревшие лежат в&nbsp;<a href="#" style="border-bottom:1px solid #ccc">архиве</a>.</div></div>
+    <div class="row" id="v2-years"></div>
+  </section>
+
+  <section id="projects">
+    <div class="row"><div class="lab">Проекты</div><div class="projects" id="v2-proj"></div></div>
+  </section>
+
+  <footer id="contacts">
+    <section style="padding-bottom:0">
+      <div class="row"><div class="lab" style="color:#000;font-weight:700;font-size:15px">Контакты</div>
+        <div class="body">
+          <a href="mailto:ym@ymatuhin.ru"><small>Почта</small>ym@ymatuhin.ru</a>
+          <a href="https://t.me/ymatuhin"><small>Телеграм</small>@ymatuhin</a>
+          <a href="https://github.com/ymatuhin"><small>Гитхаб</small>ymatuhin</a>
+          <a href="https://ymatuhin.ru/feed.xml"><small>Подписка</small>РСС</a>
+        </div>
+      </div>
+    </section>
+  </footer>
+</div>
+
+<!-- ═════════════ 3. СПРАВОЧНИК ═════════════ -->
+<div class="v v3" id="v3">
+  <div class="wrap">
+    <header class="sans"><b>Юрий Матюхин</b><a href="#">Проекты</a><a href="#">Обо&nbsp;мне</a><a href="#">English</a></header>
+    <div class="lead">
+      <h1><span id="v3-count">30</span>&nbsp;заметок о&nbsp;вёрстке, JavaScript и&nbsp;инструментах</h1>
+      <p>Каждая решает одну задачу. Устаревшие убраны в&nbsp;архив, остальные сгруппированы по&nbsp;темам.</p>
+    </div>
+    <label class="find sans"><input id="q" type="search" placeholder="sessionStorage, шрифты, git…" autocomplete="off"><kbd>/</kbd></label>
+    <p class="empty" id="v3-empty">Такой заметки нет. <a href="mailto:ym@ymatuhin.ru">Спросите меня</a>&nbsp;— возможно, следующая будет об&nbsp;этом.</p>
+    <div class="topics" id="v3-topics"></div>
+    <div class="fresh sans">
+      <h2>Новое</h2>
+      <ol id="v3-fresh"></ol>
+      <p class="sub">Новые заметки: <a href="https://ymatuhin.ru/feed.xml">РСС</a> или <a href="https://t.me/ymatuhin">Телеграм</a></p>
+    </div>
+  </div>
+</div>
+
+<div id="sw">
+  <nav>
+    <button data-v="1">1&nbsp;Блог</button>
+    <button data-v="2">2&nbsp;Бюро</button>
+    <button data-v="3">3&nbsp;Справочник</button>
+  </nav>
+  <p id="why"></p>
+</div>
+
+<script>
+const URL_ = 'https://ymatuhin.ru/posts/';
+const MONTHS = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+// [дата, slug, заголовок, тема]
+const POSTS = [
+  ['2026-06-15','session-storage-use-cases','Хороший случай для использования sessionStorage','JavaScript'],
+  ['2026-02-26','claude-ai-easier-to-sign-up','Claude AI убрал проверку телефона при регистрации','Сервисы и макОС'],
+  ['2026-02-21','pingometr-swiftbar','Плагин Pingometr для SwiftBar (macOS)','Сервисы и макОС'],
+  ['2017-11-24','contenteditable-placeholder','Плейсхолдер для [contenteditable]','CSS'],
+  ['2017-08-07','how-to-name-variables','Как называть переменные','JavaScript'],
+  ['2017-08-05','smooth-native-scroll','Плавный нативный скролл','JavaScript'],
+  ['2017-07-15','text-decoration-skip','Адекватное подчёркивание ссылок','CSS'],
+  ['2017-04-19','git-default-editor','Связывание текстового редактора с Git','Инструменты'],
+  ['2016-12-08','detect-page-lang-in-css','Определяем язык страницы в CSS','CSS'],
+  ['2016-11-30','remove-duplicates-from-array','Удаляем дубликаты из массива','JavaScript'],
+  ['2016-06-04','logs-in-javascript','Логирование в JavaScript','JavaScript'],
+  ['2016-03-26','lifehack-phone-number','Номер телефона на сайте','JavaScript'],
+  ['2016-03-22','styling-broken-images-user-care-or-not','Оформление незагруженных изображений','CSS'],
+  ['2016-02-01','detect-adblock','Проверка на блокировку рекламы','JavaScript'],
+  ['2016-01-21','scalable-pixel-art','Масштабируемый пиксель-арт','CSS'],
+  ['2016-01-05','fira-code-font','Fira Code: шрифт с лигатурами для кода','Инструменты'],
+  ['2015-12-20','font-display','Управляем поведением font-face в CSS','CSS'],
+  ['2015-12-02','html5-link-prefetch','Preconnect, prefetch, prerender, preload','HTML, сеть и API'],
+  ['2015-11-12','favicons','Продвинутые фавиконки для сайта','HTML, сеть и API'],
+  ['2015-11-01','partisan-refactoring','Партизанский рефакторинг','JavaScript'],
+  ['2015-10-22','margin-align-right','Выравнивание блочного элемента по правому краю','CSS'],
+  ['2015-10-16','11grade','Одиннадцатиклассница, или Баги с длинным текстом','CSS'],
+  ['2015-08-07','restful_api_for_frontender','RESTful API для фронтенд-разработчика','HTML, сеть и API'],
+  ['2015-07-20','good_dev_habits','Проверяй код перед коммитом','Инструменты'],
+  ['2015-06-29','height_transition_css','Анимируем высоту с auto через transition','CSS'],
+  ['2015-06-01','font_smoothing_for_the_developer_and_user_on_mac_os','Сглаживание шрифтов на Mac OS','CSS'],
+  ['2015-05-03','auto_generate_gitignore','Создаём и настраиваем .gitignore','Инструменты'],
+  ['2015-04-22','rem_vs_em','Ещё одна статья про REM vs EM','CSS'],
+  ['2015-04-18','better_box_sizing','Международный день box-sizing','CSS'],
+  ['2015-04-04','typograf','Типограф Лебедева: готовим текст к публикации','Инструменты'],
+];
+const PROJECTS = [
+  ['Pingometr для SwiftBar','Задержка, потери пакетов и стабильность сети в меню-баре макОС.','https://github.com/ymatuhin/swiftbar-pingometer'],
+  ['Какая сейчас неделя?','Подсказывает студентам, чётная сейчас неделя или нет.','https://whataweek.ru/'],
+  ['Lines98','Браузерная головоломка по мотивам классических Lines 98.','https://lines98.ru/'],
+  ['Автопрефиксер онлайн','Вендорные префиксы в CSS прямо в браузере, без Node.js.','https://autoprefixer.github.io/'],
+  ['Решатель замков','Подбирает повороты отмычки для сундуков в Gothic 1 Remake.','https://gothic-lockpick.com/'],
+];
+const WHY = {
+  1: 'Блог. Главная — это сама последняя заметка целиком, а не витрина. Читатель из поиска сразу видит, как здесь пишут. Восьмилетний перерыв не прячу: честная пауза лучше дыры в датах. Ctrl + стрелки листают ленту.',
+  2: 'Бюро. Модульная сетка, два кегля и одна жирная линейка на раздел. Все тридцать заметок видны сразу, годы вынесены на поля. Красный появляется только под курсором.',
+  3: 'Справочник. Большинство приходит из поиска с конкретной задачей, поэтому заметки разложены по темам, а не по датам. Поиск фильтрует на лету, клавиша «/» ставит в него курсор.',
+};
+
+const nb = s => s.replace(/(^|[\s(«])([а-яёА-ЯЁ]{1,2}|[a-z]{1,2}) /g, '$1$2 ');
+const fmt = d => { const [y,m,dd] = d.split('-'); return `${+dd} ${MONTHS[m-1]} ${y}`; };
+const link = (p, inner) => `<a href="${URL_}${p[1]}/">${inner ?? nb(p[2])}</a>`;
+const old = POSTS.filter(p => p[0] < '2018');
+
+// 1. Блог: старые заметки списком заголовков
+document.getElementById('v1-old').innerHTML = old.slice(0, 6).map(p =>
+  `<li><time>${fmt(p[0])}</time>${link(p)}</li>`).join('');
+
+// 2. Бюро: годы на полях
+const years = [...new Set(POSTS.map(p => p[0].slice(0,4)))];
+document.getElementById('v2-years').innerHTML = years.map(y => `<div class="year"><h3>${y}</h3><ol>${
+  POSTS.filter(p => p[0].startsWith(y)).map(p => `<li>${link(p, `<time>${p[0].slice(8)}.${p[0].slice(5,7)}</time><span>${nb(p[2])}${p === POSTS[0] ? ' <span class="new">новое</span>' : ''}</span><small>${p[3]}</small>`)}</li>`).join('')
+}</ol></div>`).join('');
+document.getElementById('v2-proj').innerHTML = PROJECTS.map(([n, s, u]) => `<a href="${u}"><b>${n}</b><span>${nb(s)}</span></a>`).join('');
+
+// 3. Справочник: темы + фильтр
+const topics = ['CSS','JavaScript','Инструменты','HTML, сеть и API','Сервисы и макОС'];
+const tEl = document.getElementById('v3-topics');
+const renderTopics = (q = '') => {
+  const rx = q && new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig');
+  let total = 0;
+  tEl.innerHTML = topics.map(t => {
+    const items = POSTS.filter(p => p[3] === t && (!q || (p[2] + ' ' + p[1] + ' ' + t).toLowerCase().includes(q.toLowerCase())));
+    total += items.length;
+    if (!items.length) return '';
+    return `<section class="topic"><h2 class="sans">${t}<sup>${items.length}</sup></h2><ul>${
+      items.map(p => `<li>${link(p, rx ? nb(p[2]).replace(rx, m => `<mark>${m}</mark>`) : nb(p[2]))}<small class="sans">${p[0].slice(0,4)}</small></li>`).join('')
+    }</ul></section>`;
+  }).join('');
+  document.getElementById('v3-empty').style.display = total ? 'none' : 'block';
+};
+renderTopics();
+document.getElementById('v3-count').textContent = POSTS.length;
+document.getElementById('v3-fresh').innerHTML = POSTS.slice(0, 3).map(p => `<li>${link(p)}<small>${fmt(p[0])}</small></li>`).join('');
+const q = document.getElementById('q');
+q.addEventListener('input', () => renderTopics(q.value.trim()));
+
+// Переключение вариантов: кнопки, клавиши 1–3, адрес #1…#3
+const show = n => {
+  document.querySelectorAll('.v').forEach(el => el.classList.toggle('on', el.id === 'v' + n));
+  document.querySelectorAll('#sw button').forEach(b => b.toggleAttribute('aria-current', b.dataset.v == n));
+  document.getElementById('why').textContent = WHY[n];
+  history.replaceState(null, '', '#' + n);
+};
+document.querySelectorAll('#sw button').forEach(b => b.onclick = () => show(b.dataset.v));
+addEventListener('keydown', e => {
+  if (e.target === q) { if (e.key === 'Escape') { q.value = ''; renderTopics(); q.blur(); } return; }
+  if (e.key === '/' && document.getElementById('v3').classList.contains('on')) { e.preventDefault(); q.focus(); }
+  else if (/^[123]$/.test(e.key) && !e.metaKey && !e.ctrlKey) show(e.key);
+});
+show(/^#[123]$/.test(location.hash) ? location.hash[1] : 1);
+</script>
+</body>
+</html>

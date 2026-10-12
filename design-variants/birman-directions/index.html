@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Юрий Матюхин — три направления</title>
+  <style>
+    :root {
+      --paper: oklch(1 0 none); --ink: oklch(.23 0 none); --muted: oklch(.49 0 none);
+      --blue: oklch(.47 .19 260); --red: oklch(.56 .22 28); --line: oklch(.88 0 none);
+      --gutter: clamp(22px, 5.5vw, 88px); --space: clamp(40px, 5vw, 76px);
+      font-family: Arial, Helvetica, sans-serif; font-synthesis: none;
+      -webkit-font-smoothing: antialiased; overflow-wrap: break-word; text-wrap: pretty;
+      scrollbar-gutter: stable; color: var(--ink); background: var(--paper);
+    }
+    *, *::before, *::after { box-sizing: border-box; min-inline-size: 0; }
+    body { margin: 0; font-size: 17px; line-height: 1.5; }
+    h1, h2, h3, p, ul, figure { margin: 0; }
+    h1, h2, h3 { text-wrap: balance; }
+    ul { padding: 0; list-style: none; }
+    a { color: var(--blue); text-decoration: underline; text-decoration-color: color-mix(in oklch, currentColor 26%, transparent); text-underline-offset: .19em; text-decoration-thickness: 1px; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button, a { touch-action: manipulation; }
+    button:active, a:active { opacity: .65; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; }
+    ::selection { background: oklch(.9 .09 90); color: var(--ink); }
+    [hidden] { display: none !important; }
+    svg { display: block; max-inline-size: 100%; block-size: auto; }
+    time { font-variant-numeric: tabular-nums; }
+    .wrap { max-inline-size: 1440px; margin-inline: auto; padding-inline: var(--gutter); }
+    .switcher { background: oklch(.96 0 none); border-block-end: 1px solid var(--line); }
+    .switcher-inner { min-block-size: 68px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 28px; padding-block: 10px; }
+    .switcher-label { font-size: 12px; color: var(--muted); line-height: 1.3; }
+    .switcher-label strong { display: block; font-size: 14px; color: var(--ink); font-weight: 400; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tab { border: 0; color: var(--muted); background: transparent; padding-block: 10px; padding-inline: 13px; font-size: 14px; border-radius: 5px; min-block-size: 42px; }
+    .tab[aria-selected="true"] { color: var(--ink); background: var(--paper); box-shadow: 0 1px 4px oklch(0 0 none / .12); }
+    .tab-num { margin-inline-end: 7px; color: var(--muted); font-size: 12px; }
+    .switcher-note { margin-inline-start: auto; color: var(--muted); font-size: 12px; }
+    .site-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px 48px; padding-block: 30px; }
+    .brand { color: var(--ink); font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .site-nav { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 25px; font-size: 15px; }
+    .site-nav .current { color: var(--red); text-decoration: none; }
+    .site-head .contact { margin-inline-start: auto; font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13px; }
+    .text-link { display: inline-block; margin-block-start: 20px; font-size: 15px; }
+    .footer { display: flex; flex-wrap: wrap; gap: 12px 28px; padding-block: 34px 42px; margin-block-start: 64px; border-block-start: 1px solid var(--line); font-size: 14px; }
+    .footer .copyright { margin-inline-end: auto; color: var(--muted); }
+    .direction-caption { padding-block: 18px; border-block-start: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    .section-title { font-size: 24px; line-height: 1.2; letter-spacing: -.025em; }
+    .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 22px; margin-block-end: 28px; }
+    .section-heading > a { font-size: 14px; }
+    .personal-intro { padding-block: 44px var(--space); display: flex; flex-wrap: wrap; align-items: end; gap: 28px 70px; }
+    .personal-name { flex: 1 1 400px; }
+    .personal-name h1 { font-size: clamp(52px, 5.6vw, 80px); line-height: .99; letter-spacing: -.065em; font-weight: 700; }
+    .personal-name .role { margin-block-start: 20px; font-size: 21px; }
+    .personal-bio { flex: 1 1 320px; max-inline-size: 450px; padding-block-end: 3px; }
+    .personal-bio p { max-inline-size: 39ch; }
+    .personal-bio .meta { margin-block-start: 14px; max-inline-size: none; }
+    .personal-columns { display: flex; flex-wrap: wrap; gap: 50px clamp(40px, 7vw, 110px); }
+    .personal-notes { flex: 999 1 560px; }
+    .personal-projects { flex: 1 1 265px; }
+    .note-list { display: grid; gap: 30px; }
+    .note { display: grid; grid-template-columns: 65px minmax(0, 1fr); gap: 20px; }
+    .note time { color: var(--muted); font-size: 12px; padding-block-start: 6px; line-height: 1.4; }
+    .note h3 { font-size: 24px; line-height: 1.23; font-weight: 400; letter-spacing: -.025em; }
+    .note p { margin-block-start: 9px; max-inline-size: 48ch; font-size: 16px; line-height: 1.5; }
+    .note .meta { margin-block-start: 8px; font-size: 12px; }
+    .personal-projects > p { margin-block-start: 8px; max-inline-size: 30ch; font-size: 14px; color: var(--muted); }
+    .project { margin-block-start: 26px; }
+    .project h3 { font-size: 19px; font-weight: 400; line-height: 1.3; }
+    .project p { margin-block-start: 6px; font-size: 14px; max-inline-size: 32ch; }
+    .ping-figure { margin-block-end: 14px; padding: 18px; background: oklch(.96 .028 155); border-radius: 8px; }
+    .ping-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: oklch(.36 .07 160); }
+    .ping-label strong { font-size: 23px; font-weight: 400; }
+    .ping-figure svg { inline-size: 100%; margin-block-start: 18px; }
+    .ping-figure figcaption { font-size: 10px; color: oklch(.4 .06 160); margin-block-start: 8px; }
+    .small-projects { display: grid; gap: 23px; margin-block-start: 27px; }
+    .small-projects h3 { font-size: 19px; line-height: 1.3; font-weight: 400; }
+    .small-projects p { margin-block-start: 5px; font-size: 14px; }
+    .personal-topics { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-block-start: 22px; font-size: 14px; }
+    .journal { --blue: oklch(.41 .13 260); --red: oklch(.54 .21 25); }
+    .journal .site-head { padding-block-end: 20px; }
+    .journal .brand { color: var(--red); }
+    .journal-masthead { padding-block: 18px 32px; border-block-end: 2px solid var(--ink); }
+    .journal-masthead h1 { font: 400 clamp(50px, 8.3vw, 118px)/1.05 Georgia, 'Times New Roman', serif; letter-spacing: -.065em; }
+    .journal-deck { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 35px; margin-block-start: 18px; font-size: 15px; }
+    .journal-deck p { max-inline-size: 70ch; }
+    .journal-deck span { color: var(--muted); }
+    .journal-feature { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 55px; padding-block: 36px 44px; }
+    .feature-copy { flex: 1.1 1 390px; }
+    .feature-copy .meta { color: var(--red); margin-block-end: 15px; }
+    .feature-copy h2 { font: 400 clamp(34px, 3.8vw, 53px)/1.08 Georgia, 'Times New Roman', serif; letter-spacing: -.045em; }
+    .feature-copy h2 a { color: var(--ink); text-decoration: none; }
+    .feature-copy p { margin-block-start: 20px; font-size: 18px; line-height: 1.5; max-inline-size: 44ch; }
+    .storage-art { flex: 1 1 360px; background: oklch(.93 .045 265); padding: clamp(22px, 3vw, 40px); border-radius: 3px; }
+    .storage-art > p { color: oklch(.38 .11 270); font-size: 13px; }
+    .storage-art svg { inline-size: 100%; margin-block: 26px 19px; }
+    .storage-art figcaption { font-size: 12px; color: oklch(.43 .07 270); max-inline-size: 37ch; }
+    .journal-lower { display: flex; flex-wrap: wrap; gap: 42px 65px; padding-block-start: 32px; border-block-start: 1px solid var(--line); }
+    .journal-reading { flex: 2 1 580px; }
+    .journal-reading > h2, .journal-workshop > h2 { font-size: 15px; font-weight: 400; color: var(--red); margin-block-end: 23px; }
+    .journal-stories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 28px 34px; }
+    .story h3 { font: 400 27px/1.14 Georgia, 'Times New Roman', serif; letter-spacing: -.025em; }
+    .story h3 a { color: var(--ink); }
+    .story p { margin-block-start: 12px; font-size: 15px; }
+    .story .meta { margin-block-start: 12px; font-size: 12px; }
+    .journal-workshop { flex: 1 1 255px; }
+    .workshop { display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 16px; margin-block-start: 23px; }
+    .workshop h3 { font-size: 17px; font-weight: 400; }
+    .workshop p { font-size: 13px; margin-block-start: 3px; }
+    .project-symbol { display: grid; place-items: center; inline-size: 42px; block-size: 42px; border-radius: 9px; background: oklch(.94 .045 150); color: oklch(.35 .1 150); font-size: 25px; }
+    .project-symbol.week { background: oklch(.96 .07 92); color: oklch(.43 .09 65); font-size: 20px; }
+    .project-symbol.code { background: oklch(.95 .03 270); color: var(--blue); font-size: 18px; }
+    .navigator { --paper: oklch(.987 .007 95); --blue: oklch(.43 .15 255); background: var(--paper); min-block-size: 90svh; }
+    .navigator-layout { display: flex; flex-wrap: wrap; gap: 30px 65px; padding-block-start: 44px; }
+    .navigator-aside { flex: 1 1 180px; }
+    .navigator-main { flex: 999 1 670px; }
+    .navigator-aside .brand { font-size: 24px; line-height: 1.05; letter-spacing: -.05em; display: inline-block; }
+    .navigator-aside .role { margin-block-start: 10px; font-size: 13px; }
+    .aside-links { display: flex; flex-direction: column; align-items: start; gap: 12px; margin-block: 36px; font-size: 16px; }
+    .aside-links .current { color: var(--red); text-decoration: none; }
+    .aside-bio { font-size: 13px; max-inline-size: 23ch; }
+    .aside-bio p + p { margin-block-start: 15px; }
+    .navigator-title { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .navigator-title h1 { font-size: clamp(40px, 4.6vw, 65px); line-height: 1.05; letter-spacing: -.065em; }
+    .navigator-intro { margin-block-start: 16px; max-inline-size: 54ch; }
+    .search { display: flex; align-items: center; gap: 12px; border-block-end: 2px solid var(--ink); margin-block-start: 34px; }
+    .search svg { flex: none; inline-size: 20px; }
+    .search input { border: 0; background: transparent; padding-block: 14px; flex: 1; inline-size: 100%; font-size: 18px; color: var(--ink); border-radius: 0; }
+    .search input::placeholder { color: var(--muted); opacity: 1; }
+    .clear-search { border: 0; background: transparent; color: var(--muted); font-size: 14px; min-block-size: 44px; padding-inline: 8px; }
+    .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; margin-block: 18px 28px; }
+    .filter { background: transparent; border: 0; color: var(--blue); font-size: 14px; min-block-size: 38px; padding-block: 7px; padding-inline: 12px; border-radius: 4px; }
+    .filter[aria-pressed="true"] { background: oklch(.91 .1 92); color: var(--ink); }
+    .result-count { color: var(--muted); font-size: 12px; margin-inline-start: auto; }
+    .index-item { display: grid; grid-template-columns: minmax(0, 1fr) 100px; gap: 8px 24px; padding-block: 17px 18px; border-block-start: 1px solid var(--line); }
+    .index-item h2 { font-size: 20px; font-weight: 400; line-height: 1.25; }
+    .index-item p { font-size: 14px; margin-block-start: 5px; max-inline-size: 62ch; }
+    .index-item time { font-size: 12px; color: var(--muted); text-align: end; padding-block-start: 4px; }
+    .empty { padding-block: 32px; }
+    .empty h2 { font-size: 22px; }
+    .empty p { font-size: 15px; margin-block-start: 8px; }
+    .navigator-projects { margin-block-start: 42px; padding-block: 25px; padding-inline: 28px; background: oklch(.95 .045 92); }
+    .navigator-projects h2 { font-size: 21px; margin-block-end: 18px; }
+    .useful-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 24px; }
+    .useful-links h3 { font-size: 17px; font-weight: 400; }
+    .useful-links p { font-size: 13px; margin-block-start: 4px; }
+    .navigator .footer { margin-block-start: 44px; }
+    .skip { position: absolute; inset-inline-start: 20px; inset-block-start: -100px; padding: 12px; z-index: 2; background: var(--paper); }
+    .skip:focus { inset-block-start: 8px; }
+    @media (hover: hover) and (pointer: fine) {
+      a:hover { color: var(--red); text-decoration-color: currentColor; }
+      .tab:hover { color: var(--ink); background: color-mix(in oklch, var(--paper) 65%, transparent); }
+      .filter:hover { background: oklch(.95 .05 92); color: var(--ink); }
+      .clear-search:hover { color: var(--red); }
+      .feature-copy h2 a:hover, .story h3 a:hover { color: var(--red); }
+    }
+    @media (max-width: 680px) {
+      .switcher-inner { gap: 8px; }
+      .switcher-label { flex-basis: 100%; }
+      .switcher-label strong { display: inline; margin-inline-end: 6px; }
+      .switcher-note { display: none; }
+      .tab { padding-inline: 9px; font-size: 13px; }
+      .site-head { gap: 16px 22px; padding-block: 24px; }
+      .site-head .contact { display: none; }
+      .site-nav { gap: 10px 19px; }
+      .personal-intro { padding-block-start: 25px; }
+      .personal-name h1 { font-size: clamp(48px, 12vw, 70px); }
+      .personal-bio { max-inline-size: none; }
+      .note { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+      .note time br { display: none; }
+      .note h3 { font-size: 23px; }
+      .journal-deck { font-size: 14px; }
+      .journal-feature { gap: 28px; }
+      .navigator-layout { padding-block-start: 26px; }
+      .navigator-aside { display: flex; align-items: center; flex-wrap: wrap; gap: 18px 30px; }
+      .navigator-aside .brand br { display: none; }
+      .navigator-aside .role, .aside-bio { display: none; }
+      .aside-links { flex-direction: row; flex-wrap: wrap; gap: 16px; margin: 0; font-size: 14px; }
+      .index-item { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+      .index-item time { text-align: start; }
+      .result-count { flex-basis: 100%; margin-block-start: 9px; margin-inline-start: 12px; }
+      .navigator-projects { padding-inline: 20px; }
+      .footer { margin-block-start: 42px; }
+    }
+    @media print { .switcher, .direction-caption { display: none; } .wrap { padding-inline: 0; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">К содержимому</a>
+  <header class="switcher">
+    <div class="switcher-inner wrap">
+      <p class="switcher-label"><strong>Три направления</strong>ymatuhin.ru</p>
+      <div class="tabs" role="tablist" aria-label="Вариант дизайна">
+        <button class="tab" id="tab-personal" role="tab" aria-selected="true" aria-controls="personal" tabindex="0" data-view="personal"><span class="tab-num">1</span>Личный сайт</button>
+        <button class="tab" id="tab-journal" role="tab" aria-selected="false" aria-controls="journal" tabindex="-1" data-view="journal"><span class="tab-num">2</span>Журнал</button>
+        <button class="tab" id="tab-navigator" role="tab" aria-selected="false" aria-controls="navigator" tabindex="-1" data-view="navigator"><span class="tab-num">3</span>Навигатор</button>
+      </div>
+      <span class="switcher-note">Один автор. Три способа знакомства.</span>
+    </div>
+  </header>
+  <main id="content">
+    <section id="personal" role="tabpanel" aria-labelledby="tab-personal" tabindex="0">
+      <div class="wrap">
+        <header class="site-head">
+          <a class="brand" href="https://ymatuhin.ru/">ymatuhin.ru</a>
+          <nav class="site-nav" aria-label="Личный сайт"><a class="current" href="#personal-notes">Заметки</a><a href="#personal-projects">Проекты</a><a href="https://ymatuhin.ru/resume/">Резюме</a></nav>
+          <a class="contact" href="mailto:ym@ymatuhin.ru">Написать мне</a>
+        </header>
+        <section class="personal-intro" aria-label="Об авторе">
+          <div class="personal-name"><h1>Юрий<br>Матюхин</h1><p class="role">Фронтендер обыкновенный</p></div>
+          <div class="personal-bio"><p>Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a><br>и <a href="https://burninghut.ru/">Горящей избе</a>. Здесь пишу о коде,<br>полезных инструментах и своих проектах.</p><p class="meta">Живу в Брянской области. Пишу с 2013 года.</p></div>
+        </section>
+        <div class="personal-columns">
+          <section class="personal-notes" id="personal-notes">
+            <div class="section-heading"><h2 class="section-title">Заметки</h2><a href="https://ymatuhin.ru/posts/">Все записи</a><a href="https://ymatuhin.ru/feed.xml">RSS</a></div>
+            <div class="note-list" id="personal-list"></div>
+            <nav class="personal-topics" aria-label="Темы заметок"><a href="https://ymatuhin.ru/tag/css/">CSS</a><a href="https://ymatuhin.ru/tag/javascript/">JavaScript</a><a href="https://ymatuhin.ru/tags/">Все темы</a></nav>
+          </section>
+          <aside class="personal-projects" id="personal-projects">
+            <h2 class="section-title">Сделал и пользуюсь</h2><p>Небольшие вещи, которые решают одну задачу.</p>
+            <article class="project">
+              <figure class="ping-figure"><div class="ping-label"><span>Pingometr</span><strong>● 24 мс</strong></div><svg viewBox="0 0 260 50" role="img" aria-label="Иллюстрация графика задержки сети"><path d="M0 45H260" stroke="oklch(.8 .05 155)" fill="none"/><path d="M0 34L8 32 16 35 24 30 32 33 40 32 48 27 56 30 64 32 72 29 80 31 88 10 96 29 104 28 112 31 120 30 128 34 136 29 144 31 152 27 160 30 168 29 176 17 184 28 192 30 200 27 208 29 216 31 224 29 232 26 240 29 250 27 260 29" fill="none" stroke="oklch(.5 .12 155)" stroke-width="2"/></svg><figcaption>Пример показаний в меню-баре macOS</figcaption></figure>
+              <h3><a href="https://github.com/ymatuhin/swiftbar-pingometer">Pingometr для SwiftBar</a></h3><p>Показывает, как поживает интернет. Работает и через VPN.</p>
+            </article>
+            <div class="small-projects"><article><h3><a href="https://whataweek.ru/">Какая сейчас неделя?</a></h3><p>Чётная или нечётная — для тех, у кого пары по расписанию.</p></article><article><h3><a href="https://autoprefixer.github.io/">Автопрефиксер онлайн</a></h3><p>Вставляете CSS, получаете CSS с нужными префиксами.</p></article></div>
+            <a class="text-link" href="https://ymatuhin.ru/projects/">Ещё проекты</a>
+          </aside>
+        </div>
+        <footer class="footer"><span class="copyright">Юрий Матюхин, 2013–2026</span><a href="https://t.me/ymatuhin">Телеграм</a><a href="https://github.com/ymatuhin">Гитхаб</a><a href="mailto:ym@ymatuhin.ru">Почта</a></footer>
+        <p class="direction-caption">Личный сайт · Знакомство с автором, заметки по датам, проекты рядом.</p>
+      </div>
+    </section>
+    <section class="journal" id="journal" role="tabpanel" aria-labelledby="tab-journal" tabindex="0" hidden>
+      <div class="wrap">
+        <header class="site-head"><a class="brand" href="https://ymatuhin.ru/">Юрий Матюхин</a><nav class="site-nav" aria-label="Журнал"><a class="current" href="#journal-reading">Журнал</a><a href="#journal-projects">Мастерская</a><a href="https://ymatuhin.ru/resume/">Об авторе</a></nav><a class="contact" href="https://ymatuhin.ru/feed.xml">Читать через RSS</a></header>
+        <section class="journal-masthead"><h1>Дело в деталях.</h1><div class="journal-deck"><p>Заметки фронтендера о коде, инструментах и маленьких улучшениях.</p><span>Пишу с 2013 года</span></div></section>
+        <article class="journal-feature">
+          <div class="feature-copy"><p class="meta">15 июня 2026 · JavaScript</p><h2><a href="https://ymatuhin.ru/posts/session-storage-use-cases/">Хороший случай<br>для использования<br>sessionStorage</a></h2><p>Сохранить действие, уйти на авторизацию и вернуться к начатому. История о хранилище, которое наконец пригодилось.</p><a class="text-link" href="https://ymatuhin.ru/posts/session-storage-use-cases/">Читать заметку</a></div>
+          <figure class="storage-art"><p>Всё остаётся в этой вкладке</p><svg viewBox="0 0 440 245" role="img" aria-labelledby="storage-title"><title id="storage-title">Действие сохраняется в sessionStorage перед авторизацией и восстанавливается после возвращения</title><rect x="2" y="2" width="436" height="240" rx="10" fill="oklch(.99 .007 265)" stroke="oklch(.79 .06 265)"/><path d="M2 37H438" stroke="oklch(.79 .06 265)"/><circle cx="20" cy="20" r="4" fill="oklch(.82 .08 25)"/><circle cx="34" cy="20" r="4" fill="oklch(.87 .1 90)"/><circle cx="48" cy="20" r="4" fill="oklch(.8 .08 150)"/><text x="220" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="oklch(.48 .04 265)">ymatuhin.ru</text><rect x="28" y="63" width="146" height="47" rx="5" fill="oklch(.47 .19 265)"/><text x="101" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="white">Сохранить действие</text><path d="M174 86H254" fill="none" stroke="oklch(.48 .15 265)" stroke-width="1.5"/><path d="M248 82L255 86 248 90" fill="none" stroke="oklch(.48 .15 265)" stroke-width="1.5"/><text x="328" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="oklch(.35 .09 265)">Войти в аккаунт</text><path d="M328 110V160Q328 181 307 181H177" fill="none" stroke="oklch(.48 .15 265)" stroke-width="1.5"/><path d="M184 177L177 181 184 185" fill="none" stroke="oklch(.48 .15 265)" stroke-width="1.5"/><text x="101" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="oklch(.35 .09 265)">Продолжить</text><path d="M100 151V122" stroke="oklch(.67 .08 265)" stroke-dasharray="3 4"/><text x="224" y="217" text-anchor="middle" font-family="monospace" font-size="11" fill="oklch(.48 .1 265)">sessionStorage</text></svg><figcaption>Отложенное действие живёт в сессии и не мешает другим вкладкам.</figcaption></figure>
+        </article>
+        <div class="journal-lower">
+          <section class="journal-reading" id="journal-reading"><h2>Ещё почитать</h2><div class="journal-stories" id="journal-list"></div><a class="text-link" href="https://ymatuhin.ru/posts/">Все заметки</a></section>
+          <aside class="journal-workshop" id="journal-projects"><h2>В мастерской</h2><article class="workshop"><span class="project-symbol" aria-hidden="true">⌁</span><div><h3><a href="https://github.com/ymatuhin/swiftbar-pingometer">Pingometr</a></h3><p>Стабильность сети в меню-баре.</p></div></article><article class="workshop"><span class="project-symbol week" aria-hidden="true">ч/н</span><div><h3><a href="https://whataweek.ru/">Какая сейчас неделя?</a></h3><p>Помощник для студента.</p></div></article><article class="workshop"><span class="project-symbol code" aria-hidden="true">{ }</span><div><h3><a href="https://autoprefixer.github.io/">Автопрефиксер</a></h3><p>CSS с префиксами, онлайн.</p></div></article></aside>
+        </div>
+        <footer class="footer"><span class="copyright">Сделал Юрий Матюхин</span><a href="https://t.me/ymatuhin">Телеграм</a><a href="mailto:ym@ymatuhin.ru">Написать автору</a><a href="https://ymatuhin.ru/feed.xml">RSS</a></footer>
+        <p class="direction-caption">Журнал · Одна главная история, спокойное чтение, инструменты в мастерской.</p>
+      </div>
+    </section>
+    <section class="navigator" id="navigator" role="tabpanel" aria-labelledby="tab-navigator" tabindex="0" hidden>
+      <div class="wrap">
+        <div class="navigator-layout">
+          <aside class="navigator-aside"><div><a class="brand" href="https://ymatuhin.ru/">Юрий<br> Матюхин</a><p class="role">Фронтендер обыкновенный</p></div><nav class="aside-links" aria-label="Навигатор"><a class="current" href="#navigator-search">Заметки</a><a href="#navigator-projects">Инструменты</a><a href="https://ymatuhin.ru/resume/">Резюме</a></nav><div class="aside-bio"><p>Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru/">Горящей избе</a>.</p><p>Собираю здесь то, что пригодилось в работе.</p><p><a href="https://t.me/ymatuhin">Телеграм</a><br><a href="https://github.com/ymatuhin">Гитхаб</a><br><a href="mailto:ym@ymatuhin.ru">Почта</a></p></div></aside>
+          <div class="navigator-main"><div class="navigator-title"><h1>Найти полезное.</h1><a href="https://ymatuhin.ru/feed.xml" class="meta">RSS</a></div><p class="navigator-intro">Код, приёмы и инструменты. Всё, к чему хочется вернуться, когда снова понадобится.</p>
+            <form class="search" id="navigator-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15 15L21 21" stroke="currentColor" stroke-width="1.7"/></svg><input id="search-input" type="search" aria-label="Поиск по подборке заметок" placeholder="Например, переменные или CSS" autocomplete="off"><button class="clear-search" type="button" id="clear-search" hidden>Сбросить</button></form>
+            <div class="filters" aria-label="Фильтр по теме"><button class="filter" type="button" aria-pressed="true" data-filter="all">Все темы</button><button class="filter" type="button" aria-pressed="false" data-filter="css">CSS</button><button class="filter" type="button" aria-pressed="false" data-filter="javascript">JavaScript</button><button class="filter" type="button" aria-pressed="false" data-filter="tools">Инструменты</button><span class="result-count" id="result-count" role="status" aria-live="polite"></span></div>
+            <div id="index-list"></div><div class="empty" id="empty" hidden><h2>Такой заметки в подборке нет</h2><p>Попробуйте другое слово или выберите «Все темы».</p><a class="text-link" href="https://ymatuhin.ru/posts/">Посмотреть полный архив сайта</a></div>
+            <a class="text-link" href="https://ymatuhin.ru/posts/">Полный архив заметок</a>
+            <section class="navigator-projects" id="navigator-projects"><h2>Можно просто пользоваться</h2><div class="useful-links"><article><h3><a href="https://autoprefixer.github.io/">Автопрефиксер</a></h3><p>Добавить префиксы в CSS.</p></article><article><h3><a href="https://whataweek.ru/">Чётная неделя?</a></h3><p>Свериться с расписанием.</p></article><article><h3><a href="https://lines98.ru/">Lines98</a></h3><p>Немного отвлечься.</p></article></div></section>
+          </div>
+        </div>
+        <footer class="footer"><span class="copyright">Юрий Матюхин, 2013–2026</span><a href="https://ymatuhin.ru/posts/">Архив</a><a href="mailto:ym@ymatuhin.ru">Нашли ошибку?</a></footer>
+        <p class="direction-caption">Навигатор · Тематический указатель, поиск по подборке, быстрый доступ к инструментам.</p>
+      </div>
+    </section>
+  </main>
+  <noscript><p class="wrap">Для переключения вариантов и поиска нужен JavaScript. <a href="https://ymatuhin.ru/posts/">Открыть заметки на сайте</a>.</p></noscript>
+  <script>
+    const posts = [
+      { title: 'Хороший случай для использования sessionStorage', slug: 'session-storage-use-cases', date: '2026-06-15', short: '15 июн.', year: '2026', description: 'Как сохранить отложенное действие перед авторизацией и продолжить после возвращения.', category: 'javascript', label: 'JavaScript' },
+      { title: 'Плагин Pingometr для SwiftBar', slug: 'pingometr-swiftbar', date: '2026-02-21', short: '21 фев.', year: '2026', description: 'Маленький плагин для macOS: задержка, потери пакетов и стабильность сети. Работает под VPN.', category: 'tools', label: 'macOS, инструменты' },
+      { title: 'Плейсхолдер для contenteditable', slug: 'contenteditable-placeholder', date: '2017-11-24', short: '24 нояб.', year: '2017', description: 'Подсказка в редактируемом элементе с помощью нескольких строк CSS.', category: 'css', label: 'CSS' },
+      { title: 'Как называть переменные', slug: 'how-to-name-variables', date: '2017-08-07', short: '7 авг.', year: '2017', description: 'Чтобы переменные, функции и методы легко читались и понимались.', category: 'javascript', label: 'JavaScript, стиль кода' },
+      { title: 'Плавный, нативный скролл', slug: 'smooth-native-scroll', date: '2017-08-05', short: '5 авг.', year: '2017', description: 'Прокрутка внутри страницы средствами браузера, без дополнительных библиотек.', category: 'javascript', label: 'JavaScript, CSS', extra: 'css' }
+    ];
+    const url = post => `https://ymatuhin.ru/posts/${post.slug}/`;
+    document.getElementById('personal-list').innerHTML = posts.slice(0, 4).map(post => `<article class="note"><time datetime="${post.date}">${post.short}<br> ${post.year}</time><div><h3><a href="${url(post)}">${post.title}</a></h3><p>${post.description}</p><p class="meta">${post.label}</p></div></article>`).join('');
+    document.getElementById('journal-list').innerHTML = [posts[3], posts[4]].map(post => `<article class="story"><h3><a href="${url(post)}">${post.title}</a></h3><p>${post.description}</p><p class="meta">${post.label}</p></article>`).join('');
+    document.getElementById('index-list').innerHTML = posts.map(post => `<article class="index-item" data-category="${post.category} ${post.extra || ''}"><div><h2><a href="${url(post)}">${post.title}</a></h2><p>${post.description}</p></div><time datetime="${post.date}">${post.short} ${post.year}</time></article>`).join('');
+
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+    function showView(view, updateHash = true) {
+      if (!panels.some(panel => panel.id === view)) return;
+      panels.forEach(panel => { panel.hidden = panel.id !== view; });
+      tabs.forEach(tab => { const selected = tab.dataset.view === view; tab.setAttribute('aria-selected', String(selected)); tab.tabIndex = selected ? 0 : -1; });
+      if (updateHash) history.replaceState(null, '', `#${view}`);
+      document.title = `Юрий Матюхин — ${tabs.find(tab => tab.dataset.view === view).textContent.slice(1).trim()}`;
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => showView(tab.dataset.view));
+      tab.addEventListener('keydown', event => {
+        const keys = ['ArrowRight', 'ArrowLeft', 'Home', 'End'];
+        if (!keys.includes(event.key)) return;
+        event.preventDefault();
+        const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[next].focus(); showView(tabs[next].dataset.view);
+      });
+    });
+    function viewFromHash() {
+      const target = document.getElementById(location.hash.slice(1));
+      const panel = target?.closest('[role="tabpanel"]');
+      if (panel) showView(panel.id, false);
+      else if (!location.hash) showView('personal', false);
+    }
+    window.addEventListener('hashchange', viewFromHash);
+    viewFromHash();
+
+    const input = document.getElementById('search-input');
+    const clearButton = document.getElementById('clear-search');
+    const filters = [...document.querySelectorAll('[data-filter]')];
+    let category = 'all';
+    const normalize = text => text.toLocaleLowerCase('ru').replaceAll('ё', 'е');
+    function filterPosts() {
+      const query = normalize(input.value.trim());
+      let count = 0;
+      document.querySelectorAll('.index-item').forEach((item, index) => {
+        const post = posts[index];
+        const matches = (category === 'all' || item.dataset.category.split(' ').includes(category)) && normalize(`${post.title} ${post.description} ${post.label}`).includes(query);
+        item.hidden = !matches;
+        if (matches) count++;
+      });
+      const word = count === 1 ? 'заметка' : count > 1 && count < 5 ? 'заметки' : 'заметок';
+      document.getElementById('result-count').textContent = `${count} ${word} в подборке`;
+      document.getElementById('empty').hidden = count !== 0;
+      clearButton.hidden = !input.value && category === 'all';
+    }
+    filters.forEach(button => button.addEventListener('click', () => {
+      category = button.dataset.filter;
+      filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+      filterPosts();
+    }));
+    input.addEventListener('input', filterPosts);
+    document.getElementById('navigator-search').addEventListener('submit', event => event.preventDefault());
+    clearButton.addEventListener('click', () => { input.value = ''; category = 'all'; filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === 'all'))); filterPosts(); input.focus(); });
+    filterPosts();
+  </script>
+</body>
+</html>

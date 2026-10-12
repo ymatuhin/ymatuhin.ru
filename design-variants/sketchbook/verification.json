@@ -1,0 +1,216 @@
+{
+  "views": [
+    {
+      "file": "index",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "index",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "posts",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "posts",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "posts",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "posts",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "posts",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "post",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "post",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "post",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "post",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "post",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "about",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "about",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "about",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "about",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "about",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "contact",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "contact",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "contact",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "contact",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "contact",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "404",
+      "width": 1440,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "404",
+      "width": 1024,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "404",
+      "width": 768,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "404",
+      "width": 390,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    },
+    {
+      "file": "404",
+      "width": 320,
+      "overflow": false,
+      "images": true,
+      "anchors": true
+    }
+  ],
+  "interactions": "Filters, search, empty state, category URL, article navigation, code and link clipboard, gallery deep link, no-JS content.",
+  "errors": []
+}

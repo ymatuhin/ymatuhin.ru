@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хороший случай для использования sessionStorage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header class="top">
+  <a class="me" href="index.html"><img src="../home-directions/portrait.jpg" alt=""><b>Юрий Матюхин</b></a>
+  <nav>
+    <a href="index.html" class="current">Заметки</a>
+    <a href="#">Проекты</a>
+    <a href="#">Обо мне</a>
+  </nav>
+  <nav class="aside"><a href="https://t.me/ymatuhin">Телеграм</a><a href="#">EN</a></nav>
+</header>
+<main class="wrap">
+  <nav class="pager">
+    <a href="post.html">← § 91</a>
+    <span></span>
+  </nav>
+  <article class="post">
+    <p class="num">§ 92</p>
+    <h1>Хороший случай для использования sessionStorage</h1>
+    <time>15 июня 2026</time>
+    <div class="text"><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше. Но сегодня я нашёл ему хорошее применение.</p>
+<figure><img src="session-storage-use-cases.png" alt=""></figure>
+<h2>Отложенное действие после авторизации через редирект</h2>
+<p>У меня была авторизация через попап с открытием новой вкладки и отправкой токенов через postMessage. К сожалению, этот способ плохо работает внутри телеграма и в других подобных случаях. Не говоря уже о случае, когда вкладка просто не открывается. Но это было удобно, можно было отложить действие до момента авторизации и продолжить его после.</p>
+<p>Сейчас нужно переходить на авторизацию через редирект, и тут такой кейс провернуть уже сложнее. Нужно где-то хранить действие, чтобы вернуться к нему после успешной авторизации. И тут отлично подойдёт именно <code>sessionStorage</code>. Нам не нужно, чтобы это утекало в другие вкладки, и в целом не нужно хранить это действие: оно актуально только внутри текущей сессии.</p>
+<pre><code class="language-js">// Перед редиректом на авторизацию
+sessionStorage.setItem('pendingAction', JSON.stringify({ type: 'subscribe', id: 42 }))
+
+// После успешной авторизации
+const action = JSON.parse(sessionStorage.getItem('pendingAction') ?? 'null')
+sessionStorage.removeItem('pendingAction')
+if (action) handleAction(action);
+</code></pre>
+<p>В целом localStorage здесь тоже сработал бы, но потребовал бы следить за устаревшими данными и пересечением между вкладками.</p>
+</div>
+  </article>
+
+  <section class="respond">
+    <button type="button" class="useful">Было полезно</button>
+    <p>Есть что добавить или возразить — <a href="#">ответьте в Телеграме</a> или <a href="mailto:ym@ymatuhin.ru">напишите на почту</a>. Отвечаю на всё.</p>
+  </section>
+
+  <section class="related">
+    <h2>Ещё о разработке</h2>
+    <ul><li class="dev"><span class="num">§ 91.</span> <a href="post.html">Claude AI убрал проверку телефона при регистрации</a></li><li class="dev"><span class="num">§ 89.</span> <a href="post.html">Код. Плейсхолдер для [contenteditable]</a></li><li class="dev"><span class="num">§ 88.</span> <a href="post.html">Как называть переменные</a></li><li class="dev"><span class="num">§ 87.</span> <a href="post.html">Плавный, нативный скролл</a></li></ul>
+  </section>
+</main>
+<div class="wrap">
+<footer class="bottom">
+  <p>Пишите: <a href="mailto:ym@ymatuhin.ru">ym@ymatuhin.ru</a>, <a href="https://t.me/ymatuhin">Телеграм</a>, <a href="https://github.com/ymatuhin">Гитхаб</a>. Новые заметки — по <a href="#">RSS</a>.</p>
+  <p class="muted">© 2015–2026 Юрий Матюхин</p>
+</footer></div>
+</body>
+</html>

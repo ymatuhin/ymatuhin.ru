@@ -1,0 +1,385 @@
+<!doctype html>
+<!-- Композиции главной с потоком коротких записей. Палитра и шрифт взяты из варианта S (home-prototype),
+     меняется только раскладка. ?v=feed|band|split|aside. Короткие записи — примеры, формы ничего не отправляют. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Юрий Матюхин — поток, варианты композиции</title>
+  <style>
+    :root {
+      --hue: 240;
+      --paper: oklch(100% 0 none);
+      --ink: oklch(27% .025 var(--hue));
+      --muted: oklch(50% .032 var(--hue));
+      --accent: oklch(50% .135 var(--hue));
+      --line: color-mix(in oklch, var(--accent) 18%, var(--paper));
+      --wash: color-mix(in oklch, var(--accent) 7%, var(--paper));
+      --gutter: clamp(1.25rem, .5rem + 3vw, 3.5rem);
+      --gap: clamp(2rem, 1rem + 3vw, 4.5rem);
+      --section: clamp(2.5rem, 1.75rem + 2.5vw, 4.5rem);
+      --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-synthesis: none;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+      scrollbar-gutter: stable;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    *, *::before, *::after { box-sizing: border-box; min-inline-size: 0; }
+    body { margin: 0; padding-block-end: 6rem; }
+    h1, h2, h3, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    h1, h2, h3 { text-wrap: balance; line-height: 1.2; }
+    a { color: inherit; text-decoration: none; text-underline-offset: .2em; }
+    button, input { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    img { display: block; max-inline-size: 100%; }
+    code { font-family: var(--mono); font-size: .875em; overflow-wrap: anywhere; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+    [hidden] { display: none !important; }
+
+    .wrap { inline-size: min(100% - 2 * var(--gutter), var(--max, 72rem)); margin-inline: auto; }
+    .muted { color: var(--muted); }
+    .link { color: var(--accent); }
+
+    /* Автор */
+    .portrait { inline-size: var(--portrait, 88px); aspect-ratio: 88 / 104; object-fit: cover; object-position: 50% 40%; border-radius: 50% 50% 39% 39% / 42% 42% 33% 33%; filter: grayscale(1); }
+    .name { font-size: var(--name, clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem)); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; }
+    .bio { font-size: .9375rem; color: var(--muted); max-inline-size: 34rem; }
+    .bio a { color: var(--ink); }
+    .nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; font-size: .9375rem; }
+    .nav a { display: inline-flex; align-items: center; min-block-size: 2.5rem; }
+    .nav [aria-current] { color: var(--accent); font-weight: 600; }
+    .contacts { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .875rem; }
+    .contacts a { display: inline-flex; align-items: center; min-block-size: 2rem; color: var(--accent); }
+
+    /* Заголовки разделов */
+    .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; margin-block-end: 1.25rem; }
+    .head h2 { font-size: 1.375rem; font-weight: 650; letter-spacing: -.03em; }
+    .head p { font-size: .875rem; color: var(--muted); }
+    .head .end { margin-inline-start: auto; font-size: .875rem; color: var(--accent); }
+
+    /* Фильтры */
+    .filters { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; margin-block-end: .5rem; font-size: .875rem; }
+    .filters button { min-block-size: 2.25rem; padding-inline: .75rem; border: 0; border-radius: 8px; background: none; color: var(--muted); }
+    .filters button[aria-pressed="true"] { background: var(--wash); color: var(--accent); font-weight: 600; }
+    .filters button:active { background: var(--line); }
+    .search { margin-inline-start: auto; inline-size: min(100%, 12rem); min-block-size: 2.25rem; padding-inline: .75rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-size: .875rem; }
+    .search::placeholder { color: var(--muted); }
+
+    /* Заметка */
+    .note { padding-block: 1.5rem; border-block-start: 1px solid var(--line); }
+    .note-meta, .short-meta { display: flex; flex-wrap: wrap; gap: .25rem .875rem; font-size: .8125rem; color: var(--muted); }
+    .note-meta time, .short-meta time { font-variant-numeric: tabular-nums; }
+    .note h3 { margin-block: .375rem .5rem; font-size: clamp(1.1875rem, 1.05rem + .45vw, 1.4375rem); font-weight: 650; letter-spacing: -.025em; }
+    .note p { color: var(--muted); max-inline-size: 38rem; }
+    .empty { padding-block: 1.5rem; color: var(--muted); }
+    .more { display: inline-flex; align-items: center; min-block-size: 2.75rem; margin-block-start: .75rem; color: var(--accent); font-weight: 600; }
+
+    /* Короткая запись */
+    .short-meta b { color: var(--ink); font-weight: 600; }
+    .short-meta img { inline-size: 1.75rem; block-size: 1.75rem; border-radius: 50%; object-fit: cover; object-position: 50% 35%; filter: grayscale(1); }
+    .short-text { margin-block-start: .625rem; font-size: var(--short-size, 1rem); }
+    .short-text p + p { margin-block-start: .625em; }
+    .short-context { display: block; margin-block-start: .625rem; font-size: .8125rem; color: var(--muted); }
+    .short-context a { color: var(--accent); }
+    .short-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; margin-block-start: .5rem; font-size: .8125rem; }
+    .short-actions :is(button, a) { display: inline-flex; align-items: center; min-block-size: 2.25rem; padding: 0; border: 0; background: none; color: var(--muted); }
+    .short-actions button[aria-pressed="true"] { color: var(--accent); font-weight: 600; }
+    .short-actions :is(button, a):active { color: var(--ink); }
+
+    /* Проекты */
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--project-min, 15rem)), 1fr)); gap: 1.5rem var(--gap); }
+    .projects h3 { font-size: 1rem; font-weight: 600; }
+    .projects p { margin-block-start: .25rem; font-size: .875rem; color: var(--muted); }
+
+    .footer { margin-block-start: var(--section); padding-block: 1.5rem; border-block-start: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .8125rem; color: var(--muted); }
+    .footer a { margin-inline-start: auto; color: var(--accent); }
+
+    @media (hover: hover) and (pointer: fine) {
+      :is(.note h3, .projects h3) a:hover, .bio a:hover, .nav a:hover, .short-context a:hover { color: var(--accent); }
+      :is(.contacts, .head .end, .more, .footer) a:hover, .short-actions :is(button, a):hover, .short-context a:hover { text-decoration: underline; }
+      .filters button:hover { color: var(--ink); }
+    }
+
+    /* ---------- 1. Одна лента ---------- */
+    [data-v="feed"] { --max: 42rem; --short-size: 1.0625rem; }
+    [data-v="feed"] .top { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1.25rem; align-items: center; padding-block: var(--section) 1.5rem; }
+    [data-v="feed"] .top .portrait { --portrait: clamp(4rem, 3rem + 3vw, 5.5rem); grid-row: span 2; }
+    [data-v="feed"] .top .bio { margin-block-start: .5rem; }
+    [data-v="feed"] .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-block: .25rem; border-block: 1px solid var(--line); }
+    [data-v="feed"] .stream-list { margin-block-start: 1.5rem; }
+    [data-v="feed"] .short { margin-block: 1rem; padding: 1.25rem 1.375rem .5rem; border-radius: 16px; background: var(--wash); }
+    [data-v="feed"] .short + .note { border-block-start: 0; }
+    [data-v="feed"] .projects-block { margin-block-start: var(--section); }
+    [data-v="feed"] .projects { --project-min: 16rem; }
+
+    /* ---------- 2. Поток сверху ---------- */
+    [data-v="band"] { --max: 72rem; }
+    [data-v="band"] .top { display: flex; flex-wrap: wrap; align-items: end; gap: 1.5rem var(--gap); padding-block: var(--section) 2.5rem; }
+    [data-v="band"] .who { display: flex; align-items: center; gap: 1.25rem; flex: 1 1 28rem; }
+    [data-v="band"] .who .bio { margin-block-start: .375rem; }
+    [data-v="band"] .stream-band { background: var(--wash); padding-block: 2rem 1.25rem; }
+    [data-v="band"] .stream-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--gap); }
+    [data-v="band"] .short { display: flex; flex-direction: column; }
+    [data-v="band"] .short-actions { margin-block-start: auto; padding-block-start: .5rem; }
+    [data-v="band"] .main { display: flex; flex-wrap: wrap; gap: var(--section) var(--gap); padding-block-start: var(--section); }
+    [data-v="band"] .notes-block { flex: 999 1 34rem; }
+    [data-v="band"] .projects-block { flex: 1 1 16rem; }
+    [data-v="band"] .projects { --project-min: 100%; gap: 1.25rem; }
+    [data-v="band"] .note { display: grid; grid-template-columns: 9rem minmax(0, 1fr); column-gap: 1.5rem; }
+    [data-v="band"] .note > * { grid-column: 2; }
+    [data-v="band"] .note-meta { grid-column: 1; grid-row: 1 / span 2; flex-direction: column; gap: .125rem; padding-block-start: .3rem; }
+    [data-v="band"] .note h3 { margin-block-start: 0; }
+    @media (width < 48rem) {
+      [data-v="band"] .stream-row { grid-auto-columns: 82%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); padding-block-end: .75rem; }
+      [data-v="band"] .stream-row > * { scroll-snap-align: start; }
+      [data-v="band"] .note { display: block; }
+      [data-v="band"] .note-meta { flex-direction: row; gap: .25rem .875rem; padding: 0; }
+      [data-v="band"] .note h3 { margin-block-start: .375rem; }
+    }
+
+    /* ---------- 3. Две колонки ---------- */
+    [data-v="split"] { --max: 70rem; }
+    [data-v="split"] .top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: center; padding-block: var(--section) 2rem; }
+    [data-v="split"] .top .bio { margin-block-start: .375rem; }
+    [data-v="split"] .top .nav { align-self: start; }
+    [data-v="split"] .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem); column-gap: var(--gap); align-items: start; }
+    [data-v="split"] .stream-col { margin-inline-start: calc(var(--gap) / -2); padding-inline-start: calc(var(--gap) / 2); border-inline-start: 1px solid var(--line); }
+    [data-v="split"] .stream-col .head { margin-block-end: .5rem; }
+    [data-v="split"] .short { padding-block: 1.25rem .5rem; border-block-start: 1px solid var(--line); }
+    [data-v="split"] .short-text { font-size: .9375rem; }
+    [data-v="split"] .projects-block { margin-block-start: var(--section); }
+    @media (width < 52rem) {
+      [data-v="split"] .top { grid-template-columns: auto minmax(0, 1fr); }
+      [data-v="split"] .top .nav { grid-column: 1 / -1; margin-block-start: 1rem; }
+      [data-v="split"] .cols { grid-template-columns: minmax(0, 1fr); row-gap: var(--section); }
+      [data-v="split"] .stream-col { margin: 0; padding: 0; border: 0; }
+    }
+
+    /* ---------- 4. Последнее у автора ---------- */
+    [data-v="aside"] { --max: 68rem; }
+    [data-v="aside"] .cols { display: grid; grid-template-columns: minmax(15rem, 18rem) minmax(0, 44rem); column-gap: var(--gap); padding-block-start: var(--section); }
+    [data-v="aside"] .side { align-self: start; display: grid; gap: 1rem; }
+    [data-v="aside"] .side .nav { flex-direction: column; gap: 0; margin-block-start: .5rem; }
+    [data-v="aside"] .side .nav a { min-block-size: 2.25rem; }
+    [data-v="aside"] .now { margin-block-start: 1rem; padding: 1.125rem 1.25rem .375rem; border-radius: 16px; background: var(--wash); }
+    [data-v="aside"] .now h2 { margin-block-end: .5rem; font-size: .9375rem; font-weight: 650; }
+    [data-v="aside"] .now .short { padding: 0; border: 0; }
+    [data-v="aside"] .now .short-meta img, [data-v="aside"] .now .short-meta b { display: none; }
+    [data-v="aside"] .now .short-text { font-size: .9375rem; }
+    [data-v="aside"] .now .all { display: inline-flex; align-items: center; min-block-size: 2.25rem; font-size: .8125rem; color: var(--accent); font-weight: 600; }
+    [data-v="aside"] .stream-block, [data-v="aside"] .projects-block { margin-block-start: var(--section); }
+    [data-v="aside"] .short { padding-block: 1.25rem .5rem; border-block-start: 1px solid var(--line); --short-size: 1.0625rem; }
+    @media (width < 52rem) {
+      [data-v="aside"] .cols { grid-template-columns: minmax(0, 1fr); row-gap: var(--section); }
+      [data-v="aside"] .side { grid-template-columns: auto minmax(0, 1fr); column-gap: 1.25rem; align-items: center; }
+      [data-v="aside"] .side > :not(.portrait, .name) { grid-column: 1 / -1; }
+      [data-v="aside"] .side .portrait { --portrait: 4.5rem; }
+      [data-v="aside"] .side .nav { flex-direction: row; gap: 0 1.25rem; }
+    }
+
+    /* Переключатель макета */
+    .switch { position: fixed; inset-block-end: 1rem; inset-inline: 0; margin-inline: auto; inline-size: max-content; max-inline-size: calc(100% - 2rem); display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem; padding: .375rem; border-radius: 14px; background: oklch(22% .02 var(--hue)); box-shadow: 0 8px 24px oklch(0% 0 none / .18); font-size: .8125rem; }
+    .switch a { display: inline-flex; align-items: center; min-block-size: 2.25rem; padding-inline: .875rem; border-radius: 9px; color: oklch(85% .02 var(--hue)); }
+    .switch [aria-current] { background: oklch(100% 0 none); color: oklch(22% .02 var(--hue)); font-weight: 600; }
+    .switch a:active { background: oklch(35% .03 var(--hue)); }
+    @media (hover: hover) and (pointer: fine) { .switch a:not([aria-current]):hover { color: oklch(100% 0 none); } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <nav class="switch" aria-label="Варианты макета" id="switch"></nav>
+  <script>
+    const POSTS = [["2026-06-15","session-storage-use-cases","Хороший случай для использования sessionStorage","dev","Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше."],["2026-02-26","claude-ai-easier-to-sign-up","Claude AI убрал проверку телефона при регистрации","dev","Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ."],["2026-02-21","pingometr-swiftbar","Плагин Pingometr для SwiftBar (macOS)","tools","Мой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN."],["2017-11-24","contenteditable-placeholder","Код. Плейсхолдер для [contenteditable]","dev","Я уже сильно привык к атрибуту placeholder и немного грустил, зная, что contenteditable не работает с placeholder. Но, чутка погуглив, я нашел…"],["2017-08-07","how-to-name-variables","Как называть переменные","dev","Для меня основной критерий хорошего кода — его читаемость. Поэтому важно, чтобы переменные, функции и методы легко читались и понимались."],["2017-08-05","smooth-native-scroll","Плавный, нативный скролл","dev","О нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который…"],["2017-07-15","text-decoration-skip","Адекватное подчеркивание ссылок","dev","Стандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза."],["2017-04-19","git-default-editor","Связывание текстового редактора с Git","tools","При редактировании сообщений коммита Git по умолчанию открывает Vim. Для тех, кто с ним не знаком, это может стать серьезной проблемой. Хорошо, что…"],["2017-03-15","migrate-to-vs-studio-code","Миграция на Visual Studio Code","tools","Уже 2 недели я использую Visual Studio Code для работы. Он пришел на замену моему любимому атому."],["2016-12-10","javascript-30","Челлендж JavaScript30","dev","Вы закончили пару курсов и прочитали пару книг о JavaScript, но еще не чувствуете себя уверенно? Wes Bos советует делать проекты и не останавливаться."],["2016-12-08","detect-page-lang-in-css","Определяем язык страницы в CSS","dev","Для многоязычных сайтов часто нужно переопределить стили блоков для определенной локали. Раньше я добавлял класс с названием языка тегу body или…"],["2016-11-30","remove-duplicates-from-array","Код. Удаляем дубликаты из массива","dev","Короткая заметка по теме «Код. Удаляем дубликаты из массива» с основными выводами."],["2016-11-29","jquery-width","jQuery.width без округления","dev","Я обнаружил, что jQuery.width округляет значения. Из-за этого у меня была проблема в 1px при некоторых разрешениях."],["2016-11-03","amp","Accelerated Mobile Pages","dev","Последнюю неделю я переделывал блог с использованием Google Accelerated Mobile Pages Project (далее АМП). И теперь готов рассказать вам об этом…"],["2016-06-04","logs-in-javascript","Логирование в JavaScript","dev","Логирование — незаменимый инструмент в отладке JS-кода. Оставьте логи в критических местах, и при возникновении ошибки вы сможете посмотреть, что…"],["2016-03-28","blocking-incoming-calls-on-your-iphone","Лайфхак. Блокировка входящих без дисконнектов на iPhone","misc","У меня мобильный оператор YOTA с безлимитным 4G-интернетом, который я раздаю себе на Mac. Я писал об этом в статье «Как снять ограничения Yota на…"],["2016-03-26","lifehack-phone-number","Лайфхак. Номер телефона на сайте","dev","Простой способ показывать номер телефона на сайте только в рабочие часы. Решение помогает сократить ночные звонки клиентам без сложной интеграции и…"],["2016-03-22","styling-broken-images-user-care-or-not","За и против. Оформление незагруженных изображений.","dev","Разбор подходов к оформлению незагруженных изображений и их реальной пользы для интерфейса. Сравниваю аргументы «за» и «против» и показываю, на чем…"],["2016-03-21","migrate-to-jekyll-3","Обновляемся до Jekyll v3.x","tools","Релиз третьей версии генератора статических сайтов Jekyll прошел 27 октября 2015 года. А 1 февраля 2016 года GitHub Pages официально поддерживают…"],["2016-02-08","flux-challenge","На чем тестировать JavaScript-фреймворки","dev","Вы увидели новый фреймворк, который, конечно, в миллион раз лучше текущего. Заманчиво, но использовать его в боевом проекте еще рано. А что тогда…"],["2016-02-01","detect-adblock","Проверка на блокировку рекламы, или «Пожалуйста, отключите AdBlock»","dev","Сравнить блокировщики можно на сайте с рекламой. На рекламе зарабатывают популярные интернет-ресурсы, такие как Хабрахабр, Лайфхакер и множество…"],["2016-01-30","read-on-weekend-3","Что почитать фронтендеру на выходных — 3","dev","Горячие новости 🔥 — Sublime Text жив! И хорошее видео Андрея Листочкина с KharkivJS — Как не гнаться за технологиями и начать жить."],["2016-01-22","read-on-weekend-2","Что почитать фронтендеру на выходных — 2","dev","Подборка для фронтендера: JSMentor, чек-лист оптимизации скорости загрузки, Redux по-русски, размеры картинок для соцсетей, Nativefier и другие…"],["2016-01-21","scalable-pixel-art","Масштабируемый пиксель-арт","dev","Только взгляните на этот предмет искусства выше. Восьмибитная ностальгия, красота и простота."],["2016-01-20","emoji-fallback","Фоллбэчим Emoji","dev","Показываю, как проверять поддержку emoji и подключать fallback для разных платформ. Так смайлы отображаются предсказуемо и не ломают дизайн на старых…"],["2016-01-09","read-on-weekend","Что почитать фронтендеру на выходных — 1","dev","Я читал на этой неделе Оруэлла — 1984. Давно собирался и вот, к Новому году, приобрел себе книженцию и прочитал."],["2016-01-05","fira-code-font","Fira Code: шрифт с лигатурами для кода","tools","В языках программирования много составных операторов, таких как :=, >=, <=, ===, !==. Это одна логическая единица, но она занимает 2 или 3 символа."],["2015-12-20","font-display","Управляем поведением font-face в CSS","dev","Когда вы загружаете шрифт через font-face, браузер решает, что отобразить, пока шрифт загружается. Браузеры ждут некоторое время перед тем, как…"],["2015-12-02","html5-link-prefetch","Ускоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…","dev","Сегодня мы рассмотрим «HTML5 Link Prefetch», а именно dns-prefetch, prefetch, preconnect, subresource, prerender и еще неработающий preload."],["2015-11-14","mac-os-confirm-from-keyboard","Подтверждение диалогов через клавиатуру в Mac OS","tools","При появлении диалога по умолчанию у нас нет возможности переключить фокус на другую кнопку с помощью клавиатуры, только мышкой или трекпадом."],["2015-11-13","three-plugins-for-single-page","Три плагина, которые сделают Single Page Application лучше","tools","Три плагина для SPA, которые улучшают опыт пользователей с медленным интернетом и на мобильных устройствах. В статье разобраны Pace.js, Offline.js и…"],["2015-11-12","favicons","Продвинутые favicon для сайта","dev","Это такая штука, которой всегда нет. За свою карьеру я встречал иконку только в 3-4 проектах."],["2015-11-09","atom_packages_2","Плагины для Atom #2","tools","Продолжение статьи «Лучшие плагины для текстового редактора Atom». Я расскажу о новых плагинах, которые часто мне помогают."],["2015-11-01","partisan-refactoring","Партизанский рефакторинг. Как улучшить проект, чтобы заказчик этого не понял.","dev","В следующих статьях мы обсудим архитектуру, но знание, как построить «хорошую» архитектуру, может разбиться о рабочие будни."],["2015-10-23","smartjs_started_a_course_on_architecture","Старт курса по архитектуре JavaScript-приложений в SmartJS академии","dev","Вчера, 22 октября 2015 года, начался второй курс по архитектуре современных JavaScript-приложений в SmartJS академии."],["2015-10-22","margin-align-right","CSS. Выравнивание блочного элемента по правому краю.","dev","Разбираю способ выравнивания блочных элементов по правому краю и по центру с помощью CSS. Подход подходит для типовых макетов и избавляет от лишних…"],["2015-10-16","11grade","Одиннадцатиклассница, или фиксим баги с длинным текстом","dev","Эта статья — логическое продолжение статьи «Одиннадцатиклассница, или тестируем баги вёрстки». В ней говорится о тестировании верстки с…"],["2015-10-05","front-talks","Видео и презентации с конференции «FrontTalks» 2015","dev","Конференция «FrontTalks» в 2015 году проходила в Екатеринбурге. На ней выступало 10 человек. Двое из них — англоговорящие и выступали на английском."],["2015-10-03","be_better","А ты хочешь быть лучшей версией себя?","misc","Как вы, возможно, догадались, речь идет о книге Дэна Вальдшмидта — «Будь лучшей версией себя». А рассказать об этой книге я решил потому, что она…"],["2015-09-22","convert_photoshop_letter_spacing_to_css","Переносим межбуквенный интервал из Фотошопа в CSS","dev","Объясняю, как корректно переносить значение межбуквенного интервала из Photoshop в CSS. Разбираю формулу перевода в letter-spacing, чтобы текст в…"],["2015-09-21","list_http_static_servers","Список статичных HTTP-серверов для терминала","tools","На основании списка web-servers Вильяма Боверса (William Bowers)."],["2015-09-17","speed_up_jekyll_server","Ускоряем сборку блога на Jekyll","tools","Jekyll — генератор статических сайтов. Чаще всего используется для блогов как альтернатива WordPress."],["2015-08-27","media_queries_breakpoints","Контрольные точки медиавыражений Bootstrap","dev","Twitter Bootstrap — самый популярный CSS-фреймворк. У него более 85 495 звезд и 35 055 форков на GitHub."],["2015-08-24","upgrade_quicklook","Улучшаем «быстрый просмотр» (Quick Look) в Mac OS","tools","Quick Look — незаменимая вещь для маководов, жаль, что она не работает с некоторыми файлами, которые относятся к веб-разработке."],["2015-08-21","frontend_digest_2","Фронтенд-дайджест #2 — БЭМ, CSS-матрицы, SVG-логотипы, Vivaldi, Bootstrap, Canvas","dev","Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается 15, публикую в дайджесте.…"],["2015-08-19","t_rex_runner_google_chrome","Динозавр T-Rex — пасхалочка в Google Chrome","tools","Бегущий динозавр, перепрыгивающий через кактусы, — пасхалка в хроме с 2014 года, о которой я узнал только вчера."],["2015-08-18","retina_media_queries","Правильный сниппет медиавыражений для retina","dev","Я видел разные способы определения мониторов retina. Разберемся, какие из media queries использовать."],["2015-08-11","frontend_digest_1","Фронтенд-дайджест #1 — Awesome lists, bower, regexp, RSS, Git","dev","Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается 15, публикую в дайджесте."],["2015-08-07","restful_api_for_frontender","RESTful API для фронтенд-разработчика","dev","В двух из трех вакансий для фронтенда требуют знания **REST / RESTful API**. Разберемся, что это и в чем разница."],["2015-08-04","plan_for_frontend_developer","План развития для фронтенд-разработчика","dev","После анализа требований к front-end-разработчикам в топовых компаниях расставим приоритеты, накидаем план действий, добавим полезные ссылки и советы."],["2015-07-30","what_front_end_developer_need_to_know_in_2015-2016","Что нужно знать и уметь front-end-разработчику в 2015/2016","dev","Вчера в твиттере я выяснял, какие скиллы нужны суперкрутому фронту. Но, кроме пары полезных ссылок и рекомендаций, я ничего не нашел."],["2015-07-29","float_and_clearfix","Время обновить clearfix","dev","Clearfix — вспомогательный класс в css, с помощью которого мы исправляем схлопывающиеся размеры контейнера у плавающих элементов."],["2015-07-23","frontend_interview_answers","Вопросы и ответы на собеседовании разработчика интерфейсов #1","dev","Это первый пост из серии ответов на вопросы, которые задают разработчикам интерфейсов на собеседованиях."],["2015-07-21","using_san_francisco_font","Используем системный шрифт San Francisco на Mac OS","tools","Вместе с выпуском Apple Watch компания представила новый шрифт San Francisco, который теперь будет использоваться во всей экосистеме Apple."],["2015-07-20","good_dev_habits","Полезная привычка #1: Проверяй код перед коммитом","dev","Пару дней назад я прочел книгу «Цельная жизнь». В ней огромное внимание уделялось привычкам, в особенности полезным."],["2015-07-15","review_ios9_and_osx_el_capitan","Отзыв и мини-обзор iOS 9 и OS X El Capitan (public beta)","tools","Я прочитал кучу статей, хотел оставить здесь ссылки на них. Но потом нашел эти крутые короткие видосы с обзором новых OS."],["2015-07-09","javascript_styleguide","Гайд по стилю кода на JavaScript от Airbnb","dev","Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного разработчика."],["2015-06-29","height_transition_css","Анимируем высоту с auto в CSS через transition","dev","Пытались ли вы анимировать высоту (height) через CSS? Если пытались, то, скорее всего, вы знаете, что через transition можно задать анимацию от…"],["2015-06-01","font_smoothing_for_the_developer_and_user_on_mac_os","Сглаживание шрифтов для разработчика и пользователя на Mac OS","tools","Я давно интересовался сглаживанием шрифта для веб-страниц на CSS. Но «волшебные» свойства, такие как -webkit-font-smoothing, не работали на моем Win…"],["2015-05-28","problems_of_the_extensions","Проблема верстки под современные браузеры или борьба с расширениями","tools","Я думаю, для вас не секрет, что почти у всех современных и популярных браузеров есть дополнения, расширения, аддоны и прочее. С одной стороны,…"],["2015-05-22","solve_the_problem_of_basking_macbook","Решаем проблему греющихся MacBook Pro/Air","tools","Я обладатель MacBook Pro Mid 2012 уже более года и не понаслышке знаю о том, каким он бывает горячим. Но одно дело согревающая теплота зимой, другое…"],["2015-05-21","prepare_graphics_for_retina_displays","Оптимизация верстки под Retina-дисплеи","dev","Сейчас, с большой популярностью MacBook-ов, айфонов и других устройств с большим DPI, изображения на сайте нужно оптимизировать, чтобы они не были…"],["2015-05-17","see_into_gulp","Разбираемся со сборкой front end на Gulp","tools","В последнее время Gulp набирает большую популярность, и понятно почему. Он быстрее, красивее и проще, чем Grunt."],["2015-05-15","front_end_developer_interview_questions","Вопросы для собеседования кандидату на должность Front-end-разработчика","dev","*Это перевод популярного репозитория от html5bp — Front-end Job Interview Questions (en), который существует с 2009 года."],["2015-05-12","faster_debug_css_with_pesticide","Быстрый дебаг CSS слоев с Pesticide","tools","Показываю, как быстро находить проблемы в верстке с помощью Pesticide и похожих инструментов. Инструмент подсвечивает границы элементов и ускоряет…"],["2015-05-07","cool_webinars_on_geekbrains","Вебинары от Geekbrains (ранее Школа Программирования)","dev","Хочу поделиться вебинарами от Geekbrains (Школа Программирования). Я недавно нашел эти вебинары, поэтому успел посмотреть только несколько записей."],["2015-05-06","styling_chrome_dev_tools","Стилизуем инструменты разработчика (dev tools) в Google Chrome","tools","Совсем недавно я узнал, что Chrome поддерживает темы для dev tools. Мне сразу же захотелось попробовать это."],["2015-05-03","auto_generate_gitignore","Создаем и настраиваем файл .gitignore в git","tools","Каждый раз создавать новый файл gitignore немного непрофессионально. Особенно когда ты что-то забываешь и ненужные файлы вываливаются в общий…"],["2015-05-01","git_guidelines_in_russian","Руководства по GIT на русском языке","tools","Собрал проверенные русскоязычные руководства по Git для тех, кто хочет уверенно работать в терминале. В списке есть и короткие гайды для старта, и…"],["2015-04-30","atom_exclude_folder","Исключаем папки из обычного и Fuzzy поиска в Atom","tools","Порой, чтобы открыть нужный файл, нужно знать все его название. А все из-за того, что у нас очень много файлов в папках node_modules и…"],["2015-04-27","atom_emmet_with_stylus","Фиксим Emmet под Atom для работы со Stylus-файлами","tools","Расширение Emmet отлично работает с html, css, sass, scss, less. Видимо, из-за того, что этот препроцессор не так распространен, в Emmet официально…"],["2015-04-26","atom_packages_1","Лучшие плагины для текстового редактора Atom","tools","Подборка лучших плагинов для Atom: от линтера и автодополнения до удобной навигации по проекту. Кратко описаны задачи каждого пакета и сценарии, где…"],["2015-04-25","sublime_vs_atom","Все еще сидите на Sublime? Тогда мы вместе с Atom идем к вам!","tools","В пятницу я пробовал в работе разные текстовые редакторы. Тот же Brackets от Adobe — вообще не изменился, те же проблемы, в том числе со шрифтами и…"],["2015-04-23","extension_for_google_chrome_flickr_tab","Добавляем красоты в наш Google Chrome с расширением Flickr Tab","tools","Вот такой милый пес появился у меня при открытии новой вкладки в Google Chrome. И про это я хочу сегодня рассказать вам."],["2015-04-22","rem_vs_em","Еще одна статья про REM vs EM","dev","Сравниваю единицы REM и EM на практическом примере из реального проекта. Показываю, где каждая единица уместнее и как перейти на REM без боли."],["2015-04-19","tricks_with_svg_and_safe_use","Трюки с SVG и поддержка старыми браузерами","dev","Раньше я не использовал SVG, поскольку рабочие проекты были с поддержкой Internet Explorer 6/7. Да и не требовалось поддержки ретины."],["2015-04-18","better_box_sizing","Международный день box-sizing и лучшие практики","dev","Недавно я использовал в проекте CSS-свойство box-sizing: border-box. В процессе этого я узнал про «Международный день box-sizing» (International…"],["2015-04-15","clear_facebook_cache_on_sharing","Очищаем кэш ВКонтакте и Facebook при шаринге","tools","Иногда Facebook не желает расшаривать наши страницы, по крайней мере, у меня так бывает часто. После нажатия на кнопку «поделиться» Facebook сообщает…"],["2015-04-14","jquery-has-scroll","Минималистичный jQuery-плагин, который проверяет элемент на наличие полосы прокрутки","tools","Сегодня столкнулся с задачей, в которой нужно было определить, есть ли полоса прокрутки (скролл) у элемента или нет. Немного погуглив, нашел…"],["2015-04-13","review_about_chrome_data_saver_extension","Отзыв о расширении для экономии трафика Data Saver от Google","tools","Я решил его протестировать, поскольку я расшариваю мобильный интернет с телефона на Mac и было бы неплохо уменьшить трафик (хоть у меня и безлимитный…"],["2015-04-11","safe_use_of_cdn_and_jquery","Безопасное использование CDN для jQuery, Angular, Bootstrap и других библиотек","dev","Одним из главных советов для оптимизации скорости загрузки сайтов является использование публичных CDN с популярными библиотеками, такими как jQuery…"],["2015-04-09","punto_switcher_to_developers","Punto Switcher для разработчиков","tools","Сегодня, я хочу рассказать вам о популярной программе Punto Switcher. Если вы разрабатываете что-либо, пробовали использовать Punto Switcher и вам он…"],["2015-04-07","how_to_share_yota_mobile_internet","Как снять ограничения Yota на раздачу интернета","misc","В моем городе стал доступен для подключения мобильный оператор — Yota. Цена 240 рублей в месяц и безлимитный мобильный интернет с поддержкой 4G."],["2015-04-05","find_the_best_dns","Ищем самый быстрый DNS-сервер","tools","Раньше сотрудникам корпорации Google разрешалось тратить 20% рабочего времени на собственные проекты. Сейчас, к сожалению, это уже не так. Но…"],["2015-04-04","typograf","Типограф Лебедева. Готовим текст к публикации в интернете.","tools","Возможность создать сайт или страничку в интернете есть практически у каждого человека. Не нужно знать различных языков ( HTML, CSS ) и особенностей…"],["2015-04-03","good_habits_end","Итоги формирования полезных привычек за 21 день спустя 2 месяца","misc","Прошло почти два месяца с моего последнего отчета. Искал работу, работал, переделывал этот сайт и много ленился. Но я чувствовал, что с ленью пора…"],["2015-02-13","good_habits_day_4","Четвертый день эксперимента по формированию хороших привычек","misc","Прошло еще три дня с моего последнего отчета, и вот я пишу очередной. Самочувствие хорошее, раньше очень часто хотелось спать в течение дня, но…"],["2015-02-10","good_habits_day_1","Первый день эксперимента по формированию хороших привычек","misc","Вот и закончился первый день, время подвести итог предыдущего дня:-) День вчера был невероятно длинный из-за дополнительных 5 часов времени,…"],["2015-02-08","experiment_good_habits_21_days","Эксперимент по формированию полезных привычек за 21 день","misc","Прочитав вчера вечером статью на лайфхакере про привычки, я всерьез задумался о том, что есть много вещей, которые вроде бы было бы неплохо делать,…"],["2015-02-05","english_as_the_notes","Английский как по нотам (krutopridumal)","misc","Если вы изучаете английский язык и еще не видели этот видеокурс, то я рекомендую посмотреть его. Представляю вам YouTube-канал — «Английский как по…"],["2015-02-01","vadim_makishvili_36","Доклад-интрига 36. Выступление Вадима Макишвили на FrontTalks.","dev","Хочу поделиться с теми, кто, возможно, еще не видел этот доклад от Вадима, особенно он касается айтишников, но и людям других профессий, я думаю,…"],["2015-01-28","vivaldi_browser_review","Обзор нового интернет-браузера Vivaldi","tools","Обзор браузера Vivaldi, который многие считают духовным продолжением старой Opera. Разбираю ключевые возможности, интерфейс и личные впечатления…"]].map(([date, slug, title, topic, text]) => ({kind: 'note', date, slug, title, topic, text}));
+    const TOPICS = {dev: 'Разработка', tools: 'Инструменты', misc: 'Разное'};
+    const PROJECTS = [
+      {name: 'Pingometr для SwiftBar', text: 'Задержка, потери пакетов и стабильность сети в меню-баре macOS, в том числе через VPN.', href: 'https://github.com/ymatuhin/swiftbar-pingometer'},
+      {name: 'Какая сейчас неделя?', text: 'Подсказывает студентам, чётная сейчас неделя или нет.', href: 'https://whataweek.ru/'},
+      {name: 'Lines98', text: 'Браузерная головоломка по мотивам классических Lines 98.', href: 'https://lines98.ru/'},
+      {name: 'Автопрефиксер онлайн', text: 'Вендорные префиксы в CSS прямо в браузере, без Node.js и сборщика.', href: 'https://autoprefixer.github.io/'}
+    ];
+    // Примеры коротких записей. Текст составлен по старым заметкам, опубликованных оригиналов нет.
+    const SHORTS = [
+      {id: 'underline', date: '2026-06-20', source: 'Twitter', topic: 'dev',
+        text: ['В 2017 году я писал, как заставить подчёркивание обходить буквы с выносными элементами: у, р, д. Теперь браузеры делают это сами — <code>text-decoration-skip-ink: auto</code> включено по умолчанию.', 'Осталось настроить толщину и отступ линии: <code>text-decoration-thickness</code> и <code>text-underline-offset</code>. Две строки CSS, и ссылки в тексте читаются заметно легче.'],
+        context: {slug: 'text-decoration-skip', title: 'Адекватное подчеркивание ссылок', year: 2017}},
+      {id: 'session', date: '2026-06-14', source: 'Twitter', topic: 'dev',
+        text: ['У sessionStorage есть полезное свойство: данные живут в одной вкладке и переживают перезагрузку. Удобно, когда нужно запомнить действие пользователя перед редиректом на авторизацию.'],
+        context: {slug: 'session-storage-use-cases', title: 'Хороший случай для использования sessionStorage', year: 2026}},
+      {id: 'git', date: '2026-05-12', source: 'Telegram', topic: 'tools',
+        text: ['<code>git config --global core.editor "code --wait"</code> — и сообщения коммитов открываются в VS Code, а не в Vim. Флаг <code>--wait</code> держит Git, пока вкладка не закрыта.'],
+        context: {slug: 'git-default-editor', title: 'Связывание текстового редактора с Git', year: 2017}},
+      {id: 'lang', date: '2026-04-28', source: 'Twitter', topic: 'dev',
+        text: ['<code>:lang(en)</code> учитывает атрибут <code>lang</code> у любого предка, поэтому класс с языком на body не нужен. Работает и для блоков на другом языке внутри страницы.'],
+        context: {slug: 'detect-page-lang-in-css', title: 'Определяем язык страницы в CSS', year: 2016}}
+    ].map(s => ({...s, kind: 'short'}));
+    const BIO = 'Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru/">Горящей избе</a>. Здесь пишу о том, что пробую, делаю и узнаю по пути.';
+    const CONTACTS = [['Telegram', 'https://t.me/ymatuhin'], ['Twitter', 'https://twitter.com/ymatuhin'], ['GitHub', 'https://github.com/ymatuhin'], ['RSS', 'https://ymatuhin.ru/feed.xml']];
+    const PORTRAIT = '../home-directions/portrait.jpg';
+    const VARIANTS = {feed: 'Одна лента', band: 'Поток сверху', split: 'Две колонки', aside: 'Последнее у автора'};
+
+    const params = new URLSearchParams(location.search);
+    const v = VARIANTS[params.get('v')] ? params.get('v') : 'feed';
+    document.documentElement.dataset.v = v;
+
+    const fmt = d => new Intl.DateTimeFormat('ru', {day: 'numeric', month: 'long', year: 'numeric'}).format(new Date(`${d}T12:00:00`)).replace(/\s?г\.$/, '');
+    const postUrl = slug => `https://ymatuhin.ru/posts/${slug}/`;
+
+    const portrait = () => `<img class="portrait" src="${PORTRAIT}" alt="Юрий Матюхин">`;
+    const name = (tag = 'h1') => `<${tag} class="name">Юрий Матюхин</${tag}>`;
+    const nav = () => `<nav class="nav" aria-label="Разделы"><a href="#notes" aria-current="page">Заметки</a><a href="#stream">Поток</a><a href="#projects">Проекты</a><a href="https://ymatuhin.ru/about/">Об авторе</a></nav>`;
+    const contacts = () => `<p class="contacts">${CONTACTS.map(([t, u]) => `<a href="${u}">${t}</a>`).join('')}</p>`;
+
+    const note = p => `<article class="note" data-kind="note" data-topic="${p.topic}" data-search="${p.title.toLowerCase()}">
+      <div class="note-meta"><time datetime="${p.date}">${fmt(p.date)}</time><span>${TOPICS[p.topic]}</span></div>
+      <h3><a href="${postUrl(p.slug)}">${p.title}</a></h3>
+      <p>${p.text}</p>
+    </article>`;
+    const short = (s, {author = false} = {}) => `<article class="short" data-kind="short" data-topic="${s.topic}" data-search="${s.text.join(' ').replace(/<[^>]+>/g, '').toLowerCase()}">
+      <div class="short-meta">${author ? `<img src="${PORTRAIT}" alt=""><b>Юрий</b>` : ''}<time datetime="${s.date}">${fmt(s.date)}</time><span>${s.source}, пример</span></div>
+      <div class="short-text">${s.text.map(t => `<p>${t}</p>`).join('')}</div>
+      <p class="short-context">Подробнее в заметке ${s.context.year} года: <a href="${postUrl(s.context.slug)}">${s.context.title}</a></p>
+      <div class="short-actions"><button type="button" aria-pressed="false" data-react>Полезно</button><a href="https://t.me/ymatuhin">Ответить</a></div>
+    </article>`;
+    const projects = () => `<section class="projects-block" id="projects" aria-labelledby="projects-h">
+      <div class="head"><h2 id="projects-h">Проекты</h2></div>
+      <ul class="projects">${PROJECTS.map(p => `<li><h3><a href="${p.href}">${p.name}</a></h3><p>${p.text}</p></li>`).join('')}</ul>
+    </section>`;
+    const filters = (opts, search = true) => `<div class="filters" role="group" aria-label="Фильтр">
+      ${opts.map(([label, f], i) => `<button type="button" data-filter="${f}" aria-pressed="${i === 0}">${label}</button>`).join('')}
+      ${search ? '<input class="search" type="search" placeholder="Найти запись" aria-label="Найти запись">' : ''}
+    </div>`;
+    const TOPIC_FILTERS = [['Всё', ''], ['Разработка', 'topic:dev'], ['Инструменты', 'topic:tools']];
+    const footer = () => `<footer class="footer"><span>© Юрий Матюхин, 2026</span><span>Пишу с 2013 года</span><a href="https://t.me/ymatuhin">Написать мне</a></footer>`;
+    const NOTES_SHOWN = 7;
+    const notesList = (list = POSTS) => `<div class="list" data-list data-limit="${NOTES_SHOWN}">${list.map(note).join('')}<p class="empty" hidden>Ничего не нашлось. Попробуйте другое слово или сбросьте фильтр.</p></div>
+      <a class="more" href="https://ymatuhin.ru/archive/">Все ${POSTS.length} заметки в архиве</a>`;
+
+    const VIEWS = {
+      // Заметки и короткие записи вперемешку по дате, одна колонка.
+      feed() {
+        const merged = [...SHORTS, ...POSTS].sort((a, b) => b.date.localeCompare(a.date));
+        return `<div class="wrap">
+          <header class="top">${portrait()}${name()}<p class="bio">${BIO}</p></header>
+          <div class="bar">${nav()}${contacts()}</div>
+          <main id="notes">
+            <div class="stream-list" id="stream">
+              ${filters([['Всё', ''], ['Заметки', 'kind:note'], ['Короткие', 'kind:short']], false)}
+              <div data-list data-limit="${NOTES_SHOWN + SHORTS.length}">${merged.map(x => x.kind === 'short' ? short(x, {author: true}) : note(x)).join('')}<p class="empty" hidden>Здесь пока пусто.</p></div>
+              <a class="more" href="https://ymatuhin.ru/archive/">Все ${POSTS.length} заметки в архиве</a>
+            </div>
+            ${projects()}
+          </main>
+          ${footer()}
+        </div>`;
+      },
+      // Полоса с тремя последними короткими записями под шапкой, ниже заметки и проекты.
+      band() {
+        return `<header class="wrap top"><div class="who">${portrait()}<div>${name()}<p class="bio">${BIO}</p></div></div>${nav()}</header>
+          <section class="stream-band" id="stream" aria-labelledby="stream-h"><div class="wrap">
+            <div class="head"><h2 id="stream-h">Поток</h2><p>Короткие записи из Twitter и Telegram</p><a class="end" href="https://t.me/ymatuhin">Все записи потока</a></div>
+            <div class="stream-row">${SHORTS.slice(0, 3).map(s => short(s)).join('')}</div>
+          </div></section>
+          <div class="wrap main">
+            <main class="notes-block" id="notes">
+              <div class="head"><h2>Заметки</h2></div>
+              ${filters(TOPIC_FILTERS)}
+              ${notesList()}
+            </main>
+            ${projects()}
+          </div>
+          <div class="wrap">${footer()}</div>`;
+      },
+      // Шапка во всю ширину, ниже две колонки: заметки и поток без подложки.
+      split() {
+        return `<div class="wrap">
+          <header class="top">${portrait()}<div>${name()}<p class="bio">${BIO}</p></div>${nav()}</header>
+          <div class="cols">
+            <main id="notes">
+              ${filters(TOPIC_FILTERS)}
+              ${notesList()}
+              ${projects()}
+            </main>
+            <aside class="stream-col" id="stream" aria-labelledby="stream-h">
+              <div class="head"><h2 id="stream-h">Поток</h2><p>Короткие записи из Twitter и Telegram</p></div>
+              ${SHORTS.map(s => short(s)).join('')}
+              <p class="contacts">${CONTACTS.slice(0, 2).concat([CONTACTS[3]]).map(([t, u]) => `<a href="${u}">Читать в ${t === 'RSS' ? 'RSS' : t}</a>`).join('')}</p>
+            </aside>
+          </div>
+          ${footer()}
+        </div>`;
+      },
+      // Колонка автора с последней короткой записью; полный поток идёт после заметок.
+      aside() {
+        const [latest, ...rest] = SHORTS;
+        return `<div class="wrap"><div class="cols">
+          <aside class="side">${portrait()}${name()}<p class="bio">${BIO}</p>${nav()}
+            <section class="now" aria-labelledby="now-h"><h2 id="now-h">Последняя короткая запись</h2>${short(latest)}<a class="all" href="#stream">Ещё ${rest.length} в потоке</a></section>
+            ${contacts()}
+          </aside>
+          <main id="notes">
+            <div class="head"><h2>Заметки</h2></div>
+            ${filters(TOPIC_FILTERS)}
+            ${notesList()}
+            <section class="stream-block" id="stream" aria-labelledby="stream-h">
+              <div class="head"><h2 id="stream-h">Поток</h2><p>Короткие записи из Twitter и Telegram</p></div>
+              ${rest.map(s => short(s, {author: false})).join('')}
+            </section>
+            ${projects()}
+          </main>
+        </div>${footer()}</div>`;
+      }
+    };
+
+    document.querySelector('#app').innerHTML = VIEWS[v]();
+    document.querySelector('#switch').innerHTML = Object.entries(VARIANTS).map(([key, label], i) =>
+      `<a href="?v=${key}"${key === v ? ' aria-current="page"' : ''}>${i + 1}. ${label}</a>`).join('');
+
+    // Фильтр и поиск: прячут записи внутри [data-list], пока фильтр сброшен — показывают первые data-limit.
+    const state = {filter: '', query: ''};
+    const apply = () => {
+      document.querySelectorAll('[data-list]').forEach(list => {
+        const limit = Number(list.dataset.limit) || Infinity;
+        const active = state.filter || state.query;
+        let shown = 0;
+        list.querySelectorAll('article').forEach(item => {
+          const [key, value] = state.filter.split(':');
+          const match = (!key || item.dataset[key] === value) && (!state.query || item.dataset.search.includes(state.query));
+          const visible = match && (active || shown < limit);
+          item.hidden = !visible;
+          if (visible) shown++;
+        });
+        list.querySelector('.empty').hidden = shown > 0;
+      });
+    };
+    apply();
+    document.addEventListener('click', event => {
+      const filter = event.target.closest('[data-filter]');
+      if (filter) {
+        filter.parentElement.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === filter)));
+        state.filter = filter.dataset.filter;
+        apply();
+      }
+      const react = event.target.closest('[data-react]');
+      if (react) {
+        const pressed = react.getAttribute('aria-pressed') !== 'true';
+        react.setAttribute('aria-pressed', String(pressed));
+        react.textContent = pressed ? 'Полезно, спасибо' : 'Полезно';
+      }
+    });
+    document.addEventListener('input', event => {
+      if (!event.target.matches('.search')) return;
+      state.query = event.target.value.trim().toLowerCase();
+      apply();
+    });
+  </script>
+</body>
+</html>

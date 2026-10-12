@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Варианты дизайна · ymatuhin.ru</title>
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{display:grid;grid-template-rows:auto 1fr;font:14px/1.4 system-ui,sans-serif;background:#1e1e2e;color:#cdd6f4}
+nav{display:flex;gap:8px;align-items:center;padding:6px 10px;border-bottom:1px solid #313244}
+select{flex:1;min-width:0;max-width:60ch;font:inherit;padding:4px 6px;background:#181825;color:inherit;border:1px solid #45475a;border-radius:4px}
+button,a{font:inherit;color:inherit;padding:4px 10px;background:#313244;border:0;border-radius:4px;cursor:pointer;text-decoration:none;white-space:nowrap}
+button:hover,a:hover{background:#45475a}
+output{color:#9399b2;font-variant-numeric:tabular-nums;white-space:nowrap}
+iframe{width:100%;height:100%;border:0;background:#fff}
+</style>
+</head>
+<body>
+<nav>
+<button id="prev" title="Предыдущий (←)">←</button>
+<select id="pick" aria-label="Вариант">
+<optgroup label="wireframe"><option value="wireframe/index.html">wireframe · фронтенд-разработчик</option><option value="wireframe/404.html">wireframe · Страница не найдена</option><option value="wireframe/about.html">wireframe · Обо мне</option><option value="wireframe/contact.html">wireframe · Контакты</option><option value="wireframe/post.html">wireframe · заметка</option><option value="wireframe/posts.html">wireframe · заметка s</option></optgroup>
+<optgroup label="sketchbook"><option value="sketchbook/index.html">sketchbook · Скобки</option><option value="sketchbook/404.html">sketchbook · Страница не найдена · Скобки</option><option value="sketchbook/about.html">sketchbook · Обо мне · Скобки</option><option value="sketchbook/contact.html">sketchbook · Контакты · Скобки</option><option value="sketchbook/post.html">sketchbook · заметка</option><option value="sketchbook/posts.html">sketchbook · заметка s</option></optgroup>
+<optgroup label="designer-sketches"><option value="designer-sketches/index.html">designer-sketches · Синтаксис</option><option value="designer-sketches/atelier.html">designer-sketches · Свободная сетка</option><option value="designer-sketches/margins.html">designer-sketches · Поля</option></optgroup>
+<optgroup label="lebedev-studio"><option value="lebedev-studio/index.html">lebedev-studio · вариации «Студии»</option></optgroup>
+<optgroup label="studio-variants"><option value="studio-variants/index.html">studio-variants · Плакаты</option><option value="studio-variants/author.html">studio-variants · Автор</option><option value="studio-variants/catalog.html">studio-variants · Каталог</option><option value="studio-variants/journal.html">studio-variants · Журнал</option></optgroup>
+<optgroup label="lebedev-redesign"><option value="lebedev-redesign/index.html">lebedev-redesign · три варианта редизайна</option></optgroup>
+<optgroup label="typographic-masters"><option value="typographic-masters/index.html">typographic-masters · семь типографических этюдов</option></optgroup>
+<optgroup label="designers"><option value="designers/index.html">designers · Редизайн ymatuhin.ru глазами 29 дизайнеров</option><option value="designers/aicher.html">designers · Отль Айхер</option><option value="designers/birman.html">designers · Илья Бирман</option><option value="designers/brutalist-websites.html">designers · Паскаль Девиль / Brutalist Websites</option><option value="designers/chimero.html">designers · Фрэнк Кимеро</option><option value="designers/craig-mod.html">designers · Крейг Мод</option><option value="designers/crouwel.html">designers · Вим Краувел</option><option value="designers/experimental-jetset.html">designers · Experimental Jetset</option><option value="designers/gerstner.html">designers · Карл Герстнер</option><option value="designers/gordon.html">designers · Юрий Гордон</option><option value="designers/hofmann.html">designers · Армин Хофманн</option><option value="designers/ia.html">designers · Оливер Райхенштайн / iA</option><option value="designers/karel-martens.html">designers · Карел Мартенс</option><option value="designers/laurenz-brunner.html">designers · Лауренц Бруннер</option><option value="designers/lebedev.html">designers · Артемий Лебедев</option><option value="designers/lissitzky.html">designers · Эль Лисицкий</option><option value="designers/ludovic-balland.html">designers · Людовик Балланд</option><option value="designers/mevis-van-deursen.html">designers · Mevis &amp; van Deursen</option><option value="designers/muller-brockmann.html">designers · Йозеф Мюллер-Брокманн</option><option value="designers/norm.html">designers · Norm</option><option value="designers/ok-rm.html">designers · OK-RM</option><option value="designers/ostengruppe.html">designers · Ostengruppe</option><option value="designers/rasmus-andersson.html">designers · Расмус Андерссон</option><option value="designers/richard-turley.html">designers · Ричард Тёрли</option><option value="designers/rodchenko.html">designers · Александр Родченко</option><option value="designers/ruder.html">designers · Эмиль Рудер</option><option value="designers/spiekermann.html">designers · Эрик Шпикерманн</option><option value="designers/spin.html">designers · Spin</option><option value="designers/vignelli.html">designers · Массимо Виньелли</option><option value="designers/zak-group.html">designers · Zak Group</option></optgroup>
+<optgroup label="three-directions"><option value="three-directions.html">три направления</option></optgroup>
+<optgroup label="birman-directions"><option value="birman-directions/index.html">birman-directions · три направления</option></optgroup>
+<optgroup label="birman"><option value="birman/index.html">birman · редизайн глазами Ильи Бирмана</option></optgroup>
+<optgroup label="lebedev-school"><option value="lebedev-school/index.html">lebedev-school · заметки</option><option value="lebedev-school/post.html">lebedev-school · заметка</option></optgroup>
+<optgroup label="identity-variants"><option value="identity-variants/index.html">identity-variants · направления оформления</option></optgroup>
+<optgroup label="home-prototype"><option value="home-prototype/index.html">home-prototype · макет главной</option></optgroup>
+<optgroup label="stream-variants"><option value="stream-variants/index.html">stream-variants · поток, варианты композиции</option></optgroup>
+<optgroup label="home-directions"><option value="home-directions/index.html">home-directions · направления</option></optgroup>
+<optgroup label="home-7-ledger"><option value="home-7-ledger/index.html">home-7-ledger · Юрий Матюхин</option><option value="home-7-ledger/post-b.html">home-7-ledger · заметка b</option><option value="home-7-ledger/post-c.html">home-7-ledger · заметка c</option><option value="home-7-ledger/post-c2.html">home-7-ledger · заметка c2</option><option value="home-7-ledger/post-c3.html">home-7-ledger · заметка c3</option><option value="home-7-ledger/post-c4.html">home-7-ledger · заметка c4</option><option value="home-7-ledger/post-c5.html">home-7-ledger · заметка c5</option><option value="home-7-ledger/post-c6.html">home-7-ledger · заметка c6</option><option value="home-7-ledger/post-d.html">home-7-ledger · заметка d</option><option value="home-7-ledger/post-e.html">home-7-ledger · заметка e</option><option value="home-7-ledger/post-w.html">home-7-ledger · заметка w</option><option value="home-7-ledger/post.html">home-7-ledger · заметка</option></optgroup>
+<optgroup label="home-11-field"><option value="home-11-field/index.html">home-11-field · фронтенд-разработчик</option><option value="home-11-field/post.html">home-11-field · заметка</option></optgroup>
+<optgroup label="home-10-quiet"><option value="home-10-quiet/index.html">home-10-quiet · Юрий Матюхин</option><option value="home-10-quiet/post.html">home-10-quiet · заметка</option></optgroup>
+<optgroup label="home-9-poster"><option value="home-9-poster/index.html">home-9-poster · Юрий Матюхин</option><option value="home-9-poster/post.html">home-9-poster · заметка</option></optgroup>
+<optgroup label="home-8-index"><option value="home-8-index/index.html">home-8-index · Юрий Матюхин</option><option value="home-8-index/post.html">home-8-index · заметка</option></optgroup>
+<optgroup label="home-6-prompt"><option value="home-6-prompt/index.html">home-6-prompt · $ ymatuhin</option><option value="home-6-prompt/post.html">home-6-prompt · заметка</option></optgroup>
+<optgroup label="logo"><option value="logo/index.html">logo · Варианты лого</option></optgroup>
+<optgroup label="home-5-images"><option value="home-5-images/index.html">home-5-images · Под логотип</option><option value="home-5-images/post.html">home-5-images · заметка</option></optgroup>
+<optgroup label="home-4-logo"><option value="home-4-logo/index.html">home-4-logo · Под логотип</option><option value="home-4-logo/post.html">home-4-logo · заметка</option></optgroup>
+<optgroup label="home-3-index"><option value="home-3-index/index.html">home-3-index · Индекс</option></optgroup>
+<optgroup label="home-2-swiss"><option value="home-2-swiss/index.html">home-2-swiss · Швейцарская сетка</option></optgroup>
+<optgroup label="home-1-column"><option value="home-1-column/index.html">home-1-column · Книжная колонка</option></optgroup>
+<optgroup label="swiss"><option value="swiss/index.html">swiss · Вариант Swiss</option></optgroup>
+<optgroup label="dashboard"><option value="dashboard/index.html">dashboard · Вариант A — Панель</option><option value="dashboard/post.html">dashboard · заметка</option></optgroup>
+<optgroup label="editorial"><option value="editorial/index.html">editorial · Вариант B — Журнал</option></optgroup>
+</select>
+<button id="next" title="Следующий (→)">→</button>
+<output id="pos"></output>
+<a id="open" target="_blank">Открыть ↗</a>
+</nav>
+<iframe id="view" title="Вариант"></iframe>
+<script>
+const pick = document.getElementById('pick');
+const view = document.getElementById('view');
+const go = (i) => {
+  pick.selectedIndex = (i + pick.options.length) % pick.options.length;
+  const src = pick.value;
+  view.src = src;
+  document.getElementById('open').href = src;
+  document.getElementById('pos').value = (pick.selectedIndex + 1) + ' / 95';
+  history.replaceState(null, '', '#' + src);
+};
+const fromHash = () => [...pick.options].findIndex((o) => o.value === decodeURIComponent(location.hash.slice(1)));
+pick.onchange = () => go(pick.selectedIndex);
+document.getElementById('prev').onclick = () => go(pick.selectedIndex - 1);
+document.getElementById('next').onclick = () => go(pick.selectedIndex + 1);
+addEventListener('keydown', (e) => {
+  if (e.target === pick || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === 'ArrowLeft') go(pick.selectedIndex - 1);
+  if (e.key === 'ArrowRight') go(pick.selectedIndex + 1);
+});
+addEventListener('hashchange', () => { const i = fromHash(); if (i >= 0 && i !== pick.selectedIndex) go(i); });
+go(Math.max(0, fromHash()));
+</script>
+</body>
+</html>

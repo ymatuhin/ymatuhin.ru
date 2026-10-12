@@ -1,0 +1,199 @@
+{
+  "results": [
+    {
+      "variant": "jetset",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "spin",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "borsche",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "north",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "muller",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "crouwel",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "vignelli",
+      "width": 1440,
+      "scroll": 1425,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "jetset",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "spin",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "borsche",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "north",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "muller",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "crouwel",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "vignelli",
+      "width": 390,
+      "scroll": 375,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "jetset",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "spin",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "borsche",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "north",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "muller",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "crouwel",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    },
+    {
+      "variant": "vignelli",
+      "width": 320,
+      "scroll": 305,
+      "h1": 1,
+      "posts": 6,
+      "projects": 5,
+      "overflow": []
+    }
+  ],
+  "checks": {
+    "wraps": true,
+    "details": true,
+    "keyboard": true
+  },
+  "errors": []
+}

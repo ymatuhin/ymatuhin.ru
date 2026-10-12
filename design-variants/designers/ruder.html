@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эмиль Рудер — ymatuhin.ru</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%;display:block}
+.who-tag{position:fixed;right:8px;bottom:8px;z-index:99;font:11px/1.3 system-ui,sans-serif;background:#fff;color:#000;border:1px solid #000;padding:4px 7px;text-decoration:none}
+
+body{background:#f4f2ec;color:#1a1a1a;font:300 14px/1.5 Inter,sans-serif;padding:6vw}
+a{color:inherit}
+.wrap{display:grid;grid-template-columns:2fr 1fr 2fr;gap:4vw;min-height:80vh}
+.big{grid-column:1/3;align-self:end;font-size:22vw;line-height:.75;font-weight:300;letter-spacing:-.06em;color:#d9d5ca;margin:0}
+.side{grid-column:3;grid-row:1}
+.side h1{font-weight:600;font-size:14px;margin:0}
+.side p{margin:0 0 1.5em}
+nav{display:flex;flex-direction:column;margin-top:3em}
+nav a{text-decoration:none}
+nav a::before{content:"— "}
+.list{display:grid;grid-template-columns:2fr 1fr 2fr;gap:4vw;margin-top:12vh}
+.list h2{grid-column:2;font-size:14px;font-weight:600;margin:0;text-align:right}
+.list ol{grid-column:3;list-style:none;margin:0;padding:0}
+.list li{margin-bottom:1.6em}
+.list li a{text-decoration:none;font-weight:600;font-size:17px;line-height:1.3;display:block}
+.list li a:hover{text-decoration:underline}
+.list li small{color:#8a867b;font-size:12px}
+.list li p{margin:.2em 0 0}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <p class="big">ю<br>м</p>
+  <div class="side">
+    <h1>Юрий Матюхин</h1>
+    <p>фронтенд-разработчик</p>
+    <p>Веду фронтенд в <a href="https://lifehacker.ru/">Лайфхакере</a> и <a href="https://burninghut.ru">Burning Hut</a>. Здесь складываю приёмы, которые пригодились в работе, и грабли, на которые уже наступил.</p>
+    <nav><a href="#">Заметки</a> <a href="#">Проекты</a> <a href="#">Обо мне</a> <a href="https://t.me/ymatuhin">Телеграм</a> <a href="#">English</a></nav>
+  </div>
+</div>
+<div class="list">
+  <h2>заметки</h2>
+  <ol><li><small>15 июня 2026</small><a href="https://ymatuhin.ru/posts/session-storage-use-cases/">Хороший случай для использования sessionStorage</a><p>Сессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому, что почти всегда localStorage лучше.</p></li><li><small>26 февраля 2026</small><a href="https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/">Claude AI убрал проверку телефона при регистрации</a><p>Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ.</p></li><li><small>21 февраля 2026</small><a href="https://ymatuhin.ru/posts/pingometr-swiftbar/">Плагин Pingometr для SwiftBar (macOS)</a><p>Мой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN.</p></li><li><small>24 ноября 2017</small><a href="https://ymatuhin.ru/posts/contenteditable-placeholder/">Код. Плейсхолдер для [contenteditable]</a><p>Я уже сильно привык к атрибуту placeholder и немного грустил, зная, что contenteditable не работает с placeholder. Но, чутка погуглив, я нашел интересное решение, которым хочу поделиться с вами.</p></li><li><small>7 августа 2017</small><a href="https://ymatuhin.ru/posts/how-to-name-variables/">Как называть переменные</a><p>Для меня основной критерий хорошего кода — его читаемость. Поэтому важно, чтобы переменные, функции и методы легко читались и понимались.</p></li><li><small>5 августа 2017</small><a href="https://ymatuhin.ru/posts/smooth-native-scroll/">Плавный, нативный скролл</a><p>О нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который легче поддерживать.</p></li><li><small>15 июля 2017</small><a href="https://ymatuhin.ru/posts/text-decoration-skip/">Адекватное подчеркивание ссылок</a><p>Стандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза.</p></li><li><small>19 апреля 2017</small><a href="https://ymatuhin.ru/posts/git-default-editor/">Связывание текстового редактора с Git</a><p>При редактировании сообщений коммита Git по умолчанию открывает Vim. Для тех, кто с ним не знаком, это может стать серьезной проблемой. Хорошо, что это поведение легко изменить, выполнив одну команду в терминале.</p></li><li><small>8 декабря 2016</small><a href="https://ymatuhin.ru/posts/detect-page-lang-in-css/">Определяем язык страницы в CSS</a><p>Для многоязычных сайтов часто нужно переопределить стили блоков для определенной локали. Раньше я добавлял класс с названием языка тегу body или определял язык через [lang=en]. Сегодня наткнулся на способ получше — псевдокласс :lang.</p></li><li><small>30 ноября 2016</small><a href="https://ymatuhin.ru/posts/remove-duplicates-from-array/">Код. Удаляем дубликаты из массива</a><p>Короткая заметка по теме «Код. Удаляем дубликаты из массива» с основными выводами.</p></li></ol>
+</div>
+<div class="list">
+  <h2>проекты</h2>
+  <ol><li><a href="https://github.com/ymatuhin/swiftbar-pingometer">Pingometr для SwiftBar</a><p>Плагин для меню-бара macOS: показывает задержку, потери пакетов и стабильность сети, в том числе при работе через VPN.</p></li><li><a href="https://whataweek.ru/">Какая сейчас неделя?</a><p>Подсказывает студентам, четная сейчас неделя или нет, и помогает не запутаться в расписании.</p></li><li><a href="https://lines98.ru/">Lines98</a><p>Небольшая браузерная игра-головоломка по мотивам классических Lines 98 с шариками и сериями.</p></li><li><a href="https://autoprefixer.github.io/">Автопрефиксер онлайн</a><p>Расставляет вендорные префиксы в CSS прямо в браузере, без установки Node.js и сборщика.</p></li><li><a href="https://gothic-lockpick.com/">Решатель замков для Gothic 1 Remake</a><p>Солвер замков сундуков для Gothic 1 Remake: подбирает последовательность поворотов отмычки.</p></li></ol>
+</div>
+<a class="who-tag" href="./">← Эмиль Рудер</a>
+</body>
+</html>
