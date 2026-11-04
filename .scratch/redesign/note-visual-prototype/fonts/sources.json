@@ -1,0 +1,272 @@
+[
+  {
+    "family": "Fira Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9C4kDNxMZdWfMOD5VvkrjNYTLVdlTOr0s.woff2",
+    "file": "va9C4kDNxMZdWfMOD5VvkrjNYTLVdlTOr0s.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9C4kDNxMZdWfMOD5VvkrjHYTLVdlTOr0s.woff2",
+    "file": "va9C4kDNxMZdWfMOD5VvkrjHYTLVdlTOr0s.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9C4kDNxMZdWfMOD5VvkrjJYTLVdlTO.woff2",
+    "file": "va9C4kDNxMZdWfMOD5VvkrjJYTLVdlTO.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9f4kDNxMZdWfMOD5VvkrByRCf8VFnklULWJXg.woff2",
+    "file": "va9f4kDNxMZdWfMOD5VvkrByRCf8VFnklULWJXg.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9f4kDNxMZdWfMOD5VvkrByRCf2VFnklULWJXg.woff2",
+    "file": "va9f4kDNxMZdWfMOD5VvkrByRCf2VFnklULWJXg.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9f4kDNxMZdWfMOD5VvkrByRCf4VFnklULW.woff2",
+    "file": "va9f4kDNxMZdWfMOD5VvkrByRCf4VFnklULW.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5Vvk4jLazX3dGTP.woff2",
+    "file": "va9E4kDNxMZdWfMOD5Vvk4jLazX3dGTP.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5VvmYjLazX3dGTP.woff2",
+    "file": "va9E4kDNxMZdWfMOD5VvmYjLazX3dGTP.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5Vvl4jLazX3dA.woff2",
+    "file": "va9E4kDNxMZdWfMOD5Vvl4jLazX3dA.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9B4kDNxMZdWfMOD5VnLK3eQhf6Xl7Gl3LX.woff2",
+    "file": "va9B4kDNxMZdWfMOD5VnLK3eQhf6Xl7Gl3LX.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9B4kDNxMZdWfMOD5VnLK3eSBf6Xl7Gl3LX.woff2",
+    "file": "va9B4kDNxMZdWfMOD5VnLK3eSBf6Xl7Gl3LX.woff2"
+  },
+  {
+    "family": "Fira Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/firasans/v18/va9B4kDNxMZdWfMOD5VnLK3eRhf6Xl7Glw.woff2",
+    "file": "va9B4kDNxMZdWfMOD5VnLK3eRhf6Xl7Glw.woff2"
+  },
+  {
+    "family": "Literata",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_XWTEKTt8mdozBg.woff2",
+    "file": "or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_XWTEKTt8mdozBg.woff2"
+  },
+  {
+    "family": "Literata",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J__WTEKTt8mdozBg.woff2",
+    "file": "or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J__WTEKTt8mdozBg.woff2"
+  },
+  {
+    "family": "Literata",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_HWTEKTt8mdow.woff2",
+    "file": "or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_HWTEKTt8mdow.woff2"
+  },
+  {
+    "family": "Lora",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJFkq18ndeYxZ2JTg.woff2",
+    "file": "0QI6MX1D_JOuGQbT0gvTJPa787weuxJFkq18ndeYxZ2JTg.woff2"
+  },
+  {
+    "family": "Lora",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJPkq18ndeYxZ2JTg.woff2",
+    "file": "0QI6MX1D_JOuGQbT0gvTJPa787weuxJPkq18ndeYxZ2JTg.woff2"
+  },
+  {
+    "family": "Lora",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkq18ndeYxZ0.woff2",
+    "file": "0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkq18ndeYxZ0.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizYRExUiTo99u79D0e0w8mIAjcQ-woy.woff2",
+    "file": "jizYRExUiTo99u79D0e0w8mIAjcQ-woy.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizYRExUiTo99u79D0e0ycmIAjcQ-woy.woff2",
+    "file": "jizYRExUiTo99u79D0e0ycmIAjcQ-woy.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizYRExUiTo99u79D0e0x8mIAjcQ-w.woff2",
+    "file": "jizYRExUiTo99u79D0e0x8mIAjcQ-w.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizdRExUiTo99u79D0e8fOydKxUd0TA7i2bI.woff2",
+    "file": "jizdRExUiTo99u79D0e8fOydKxUd0TA7i2bI.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizdRExUiTo99u79D0e8fOydIRUd0TA7i2bI.woff2",
+    "file": "jizdRExUiTo99u79D0e8fOydIRUd0TA7i2bI.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizdRExUiTo99u79D0e8fOydLxUd0TA7iw.woff2",
+    "file": "jizdRExUiTo99u79D0e8fOydLxUd0TA7iw.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0aExcOPIDUg-g.woff2",
+    "file": "jizaRExUiTo99u79D0aExcOPIDUg-g.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0yExcOPIDUg-g.woff2",
+    "file": "jizaRExUiTo99u79D0yExcOPIDUg-g.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0KExcOPIDU.woff2",
+    "file": "jizaRExUiTo99u79D0KExcOPIDU.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0OqtLR8a8zILig.woff2",
+    "file": "jizfRExUiTo99u79B_mh0OqtLR8a8zILig.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0OCtLR8a8zILig.woff2",
+    "file": "jizfRExUiTo99u79B_mh0OCtLR8a8zILig.woff2"
+  },
+  {
+    "family": "PT Sans",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0O6tLR8a8zI.woff2",
+    "file": "jizfRExUiTo99u79B_mh0O6tLR8a8zI.woff2"
+  },
+  {
+    "family": "PT Serif",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFSzr-_dSb_nco.woff2",
+    "file": "EJRVQgYoZZY2vCFuvAFSzr-_dSb_nco.woff2"
+  },
+  {
+    "family": "PT Serif",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFYzr-_dSb_nco.woff2",
+    "file": "EJRVQgYoZZY2vCFuvAFYzr-_dSb_nco.woff2"
+  },
+  {
+    "family": "PT Serif",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFWzr-_dSb_.woff2",
+    "file": "EJRVQgYoZZY2vCFuvAFWzr-_dSb_.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqY-LYxnV18JRx.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqY-LYxnV18JRx.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqaeLYxnV18JRx.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqaeLYxnV18JRx.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqZ-LYxnV18A.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqZ-LYxnV18A.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqY-LYxnV18JRx.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqY-LYxnV18JRx.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqaeLYxnV18JRx.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqaeLYxnV18JRx.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqZ-LYxnV18A.woff2",
+    "file": "nwpMtKy2OAdR1K-IwhWudF-R3woqZ-LYxnV18A.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wsaZejf5HdF8Q.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3wsaZejf5HdF8Q.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wEaZejf5HdF8Q.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3wEaZejf5HdF8Q.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZejf5Hc.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3w8aZejf5Hc.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "cyrillic",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wsaZejf5HdF8Q.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3wsaZejf5HdF8Q.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin-ext",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3wEaZejf5HdF8Q.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3wEaZejf5HdF8Q.woff2"
+  },
+  {
+    "family": "Source Sans 3",
+    "subset": "latin",
+    "source": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZejf5Hc.woff2",
+    "file": "nwpStKy2OAdR1K-IwhWudF-R3w8aZejf5Hc.woff2"
+  }
+]

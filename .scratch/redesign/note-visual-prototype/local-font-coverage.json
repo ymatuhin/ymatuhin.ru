@@ -1,0 +1,86 @@
+[
+  {
+    "family": "Avenir Next",
+    "style": "Bold",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Avenir Next.ttc"
+  },
+  {
+    "family": "Avenir Next",
+    "style": "Bold Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Avenir Next.ttc"
+  },
+  {
+    "family": "Avenir Next",
+    "style": "Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Avenir Next.ttc"
+  },
+  {
+    "family": "Avenir Next",
+    "style": "Regular",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Avenir Next.ttc"
+  },
+  {
+    "family": "Gill Sans",
+    "style": "Regular",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Supplemental/GillSans.ttc"
+  },
+  {
+    "family": "Gill Sans",
+    "style": "Bold",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Supplemental/GillSans.ttc"
+  },
+  {
+    "family": "Gill Sans",
+    "style": "Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Supplemental/GillSans.ttc"
+  },
+  {
+    "family": "Gill Sans",
+    "style": "Bold Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/Supplemental/GillSans.ttc"
+  },
+  {
+    "family": "Helvetica Neue",
+    "style": "Regular",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/HelveticaNeue.ttc"
+  },
+  {
+    "family": "Helvetica Neue",
+    "style": "Bold",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/HelveticaNeue.ttc"
+  },
+  {
+    "family": "Helvetica Neue",
+    "style": "Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/HelveticaNeue.ttc"
+  },
+  {
+    "family": "Helvetica Neue",
+    "style": "Bold Italic",
+    "russianLetters": 66,
+    "ok": true,
+    "source": "/System/Library/Fonts/HelveticaNeue.ttc"
+  }
+]

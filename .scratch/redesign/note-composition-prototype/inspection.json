@@ -1,0 +1,2550 @@
+{
+  "date": "2026-10-12T13:03:16.886Z",
+  "browser": "151.0.7922.34",
+  "cases": [
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "mini-personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 727.296875
+      },
+      "text": {
+        "x": 18,
+        "y": 195,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "mini-link",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 817.015625
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "mini-code",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1130.8125
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 59.375
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "short",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1710.671875
+      },
+      "text": {
+        "x": 18,
+        "y": 369.15625,
+        "width": 339,
+        "height": 207.8125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "long",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 6974.421875
+      },
+      "text": {
+        "x": 18,
+        "y": 381.171875,
+        "width": 339,
+        "height": 178.125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "title",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 5035.84375
+      },
+      "text": {
+        "x": 18,
+        "y": 539.328125,
+        "width": 339,
+        "height": 237.5
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 3295.9375
+      },
+      "text": {
+        "x": 18,
+        "y": 403.34375,
+        "width": 339,
+        "height": 326.5625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "A",
+      "sample": "links",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 2342.640625
+      },
+      "text": {
+        "x": 18,
+        "y": 413.8125,
+        "width": 339,
+        "height": 267.1875
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "mini-personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 727.296875
+      },
+      "text": {
+        "x": 18,
+        "y": 195,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "mini-link",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 817.015625
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 1,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "mini-code",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1130.8125
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 59.375
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "short",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1710.671875
+      },
+      "text": {
+        "x": 18,
+        "y": 369.15625,
+        "width": 339,
+        "height": 207.8125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "long",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 6974.421875
+      },
+      "text": {
+        "x": 18,
+        "y": 381.171875,
+        "width": 339,
+        "height": 178.125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "title",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 5035.84375
+      },
+      "text": {
+        "x": 18,
+        "y": 539.328125,
+        "width": 339,
+        "height": 237.5
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 2,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 3295.9375
+      },
+      "text": {
+        "x": 18,
+        "y": 403.34375,
+        "width": 339,
+        "height": 326.5625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "B",
+      "sample": "links",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 2342.640625
+      },
+      "text": {
+        "x": 18,
+        "y": 413.8125,
+        "width": 339,
+        "height": 267.1875
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "mini-personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 727.296875
+      },
+      "text": {
+        "x": 18,
+        "y": 195,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "mini-link",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 817.015625
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 89.0625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "mini-code",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1130.8125
+      },
+      "text": {
+        "x": 18,
+        "y": 228,
+        "width": 339,
+        "height": 59.375
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "short",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 1710.671875
+      },
+      "text": {
+        "x": 18,
+        "y": 369.15625,
+        "width": 339,
+        "height": 207.8125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "long",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 6974.421875
+      },
+      "text": {
+        "x": 18,
+        "y": 381.171875,
+        "width": 339,
+        "height": 178.125
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "title",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 5035.84375
+      },
+      "text": {
+        "x": 18,
+        "y": 539.328125,
+        "width": 339,
+        "height": 237.5
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "personal",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 3295.9375
+      },
+      "text": {
+        "x": 18,
+        "y": 403.34375,
+        "width": 339,
+        "height": 326.5625
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "mobile",
+      "variant": "C",
+      "sample": "links",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "note": {
+        "x": 18,
+        "y": 154,
+        "width": 339,
+        "height": 2342.640625
+      },
+      "text": {
+        "x": 18,
+        "y": 413.8125,
+        "width": 339,
+        "height": 267.1875
+      },
+      "author": {
+        "x": 18,
+        "y": 18,
+        "width": 339,
+        "height": 108
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "mini-personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 352.5,
+        "y": 246.5625,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "mini-link",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 352.5,
+        "y": 283.5625,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "mini-code",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 352.5,
+        "y": 283.5625,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "short",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 1828.40625
+      },
+      "text": {
+        "x": 352.5,
+        "y": 395.3125,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "long",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 5766.9375
+      },
+      "text": {
+        "x": 352.5,
+        "y": 420.234375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "title",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 352.5,
+        "y": 792.3125,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 352.5,
+        "y": 395.3125,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "A",
+      "sample": "links",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 232.5,
+        "y": 197.5625,
+        "width": 960,
+        "height": 2003.265625
+      },
+      "text": {
+        "x": 352.5,
+        "y": 618.3125,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 352.5,
+        "y": 47.1875,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "mini-personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 496.5,
+        "y": 96.1875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "mini-link",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 280.796875,
+        "y": 47.1875,
+        "width": 855.390625,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 348.484375,
+        "y": 133.1875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 36.796875,
+        "y": 47.1875,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 1,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "mini-code",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 133.1875,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "short",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 1765.40625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 244.9375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "long",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 280.796875,
+        "y": 47.1875,
+        "width": 855.390625,
+        "height": 5694.140625
+      },
+      "text": {
+        "x": 348.484375,
+        "y": 197.0625,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 36.796875,
+        "y": 47.1875,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": true,
+      "rightPanelVisible": true,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "title",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 280.796875,
+        "y": 47.1875,
+        "width": 855.390625,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 348.484375,
+        "y": 641.9375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 36.796875,
+        "y": 47.1875,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 2,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 496.5,
+        "y": 244.9375,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "B",
+      "sample": "links",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 280.796875,
+        "y": 47.1875,
+        "width": 855.390625,
+        "height": 2000.1875
+      },
+      "text": {
+        "x": 348.484375,
+        "y": 464.859375,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 36.796875,
+        "y": 47.1875,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "mini-personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 496.5,
+        "y": 96.1875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "mini-link",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 496.5,
+        "y": 133.1875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "mini-code",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 133.1875,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "short",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 1765.40625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 244.9375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "long",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 280.796875,
+        "y": 47.1875,
+        "width": 855.390625,
+        "height": 5694.140625
+      },
+      "text": {
+        "x": 348.484375,
+        "y": 197.0625,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 36.796875,
+        "y": 47.1875,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": true,
+      "rightPanelVisible": true,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "title",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 641.9375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "personal",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 496.5,
+        "y": 244.9375,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "desktop",
+      "variant": "C",
+      "sample": "links",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "note": {
+        "x": 376.5,
+        "y": 47.1875,
+        "width": 960,
+        "height": 2003.265625
+      },
+      "text": {
+        "x": 496.5,
+        "y": 467.9375,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 88.5,
+        "y": 47.1875,
+        "width": 228.8125,
+        "height": 439.875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "mini-personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 592.5,
+        "y": 260.96875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "mini-link",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 592.5,
+        "y": 297.96875,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "mini-code",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 592.5,
+        "y": 297.96875,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "short",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 1828.40625
+      },
+      "text": {
+        "x": 592.5,
+        "y": 409.71875,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "long",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 5766.9375
+      },
+      "text": {
+        "x": 592.5,
+        "y": 434.640625,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "title",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 592.5,
+        "y": 806.71875,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 592.5,
+        "y": 409.71875,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "A",
+      "sample": "links",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 472.5,
+        "y": 211.96875,
+        "width": 960,
+        "height": 2003.265625
+      },
+      "text": {
+        "x": 592.5,
+        "y": 632.71875,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 592.5,
+        "y": 61.59375,
+        "width": 720,
+        "height": 102.375
+      },
+      "authorPosition": "static",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "mini-personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 736.5,
+        "y": 110.59375,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "mini-link",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 468.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 588.5,
+        "y": 147.59375,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 212.5,
+        "y": 61.59375,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 1,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "mini-code",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 147.59375,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "short",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 1765.40625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 259.34375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "long",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 468.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 5694.140625
+      },
+      "text": {
+        "x": 588.5,
+        "y": 211.46875,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 212.5,
+        "y": 61.59375,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": true,
+      "rightPanelVisible": true,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "title",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 468.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 588.5,
+        "y": 656.34375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 212.5,
+        "y": 61.59375,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 2,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 736.5,
+        "y": 259.34375,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "B",
+      "sample": "links",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 468.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 2003.265625
+      },
+      "text": {
+        "x": 588.5,
+        "y": 482.34375,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 212.5,
+        "y": 61.59375,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": true,
+      "resourceCount": 3,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "mini-personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 688.171875
+      },
+      "text": {
+        "x": 736.5,
+        "y": 110.59375,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": false,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 0
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "mini-link",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 805.953125
+      },
+      "text": {
+        "x": 736.5,
+        "y": 147.59375,
+        "width": 720,
+        "height": 66
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "mini-code",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 1051.515625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 147.59375,
+        "width": 720,
+        "height": 33
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": false,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "short",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 1765.40625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 259.34375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "long",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 468.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 5694.140625
+      },
+      "text": {
+        "x": 588.5,
+        "y": 211.46875,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 212.5,
+        "y": 61.59375,
+        "width": 208,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": true,
+      "rightPanelVisible": true,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "title",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 4588.765625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 656.34375,
+        "width": 720,
+        "height": 132
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "personal",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 2757.703125
+      },
+      "text": {
+        "x": 736.5,
+        "y": 259.34375,
+        "width": 720,
+        "height": 198
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 1
+    },
+    {
+      "profile": "wide",
+      "variant": "C",
+      "sample": "links",
+      "viewport": 1920,
+      "scrollWidth": 1905,
+      "note": {
+        "x": 616.5,
+        "y": 61.59375,
+        "width": 960,
+        "height": 2003.265625
+      },
+      "text": {
+        "x": 736.5,
+        "y": 482.34375,
+        "width": 720,
+        "height": 165
+      },
+      "author": {
+        "x": 328.5,
+        "y": 61.59375,
+        "width": 214.40625,
+        "height": 466.46875
+      },
+      "authorPosition": "sticky",
+      "hasTitle": true,
+      "hasTopics": true,
+      "tocVisible": false,
+      "rightPanelVisible": false,
+      "resourceCount": 0,
+      "resourcesOccurInText": true,
+      "missingImages": [],
+      "unresolvedMarkup": false,
+      "recommendations": 3
+    }
+  ],
+  "interactions": {
+    "authorExpanded": true,
+    "authorCollapsed": true,
+    "repeatedLikes": "3",
+    "localReply": "ВыПример ответаПроверочный локальный ответ",
+    "variantUrl": "A",
+    "keyboardVariant": "B",
+    "comments": 2,
+    "relatedCounts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "updated": true,
+    "outdatedRemoved": true,
+    "outdatedAdded": true,
+    "tocAnchor": {
+      "hash": "#section-1",
+      "expected": "#section-1"
+    },
+    "shortViewportSidebar": "static"
+  },
+  "errors": []
+}

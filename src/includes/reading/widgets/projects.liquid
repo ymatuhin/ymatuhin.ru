@@ -1,0 +1,12 @@
+<section class="sidebar-widget" data-no-external-arrow>
+  <h2>Проекты</h2>
+  <ul class="widget-list">
+    {% for project in featuredProjects limit: 3 %}
+      <li>
+        <a href="{{ project.link }}">{{ project.icon | lucideIcon }}{{ project.name }}</a>
+        <p>{{ project.sidebarSummary | default: project.summary }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+  <a class="widget-more" href="/projects/">Все проекты</a>
+</section>

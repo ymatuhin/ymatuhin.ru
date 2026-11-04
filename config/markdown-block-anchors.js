@@ -1,6 +1,6 @@
 /**
  * Оборачивает каждый блок верхнего уровня в статье (layout: post) в
- * <div class="blk" id="bN">…<a class="bn" href="#bN">0N</a></div>.
+ * <div class="blk" id="bN">…</div>, сохраняя опубликованные якоря.
  * Заголовкам собственный id не ставится: якорь блока — единственный.
  */
 export function blockAnchorsPlugin(md) {
@@ -29,11 +29,12 @@ export function blockAnchorsPlugin(md) {
       }
 
       n++;
-      const label = String(n).padStart(2, '0');
       const classes = ['blk'];
       const id = `b${n}`;
 
-      if (open.type === 'heading_open') classes.push('blk_h');
+      if (open.type === 'heading_open' || (open.type === 'html_block' && /^\s*<h[2-6]\b/i.test(open.content))) {
+        classes.push('blk_h');
+      }
       if (open.type === 'fence' || open.type === 'code_block') classes.push('blk_pre');
       if (open.type === 'paragraph_open' && firstParagraph) {
         open.attrJoin('class', 'lede');
@@ -45,7 +46,7 @@ export function blockAnchorsPlugin(md) {
       before.content = `<div class="${classes.join(' ')}" id="${id}">\n`;
       const after = new state.Token('html_block', '', 0);
       after.block = true;
-      after.content = `<a class="bn" href="#${id}" aria-label="Ссылка на блок ${n}">${label}</a></div>\n`;
+      after.content = '</div>\n';
 
       out.push(before, ...tokens.slice(i, j + 1), after);
       i = j;

@@ -1,0 +1,127 @@
+[
+  {
+    "width": 320,
+    "result": [
+      {
+        "heading": "Подписаться",
+        "error": 0
+      },
+      {
+        "heading": "Сейчас",
+        "error": 0
+      },
+      {
+        "heading": "Качественный контент",
+        "error": 0
+      },
+      {
+        "heading": "Проекты",
+        "error": 0
+      },
+      {
+        "heading": "Контакты",
+        "error": 0
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "result": [
+      {
+        "heading": "Подписаться",
+        "error": 0
+      },
+      {
+        "heading": "Сейчас",
+        "error": 0
+      },
+      {
+        "heading": "Качественный контент",
+        "error": 0
+      },
+      {
+        "heading": "Проекты",
+        "error": 0
+      },
+      {
+        "heading": "Контакты",
+        "error": 0
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "result": [
+      {
+        "heading": "Подписаться",
+        "error": 0
+      },
+      {
+        "heading": "Сейчас",
+        "error": 0
+      },
+      {
+        "heading": "Качественный контент",
+        "error": 0
+      },
+      {
+        "heading": "Проекты",
+        "error": 0
+      },
+      {
+        "heading": "Контакты",
+        "error": 0
+      }
+    ]
+  },
+  {
+    "width": 1100,
+    "result": [
+      {
+        "heading": "Проекты",
+        "error": 0
+      },
+      {
+        "heading": "Контакты",
+        "error": 0
+      },
+      {
+        "heading": "Подписаться",
+        "error": 0
+      },
+      {
+        "heading": "Сейчас",
+        "error": 0
+      },
+      {
+        "heading": "Качественный контент",
+        "error": 0
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "result": [
+      {
+        "heading": "Проекты",
+        "error": 0
+      },
+      {
+        "heading": "Контакты",
+        "error": 0
+      },
+      {
+        "heading": "Подписаться",
+        "error": 0
+      },
+      {
+        "heading": "Сейчас",
+        "error": 0
+      },
+      {
+        "heading": "Качественный контент",
+        "error": 0
+      }
+    ]
+  }
+]

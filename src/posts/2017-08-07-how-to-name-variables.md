@@ -14,6 +14,7 @@ image:
   alt: Как называть переменные
 redirects:
   - /front-end/how-to-name-variables/
+icon: tag
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

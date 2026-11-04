@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Доклад-интрига 36. Выступление Вадима Макишвили на FrontTalks.
+title: Доклад-интрига 36. Выступление Вадима Макишвили на FrontTalks
 description: >-
   Хочу поделиться с теми, кто, возможно, еще не видел этот доклад от Вадима, особенно он касается
   айтишников, но и людям других профессий, я думаю, будет интересно послушать.
@@ -15,6 +15,7 @@ image:
 has_youtube: true
 redirects:
   - /front-end/vadim_makishvili_36/
+icon: presentation
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

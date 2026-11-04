@@ -17,6 +17,7 @@ image:
   alt: Три плагина для Single Page Application
 redirects:
   - /front-end/three-plugins-for-single-page/
+icon: layers
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

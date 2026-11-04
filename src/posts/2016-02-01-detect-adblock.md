@@ -15,6 +15,7 @@ image:
   alt: Логотип расширения AdBlock
 redirects:
   - /front-end/detect-adblock/
+icon: shield-off
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

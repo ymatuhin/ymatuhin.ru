@@ -13,6 +13,7 @@ tags:
   - archive
 redirects:
   - /tools/find_the_best_dns/
+icon: gauge
 ---
 
 Раньше сотрудникам корпорации Google разрешалось тратить 20% рабочего времени на собственные проекты. Сейчас, к

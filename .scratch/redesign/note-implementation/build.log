@@ -1,0 +1,324 @@
+$ rm -rf _site && NODE_ENV=production eleventy
+[11ty] Writing ./_site/feed.xml from ./src/pages/feed.xml.liquid
+[11ty] Writing ./_site/sitemap.xml from ./src/pages/sitemap.xml.liquid
+[11ty] Writing ./_site/tag/development/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/archive/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/frontend/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/tools/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/css/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/non-development/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/javascript/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/self-improvement/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/editors/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/macos/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/lifehacks/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/reviews/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/browsers/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/digest/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/blog/blocking-incoming-calls-on-your-iphone/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/habits/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/atom/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/plugins/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/interviews/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/fonts/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/experiments/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/optimization/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/extensions/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/tips/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/git/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/architecture/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/conferences/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/education/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/debugging/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/performance/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/blog/english_as_the_notes/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/code-style/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/typography/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/ios/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/jekyll/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/jquery/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/retina/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/tag/yota/feed.xml from ./src/pages/tag/tag-feed.liquid
+[11ty] Writing ./_site/blog/experiment_good_habits_21_days/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/extension_for_google_chrome_flickr_tab/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/good_habits_day_1/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/good_habits_day_4/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/good_habits_end/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/how_to_share_yota_mobile_internet/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/lifehack-phone-number/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/mac-os-confirm-from-keyboard/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/review_about_chrome_data_saver_extension/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/review_ios9_and_osx_el_capitan/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/solve_the_problem_of_basking_macbook/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/t_rex_runner_google_chrome/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/typograf/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/upgrade_quicklook/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/blog/vivaldi_browser_review/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/books/be_better/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/11grade/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/amp/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/better_box_sizing/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/blog/lifehack-phone-number/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/clear_facebook_cache_on_sharing/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/contenteditable-placeholder/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/convert_photoshop_letter_spacing_to_css/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/cool_webinars_on_geekbrains/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/detect-adblock/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/detect-page-lang-in-css/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/emoji-fallback/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/faster_debug_css_with_pesticide/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/favicons/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/float_and_clearfix/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/flux-challenge/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/font_smoothing_for_the_developer_and_user_on_mac_os/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/font-display/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/front_end_developer_interview_quersions/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/front-talks/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/frontend_diegest_1/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/frontend_diegest_2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/frontend_interview_answers/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/git_guidelines_in_russian/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/good_dev_habbits/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/height_transition_css/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/how-to-name-variables/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/html5-link-prefetch/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/javascript_styleguide/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/javascript-30/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/jquery-has-scroll/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/jquery-width/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/lifehack-phone-number/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/list_http_static_servers/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/logs-in-javascript/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/margin-align-right/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/media_quires_breakpoins/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/migrate-to-jekyll-3/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/partisan-refactoring/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/plan_for_frontend_developer/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/prepare_graphics_for_retina_displays/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/problems_of_the_extensions/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/reed-on-week-end-2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/reed-on-week-end-3/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/reed-on-week-end/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/rem_vs_em/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/remove-duplicates-from-array/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/restful_api_for_frontender/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/retina_media_quires/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/safe_use_of_cdn_and_jquery/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/scalable-pixel-art/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/see_into_gulp/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/smartjs_started_a_course_on_architecture/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/smooth-native-scroll/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/speed_up_jekyll_server/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/styling_chrome_dev_tools/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/styling-broken-images-user-care-or-not/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/text-decoration-skip/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/three-plugins-for-single-page/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/tricks_with_svg_and_safe_use/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/using_san_francisco_font/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/vadim_makishvili_36/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/front-end/what_front_end_developer_need_to_know_in_2015-2016/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page3/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page4/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page5/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page6/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page7/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page8/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/page9/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/3/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/4/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/5/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/6/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/7/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/8/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/atom_exclude_foilder/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/front_end_developer_interview_quersions/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/frontend_diegest_1/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/frontend_diegest_2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/good_dev_habbits/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/media_quires_breakpoins/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/reed-on-week-end-2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/reed-on-week-end-3/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/reed-on-week-end/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/posts/retina_media_quires/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/projects/autoprefixer_instruction.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/архив/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/архитектура/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/браузеры/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/дайджест/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/инструменты/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/конференции/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/лайфхаки/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/не-разработка/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/обучение/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/оптимизация/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/отзывы/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/отладка/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/плагины/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/привычки/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/производительность/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/разработка/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/расширения/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/редакторы/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/саморазвитие/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/собеседования/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/советы/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/стиль-кода/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/типографика/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/фронтенд/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/шрифты/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tag/эксперименты/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/atom_emmet_with_stylus/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/atom_exclude_foilder/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/atom_packages_1/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/atom_packages_2/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/auto_generate_gitignore/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/convert_photoshop_letter_spacing_to_css/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/find_the_best_dns/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/fira-code-font/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/git-default-editor/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/migrate-to-vs-studio-code/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/punto_switcher_to_developers/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/styling_chrome_dev_tools/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/tools/sublime_vs_atom/index.html from ./src/pages/legacy-redirects.liquid
+[11ty] Writing ./_site/index.html from ./src/pages/index.liquid
+[11ty] Writing ./_site/tag/development/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/posts/index.html from ./src/pages/posts.liquid
+[11ty] Writing ./_site/projects/index.html from ./src/pages/projects.liquid
+[11ty] Writing ./_site/tags/index.html from ./src/pages/tag/index.liquid
+[11ty] Writing ./_site/about/index.html from ./src/pages/about.md (liquid)
+[11ty] Writing ./_site/404.html from ./src/pages/404.liquid
+[11ty] Writing ./_site/resume/index.html from ./src/pages/resume.md (liquid)
+[11ty] Writing ./_site/autoprefixer_instruction/index.html from ./src/pages/autoprefixer_instruction.md (liquid)
+[11ty] Writing ./_site/en/index.html from ./src/pages/en.md (liquid)
+[11ty] Writing ./_site/posts/frontend_digest_1/index.html from ./src/posts/2015-08-11-frontend_digest_1.md (liquid)
+[11ty] Writing ./_site/posts/claude-ai-easier-to-sign-up/index.html from ./src/posts/2026-02-26-claude-ai-easier-to-sign-up.md (liquid)
+[11ty] Writing ./_site/posts/english_as_the_notes/index.html from ./src/posts/2015-02-05-english_as_the_notes.md (liquid)
+[11ty] Writing ./_site/posts/punto_switcher_to_developers/index.html from ./src/posts/2015-04-09-punto_switcher_to_developers.md (liquid)
+[11ty] Writing ./_site/posts/better_box_sizing/index.html from ./src/posts/2015-04-18-better_box_sizing.md (liquid)
+[11ty] Writing ./_site/posts/read-on-weekend-3/index.html from ./src/posts/2016-01-30-read-on-weekend-3.md (liquid)
+[11ty] Writing ./_site/posts/safe_use_of_cdn_and_jquery/index.html from ./src/posts/2015-04-11-safe_use_of_cdn_and_jquery.md (liquid)
+[11ty] Writing ./_site/posts/good_habits_end/index.html from ./src/posts/2015-04-03-good_habits_end.md (liquid)
+[11ty] Writing ./_site/posts/detect-page-lang-in-css/index.html from ./src/posts/2016-12-08-detect-page-lang-in-css.md (liquid)
+[11ty] Writing ./_site/posts/text-decoration-skip/index.html from ./src/posts/2017-07-15-text-decoration-skip.md (liquid)
+[11ty] Writing ./_site/posts/good_habits_day_4/index.html from ./src/posts/2015-02-13-good_habits_day_4.md (liquid)
+[11ty] Writing ./_site/posts/git-default-editor/index.html from ./src/posts/2017-04-19-git-default-editor.md (liquid)
+[11ty] Writing ./_site/posts/experiment_good_habits_21_days/index.html from ./src/posts/2015-02-08-experiment_good_habits_21_days.md (liquid)
+[11ty] Writing ./_site/posts/find_the_best_dns/index.html from ./src/posts/2015-04-05-find_the_best_dns.md (liquid)
+[11ty] Writing ./_site/posts/solve_the_problem_of_basking_macbook/index.html from ./src/posts/2015-05-22-solve_the_problem_of_basking_macbook.md (liquid)
+[11ty] Writing ./_site/posts/atom_exclude_folder/index.html from ./src/posts/2015-04-30-atom_exclude_folder.md (liquid)
+[11ty] Writing ./_site/posts/frontend_digest_2/index.html from ./src/posts/2015-08-21-frontend_digest_2.md (liquid)
+[11ty] Writing ./_site/posts/good_habits_day_1/index.html from ./src/posts/2015-02-10-good_habits_day_1.md (liquid)
+[11ty] Writing ./_site/posts/problems_of_the_extensions/index.html from ./src/posts/2015-05-28-problems_of_the_extensions.md (liquid)
+[11ty] Writing ./_site/posts/review_about_chrome_data_saver_extension/index.html from ./src/posts/2015-04-13-review_about_chrome_data_saver_extension.md (liquid)
+[11ty] Writing ./_site/posts/retina_media_queries/index.html from ./src/posts/2015-08-18-retina_media_queries.md (liquid)
+[11ty] Writing ./_site/posts/typograf/index.html from ./src/posts/2015-04-04-typograf.md (liquid)
+[11ty] Writing ./_site/posts/rem_vs_em/index.html from ./src/posts/2015-04-22-rem_vs_em.md (liquid)
+[11ty] Writing ./_site/posts/restful_api_for_frontender/index.html from ./src/posts/2015-08-07-restful_api_for_frontender.md (liquid)
+[11ty] Writing ./_site/posts/session-storage-use-cases/index.html from ./src/posts/2026-06-15-session-storage-use-cases.md (liquid)
+[11ty] Writing ./_site/posts/be_better/index.html from ./src/posts/2015-10-03-be_better.md (liquid)
+[11ty] Writing ./_site/posts/how-to-name-variables/index.html from ./src/posts/2017-08-07-how-to-name-variables.md (liquid)
+[11ty] Writing ./_site/posts/cool_webinars_on_geekbrains/index.html from ./src/posts/2015-05-07-cool_webinars_on_geekbrains.md (liquid)
+[11ty] Writing ./_site/posts/front_end_developer_interview_questions/index.html from ./src/posts/2015-05-15-front_end_developer_interview_questions.md (liquid)
+[11ty] Writing ./_site/posts/tricks_with_svg_and_safe_use/index.html from ./src/posts/2015-04-19-tricks_with_svg_and_safe_use.md (liquid)
+[11ty] Writing ./_site/posts/auto_generate_gitignore/index.html from ./src/posts/2015-05-03-auto_generate_gitignore.md (liquid)
+[11ty] Writing ./_site/posts/git_guidelines_in_russian/index.html from ./src/posts/2015-05-01-git_guidelines_in_russian.md (liquid)
+[11ty] Writing ./_site/posts/front-talks/index.html from ./src/posts/2015-10-05-front-talks.md (liquid)
+[11ty] Writing ./_site/posts/prepare_graphics_for_retina_displays/index.html from ./src/posts/2015-05-21-prepare_graphics_for_retina_displays.md (liquid)
+[11ty] Writing ./_site/posts/jquery-has-scroll/index.html from ./src/posts/2015-04-14-jquery-has-scroll.md (liquid)
+[11ty] Writing ./_site/posts/frontend_interview_answers/index.html from ./src/posts/2015-07-23-frontend_interview_answers.md (liquid)
+[11ty] Writing ./_site/posts/read-on-weekend/index.html from ./src/posts/2016-01-09-read-on-weekend.md (liquid)
+[11ty] Writing ./_site/posts/float_and_clearfix/index.html from ./src/posts/2015-07-29-float_and_clearfix.md (liquid)
+[11ty] Writing ./_site/posts/height_transition_css/index.html from ./src/posts/2015-06-29-height_transition_css.md (liquid)
+[11ty] Writing ./_site/posts/pingometr-swiftbar/index.html from ./src/posts/2026-02-21-pingometr-swiftbar.md (liquid)
+[11ty] Writing ./_site/posts/read-on-weekend-2/index.html from ./src/posts/2016-01-22-read-on-weekend-2.md (liquid)
+[11ty] Writing ./_site/posts/good_dev_habits/index.html from ./src/posts/2015-07-20-good_dev_habits.md (liquid)
+[11ty] Writing ./_site/posts/favicons/index.html from ./src/posts/2015-11-12-favicons.md (liquid)
+[11ty] Writing ./_site/posts/scalable-pixel-art/index.html from ./src/posts/2016-01-21-scalable-pixel-art.md (liquid)
+[11ty] Writing ./_site/posts/margin-align-right/index.html from ./src/posts/2015-10-22-margin-align-right.md (liquid)
+[11ty] Writing ./_site/posts/styling-broken-images-user-care-or-not/index.html from ./src/posts/2016-03-22-styling-broken-images-user-care-or-not.md (liquid)
+[11ty] Writing ./_site/posts/mac-os-confirm-from-keyboard/index.html from ./src/posts/2015-11-14-mac-os-confirm-from-keyboard.md (liquid)
+[11ty] Writing ./_site/posts/t_rex_runner_google_chrome/index.html from ./src/posts/2015-08-19-t_rex_runner_google_chrome.md (liquid)
+[11ty] Writing ./_site/posts/partisan-refactoring/index.html from ./src/posts/2015-11-01-partisan-refactoring.md (liquid)
+[11ty] Writing ./_site/posts/logs-in-javascript/index.html from ./src/posts/2016-06-04-logs-in-javascript.md (liquid)
+[11ty] Writing ./_site/posts/font-display/index.html from ./src/posts/2015-12-20-font-display.md (liquid)
+[11ty] Writing ./_site/posts/clear_facebook_cache_on_sharing/index.html from ./src/posts/2015-04-15-clear_facebook_cache_on_sharing.md (liquid)
+[11ty] Writing ./_site/posts/html5-link-prefetch/index.html from ./src/posts/2015-12-02-html5-link-prefetch.md (liquid)
+[11ty] Writing ./_site/posts/smooth-native-scroll/index.html from ./src/posts/2017-08-05-smooth-native-scroll.md (liquid)
+[11ty] Writing ./_site/posts/javascript-30/index.html from ./src/posts/2016-12-10-javascript-30.md (liquid)
+[11ty] Writing ./_site/posts/lifehack-phone-number/index.html from ./src/posts/2016-03-26-lifehack-phone-number.md (liquid)
+[11ty] Writing ./_site/posts/list_http_static_servers/index.html from ./src/posts/2015-09-21-list_http_static_servers.md (liquid)
+[11ty] Writing ./_site/posts/how_to_share_yota_mobile_internet/index.html from ./src/posts/2015-04-07-how_to_share_yota_mobile_internet.md (liquid)
+[11ty] Writing ./_site/posts/migrate-to-vs-studio-code/index.html from ./src/posts/2017-03-15-migrate-to-vs-studio-code.md (liquid)
+[11ty] Writing ./_site/posts/fira-code-font/index.html from ./src/posts/2016-01-05-fira-code-font.md (liquid)
+[11ty] Writing ./_site/posts/what_front_end_developer_need_to_know_in_2015-2016/index.html from ./src/posts/2015-07-30-what_front_end_developer_need_to_know_in_2015-2016.md (liquid)
+[11ty] Writing ./_site/posts/migrate-to-jekyll-3/index.html from ./src/posts/2016-03-21-migrate-to-jekyll-3.md (liquid)
+[11ty] Writing ./_site/posts/speed_up_jekyll_server/index.html from ./src/posts/2015-09-17-speed_up_jekyll_server.md (liquid)
+[11ty] Writing ./_site/posts/upgrade_quicklook/index.html from ./src/posts/2015-08-24-upgrade_quicklook.md (liquid)
+[11ty] Writing ./_site/posts/javascript_styleguide/index.html from ./src/posts/2015-07-09-javascript_styleguide.md (liquid)
+[11ty] Writing ./_site/posts/see_into_gulp/index.html from ./src/posts/2015-05-17-see_into_gulp.md (liquid)
+[11ty] Writing ./_site/posts/11grade/index.html from ./src/posts/2015-10-16-11grade.md (liquid)
+[11ty] Writing ./_site/posts/extension_for_google_chrome_flickr_tab/index.html from ./src/posts/2015-04-23-extension_for_google_chrome_flickr_tab.md (liquid)
+[11ty] Writing ./_site/posts/detect-adblock/index.html from ./src/posts/2016-02-01-detect-adblock.md (liquid)
+[11ty] Writing ./_site/posts/emoji-fallback/index.html from ./src/posts/2016-01-20-emoji-fallback.md (liquid)
+[11ty] Writing ./_site/posts/convert_photoshop_letter_spacing_to_css/index.html from ./src/posts/2015-09-22-convert_photoshop_letter_spacing_to_css.md (liquid)
+[11ty] Writing ./_site/posts/vivaldi_browser_review/index.html from ./src/posts/2015-01-28-vivaldi_browser_review.md (liquid)
+[11ty] Writing ./_site/posts/font_smoothing_for_the_developer_and_user_on_mac_os/index.html from ./src/posts/2015-06-01-font_smoothing_for_the_developer_and_user_on_mac_os.md (liquid)
+[11ty] Writing ./_site/posts/atom_packages_1/index.html from ./src/posts/2015-04-26-atom_packages_1.md (liquid)
+[11ty] Writing ./_site/posts/smartjs_started_a_course_on_architecture/index.html from ./src/posts/2015-10-23-smartjs_started_a_course_on_architecture.md (liquid)
+[11ty] Writing ./_site/tag/archive/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/posts/media_queries_breakpoints/index.html from ./src/posts/2015-08-27-media_queries_breakpoints.md (liquid)
+[11ty] Writing ./_site/posts/faster_debug_css_with_pesticide/index.html from ./src/posts/2015-05-12-faster_debug_css_with_pesticide.md (liquid)
+[11ty] Writing ./_site/posts/atom_emmet_with_stylus/index.html from ./src/posts/2015-04-27-atom_emmet_with_stylus.md (liquid)
+[11ty] Writing ./_site/posts/plan_for_frontend_developer/index.html from ./src/posts/2015-08-04-plan_for_frontend_developer.md (liquid)
+[11ty] Writing ./_site/posts/review_ios9_and_osx_el_capitan/index.html from ./src/posts/2015-07-15-review_ios9_and_osx_el_capitan.md (liquid)
+[11ty] Writing ./_site/posts/styling_chrome_dev_tools/index.html from ./src/posts/2015-05-06-styling_chrome_dev_tools.md (liquid)
+[11ty] Writing ./_site/posts/remove-duplicates-from-array/index.html from ./src/posts/2016-11-30-remove-duplicates-from-array.md (liquid)
+[11ty] Writing ./_site/posts/using_san_francisco_font/index.html from ./src/posts/2015-07-21-using_san_francisco_font.md (liquid)
+[11ty] Writing ./_site/posts/blocking-incoming-calls-on-your-iphone/index.html from ./src/posts/2016-03-28-blocking-incoming-calls-on-your-iphone.md (liquid)
+[11ty] Writing ./_site/posts/contenteditable-placeholder/index.html from ./src/posts/2017-11-24-contenteditable-placeholder.md (liquid)
+[11ty] Writing ./_site/posts/atom_packages_2/index.html from ./src/posts/2015-11-09-atom_packages_2.md (liquid)
+[11ty] Writing ./_site/posts/flux-challenge/index.html from ./src/posts/2016-02-08-flux-challenge.md (liquid)
+[11ty] Writing ./_site/posts/sublime_vs_atom/index.html from ./src/posts/2015-04-25-sublime_vs_atom.md (liquid)
+[11ty] Writing ./_site/posts/vadim_makishvili_36/index.html from ./src/posts/2015-02-01-vadim_makishvili_36.md (liquid)
+[11ty] Writing ./_site/posts/jquery-width/index.html from ./src/posts/2016-11-29-jquery-width.md (liquid)
+[11ty] Writing ./_site/posts/three-plugins-for-single-page/index.html from ./src/posts/2015-11-13-three-plugins-for-single-page.md (liquid)
+[11ty] Writing ./_site/posts/amp/index.html from ./src/posts/2016-11-03-amp.md (liquid)
+[11ty] Writing ./_site/tag/frontend/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/tools/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/css/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/non-development/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/javascript/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/self-improvement/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/editors/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/macos/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/lifehacks/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/reviews/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/browsers/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/digest/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/habits/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/atom/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/plugins/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/interviews/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/fonts/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/experiments/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/optimization/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/extensions/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/tips/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/git/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/architecture/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/conferences/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/education/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/debugging/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/performance/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/code-style/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/typography/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/ios/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/jekyll/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/jquery/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/retina/index.html from ./src/pages/tag/tag.liquid
+[11ty] Writing ./_site/tag/yota/index.html from ./src/pages/tag/tag.liquid
+[11ty] Benchmark    393ms  12%   321× (Configuration) "apply-typography" Transform
+[11ty] Copied 209 Wrote 321 files in 3.41 seconds (10.6ms each, v3.1.2)

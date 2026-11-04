@@ -1,0 +1,172 @@
+[
+  {
+    "family": "Golos Text",
+    "slug": "golos-text",
+    "axes": {
+      "wght": [
+        400.0,
+        900.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 67860,
+    "source": "https://github.com/google/fonts/tree/main/ofl/golostext"
+  },
+  {
+    "family": "Onest",
+    "slug": "onest",
+    "axes": {
+      "wght": [
+        100.0,
+        900.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 72060,
+    "source": "https://github.com/google/fonts/tree/main/ofl/onest"
+  },
+  {
+    "family": "Inter",
+    "slug": "inter",
+    "axes": {
+      "opsz": [
+        14.0,
+        32.0
+      ],
+      "wght": [
+        100.0,
+        900.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 240996,
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter"
+  },
+  {
+    "family": "Manrope",
+    "slug": "manrope",
+    "axes": {
+      "wght": [
+        200.0,
+        800.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 49276,
+    "source": "https://github.com/google/fonts/tree/main/ofl/manrope"
+  },
+  {
+    "family": "Commissioner",
+    "slug": "commissioner",
+    "axes": {
+      "wght": [
+        100.0,
+        900.0
+      ],
+      "slnt": [
+        -12.0,
+        0.0
+      ],
+      "FLAR": [
+        0.0,
+        100.0
+      ],
+      "VOLM": [
+        0.0,
+        100.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 255260,
+    "source": "https://github.com/google/fonts/tree/main/ofl/commissioner"
+  },
+  {
+    "family": "Geologica",
+    "slug": "geologica",
+    "axes": {
+      "wght": [
+        100.0,
+        900.0
+      ],
+      "CRSV": [
+        0.0,
+        1.0
+      ],
+      "SHRP": [
+        0.0,
+        100.0
+      ],
+      "slnt": [
+        -12.0,
+        0.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 113988,
+    "source": "https://github.com/google/fonts/tree/main/ofl/geologica"
+  },
+  {
+    "family": "Open Sans",
+    "slug": "open-sans",
+    "axes": {
+      "wght": [
+        300.0,
+        800.0
+      ],
+      "wdth": [
+        75.0,
+        100.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 228052,
+    "source": "https://github.com/google/fonts/tree/main/ofl/opensans"
+  },
+  {
+    "family": "Roboto",
+    "slug": "roboto",
+    "axes": {
+      "wght": [
+        100.0,
+        900.0
+      ],
+      "wdth": [
+        75.0,
+        100.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 166640,
+    "source": "https://github.com/google/fonts/tree/main/ofl/roboto"
+  },
+  {
+    "family": "Noto Sans",
+    "slug": "noto-sans",
+    "axes": {
+      "wght": [
+        100.0,
+        900.0
+      ],
+      "wdth": [
+        62.5,
+        100.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 372388,
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosans"
+  },
+  {
+    "family": "Source Sans 3",
+    "slug": "source-sans-3",
+    "axes": {
+      "wght": [
+        200.0,
+        900.0
+      ]
+    },
+    "russianAlphabet": true,
+    "bytes": 96772,
+    "source": "https://github.com/google/fonts/tree/main/ofl/sourcesans3"
+  }
+]

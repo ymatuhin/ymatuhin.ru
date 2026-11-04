@@ -1,0 +1,606 @@
+{
+  "cases": [
+    {
+      "width": 390,
+      "sample": "short",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "toc-side",
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "textX": 18,
+      "textWidth": 339,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "short",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "toc-side",
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "title",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "personal",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "links",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-link",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-personal",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-code",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": false,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "toc-side",
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "short",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "toc-side",
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "title",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "personal",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "links",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-link",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "resources",
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-personal",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-code",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "overflow": false,
+      "missingImages": 0,
+      "reactionBlocks": 1,
+      "reactionButtons": 6,
+      "reactionsInSidebar": true,
+      "sidebarSticky": true,
+      "blockOrder": [
+        "reactions reactions-side",
+        "related"
+      ],
+      "hasFooter": false,
+      "comparisonControls": false
+    }
+  ],
+  "interactions": {
+    "reactionLimit": true,
+    "localReply": true,
+    "previousBoundary": true,
+    "nextBoundary": true,
+    "mobileContacts": true
+  },
+  "errors": [],
+  "failures": [],
+  "ok": true
+}

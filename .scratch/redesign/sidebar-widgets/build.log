@@ -1,0 +1,2 @@
+[11ty] Benchmark   1002ms  14%   324× (Configuration) "apply-typography" Transform
+[11ty] Copied 217 Wrote 324 files in 7.13 seconds (22.0ms each, v3.1.2)

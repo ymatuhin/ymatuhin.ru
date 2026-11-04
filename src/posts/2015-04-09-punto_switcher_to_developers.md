@@ -11,6 +11,7 @@ tags:
   - archive
 redirects:
   - /tools/punto_switcher_to_developers/
+icon: keyboard
 ---
 
 Сегодня, я хочу рассказать вам о популярной программе Punto Switcher. Если вы разрабатываете что-либо, пробовали

@@ -1,0 +1,68 @@
+[
+  {
+    "width": 390,
+    "clean": 0,
+    "footerBottom": 2466.40625,
+    "expected": 2466.406,
+    "contentBottom": 1018.234375,
+    "footerTop": 2306.234375,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  },
+  {
+    "width": 390,
+    "clean": 1,
+    "footerBottom": 2600,
+    "expected": 2600,
+    "contentBottom": 1018.234375,
+    "footerTop": 2439.828125,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  },
+  {
+    "width": 1100,
+    "clean": 0,
+    "footerBottom": 2512,
+    "expected": 2512,
+    "contentBottom": 735.03125,
+    "footerTop": 2406.21875,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  },
+  {
+    "width": 1100,
+    "clean": 1,
+    "footerBottom": 2600,
+    "expected": 2600,
+    "contentBottom": 735.03125,
+    "footerTop": 2494.21875,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  },
+  {
+    "width": 1440,
+    "clean": 0,
+    "footerBottom": 2512,
+    "expected": 2512,
+    "contentBottom": 707.625,
+    "footerTop": 2406.21875,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  },
+  {
+    "width": 1440,
+    "clean": 1,
+    "footerBottom": 2600,
+    "expected": 2600,
+    "contentBottom": 707.625,
+    "footerTop": 2494.21875,
+    "position": "static",
+    "scrollHeight": 2600,
+    "viewport": 2600
+  }
+]

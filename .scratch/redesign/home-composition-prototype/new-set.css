@@ -1,0 +1,95 @@
+/* Five compositions; visual language and page shell come from the main site. */
+.new-home .new-page { font: var(--text-body)/var(--leading) var(--font-site); }
+.new-page h1 { font-size: var(--text-title); font-weight: var(--title-weight); line-height: var(--title-leading); letter-spacing: var(--title-tracking); }
+.new-page h2 { font-size: var(--text-heading); line-height: var(--heading-leading); letter-spacing: var(--title-tracking); }
+.new-page h3 { font-size: 1.125rem; line-height: var(--heading-leading); }
+.new-page a { color: var(--accent); }
+.new-page :is(h2,h3) a { color: var(--ink); text-decoration: none; }
+.new-page a:active { color: var(--accent-hover); background: var(--accent-soft); }
+.new-page :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.new-page time { color: var(--muted); font-size: var(--text-caption); font-variant-numeric: tabular-nums; }
+.n-small { display: grid; align-content: start; gap: var(--space-3); }
+.n-button { display: inline-flex; justify-self: start; padding: .625rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-control); color: var(--ink); font-weight: 700; text-decoration: none; }
+/* Обложка: короткое вступление и два входа. */
+.cover-intro { display: grid; gap: var(--space-6); }
+.cover-note { color: var(--muted); font-size: var(--text-small); margin-block-end: var(--space-4); }
+.cover-bio { font-size: 1.25rem; line-height: 1.55; margin-block-start: var(--space-6); }
+.cover-doors { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: var(--space-4); margin-block-start: var(--space-8); }
+.cover-doors > a { display: grid; grid-template-columns: 1fr auto; gap: var(--space-2) var(--space-4); padding: var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-control); text-decoration: none; }
+.cover-doors > a:first-child { background: var(--surface); }
+.cover-doors span { font-size: var(--text-heading); font-weight: 700; }
+.cover-doors small { grid-column: 1; color: var(--muted); font-size: var(--text-small); }
+.cover-doors b { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 1.5rem; font-weight: 400; }
+.cover-reading { display: grid; gap: var(--space-6); margin-block-start: var(--section-space); scroll-margin-block-start: var(--space-8); }
+.cover-reading > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: var(--space-6); }
+/* Разворот: оглавление слева, предпросмотр справа. */
+.spread-book { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.spread-contents { flex: 1 1 16rem; }
+.spread-contents h1 { margin-block: var(--space-4); }
+.spread-contents > p { color: var(--muted); font-size: var(--text-small); }
+.spread-contents nav { display: grid; gap: var(--space-2); margin-block: var(--space-8) var(--space-6); }
+.spread-contents button { display: grid; gap: var(--space-2); padding: var(--space-4); border: 1px solid transparent; border-radius: var(--radius-control); background: transparent; color: var(--ink); text-align: start; }
+.spread-contents button span { font-size: var(--text-small); line-height: 1.5; font-weight: 600; }
+.spread-contents button[aria-pressed='true'] { background: var(--surface); border-color: var(--line); color: var(--accent); }
+.spread-contents > a { font-size: var(--text-small); }
+.spread-reading { flex: 999 1 0; min-inline-size: min(100%,22rem); padding: var(--space-6); border: 1px solid var(--line); border-radius: var(--radius-control); background: oklch(100% 0 none); align-self: start; scroll-margin-block-start: var(--space-6); }
+.spread-reading article { display: grid; gap: var(--space-6); }
+.spread-kind { color: var(--muted); font-size: var(--text-small); }
+.spread-excerpt { max-inline-size: 48ch; }
+.spread-reading aside { display: grid; gap: var(--space-3); margin-block-start: var(--space-8); padding-block-start: var(--space-6); border-block-start: 1px solid var(--line); font-size: var(--text-small); }
+.spread-reading aside p { color: var(--muted); }
+/* Подборки: задачи читателя раскрывают материалы. */
+.paths-intro { display: grid; gap: var(--space-4); margin-block-end: var(--space-8); }
+.paths-intro p { color: var(--muted); font-size: var(--text-small); }
+.paths-routes details { border-block-start: 1px solid var(--line); }
+.paths-routes details:last-child { border-block-end: 1px solid var(--line); }
+.paths-routes summary { display: flex; align-items: center; gap: var(--space-4); padding-block: var(--space-6); list-style: none; }
+.paths-routes summary::-webkit-details-marker { display: none; }
+.paths-routes summary > span:nth-child(2) { flex: 1; }
+.paths-routes summary p { color: var(--muted); font-size: var(--text-small); margin-block-start: var(--space-2); }
+.path-symbol { flex: none; display: grid; place-items: center; inline-size: 2.5rem; aspect-ratio: 1; border-radius: var(--radius-control); background: var(--surface); color: var(--accent); font-size: 1.25rem; }
+.path-toggle { font-size: 1.5rem; color: var(--muted); }
+.paths-routes details[open] .path-toggle { rotate: 45deg; }
+.path-items { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: var(--space-4); padding-block: var(--space-2) var(--space-6); }
+.path-items article { padding: var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-control); background: oklch(100% 0 none); display: grid; gap: var(--space-3); align-content: start; }
+.path-items p { font-size: var(--text-small); color: var(--muted); }
+.paths-latest { display: grid; gap: var(--space-6); margin-block-start: var(--space-12); }
+.paths-latest > a { font-size: var(--text-small); }
+/* Доска: смешанная сетка на существующих поверхностях карточек. */
+.board-intro { display: grid; gap: var(--space-6); margin-block-end: var(--space-8); }
+.board-intro p { color: var(--muted); }
+.board-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--space-4); }
+.board-grid article { border: 1px solid var(--line); border-radius: var(--radius-control); padding: clamp(1rem,.75rem + 1vw,1.5rem); display: flex; flex-direction: column; gap: var(--space-4); background: oklch(100% 0 none); }
+.board-grid h2 { font-size: 1.125rem; }
+.board-grid p { font-size: var(--text-small); color: var(--muted); }
+.board-grid .board-feature { grid-row: span 2; background: var(--surface); }
+.board-feature h2 { font-size: var(--text-heading); }
+.board-feature > p:first-child { color: var(--accent); }
+.board-feature time { margin-block-start: auto; }
+.board-person img { inline-size: 3rem; border-radius: 30%; }
+.board-person a { font-size: var(--text-small); }
+.board-balls { display: grid; grid-template-columns: repeat(5,1fr); gap: .2rem; inline-size: min(100%,8rem); }
+.board-balls i { aspect-ratio: 1; display: grid; place-items: center; font-style: normal; font-size: 1.25rem; line-height: 1; background: var(--surface); color: var(--accent); }
+.board-balls .ball-1 { color: var(--ink); }
+.board-balls .ball-2 { color: var(--muted); }
+.board-note { grid-column: 1 / -1; }
+.board-grid .board-tool { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
+.board-tool img { inline-size: min(100%,14rem); aspect-ratio: 16/9; object-fit: contain; }
+.board-tool > div { flex: 1 1 14rem; display: grid; gap: var(--space-4); }
+.board-more { display: flex; flex-wrap: wrap; gap: var(--space-6); margin-block-start: var(--space-8); }
+@container (inline-size < 36rem) { .board-grid { grid-template-columns: minmax(0,1fr); } .board-grid .board-feature { grid-row: auto; } }
+/* Письмо: типографика обычной заметки, ссылки по ходу текста. */
+.letter-body { max-inline-size: var(--reading-width); }
+.letter-body h1 { margin-block-end: var(--title-gap); }
+.letter-body > p + p { margin-block-start: var(--paragraph-gap); }
+.letter-body section { display: grid; gap: var(--space-6); margin-block-start: var(--section-gap); }
+.letter-body blockquote { margin: 0; padding-inline-start: var(--space-6); border-inline-start: 2px solid var(--accent); display: grid; gap: var(--space-4); }
+.letter-body blockquote p { color: var(--muted); }
+.letter-signature { font-weight: 700; }
+@media (width < 36rem) { .new-home .proto-switch-info p { display: none; } }
+@media (hover: hover) and (pointer: fine) {
+  .new-page a:hover { color: var(--accent-hover); text-decoration: underline; }
+  .cover-doors a:hover,.n-button:hover { background: var(--accent-soft); }
+  .spread-contents button:not([aria-pressed='true']):hover { background: var(--surface); }
+  .paths-routes summary:hover { color: var(--accent); }
+}

@@ -1,0 +1,58 @@
+{
+  "pages": 286,
+  "externalLinks": 1285,
+  "cases": [
+    {
+      "url": "/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "url": "/projects/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "url": "/posts/javascript-30/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "url": "/posts/git_guidelines_in_russian/",
+      "width": 320,
+      "passed": true
+    },
+    {
+      "url": "/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/projects/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/posts/javascript-30/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/posts/git_guidelines_in_russian/",
+      "width": 1440,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

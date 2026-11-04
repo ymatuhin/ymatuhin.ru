@@ -1,0 +1,16 @@
+/* Refactoring UI (Color Palettes), 2020. Exact selected book swatches converted to OKLCH.
+ * Surface, decorative line and hover continue to derive from these tokens in visual.css. */
+/* Palette 6, PDF pages 33, 35. */
+:root[data-palette="book-6"] {
+  --paper: oklch(0.98232436 0.00285775 84.558867); /* #FAF9F7 */
+  --ink: oklch(0.26116734 0.01337371 87.569894); /* #27241D */
+  --muted: oklch(0.47963368 0.01830718 86.465760); /* #625D52 */
+  --accent: oklch(0.46859211 0.17370764 27.225746); /* #A61B1B */
+}
+/* Palette 14, PDF pages 81, 83. */
+:root[data-palette="book-14"] {
+  --paper: oklch(0.97613878 0.00000004 none); /* #F7F7F7 */
+  --ink: oklch(0.25196475 0.00000001 none); /* #222222 */
+  --muted: oklch(0.49615554 0.00000002 none); /* #626262 */
+  --accent: oklch(0.45900088 0.12030483 45.430162); /* #8C3D10 */
+}

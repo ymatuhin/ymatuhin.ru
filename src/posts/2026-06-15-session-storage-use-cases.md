@@ -10,6 +10,7 @@ tags:
 image:
   path: session-storage-use-cases.png
   alt: Обложка заметки про sessionStorage
+icon: database
 ---
 
 {{ description }} Но сегодня я нашёл ему хорошее применение.

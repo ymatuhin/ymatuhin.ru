@@ -13,6 +13,7 @@ tags:
   - archive
 redirects:
   - /blog/good_habits_day_1/
+icon: sunrise
 ---
 
 Вот и закончился первый день, время подвести итог предыдущего дня :-)

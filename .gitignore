@@ -4,3 +4,5 @@ _site
 .DS_Store
 .claude
 .cache
+.pnpm-store
+.scratch/**/site/

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 композиций главной — Юрий Матюхин</title>
+<!-- Throwaway prototype. Ten independent home compositions; abstract content only. Open directly or run serve.cjs. -->
+<style>
+:root { color-scheme: light; --bg: oklch(96% 0 none); --paper: oklch(100% 0 none); --ink: oklch(27% 0 none); --muted: oklch(49% 0 none); --line: oklch(85% 0 none); --block: oklch(90% 0 none); --strong: oklch(79% 0 none); --gap: clamp(16px, 2.5vw, 36px); font: 15px/1.5 -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+* { box-sizing: border-box; min-inline-size: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+button, select, a { font: inherit; color: inherit; touch-action: manipulation; }
+button, select { border: 1px solid var(--line); background: var(--paper); border-radius: 6px; min-block-size: 44px; padding-inline: 14px; cursor: pointer; }
+button:active, a:active { opacity: .65; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) { button:hover, .open:hover { background: color-mix(in oklch, var(--block), white 40%); } }
+[hidden] { display: none !important; }
+h1, h2, p { margin: 0; }
+.top { padding: var(--gap); padding-block-end: 24px; display: flex; align-items: end; flex-wrap: wrap; gap: 22px; border-block-end: 1px solid var(--line); }
+.top h1 { font-size: clamp(26px, 3vw, 42px); font-weight: 550; letter-spacing: -.045em; line-height: 1.13; }
+.top p { margin-block-start: 12px; color: var(--muted); max-inline-size: 70ch; }
+.top .tools { margin-inline-start: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tools label { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.tools input { accent-color: var(--ink); inline-size: 18px; block-size: 18px; }
+.active, button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.workspace { padding: var(--gap); padding-block-end: 120px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 40px var(--gap); max-inline-size: 1680px; margin-inline: auto; }
+.option { display: flex; flex-direction: column; gap: 12px; }
+.caption { display: flex; gap: 16px; align-items: start; }
+.number { font-size: 14px; color: var(--muted); padding-block-start: 3px; font-variant-numeric: tabular-nums; }
+.caption h2 { font-size: 19px; font-weight: 550; letter-spacing: -.025em; }
+.caption p { margin-block-start: 4px; font-size: 13px; color: var(--muted); }
+.open { align-self: start; margin-inline-start: auto; flex-shrink: 0; text-decoration: none; border: 1px solid var(--line); padding-block: 8px; padding-inline: 12px; border-radius: 6px; font-size: 13px; }
+.canvas { container-type: inline-size; background: var(--paper); border: 1px solid var(--line); }
+.sheet { --s: 2.5cqi; padding: 4cqi; font-size: 1.65cqi; line-height: 1.25; min-block-size: 78cqi; display: flex; flex-direction: column; gap: var(--s); }
+.sheet * { margin: 0; }
+.wf-header { display: flex; align-items: center; gap: 3cqi; padding-block-end: 2.5cqi; border-block-end: 1px solid var(--line); }
+.logo { inline-size: 16cqi; block-size: 3.5cqi; background: var(--strong); }
+.nav { margin-inline-start: auto; display: flex; gap: 1.5cqi; }
+.nav i { inline-size: 6cqi; block-size: 1.3cqi; background: var(--block); }
+.wf-footer { margin-block-start: auto; padding-block-start: 2cqi; border-block-start: 1px solid var(--line); display: flex; justify-content: space-between; color: var(--muted); font-size: 1.4cqi; }
+.stack { display: flex; flex-direction: column; gap: var(--s); }
+.row { display: flex; gap: var(--s); align-items: stretch; }
+.row > * { flex: 1; }
+.block { background: var(--block); min-block-size: 10cqi; padding: 2cqi; display: flex; flex-direction: column; gap: 1.6cqi; }
+.block.strong { background: var(--strong); }
+.block.soft { background: oklch(95% 0 none); }
+.block.tall { min-block-size: 30cqi; }
+.block.hero { min-block-size: 22cqi; justify-content: center; }
+.label { font-size: 1.6cqi; color: oklch(36% 0 none); font-weight: 500; }
+.bars { display: flex; flex-direction: column; gap: .9cqi; }
+.bars i { display: block; background: color-mix(in oklch, var(--ink) 16%, transparent); block-size: .8cqi; inline-size: 94%; }
+.bars i:first-child { block-size: 1.8cqi; inline-size: 62%; margin-block-end: .6cqi; }
+.bars i:last-child { inline-size: 72%; }
+.tile-image { block-size: 12cqi; background: color-mix(in oklch, var(--ink) 12%, transparent); }
+.section-label { font-size: 1.5cqi; color: var(--muted); padding-block-end: 1cqi; }
+.list { display: flex; flex-direction: column; gap: 1.2cqi; }
+.list .block { min-block-size: 7cqi; padding: 1.5cqi; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s); }
+.small { min-block-size: 6cqi; }
+.no-labels .sheet .label, .no-labels .section-label, .no-labels .wf-footer { visibility: hidden; }
+/* 01: persistent side identity and a single flowing content column. */
+.v1 .rail { flex: 0 0 19%; }
+.v1 .rail > .block:first-child { min-block-size: 16cqi; }
+.v1 .content { flex: 1; }
+/* 02: centered, quiet, narrow and deliberately spacious. */
+.v2 .wf-header { justify-content: center; border: 0; flex-direction: column; }
+.v2 .nav { margin-inline: 0; }
+.v2 .content { inline-size: 61%; margin-inline: auto; gap: 4cqi; }
+.v2 .hero { min-block-size: 19cqi; }
+/* 03: large editorial lead with a secondary column. */
+.v3 .lead { flex: 2; }
+.v3 .lead .block { min-block-size: 32cqi; }
+.v3 .secondary { flex: 1; }
+/* 04: equal vertical territories, with identity on the left. */
+.v4 .split { flex: 1; }
+.v4 .identity { background: oklch(93% 0 none); padding: 3cqi; justify-content: space-between; }
+.v4 .identity .hero { min-block-size: 31cqi; }
+.v4 .stream { padding-block: 2cqi; }
+/* 05: an image-first, asymmetric mosaic. */
+.v5 .mosaic { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--s); }
+.v5 .mosaic .block:first-child { grid-column: span 2; grid-row: span 2; min-block-size: 34cqi; }
+.v5 .mosaic .block { min-block-size: 16cqi; }
+/* 06: chronological spine and content of unequal length. */
+.v6 .timeline { inline-size: 80%; margin-inline: auto; display: grid; grid-template-columns: 12% 1fr; gap: 2cqi 3cqi; }
+.v6 .stamp { padding-block-start: 2cqi; }
+.v6 .stamp i { display: block; block-size: 1cqi; background: var(--strong); }
+.v6 .event { border-inline-start: 1px solid var(--strong); padding-inline-start: 3cqi; }
+/* 07: direct navigation into four content territories. */
+.v7 .portals { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--s); }
+.v7 .portals .block { min-block-size: 22cqi; justify-content: space-between; }
+.v7 .hero { min-block-size: 12cqi; }
+/* 08: compact index, with stable column headings. */
+.v8 .catalog { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3cqi; }
+.v8 .catalog > * + * { border-inline-start: 1px solid var(--line); padding-inline-start: 3cqi; }
+.v8 .catalog .block { min-block-size: 7cqi; }
+/* 09: one dominant feature followed by a quiet index. */
+.v9 .cover { min-block-size: 40cqi; justify-content: end; padding: 4cqi; }
+.v9 .cover .bars { inline-size: 60%; }
+.v9 .below > :first-child { flex: 2; }
+/* 10: staggered chapters, with strong pauses. */
+.v10 .chapter { display: grid; grid-template-columns: 22% 1fr; gap: 4cqi; }
+.v10 .chapter:nth-of-type(even) { grid-template-columns: 1fr 22%; }
+.v10 .chapter:nth-of-type(even) > :first-child { order: 2; }
+.v10 .chapter .block { min-block-size: 14cqi; }
+.v10 .chapter + .chapter { padding-block-start: 3cqi; border-block-start: 1px solid var(--line); }
+.detail { max-inline-size: 1160px; margin-inline: auto; }
+.detail .caption { margin-block-end: 20px; }
+.detail.phone { max-inline-size: 390px; }
+.detail .sheet { font-size: clamp(12px, 1.65cqi, 17px); }
+.detail .label { font-size: clamp(11px, 1.6cqi, 16px); }
+.detail .section-label, .detail .wf-footer { font-size: clamp(10px, 1.4cqi, 14px); }
+@container (width < 500px) {
+ .detail .sheet { --s: 18px; padding: 20px; min-block-size: 650px; gap: 20px; }
+ .detail .block { padding: 16px; min-block-size: 80px; gap: 12px; }
+ .detail .block.hero, .detail .block.tall { min-block-size: 170px; }
+ .detail .row { flex-direction: column; }
+ .detail .grid, .detail .v8 .catalog { grid-template-columns: 1fr; }
+ .detail .v1 .rail .block, .detail .v1 .rail > .block:first-child { min-block-size: 65px; }
+ .detail .v1 .rail .list { flex-direction: row; }
+ .detail .v1 .rail .list > * { flex: 1; }
+ .detail .v2 .content, .detail .v6 .timeline { inline-size: 100%; }
+ .detail .v3 .lead .block, .detail .v4 .identity .hero { min-block-size: 210px; }
+ .detail .v5 .mosaic { grid-template-columns: repeat(2, minmax(0,1fr)); }
+ .detail .v5 .mosaic .block:first-child { min-block-size: 200px; }
+ .detail .v5 .mosaic .block { min-block-size: 110px; }
+ .detail .v7 .portals .block { min-block-size: 155px; }
+ .detail .v8 .catalog > * + * { border-inline-start: 0; padding-inline-start: 0; border-block-start: 1px solid var(--line); padding-block-start: 20px; }
+ .detail .v9 .cover { min-block-size: 310px; }
+ .detail .v10 .chapter, .detail .v10 .chapter:nth-of-type(even) { grid-template-columns: 1fr; }
+ .detail .v10 .chapter:nth-of-type(even) > :first-child { order: 0; }
+ .detail .bars { gap: 5px; }
+ .detail .bars i { block-size: 4px; }
+ .detail .bars i:first-child { block-size: 8px; margin-block-end: 4px; }
+}
+.switcher { position: fixed; inset-block-end: 18px; inset-inline: 12px; margin-inline: auto; inline-size: fit-content; max-inline-size: calc(100% - 24px); display: flex; gap: 6px; align-items: center; padding: 7px; background: var(--ink); border-radius: 12px; box-shadow: 0 6px 24px oklch(0% 0 none / .15); z-index: 2; }
+.switcher button, .switcher select { background: transparent; color: var(--paper); border-color: oklch(50% 0 none); }
+.switcher select { inline-size: min(48vw, 260px); }
+.switcher select option { color: var(--ink); background: var(--paper); }
+.switcher .overview { font-size: 13px; }
+@media print { .tools, .switcher, .open { display: none; } .gallery { display: block; } .option { break-inside: avoid; margin-block-end: 24px; } .workspace { padding: 0; } }
+</style>
+</head>
+<body>
+<header class="top">
+ <div><h1>Главная: 10 композиций</h1><p>Свободные схемы без привязки к текущему контенту. Серые блоки показывают объём и иерархию.</p></div>
+ <div class="tools">
+  <label><input id="labels" type="checkbox" checked> Подписи блоков</label>
+  <button id="desktop" aria-pressed="true" hidden>Компьютер</button>
+  <button id="phone" aria-pressed="false" hidden>Телефон</button>
+ </div>
+</header>
+<main class="workspace" id="workspace"></main>
+<nav class="switcher" aria-label="Выбор композиции">
+ <button id="prev" aria-label="Предыдущий вариант">←</button>
+ <select id="choose" aria-label="Вариант главной"><option value="all">Все 10 вариантов</option></select>
+ <button id="next" aria-label="Следующий вариант">→</button>
+ <button id="overview" class="overview" hidden>Все 10</button>
+</nav>
+<noscript><p>Включите JavaScript, чтобы посмотреть и переключать 10 композиций.</p></noscript>
+<script>
+const bars = '<div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>';
+const block = (name, cls = '', lines = true) => `<div class="block ${cls}"><span class="label">${name}</span>${lines ? bars : ''}</div>`;
+const list = (count, name = 'Материал') => `<div class="list">${Array.from({length: count}, (_, i) => block(`${name} ${i + 1}`)).join('')}</div>`;
+const header = '<div class="wf-header"><div class="logo" aria-label="Имя или логотип"></div><div class="nav" aria-label="Навигация"><i></i><i></i><i></i></div></div>';
+const footer = '<div class="wf-footer"><span>Имя / контакты</span><span>Ссылки</span></div>';
+const section = (name, content) => `<div><div class="section-label">${name}</div>${content}</div>`;
+const variants = [
+ {name: 'Боковая опора', desc: 'Постоянная колонка автора слева, основной поток справа.', html: `<div class="row"><aside class="rail stack">${block('Имя / образ', 'strong')}${list(3, 'Раздел')}${block('Контакты', 'soft')}</aside><div class="content stack">${block('Вступление', 'hero')}${section('Основной поток', list(3))}<div class="row">${block('Подборка')}${block('Отдельный проект')}</div>${block('Следующий шаг', 'soft')}</div></div>`},
+ {name: 'Одна колонка', desc: 'Узкий центр, линейное чтение и большие паузы.', html: `${header}<div class="content stack">${block('Коротко о главном', 'hero strong')}${list(3)}${block('Об авторе', 'soft')}${block('Контакт / подписка')}</div>`},
+ {name: 'Редакционный разворот', desc: 'Крупный материал ведёт, рядом — короткие входы.', html: `${header}${block('Короткое вступление', 'small soft', false)}<div class="row"><div class="lead">${block('Главный материал', 'strong tall')}</div><div class="secondary">${list(3, 'Короткий материал')}</div></div>${section('Подборка', `<div class="grid">${block('Материал')}${block('Материал')}${block('Материал')}</div>`)}${block('Об авторе / контакт', 'soft')}`},
+ {name: 'Автор и поток', desc: 'Две равные половины: личная часть и обновления.', html: `${header}<div class="row split"><div class="identity stack">${block('Автор / позиция', 'hero strong')}${block('О себе', 'soft')}${block('Контакт')}</div><div class="stream stack">${section('Последние обновления', list(4))}${block('Все материалы', 'soft', false)}</div></div>`},
+ {name: 'Визуальная мозаика', desc: 'Вход через изображения; размеры задают приоритет.', html: `${header}${block('Вступление', 'small soft', false)}<div class="mosaic">${block('Ключевая работа / изображение', 'strong', false)}${block('Изображение', '', false)}${block('Изображение', '', false)}${block('Изображение', '', false)}${block('Изображение', '', false)}${block('Изображение', '', false)}</div>${block('Об авторе / контакт', 'soft')}`},
+ {name: 'Хронология', desc: 'Материалы связаны вертикальной осью времени.', html: `${header}${block('Личное вступление', 'hero soft')}<div class="timeline">${Array.from({length: 4}, (_, i) => `<div class="stamp" aria-label="Дата"><i></i></div><div class="event">${block(i === 1 ? 'Событие / изображение' : 'Запись', i === 1 ? 'hero strong' : '')}</div>`).join('')}</div>${block('Продолжение архива', 'small soft', false)}`},
+ {name: 'Четыре входа', desc: 'Главная помогает выбрать направление до чтения.', html: `${header}${block('Куда вы хотите перейти?', 'hero soft')}<div class="portals">${block('Читать', 'strong')}${block('Смотреть')}${block('Пробовать')}${block('Об авторе', 'soft')}</div>${block('Одно свежее обновление')}${block('Контакт', 'small soft', false)}`},
+ {name: 'Каталог', desc: 'Три параллельные колонки, высокая плотность обзора.', html: `${header}${block('Коротко об этом сайте', 'hero soft')}<div class="catalog">${section('Материалы', list(5))}${section('Подборки', list(3, 'Подборка'))}<div class="stack">${section('Автор', block('О себе', 'strong'))}${block('Ссылки')}${block('Контакт', 'soft')}</div></div>`},
+ {name: 'Большая обложка', desc: 'Один сильный первый экран; остальное — ниже.', html: `${header}${block('Главная идея / избранный материал', 'cover strong')}<div class="row below"><div>${section('Продолжить знакомство', list(2))}</div><div class="stack">${block('Об авторе', 'soft')}${block('Контакт')}</div></div>`},
+ {name: 'Последовательность глав', desc: 'Чередование широких секций и коротких пояснений.', html: `${header}<div class="chapter">${block('Вступление', 'soft', false)}${block('Главная мысль', 'strong hero')}</div><div class="chapter">${block('Смотреть', 'soft', false)}<div class="row">${block('Работа / образ', 'tall')}${block('Работа / образ', 'tall')}</div></div><div class="chapter">${block('Читать', 'soft', false)}${list(2)}</div><div class="chapter">${block('Связаться', 'soft', false)}${block('Автор / контакт')}</div>`}
+];
+const workspace = document.querySelector('#workspace');
+const choose = document.querySelector('#choose');
+let current = 'all';
+let phone = false;
+variants.forEach((v, i) => choose.add(new Option(`${String(i + 1).padStart(2, '0')} · ${v.name}`, String(i + 1))));
+function card(v, i, detail = false) {
+ return `<article class="option ${detail ? 'detail' + (phone ? ' phone' : '') : ''}"><div class="caption"><span class="number">${String(i + 1).padStart(2, '0')}</span><div><h2>${v.name}</h2><p>${v.desc}</p></div>${detail ? '' : `<a class="open" href="?variant=${i + 1}" data-open="${i + 1}" aria-label="Открыть вариант ${i + 1}: ${v.name}">Открыть</a>`}</div><div class="canvas"><div class="sheet v${i + 1}">${v.html}${footer}</div></div></article>`;
+}
+function render(value, updateURL = true) {
+ current = /^(10|[1-9])$/.test(value) ? value : 'all';
+ workspace.innerHTML = current === 'all' ? `<div class="gallery">${variants.map((v, i) => card(v, i)).join('')}</div>` : card(variants[+current - 1], +current - 1, true);
+ choose.value = current;
+ for (const id of ['desktop', 'phone', 'overview']) document.getElementById(id).hidden = current === 'all';
+ document.title = current === 'all' ? '10 композиций главной' : `${current}. ${variants[+current - 1].name} — композиция главной`;
+ if (updateURL) { const url = new URL(location.href); url.searchParams.set('variant', current); history.pushState({}, '', url); }
+ window.scrollTo(0, 0);
+}
+function cycle(step) { render(String(current === 'all' ? (step > 0 ? 1 : 10) : ((+current - 1 + step + 10) % 10) + 1)); }
+choose.addEventListener('change', () => render(choose.value));
+document.querySelector('#prev').onclick = () => cycle(-1);
+document.querySelector('#next').onclick = () => cycle(1);
+document.querySelector('#overview').onclick = () => render('all');
+document.querySelector('#labels').onchange = e => document.body.classList.toggle('no-labels', !e.target.checked);
+for (const id of ['desktop', 'phone']) document.getElementById(id).onclick = () => {
+ phone = id === 'phone';
+ document.querySelector('#phone').setAttribute('aria-pressed', String(phone));
+ document.querySelector('#desktop').setAttribute('aria-pressed', String(!phone));
+ render(current, false);
+};
+workspace.addEventListener('click', e => { const link = e.target.closest('[data-open]'); if (link && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { e.preventDefault(); render(link.dataset.open); } });
+document.addEventListener('keydown', e => { if (e.target.closest('input, textarea, select, [contenteditable]')) return; if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); cycle(e.key === 'ArrowRight' ? 1 : -1); } });
+window.addEventListener('popstate', () => render(new URLSearchParams(location.search).get('variant'), false));
+render(new URLSearchParams(location.search).get('variant'), false);
+</script>
+</body>
+</html>

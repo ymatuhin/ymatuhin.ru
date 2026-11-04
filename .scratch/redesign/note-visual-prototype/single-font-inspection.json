@@ -1,0 +1,433 @@
+{
+  "cases": [
+    {
+      "font": "system",
+      "width": 390,
+      "families": {
+        ".prose": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".note-header h1": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".prose h2": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".site-nav": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".metadata": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".discussion": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "textarea": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".submit": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "open",
+      "width": 390,
+      "families": {
+        ".prose": "\"Open Sans\", sans-serif",
+        ".note-header h1": "\"Open Sans\", sans-serif",
+        ".prose h2": "\"Open Sans\", sans-serif",
+        ".site-nav": "\"Open Sans\", sans-serif",
+        ".metadata": "\"Open Sans\", sans-serif",
+        ".discussion": "\"Open Sans\", sans-serif",
+        "textarea": "\"Open Sans\", sans-serif",
+        ".submit": "\"Open Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "inter",
+      "width": 390,
+      "families": {
+        ".prose": "Inter, sans-serif",
+        ".note-header h1": "Inter, sans-serif",
+        ".prose h2": "Inter, sans-serif",
+        ".site-nav": "Inter, sans-serif",
+        ".metadata": "Inter, sans-serif",
+        ".discussion": "Inter, sans-serif",
+        "textarea": "Inter, sans-serif",
+        ".submit": "Inter, sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "roboto",
+      "width": 390,
+      "families": {
+        ".prose": "Roboto, sans-serif",
+        ".note-header h1": "Roboto, sans-serif",
+        ".prose h2": "Roboto, sans-serif",
+        ".site-nav": "Roboto, sans-serif",
+        ".metadata": "Roboto, sans-serif",
+        ".discussion": "Roboto, sans-serif",
+        "textarea": "Roboto, sans-serif",
+        ".submit": "Roboto, sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "source",
+      "width": 390,
+      "families": {
+        ".prose": "\"Source Sans 3\", sans-serif",
+        ".note-header h1": "\"Source Sans 3\", sans-serif",
+        ".prose h2": "\"Source Sans 3\", sans-serif",
+        ".site-nav": "\"Source Sans 3\", sans-serif",
+        ".metadata": "\"Source Sans 3\", sans-serif",
+        ".discussion": "\"Source Sans 3\", sans-serif",
+        "textarea": "\"Source Sans 3\", sans-serif",
+        ".submit": "\"Source Sans 3\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "fira",
+      "width": 390,
+      "families": {
+        ".prose": "\"Fira Sans\", sans-serif",
+        ".note-header h1": "\"Fira Sans\", sans-serif",
+        ".prose h2": "\"Fira Sans\", sans-serif",
+        ".site-nav": "\"Fira Sans\", sans-serif",
+        ".metadata": "\"Fira Sans\", sans-serif",
+        ".discussion": "\"Fira Sans\", sans-serif",
+        "textarea": "\"Fira Sans\", sans-serif",
+        ".submit": "\"Fira Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "pt-sans",
+      "width": 390,
+      "families": {
+        ".prose": "\"PT Sans\", sans-serif",
+        ".note-header h1": "\"PT Sans\", sans-serif",
+        ".prose h2": "\"PT Sans\", sans-serif",
+        ".site-nav": "\"PT Sans\", sans-serif",
+        ".metadata": "\"PT Sans\", sans-serif",
+        ".discussion": "\"PT Sans\", sans-serif",
+        "textarea": "\"PT Sans\", sans-serif",
+        ".submit": "\"PT Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "avenir",
+      "width": 390,
+      "families": {
+        ".prose": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".note-header h1": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".prose h2": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".site-nav": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".metadata": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".discussion": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        "textarea": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".submit": "\"Avenir Next\", \"Fira Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "gill",
+      "width": 390,
+      "families": {
+        ".prose": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".note-header h1": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".prose h2": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".site-nav": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".metadata": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".discussion": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        "textarea": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".submit": "\"Gill Sans\", \"Source Sans 3\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "helvetica",
+      "width": 390,
+      "families": {
+        ".prose": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".note-header h1": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".prose h2": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".site-nav": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".metadata": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".discussion": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        "textarea": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".submit": "\"Helvetica Neue\", \"PT Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "merriweather",
+      "width": 390,
+      "families": {
+        ".prose": "Merriweather, serif",
+        ".note-header h1": "Merriweather, serif",
+        ".prose h2": "Merriweather, serif",
+        ".site-nav": "Merriweather, serif",
+        ".metadata": "Merriweather, serif",
+        ".discussion": "Merriweather, serif",
+        "textarea": "Merriweather, serif",
+        ".submit": "Merriweather, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "lora",
+      "width": 390,
+      "families": {
+        ".prose": "Lora, serif",
+        ".note-header h1": "Lora, serif",
+        ".prose h2": "Lora, serif",
+        ".site-nav": "Lora, serif",
+        ".metadata": "Lora, serif",
+        ".discussion": "Lora, serif",
+        "textarea": "Lora, serif",
+        ".submit": "Lora, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "literata",
+      "width": 390,
+      "families": {
+        ".prose": "Literata, serif",
+        ".note-header h1": "Literata, serif",
+        ".prose h2": "Literata, serif",
+        ".site-nav": "Literata, serif",
+        ".metadata": "Literata, serif",
+        ".discussion": "Literata, serif",
+        "textarea": "Literata, serif",
+        ".submit": "Literata, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "pt-serif",
+      "width": 390,
+      "families": {
+        ".prose": "\"PT Serif\", serif",
+        ".note-header h1": "\"PT Serif\", serif",
+        ".prose h2": "\"PT Serif\", serif",
+        ".site-nav": "\"PT Serif\", serif",
+        ".metadata": "\"PT Serif\", serif",
+        ".discussion": "\"PT Serif\", serif",
+        "textarea": "\"PT Serif\", serif",
+        ".submit": "\"PT Serif\", serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "system",
+      "width": 1440,
+      "families": {
+        ".prose": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".note-header h1": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".prose h2": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".site-nav": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".metadata": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".discussion": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        "textarea": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+        ".submit": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "open",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Open Sans\", sans-serif",
+        ".note-header h1": "\"Open Sans\", sans-serif",
+        ".prose h2": "\"Open Sans\", sans-serif",
+        ".site-nav": "\"Open Sans\", sans-serif",
+        ".metadata": "\"Open Sans\", sans-serif",
+        ".discussion": "\"Open Sans\", sans-serif",
+        "textarea": "\"Open Sans\", sans-serif",
+        ".submit": "\"Open Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "inter",
+      "width": 1440,
+      "families": {
+        ".prose": "Inter, sans-serif",
+        ".note-header h1": "Inter, sans-serif",
+        ".prose h2": "Inter, sans-serif",
+        ".site-nav": "Inter, sans-serif",
+        ".metadata": "Inter, sans-serif",
+        ".discussion": "Inter, sans-serif",
+        "textarea": "Inter, sans-serif",
+        ".submit": "Inter, sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "roboto",
+      "width": 1440,
+      "families": {
+        ".prose": "Roboto, sans-serif",
+        ".note-header h1": "Roboto, sans-serif",
+        ".prose h2": "Roboto, sans-serif",
+        ".site-nav": "Roboto, sans-serif",
+        ".metadata": "Roboto, sans-serif",
+        ".discussion": "Roboto, sans-serif",
+        "textarea": "Roboto, sans-serif",
+        ".submit": "Roboto, sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "source",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Source Sans 3\", sans-serif",
+        ".note-header h1": "\"Source Sans 3\", sans-serif",
+        ".prose h2": "\"Source Sans 3\", sans-serif",
+        ".site-nav": "\"Source Sans 3\", sans-serif",
+        ".metadata": "\"Source Sans 3\", sans-serif",
+        ".discussion": "\"Source Sans 3\", sans-serif",
+        "textarea": "\"Source Sans 3\", sans-serif",
+        ".submit": "\"Source Sans 3\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "fira",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Fira Sans\", sans-serif",
+        ".note-header h1": "\"Fira Sans\", sans-serif",
+        ".prose h2": "\"Fira Sans\", sans-serif",
+        ".site-nav": "\"Fira Sans\", sans-serif",
+        ".metadata": "\"Fira Sans\", sans-serif",
+        ".discussion": "\"Fira Sans\", sans-serif",
+        "textarea": "\"Fira Sans\", sans-serif",
+        ".submit": "\"Fira Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "pt-sans",
+      "width": 1440,
+      "families": {
+        ".prose": "\"PT Sans\", sans-serif",
+        ".note-header h1": "\"PT Sans\", sans-serif",
+        ".prose h2": "\"PT Sans\", sans-serif",
+        ".site-nav": "\"PT Sans\", sans-serif",
+        ".metadata": "\"PT Sans\", sans-serif",
+        ".discussion": "\"PT Sans\", sans-serif",
+        "textarea": "\"PT Sans\", sans-serif",
+        ".submit": "\"PT Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "avenir",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".note-header h1": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".prose h2": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".site-nav": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".metadata": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".discussion": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        "textarea": "\"Avenir Next\", \"Fira Sans\", sans-serif",
+        ".submit": "\"Avenir Next\", \"Fira Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "gill",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".note-header h1": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".prose h2": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".site-nav": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".metadata": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".discussion": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        "textarea": "\"Gill Sans\", \"Source Sans 3\", sans-serif",
+        ".submit": "\"Gill Sans\", \"Source Sans 3\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "helvetica",
+      "width": 1440,
+      "families": {
+        ".prose": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".note-header h1": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".prose h2": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".site-nav": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".metadata": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".discussion": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        "textarea": "\"Helvetica Neue\", \"PT Sans\", sans-serif",
+        ".submit": "\"Helvetica Neue\", \"PT Sans\", sans-serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "merriweather",
+      "width": 1440,
+      "families": {
+        ".prose": "Merriweather, serif",
+        ".note-header h1": "Merriweather, serif",
+        ".prose h2": "Merriweather, serif",
+        ".site-nav": "Merriweather, serif",
+        ".metadata": "Merriweather, serif",
+        ".discussion": "Merriweather, serif",
+        "textarea": "Merriweather, serif",
+        ".submit": "Merriweather, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "lora",
+      "width": 1440,
+      "families": {
+        ".prose": "Lora, serif",
+        ".note-header h1": "Lora, serif",
+        ".prose h2": "Lora, serif",
+        ".site-nav": "Lora, serif",
+        ".metadata": "Lora, serif",
+        ".discussion": "Lora, serif",
+        "textarea": "Lora, serif",
+        ".submit": "Lora, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "literata",
+      "width": 1440,
+      "families": {
+        ".prose": "Literata, serif",
+        ".note-header h1": "Literata, serif",
+        ".prose h2": "Literata, serif",
+        ".site-nav": "Literata, serif",
+        ".metadata": "Literata, serif",
+        ".discussion": "Literata, serif",
+        "textarea": "Literata, serif",
+        ".submit": "Literata, serif"
+      },
+      "overflow": false
+    },
+    {
+      "font": "pt-serif",
+      "width": 1440,
+      "families": {
+        ".prose": "\"PT Serif\", serif",
+        ".note-header h1": "\"PT Serif\", serif",
+        ".prose h2": "\"PT Serif\", serif",
+        ".site-nav": "\"PT Serif\", serif",
+        ".metadata": "\"PT Serif\", serif",
+        ".discussion": "\"PT Serif\", serif",
+        "textarea": "\"PT Serif\", serif",
+        ".submit": "\"PT Serif\", serif"
+      },
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "interactions": {
+    "oldUrlMigration": true,
+    "removedPairControls": true,
+    "preservesDraftAndReaction": true,
+    "relatedLinks": true,
+    "urlRestore": true
+  }
+}

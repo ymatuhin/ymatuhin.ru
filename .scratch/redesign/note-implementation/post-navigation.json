@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "posts": 92,
+  "first": "/posts/session-storage-use-cases/",
+  "last": "/posts/vivaldi_browser_review/",
+  "checks": [
+    "older/newer order",
+    "first/last boundaries",
+    "directly after discussion",
+    "single post",
+    "unknown post"
+  ]
+}

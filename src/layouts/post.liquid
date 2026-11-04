@@ -1,69 +1,81 @@
 ---
 layout: default
 layoutClass: layout_post
+readingLayout: true
 ---
-
 {% assign words = content | strip_html | split: " " | size %}
 {% assign minutes = words | plus: 90 | divided_by: 180 | floor | at_least: 1 %}
-
-<article class="post">
-  <div class="post__head">
-    <h1>{{ title }}</h1>
-  </div>
-
-  <aside class="post__meta">
-    <a class="back" href="/">← на главную</a>
-    <div class="m">
-      <time datetime="{{ page.date | dateISO }}">{{ page.date | dateRu: true }}</time>
-      {% if updated %}<span class="upd-m">обновлено <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time></span>{% endif %}
-      <span>{{ minutes }} мин чтения</span>
-    </div>
-    <div class="tags">
-      {% for itemTag in tags %}
-        {% assign tagKey = itemTag | tagSlug %}
-        {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
-        {% if tagPageData %}
-          <a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>
-        {% else %}
-          <span>{{ itemTag | tagLabel }}</span>
-        {% endif %}
-      {% endfor %}
-    </div>
-  </aside>
-
-  <div class="post__body">
-    {% if upd %}
-      <aside class="upd" aria-label="Обновление">
-        <p class="upd__h">UPD{% if updated %} · <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time>{% endif %}</p>
-        {{ upd | markdown }}
-      </aside>
-    {% endif %}
-    {{ content }}
-  </div>
-</article>
-
 {% assign relatedPosts = collections.posts | relatedPosts: page, tags %}
-{% if relatedPosts.size > 0 %}
-  <section class="post__foot related-section" id="related" aria-label="Похожие заметки">
-    <h2>Похожие</h2>
-    <ul class="list related">
-      {%- for post in relatedPosts -%}
-        {%- include "posts/post-item.liquid", post: post, withYear: true, archiveBadge: true -%}
-      {%- endfor -%}
-    </ul>
-  </section>
-{% endif %}
+{% assign readingHeadings = content | readingHeadings %}
+{% assign updateContent = upd | markdown %}
+{% assign resources = updateContent | append: content | readingResources: page.url, site.url %}
 
-{% if comments != false %}
-  <section class="post__foot" id="comments">
-    <h2>Комментарии</h2>
-    {% include "page/comments.liquid" %}
-  </section>
-{% endif %}
+<main class="note" id="note" tabindex="-1">
+  <article>
+    <header class="note-header content-grid">
+      {% if title != blank %}<h1>{{ title }}</h1>{% endif %}
+      <div class="metadata">
+        <span class="date-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="{{ page.date | dateISO }}">{{ page.date | dateRu: true }}</time></span>
+        {% if updated %}
+          <span class="updated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1a8 8 0 0 1 13.2 3.2M4.7 14.7a8 8 0 0 0 13.2 3.2"/></svg><span>Обновлено <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time></span></span>
+        {% endif %}
+        <span class="visually-hidden">{{ minutes }} мин чтения</span>
+        <div class="topics" aria-label="Темы заметки">
+          {% for itemTag in tags %}
+            {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}
+              {% assign tagKey = itemTag | tagSlug %}
+              {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
+              {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% else %}<span>{{ itemTag | tagLabel }}</span>{% endif %}
+            {% endunless %}
+          {% endfor %}
+        </div>
+      </div>
+      {% if tags contains 'archive' %}
+        <p class="outdated-notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>Часть сведений в&nbsp;заметке могла устареть.</span></p>
+      {% endif %}
+    </header>
+    {% if toc and readingHeadings.size > 0 %}
+      <details class="toc-inline"><summary>Содержание</summary>{% include "reading/toc.liquid" %}</details>
+    {% endif %}
+    <div class="prose content-grid">
+      {% if upd %}
+        <aside class="upd" aria-label="Обновление">
+          <p><strong>Обновление{% if updated %} от {{ updated | dateRu: true }}{% endif %}</strong></p>
+          {{ updateContent }}
+        </aside>
+      {% endif %}
+      {{ content | readingContent }}
+    </div>
+  </article>
+  {% comment %} Reactions live in the right rail on wide screens; this copy is for narrower ones. {% endcomment %}
+  {% if comments != false %}
+    <section class="discussion" id="comments" tabindex="-1" aria-labelledby="discussion-title">
+      <h2 class="discussion-title" id="discussion-title">Обсуждение</h2>
+      {% include "reading/reactions.liquid", placement: "reactions-inline" %}
+      {% include "page/comments.liquid" %}
+    </section>
+  {% else %}
+    {% include "reading/reactions.liquid", placement: "reactions-inline" %}
+  {% endif %}
+  {% include "reading/post-navigation.liquid" %}
+</main>
+<aside class="article-side" aria-label="Материалы к заметке">
+  {% if toc and readingHeadings.size > 0 %}
+    <nav class="toc-side" aria-label="Содержание"><strong>Содержание</strong>{% include "reading/toc.liquid" %}</nav>
+  {% endif %}
+  {% if resources.size > 0 %}
+    {% assign visibleResources = 5 %}
+    <section class="resources sidebar-widget" data-no-external-arrow><h2>Ссылки из заметки</h2>
+      {% include "reading/resource-links.liquid", offset: 0, limit: visibleResources %}
+      {% if resources.size > visibleResources %}
+        <details class="show-more"><summary>Ещё {{ resources.size | minus: visibleResources | pluralRu: 'ссылка|ссылки|ссылок' }}</summary>
+          {% include "reading/resource-links.liquid", offset: visibleResources, limit: resources.size %}
+        </details>
+      {% endif %}
+    </section>
+  {% endif %}
+  {% include "reading/reactions.liquid", placement: "reactions-side" %}
+  {% if relatedPosts.size > 0 %}{% include "reading/related.liquid" %}{% endif %}
+</aside>
 
-{% css %}{% include "styles/list.css" %}{% endcss %}
-{% css %}{% include "styles/post.css" %}{% endcss %}
-
-{% html "head" %}
-  {% include "page/schema-post.liquid" %}
-{% endhtml %}
+{% html "head" %}{% include "page/schema-post.liquid" %}{% endhtml %}

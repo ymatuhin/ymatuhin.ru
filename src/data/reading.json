@@ -1,0 +1,8 @@
+{
+  "reactions": [
+    { "id": "like", "emoji": "👍", "label": "Нравится" },
+    { "id": "fire", "emoji": "🔥", "label": "Огонь" },
+    { "id": "thinking", "emoji": "🤔", "label": "Есть над чем подумать" },
+    { "id": "dislike", "emoji": "👎", "label": "Не нравится" }
+  ]
+}

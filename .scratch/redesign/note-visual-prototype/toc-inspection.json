@@ -1,0 +1,302 @@
+{
+  "checkedAt": "2026-10-13T10:11:37.723Z",
+  "cases": [
+    {
+      "name": "1440px/100%: click section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: click section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll down section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: scroll up section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: page start",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: page end",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/100%: keyboard and Back",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-1",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-2",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-3",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-4",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-5",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-6",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: click section-7",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-1",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-2",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-3",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-4",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-5",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-6",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll down section-7",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-7",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-6",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-5",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-4",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-3",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-2",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: scroll up section-1",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: page start",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: page end",
+      "result": "pass"
+    },
+    {
+      "name": "390px/100%: keyboard and Back",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: click section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll down section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-7",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-6",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-5",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-4",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-3",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-2",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: scroll up section-1",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: page start",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: page end",
+      "result": "pass"
+    },
+    {
+      "name": "1440px/200%: keyboard and Back",
+      "result": "pass"
+    },
+    {
+      "name": "direct URL with hash",
+      "result": "pass"
+    },
+    {
+      "name": "resize without scrolling",
+      "result": "pass"
+    }
+  ],
+  "errors": []
+}

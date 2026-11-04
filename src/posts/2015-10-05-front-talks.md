@@ -15,6 +15,7 @@ image:
   alt: FrontTalks 2015
 redirects:
   - /front-end/front-talks/
+icon: mic
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

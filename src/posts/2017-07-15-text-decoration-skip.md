@@ -14,6 +14,7 @@ image:
   alt: Пример CSS-свойства text-decoration-skip
 redirects:
   - /front-end/text-decoration-skip/
+icon: underline
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

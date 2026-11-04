@@ -4,9 +4,14 @@
   "version": "1.0.0",
   "description": "Personal website and blog built with Eleventy — https://ymatuhin.ru",
   "scripts": {
+    "prototype:widgets": "NODE_ENV=production eleventy --output=.scratch/redesign/sidebar-styles-prototype/site --quiet && node .scratch/redesign/sidebar-styles-prototype/serve.cjs",
     "start": "rm -rf _site && NODE_ENV=development eleventy --serve",
     "build": "rm -rf _site && NODE_ENV=production eleventy",
-    "debug": "DEBUG=Eleventy* eleventy"
+    "debug": "DEBUG=Eleventy* eleventy",
+    "prototype:note": "node .scratch/redesign/note-composition-prototype/serve.cjs",
+    "prototype:visual": "node .scratch/redesign/note-visual-prototype/serve.cjs",
+    "prototype:home": "NODE_ENV=production eleventy --output=.scratch/redesign/home-composition-prototype/site --quiet && node .scratch/redesign/home-composition-prototype/serve.cjs",
+    "prototype:home:new": "NODE_ENV=production eleventy --output=.scratch/redesign/home-composition-prototype/site --quiet && HOME_SET=new PORT=4178 node .scratch/redesign/home-composition-prototype/serve.cjs"
   },
   "repository": {
     "type": "git",
@@ -23,6 +28,8 @@
     "@11ty/eleventy-img": "^6.0.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "html-minifier-terser": "^7.2.0",
+    "htmlparser2": "7.2.0",
+    "lucide-static": "^1.57.0",
     "markdown-it": "^14.1.1",
     "markdown-it-attrs": "^4.3.1",
     "prettier": "^3.8.1",

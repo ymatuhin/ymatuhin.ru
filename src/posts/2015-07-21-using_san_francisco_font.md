@@ -16,6 +16,7 @@ image:
   alt: San Francisco
 redirects:
   - /front-end/using_san_francisco_font/
+icon: case-sensitive
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}
@@ -66,5 +67,4 @@ body {
 
 Подсмотрено у [Craig Hockenberry](http://furbo.org/2015/07/09/i-left-my-system-fonts-in-san-francisco/).
 
-> Обновление от **6 февраля 2016**.
-> Хром теперь поддерживает свое значение `BlinkMacSystemFont`, аналогичное `-apple-system`.
+**UPD от 6 февраля 2016:** Хром теперь поддерживает свое значение `BlinkMacSystemFont`, аналогичное `-apple-system`.

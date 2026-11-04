@@ -1,0 +1,168 @@
+{% comment %}
+  PROTOTYPE, throwaway: seven ways to separate the end of a note from reactions and discussion.
+  Switch with ?variant=1..7 or the floating bar (← →). Rendered only when NODE_ENV != production.
+  Was mounted in src/layouts/post.liquid via
+  {% if noteEndPrototype.enabled %}{% include "reading/note-end-prototype.liquid", slot: "…" %}{% endif %}
+  at four slots: article-end (after .note-end), after-start (top of .after-note),
+  discussion-lead (after the discussion h2), controls (end of main).
+  src/data/noteEndPrototype.js: export default { enabled: process.env.NODE_ENV !== 'production' };
+{% endcomment %}
+{% case slot %}
+{% when "article-end" %}
+  <div class="proto-ne proto-ne-signature" data-for="3">
+    <img src="/assets/img/yury_matuhin_square.jpg" alt="" width="40" height="40">
+    <span><strong>Юрий Матюхин</strong><time datetime="{{ page.date | dateISO }}">{{ page.date | dateRu: true }}</time></span>
+  </div>
+  <div class="proto-ne proto-ne-topics" data-for="4">
+    <span>Темы</span>
+    <div class="topics">
+      {% for itemTag in tags %}
+        {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}
+          {% assign tagKey = itemTag | tagSlug %}
+          {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
+          {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% else %}<span>{{ itemTag | tagLabel }}</span>{% endif %}
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </div>
+{% when "after-start" %}
+  <div class="proto-ne proto-ne-divider" data-for="6" aria-hidden="true"><span>Обсуждение</span></div>
+{% when "discussion-lead" %}
+  <p class="proto-ne proto-ne-lead" data-for="7">Есть что добавить или&nbsp;не&nbsp;согласны? Напишите.</p>
+{% when "controls" %}
+  <div class="proto-ne-bar" role="toolbar" aria-label="Прототип: варианты конца заметки">
+    <button type="button" data-step="-1" aria-label="Предыдущий вариант">←</button>
+    <output></output>
+    <button type="button" data-step="1" aria-label="Следующий вариант">→</button>
+  </div>
+  <style>
+    .proto-ne { display: none; }
+    html[data-note-end='3'] .proto-ne-signature,
+    html[data-note-end='4'] .proto-ne-topics,
+    html[data-note-end='6'] .proto-ne-divider,
+    html[data-note-end='7'] .proto-ne-lead { display: flex; }
+    html:not([data-note-end='1'], [data-note-end='7']) .prose .note-end { display: none; }
+
+    /* 2 — background band behind everything after the note */
+    html[data-note-end='2'] .after-note {
+      margin-block-start: var(--space-12);
+      padding-block: var(--space-12);
+      background: var(--surface);
+      box-shadow: 0 0 0 100vmax var(--surface);
+      clip-path: inset(0 -100vmax);
+    }
+    html[data-note-end='2'] .discussion { padding: 0; background: none; }
+
+    /* 3 — author signature */
+    .proto-ne-signature {
+      align-items: center;
+      gap: var(--space-3);
+      margin-block-start: var(--space-8);
+      font-size: var(--text-small);
+    }
+    .proto-ne-signature img { inline-size: 2.5rem; block-size: 2.5rem; border-radius: 50%; }
+    .proto-ne-signature span { display: flex; flex-direction: column; line-height: 1.35; }
+    .proto-ne-signature time { color: var(--muted); }
+
+    /* 4 — topics footer under a rule */
+    .proto-ne-topics {
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-block-start: var(--space-12);
+      padding-block-start: var(--space-6);
+      border-block-start: 1px solid var(--line);
+      font-size: var(--text-small);
+      color: var(--muted);
+    }
+    .proto-ne-topics .topics { margin: 0; }
+
+    /* 5 — tombstone after the last word */
+    .proto-ne-tombstone {
+      display: inline-block;
+      inline-size: 0.55em;
+      block-size: 0.55em;
+      margin-inline-start: 0.4em;
+      background: var(--accent);
+      vertical-align: 0.05em;
+    }
+    html:not([data-note-end='5']) .proto-ne-tombstone { display: none; }
+    html:is([data-note-end='3'], [data-note-end='4'], [data-note-end='5']) .after-note { margin-block-start: var(--space-12); }
+
+    /* 6 — rule with a label, replaces the card heading */
+    .proto-ne-divider {
+      align-items: center;
+      gap: var(--space-4);
+      margin-block: var(--space-12) var(--space-8);
+      font-size: var(--text-small);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .proto-ne-divider::before,
+    .proto-ne-divider::after { content: ''; flex: 1; border-block-start: 1px solid var(--line); }
+    html[data-note-end='6'] .after-note { margin-block-start: 0; }
+    html[data-note-end='6'] .discussion > h2 { display: none; }
+
+    /* 7 — dots plus a lead line under the heading */
+    .proto-ne-lead { margin-block: calc(var(--space-6) * -1 + var(--space-2)) 0; color: var(--muted); }
+
+    .proto-ne-bar {
+      position: fixed;
+      inset-block-end: 1rem;
+      inset-inline-start: 50%;
+      translate: -50% 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.375rem;
+      border-radius: 999px;
+      background: #111;
+      color: #fff;
+      font: 600 0.8125rem/1 system-ui, sans-serif;
+      box-shadow: 0 6px 24px rgb(0 0 0 / 0.3);
+    }
+    .proto-ne-bar button {
+      inline-size: 2rem;
+      block-size: 2rem;
+      border: 0;
+      border-radius: 50%;
+      background: #333;
+      color: inherit;
+      cursor: pointer;
+    }
+    .proto-ne-bar output { min-inline-size: 15rem; text-align: center; }
+  </style>
+  <script type="module">
+    const names = ['Три точки (сейчас)', 'Фон-полоса', 'Подпись автора', 'Подвал с темами', 'Знак ■ в конце', 'Линия с надписью', 'Точки + подводка'];
+    const root = document.documentElement;
+    const label = document.querySelector('.proto-ne-bar output');
+
+    let last = document.querySelector('.prose .note-end')?.previousElementSibling;
+    while (last?.matches('.blk')) last = last.lastElementChild;
+    if (last?.tagName === 'P') last.insertAdjacentHTML('beforeend', '<span class="proto-ne-tombstone" aria-hidden="true"></span>');
+
+    const show = (n) => {
+      root.dataset.noteEnd = n;
+      label.textContent = `${n} / ${names.length} — ${names[n - 1]}`;
+      const url = new URL(location.href);
+      url.searchParams.set('variant', n);
+      history.replaceState(null, '', url);
+    };
+    const step = (d) => show(((Number(root.dataset.noteEnd) - 1 + d + names.length) % names.length) + 1);
+
+    const initial = Number(new URL(location.href).searchParams.get('variant'));
+    show(initial >= 1 && initial <= names.length ? initial : 1);
+    document.querySelector('.proto-ne-bar').addEventListener('click', (e) => {
+      const d = Number(e.target.closest('[data-step]')?.dataset.step);
+      if (d) step(d);
+    });
+    addEventListener('keydown', (e) => {
+      if (e.target.closest('input, textarea, select, [contenteditable]')) return;
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+  </script>
+{% endcase %}

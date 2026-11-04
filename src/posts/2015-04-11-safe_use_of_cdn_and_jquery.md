@@ -12,6 +12,7 @@ tags:
   - archive
 redirects:
   - /front-end/safe_use_of_cdn_and_jquery/
+icon: shield-check
 ---
 
 Одним из главных советов для оптимизации скорости загрузки сайтов является использование

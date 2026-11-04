@@ -14,6 +14,7 @@ image:
   alt: 'Разбор вопросов на собеседовании разработчика интерфейсов #1'
 redirects:
   - /front-end/frontend_interview_answers/
+icon: message-circle-question-mark
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}
@@ -34,8 +35,6 @@ redirects:
 * Как будет выглядеть DOM-дерево?
 
 Дальше будут ответы, не прокручивайте, если не хотите их узнать раньше времени.
-<br><br><br>
-<br><br><br>
 
 ## Ответ на первый вопрос
 

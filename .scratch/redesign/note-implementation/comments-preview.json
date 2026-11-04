@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "scale": 1,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "depth": 3,
+      "overflow": false,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "socialRequests": [],
+  "noJavaScript": "form disabled; explanation visible",
+  "ok": true
+}

@@ -16,6 +16,7 @@ image:
   alt: Pesticide — библиотека для дебага CSS
 redirects:
   - /front-end/faster_debug_css_with_pesticide/
+icon: bug
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

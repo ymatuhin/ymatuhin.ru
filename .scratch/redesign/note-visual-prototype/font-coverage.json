@@ -1,0 +1,107 @@
+[
+  {
+    "family": "Fira Sans",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Fira Sans",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Literata",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Lora",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "PT Sans",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "PT Sans",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "PT Sans",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "PT Sans",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "PT Serif",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  },
+  {
+    "family": "Source Sans 3",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "ok": true
+  }
+]

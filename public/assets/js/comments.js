@@ -1,76 +1,90 @@
-startListener();
-preselectDefaultCommentSystem();
+// Interface preview only: no requests, storage or public submissions.
+const comments = document.querySelector('[data-comments-preview]');
+if (comments) {
+  const list = comments.querySelector('.comments-list');
+  const form = comments.querySelector('form');
+  const nickname = form.elements.nickname;
+  const body = form.elements.body;
+  const context = form.querySelector('.comment-reply-context');
+  const submit = form.querySelector('[type="submit"]');
+  const status = form.querySelector('[data-comment-status]');
+  let replyingTo = null;
+  let nextId = 0;
+  form.querySelector('fieldset').disabled = false;
 
-function preselectDefaultCommentSystem() {
-  const tgInput = document.querySelector('input[name="comments-system"][value="telegram"]');
-  const vkInput = document.querySelector('input[name="comments-system"][value="vk"]');
-
-  if (navigator.language.includes('ru')) {
-    vkInput.setAttribute('checked', 'checked');
-    tgInput.removeAttribute('checked');
-  } else {
-    tgInput.setAttribute('checked', 'checked');
-    vkInput.removeAttribute('checked');
+  function resetReply() {
+    replyingTo = null;
+    context.hidden = true;
+    submit.textContent = 'Добавить комментарий';
   }
-}
 
-function startListener() {
-  const commentsContainer = document.querySelector('.js-comments');
-  if (!commentsContainer) throw new Error('Comments container not found');
-  const observerOptions = {
-    root: null,
-    rootMargin: '0px',
-    threshold: 0.01,
-  };
-  const observer = new IntersectionObserver(initComments, observerOptions);
-  observer.observe(commentsContainer);
-}
+  comments.addEventListener('click', (event) => {
+    const reply = event.target.closest('[data-reply]');
+    if (reply) {
+      replyingTo = reply.closest('.comment');
+      if (Number(replyingTo.dataset.depth) >= 3) return resetReply();
+      context.querySelector('span').textContent = `Ответ для ${replyingTo.querySelector('.comment-nickname').textContent}`;
+      context.hidden = false;
+      submit.textContent = 'Добавить ответ';
+      (nickname.value.trim() ? body : nickname).focus();
+    }
+    if (event.target.closest('[data-cancel-reply]')) {
+      const original = replyingTo?.querySelector('[data-reply]');
+      resetReply();
+      original?.focus();
+    }
+  });
 
-function initComments(entries, observer) {
-  const entry = entries[0];
-  if (!entry.isIntersecting) return;
-  observer.unobserve(entry.target);
-  renderComments();
-}
+  for (const input of [nickname, body]) {
+    input.addEventListener('input', () => input.setCustomValidity(''));
+  }
 
-function renderComments() {
-  const content = document.querySelector('.js-comments-content');
-  if (!content) throw new Error('Comments content container not found');
-
-  content.innerHTML = `
-    <div data-platform="telegram"></div>
-    <div data-platform="vk">
-      <div id="vk_comments"></div>
-    </div>
-  `;
-
-  renderTelegramWidget(content.querySelector('[data-platform="telegram"]'));
-  renderVkWidget();
-}
-
-function renderTelegramWidget(container) {
-  if (!container) return;
-
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = 'https://telegram.org/js/telegram-widget.js?22';
-  script.setAttribute('data-telegram-discussion', 'yury_matuhin');
-  script.setAttribute('data-comments-limit', '5');
-  script.setAttribute('data-color', '6D8CFF');
-  script.setAttribute('data-dark', '1');
-  container.appendChild(script);
-}
-
-function renderVkWidget() {
-  const script = document.createElement('script');
-  script.src = 'https://vk.ru/js/api/openapi.js?169';
-  script.type = 'text/javascript';
-  script.onload = initVkComments;
-  document.head.appendChild(script);
-}
-
-function initVkComments() {
-  if (!window.VK) return;
-  window.VK.init({ apiId: 54457625, onlyWidgets: true });
-  window.VK.Widgets.Comments('vk_comments', { limit: 20, attach: '*' });
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    for (const input of [nickname, body]) {
+      input.setCustomValidity(input.value.trim() ? '' : 'Заполните это поле.');
+    }
+    if (!form.reportValidity()) return;
+    const depth = replyingTo ? Number(replyingTo.dataset.depth) + 1 : 1;
+    if (depth > 3) return;
+    const item = document.createElement('li');
+    item.className = 'comment';
+    item.dataset.depth = String(depth);
+    item.innerHTML = '<article tabindex="-1"><header class="comment-header"><strong class="comment-nickname"></strong><time></time></header><p class="comment-body"></p></article>';
+    const article = item.querySelector('article');
+    const name = item.querySelector('.comment-nickname');
+    name.id = `comment-name-${++nextId}`;
+    name.textContent = nickname.value.trim();
+    const createdAt = new Date();
+    const time = item.querySelector('time');
+    time.dateTime = createdAt.toISOString();
+    time.textContent = createdAt.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    time.title = createdAt.toLocaleString('ru-RU');
+    article.setAttribute('aria-labelledby', name.id);
+    item.querySelector('.comment-body').textContent = body.value.trim();
+    if (depth < 3) {
+      const reply = document.createElement('button');
+      reply.type = 'button';
+      reply.className = 'comment-text-button';
+      reply.dataset.reply = '';
+      reply.textContent = 'Ответить';
+      reply.setAttribute('aria-label', `Ответить ${nickname.value.trim()}`);
+      article.append(reply);
+    }
+    let destination = list;
+    if (replyingTo) {
+      destination = replyingTo.querySelector(':scope > .comment-replies');
+      if (!destination) {
+        destination = document.createElement('ol');
+        destination.className = 'comment-replies';
+        destination.setAttribute('aria-label', `Ответы для ${replyingTo.querySelector('.comment-nickname').textContent}`);
+        replyingTo.append(destination);
+      }
+    }
+    destination.append(item);
+    body.value = '';
+    resetReply();
+    status.textContent = `Пробный комментарий добавлен. Всего: ${nextId}.`;
+    article.focus();
+  });
 }

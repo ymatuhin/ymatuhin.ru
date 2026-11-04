@@ -14,6 +14,7 @@ tags:
   - archive
 redirects:
   - /blog/review_about_chrome_data_saver_extension/
+icon: piggy-bank
 ---
 
 Совсем недавно Google выпустила расширение, экономящее трафик под

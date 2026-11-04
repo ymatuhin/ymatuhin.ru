@@ -1,5 +1,6 @@
 ---
 layout: default
+readingLayout: true
 pagination:
   data: collections.tagPages
   size: 1
@@ -15,16 +16,23 @@ eleventyComputed:
   <link rel="alternate" href="/tag/{{ currentTagPage.slug }}/feed.xml" type="application/rss+xml" title="{{ site.title }} — {{ currentTagPage.name }}">
 {% endhtml %}
 
-{% css %}{% include "styles/sec.css" %}{% endcss %}
+<main class="note posts" id="note" tabindex="-1">
+  <header class="note-header content-grid">
+    <h1>{{ currentTagPage.name | escape }} <span class="tag-post-count" aria-label="Публикаций: {{ currentTagPage.count }}">{{ currentTagPage.count }}</span></h1>
+    {% if currentTagPage.key == "archive" %}<p class="tag-description">Обзоры, дайджесты и инструменты прошлых лет: писал их для себя и коллег, сейчас это скорее срез времени.</p>{% endif %}
+  </header>
+  <details class="list-topics-inline">
+    <summary>Темы заметок</summary>
+    {% include "reading/list-topics.liquid" %}
+  </details>
+  <ol class="post-list content-grid">
+    {% for post in currentTagPage.posts %}
+      {% include "reading/post-card.liquid" %}
+    {% endfor %}
+  </ol>
+</main>
+<aside class="article-side list-side" aria-label="Выбор заметок">
+  <nav aria-label="Темы заметок"><h2>Темы</h2>{% include "reading/list-topics.liquid" %}</nav>
+</aside>
 
-<section class="sec sec_first">
-  <h1>
-    <span>{{ currentTagPage.name }}<span class="n">{{ currentTagPage.count }}</span></span>
-    <small>{% if currentTagPage.key == "archive" %}Обзоры, дайджесты и инструменты прошлых лет: писал их для себя и коллег, сейчас это скорее срез времени.{% else %}Заметки с тегом «{{ currentTagPage.name }}». <a href="/tags/">Все теги</a>.{% endif %}</small>
-  </h1>
-  <div>
-    {% assign showArchiveBadge = true %}
-    {% if currentTagPage.key == "archive" %}{% assign showArchiveBadge = false %}{% endif %}
-    {% include "posts/post-list.liquid", posts: currentTagPage.posts, archiveBadge: showArchiveBadge %}
-  </div>
-</section>
+{% css %}{% include "styles/reading-list.css" %}{% endcss %}

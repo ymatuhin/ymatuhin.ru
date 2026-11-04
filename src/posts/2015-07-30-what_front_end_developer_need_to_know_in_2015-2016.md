@@ -15,6 +15,7 @@ tags:
   - archive
 redirects:
   - /front-end/what_front_end_developer_need_to_know_in_2015-2016/
+icon: list-checks
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

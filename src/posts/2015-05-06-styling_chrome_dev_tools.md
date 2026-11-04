@@ -17,6 +17,7 @@ image:
 redirects:
   - /front-end/styling_chrome_dev_tools/
   - /tools/styling_chrome_dev_tools/
+icon: palette
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

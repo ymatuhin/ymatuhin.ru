@@ -15,6 +15,7 @@ image:
 has_youtube: true
 redirects:
   - /front-end/cool_webinars_on_geekbrains/
+icon: video
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

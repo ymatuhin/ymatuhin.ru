@@ -1,0 +1,5 @@
+<ul class="toc-links">
+  {% for heading in readingHeadings %}
+    <li{% if heading.level == 3 %} class="subheading"{% endif %}><a href="#{{ heading.id }}">{{ heading.text }}</a></li>
+  {% endfor %}
+</ul>

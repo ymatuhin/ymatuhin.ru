@@ -12,6 +12,7 @@ tags:
   - css
 redirects:
   - /front-end/better_box_sizing/
+icon: box
 ---
 
 Недавно я использовал в проекте CSS-свойство `box-sizing: border-box`. В процессе этого я узнал про «Международный день

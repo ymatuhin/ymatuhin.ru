@@ -15,6 +15,7 @@ image:
   alt: Логотип Jekyll
 redirects:
   - /front-end/speed_up_jekyll_server/
+icon: zap
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -1,0 +1,24 @@
+{
+  "now": {
+    "text": "Обновляю блог: собираю страницы заметок, навигацию и виджеты в сайдбарах.",
+    "date": "2026-10-15",
+    "dateLabel": "15 октября 2026"
+  },
+  "qualityContent": [
+    {
+      "title": "Партизанский рефакторинг",
+      "url": "/posts/partisan-refactoring/",
+      "description": "Как постепенно улучшать код в рабочем проекте."
+    },
+    {
+      "title": "REM и EM на практике",
+      "url": "/posts/rem_vs_em/",
+      "description": "От чего зависят размеры и где применять каждую единицу."
+    },
+    {
+      "title": "Pingometr для SwiftBar",
+      "url": "/posts/pingometr-swiftbar/",
+      "description": "Мой плагин для проверки стабильности сети на macOS."
+    }
+  ]
+}

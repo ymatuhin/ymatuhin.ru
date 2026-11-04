@@ -1,0 +1,281 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "variant": "journal",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 8,
+      "switcher": {
+        "x": 311.96875,
+        "y": 908,
+        "width": 801.0625,
+        "height": 76,
+        "top": 908,
+        "right": 1113.03125,
+        "bottom": 984,
+        "left": 311.96875
+      }
+    },
+    {
+      "width": 1440,
+      "variant": "focus",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 9,
+      "switcher": {
+        "x": 288.5,
+        "y": 892.40625,
+        "width": 848,
+        "height": 91.59375,
+        "top": 892.40625,
+        "right": 1136.5,
+        "bottom": 984,
+        "left": 288.5
+      }
+    },
+    {
+      "width": 1440,
+      "variant": "topics",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 316.265625,
+        "y": 908,
+        "width": 792.453125,
+        "height": 76,
+        "top": 908,
+        "right": 1108.71875,
+        "bottom": 984,
+        "left": 316.265625
+      }
+    },
+    {
+      "width": 1440,
+      "variant": "index",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 314.6875,
+        "y": 908,
+        "width": 795.609375,
+        "height": 76,
+        "top": 908,
+        "right": 1110.296875,
+        "bottom": 984,
+        "left": 314.6875
+      }
+    },
+    {
+      "width": 1440,
+      "variant": "workshop",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 7,
+      "switcher": {
+        "x": 315.640625,
+        "y": 908,
+        "width": 793.703125,
+        "height": 76,
+        "top": 908,
+        "right": 1109.34375,
+        "bottom": 984,
+        "left": 315.640625
+      }
+    },
+    {
+      "width": 390,
+      "variant": "journal",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 8,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 343,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 359,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 390,
+      "variant": "focus",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 9,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 343,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 359,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 390,
+      "variant": "topics",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 343,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 359,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 390,
+      "variant": "index",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 343,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 359,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 390,
+      "variant": "workshop",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 7,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 343,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 359,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 320,
+      "variant": "journal",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 8,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 273,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 289,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 320,
+      "variant": "focus",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 9,
+      "switcher": {
+        "x": 16,
+        "y": 819.609375,
+        "width": 273,
+        "height": 164.390625,
+        "top": 819.609375,
+        "right": 289,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 320,
+      "variant": "topics",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 273,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 289,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 320,
+      "variant": "index",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 12,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 273,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 289,
+        "bottom": 984,
+        "left": 16
+      }
+    },
+    {
+      "width": 320,
+      "variant": "workshop",
+      "headings": 1,
+      "switchers": 1,
+      "overflow": false,
+      "entries": 7,
+      "switcher": {
+        "x": 16,
+        "y": 836.40625,
+        "width": 273,
+        "height": 147.59375,
+        "top": 836.40625,
+        "right": 289,
+        "bottom": 984,
+        "left": 16
+      }
+    }
+  ],
+  "filter": {
+    "pressed": 1,
+    "visible": 11,
+    "total": 12,
+    "link": "/tag/development/"
+  },
+  "issues": []
+}

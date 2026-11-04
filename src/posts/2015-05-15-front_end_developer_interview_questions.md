@@ -15,6 +15,7 @@ image:
 redirects:
   - /front-end/front_end_developer_interview_quersions/
   - /posts/front_end_developer_interview_quersions/
+icon: circle-question-mark
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -13,6 +13,7 @@ tags:
 redirects:
   - /front-end/retina_media_quires/
   - /posts/retina_media_quires/
+icon: eye
 ---
 
 Я видел разные способы определения мониторов retina. Одни объемные, другие наоборот. Разберемся, какие из media queries

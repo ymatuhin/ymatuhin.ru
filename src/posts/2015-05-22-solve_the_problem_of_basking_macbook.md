@@ -12,6 +12,7 @@ tags:
   - archive
 redirects:
   - /blog/solve_the_problem_of_basking_macbook/
+icon: thermometer
 ---
 
 Я обладатель MacBook Pro Mid 2012 уже более года и не понаслышке знаю о том, каким он бывает горячим. Но одно дело

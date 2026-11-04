@@ -1,0 +1,39 @@
+{
+  "acceptedOn": "2026-10-13",
+  "selection": {
+    "list": "cards",
+    "discussion": "pair"
+  },
+  "snapshotBranch": "codex/prototype-reading-06",
+  "scope": "Текущий формат списка и общих элементов макета; не приёмка всего этапа 06 или реализации сайта.",
+  "checks": [
+    {
+      "file": "list-study-inspection.json",
+      "cases": 70,
+      "errors": 0
+    },
+    {
+      "file": "copy-inspection.json",
+      "cases": 10,
+      "errors": 0
+    },
+    {
+      "file": "toc-inspection.json",
+      "cases": 74,
+      "errors": 0
+    },
+    {
+      "file": "card-interactions-inspection.json",
+      "cases": 9,
+      "errors": 0
+    }
+  ],
+  "sha256": {
+    "index.html": "20be2fd7490a75f0a2c6759f4186d3a33ef400419d2fe1385b261980ac74675d",
+    "prototype.js": "55775d208083e6965c32d13797c320d0667f24b503e697033da93a56ff68b122",
+    "prototype.css": "cb92b17b6f145185006be6a1ba790d41844dedaa9fbb5e80a78f651226f12261",
+    "visual.css": "6e761ed3802030e63425c94af1d330a9e565e1d0d39577427ba66b313cad2b27",
+    "list-study.css": "6c21a523ce6b7997fe351d6cd12f4a7c629405800694931f68f74746db13c3e2",
+    "serve.cjs": "3cba1a414472aa69f51051e367e11aef6fe187699031225809af5b67b8b9b0d0"
+  }
+}

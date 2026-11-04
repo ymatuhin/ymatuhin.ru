@@ -15,6 +15,7 @@ image:
 redirects:
   - /front-end/reed-on-week-end-2/
   - /posts/reed-on-week-end-2/
+icon: book-marked
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

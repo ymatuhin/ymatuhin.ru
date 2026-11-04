@@ -14,6 +14,7 @@ image:
   alt: Как работает Clearfix CSS
 redirects:
   - /front-end/float_and_clearfix/
+icon: text-align-start
 ---
 
 Clearfix — вспомогательный класс в css, с помощью которого мы исправляем схлопывающиеся размеры контейнера у
@@ -61,5 +62,5 @@ Clearfix — вспомогательный класс в css, с помощью
 тех же результатов.
 А вы используете clearfix css в своих проектах? 😉
 
-**UPD #1:** Про виды clearfix и их работу можно прочитать
+**UPD:** про виды clearfix и их работу можно прочитать
 в [этой статье](http://css-live.ru/tricks/novaya-alternativa-clearfix-u-i-overflowhidden.html).

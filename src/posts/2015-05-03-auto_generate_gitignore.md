@@ -14,6 +14,7 @@ image:
 image_link: https://www.gitignore.io/
 redirects:
   - /tools/auto_generate_gitignore/
+icon: file-x
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

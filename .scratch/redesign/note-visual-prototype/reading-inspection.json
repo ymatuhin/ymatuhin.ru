@@ -1,0 +1,1851 @@
+{
+  "base": "http://127.0.0.1:4175/",
+  "widths": [
+    320,
+    390,
+    768,
+    1100,
+    1440
+  ],
+  "textScales": [
+    1,
+    2
+  ],
+  "cases": [
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 1,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 1,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "16px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 768,
+      "scale": 2,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1100,
+      "scale": 2,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "list",
+      "url": "?view=posts",
+      "title": "Заметки — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "К списку заметок\n  \n    \n    Юрий Матюхи"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "mini-link",
+      "url": "?sample=mini-link",
+      "title": "Вернулся к своей подборке руководств по Git. Оставлю здесь, чтобы в сл… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "mini-personal",
+      "url": "?sample=mini-personal",
+      "title": "Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор коп… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "mini-code",
+      "url": "?sample=mini-code",
+      "title": "Оставлю себе команду для поиска незакрытых TODO: rg 'TODO' src Удобно… — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "short",
+      "url": "?sample=short",
+      "title": "Claude AI убрал проверку телефона при регистрации — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "long",
+      "url": "?sample=long",
+      "title": "Accelerated Mobile Pages — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": true,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "title",
+      "url": "?sample=title",
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": true,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        },
+        {
+          "scrolls": false,
+          "overflowX": "auto",
+          "focusable": false,
+          "fitsColumn": true
+        }
+      ],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "links",
+      "url": "?sample=links",
+      "title": "Руководства по GIT на русском языке — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "view": "personal",
+      "url": "?sample=personal",
+      "title": "Эксперимент по формированию полезных привычек за 21 день — макет",
+      "rootFont": "32px",
+      "pageOverflow": false,
+      "wide": [],
+      "pres": [],
+      "broken": [],
+      "focused": "note"
+    }
+  ],
+  "flows": [
+    {
+      "width": 390,
+      "scale": 2,
+      "steps": [
+        {
+          "name": "Первый Tab — ссылка пропуска",
+          "url": "?view=posts",
+          "focused": "К списку заметок",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Tab до первого заголовка в списке",
+          "url": "?view=posts",
+          "focused": "Claude AI убрал проверку телефона при ре",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Enter открывает заметку",
+          "url": "?sample=short",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Tab до темы заметки",
+          "url": "?sample=short",
+          "focused": "non-development",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Список темы «non-development»",
+          "items": 2
+        },
+        {
+          "name": "Назад возвращает к заметке",
+          "url": "?sample=short",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Назад возвращает к списку",
+          "url": "?view=posts",
+          "focused": "Claude AI убрал проверку телефона при ре",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "«Обсудить» у мини-заметки",
+          "url": "?sample=mini-link#discussion",
+          "focused": "discussion",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Пробный ответ",
+          "text": "ВыПример ответаПроверка с клавиатуры"
+        },
+        {
+          "name": "«Наверх» в футере",
+          "url": "?sample=mini-link#note",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "steps": [
+        {
+          "name": "Первый Tab — ссылка пропуска",
+          "url": "?view=posts",
+          "focused": "К списку заметок",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Tab до первого заголовка в списке",
+          "url": "?view=posts",
+          "focused": "Claude AI убрал проверку телефона при ре",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Enter открывает заметку",
+          "url": "?sample=short",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Tab до темы заметки",
+          "url": "?sample=short",
+          "focused": "non-development",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Список темы «non-development»",
+          "items": 2
+        },
+        {
+          "name": "Назад возвращает к заметке",
+          "url": "?sample=short",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Назад возвращает к списку",
+          "url": "?view=posts",
+          "focused": "Claude AI убрал проверку телефона при ре",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "«Обсудить» у мини-заметки",
+          "url": "?sample=mini-link#discussion",
+          "focused": "discussion",
+          "outline": "solid 2px",
+          "inView": true
+        },
+        {
+          "name": "Пробный ответ",
+          "text": "ВыПример ответаПроверка с клавиатуры"
+        },
+        {
+          "name": "«Наверх» в футере",
+          "url": "?sample=mini-link#note",
+          "focused": "note",
+          "outline": "solid 2px",
+          "inView": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "result": "pass",
+  "casesCount": 90
+}

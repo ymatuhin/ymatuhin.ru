@@ -1,0 +1,1678 @@
+{
+  "baseline": "published site only",
+  "scope": "robots, sitemap, two RSS feeds, selected pages and limited legacy candidates; not a full crawl",
+  "checks": [
+    {
+      "url": "https://ymatuhin.ru/robots.txt",
+      "candidate_source": "public resource",
+      "checked_at": "2026-10-12T11:17:13.136095+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/robots.txt",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/plain; charset=utf-8",
+      "body_bytes": 151,
+      "body_sha256": "94b3e5979d54177e2847238518b9138274a7915f0b426620a5f9944fd0732620",
+      "canonical": [],
+      "meta_refresh": [],
+      "title": "",
+      "h1": "",
+      "internal_links": [],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [
+          "\"a5c81abe43ee9a21a3fe7e57be5eec1d\""
+        ],
+        "last-modified": []
+      },
+      "body_text": "User-agent: *\nAllow: *\nDisallow: /2ad9ee136246.html\nDisallow: /yandex_6ec6ff4e83690cb3.html\nSitemap: https://ymatuhin.ru/sitemap.xml\nHost: ymatuhin.ru\n",
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/sitemap.xml",
+      "candidate_source": "robots.txt Sitemap directive",
+      "checked_at": "2026-10-12T11:17:13.152344+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/sitemap.xml",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "application/xml",
+      "body_bytes": 14632,
+      "body_sha256": "99869d9758fd8e85742fe7cf720617c0b35737a8d1fbfb805da933a21a03a328",
+      "canonical": [],
+      "meta_refresh": [],
+      "title": "",
+      "h1": "",
+      "internal_links": [],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [
+          "\"26ea20e62e8b94c7f3740205427b1e1a\""
+        ],
+        "last-modified": []
+      },
+      "xml_root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
+      "rss_item_count": 0,
+      "rss_item_links": [],
+      "sitemap_locations": [
+        "https://ymatuhin.ru/",
+        "https://ymatuhin.ru/about/",
+        "https://ymatuhin.ru/autoprefixer_instruction/",
+        "https://ymatuhin.ru/en/",
+        "https://ymatuhin.ru/posts/",
+        "https://ymatuhin.ru/projects/",
+        "https://ymatuhin.ru/resume/",
+        "https://ymatuhin.ru/tags/",
+        "https://ymatuhin.ru/posts/session-storage-use-cases/",
+        "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+        "https://ymatuhin.ru/posts/pingometr-swiftbar/",
+        "https://ymatuhin.ru/posts/contenteditable-placeholder/",
+        "https://ymatuhin.ru/posts/how-to-name-variables/",
+        "https://ymatuhin.ru/posts/smooth-native-scroll/",
+        "https://ymatuhin.ru/posts/text-decoration-skip/",
+        "https://ymatuhin.ru/posts/git-default-editor/",
+        "https://ymatuhin.ru/posts/migrate-to-vs-studio-code/",
+        "https://ymatuhin.ru/posts/javascript-30/",
+        "https://ymatuhin.ru/posts/detect-page-lang-in-css/",
+        "https://ymatuhin.ru/posts/remove-duplicates-from-array/",
+        "https://ymatuhin.ru/posts/jquery-width/",
+        "https://ymatuhin.ru/posts/amp/",
+        "https://ymatuhin.ru/posts/logs-in-javascript/",
+        "https://ymatuhin.ru/posts/blocking-incoming-calls-on-your-iphone/",
+        "https://ymatuhin.ru/posts/lifehack-phone-number/",
+        "https://ymatuhin.ru/posts/styling-broken-images-user-care-or-not/",
+        "https://ymatuhin.ru/posts/migrate-to-jekyll-3/",
+        "https://ymatuhin.ru/posts/flux-challenge/",
+        "https://ymatuhin.ru/posts/detect-adblock/",
+        "https://ymatuhin.ru/posts/read-on-weekend-3/",
+        "https://ymatuhin.ru/posts/read-on-weekend-2/",
+        "https://ymatuhin.ru/posts/scalable-pixel-art/",
+        "https://ymatuhin.ru/posts/emoji-fallback/",
+        "https://ymatuhin.ru/posts/read-on-weekend/",
+        "https://ymatuhin.ru/posts/fira-code-font/",
+        "https://ymatuhin.ru/posts/font-display/",
+        "https://ymatuhin.ru/posts/html5-link-prefetch/",
+        "https://ymatuhin.ru/posts/mac-os-confirm-from-keyboard/",
+        "https://ymatuhin.ru/posts/three-plugins-for-single-page/",
+        "https://ymatuhin.ru/posts/favicons/",
+        "https://ymatuhin.ru/posts/atom_packages_2/",
+        "https://ymatuhin.ru/posts/partisan-refactoring/",
+        "https://ymatuhin.ru/posts/smartjs_started_a_course_on_architecture/",
+        "https://ymatuhin.ru/posts/margin-align-right/",
+        "https://ymatuhin.ru/posts/11grade/",
+        "https://ymatuhin.ru/posts/front-talks/",
+        "https://ymatuhin.ru/posts/be_better/",
+        "https://ymatuhin.ru/posts/convert_photoshop_letter_spacing_to_css/",
+        "https://ymatuhin.ru/posts/list_http_static_servers/",
+        "https://ymatuhin.ru/posts/speed_up_jekyll_server/",
+        "https://ymatuhin.ru/posts/media_queries_breakpoints/",
+        "https://ymatuhin.ru/posts/upgrade_quicklook/",
+        "https://ymatuhin.ru/posts/frontend_digest_2/",
+        "https://ymatuhin.ru/posts/t_rex_runner_google_chrome/",
+        "https://ymatuhin.ru/posts/retina_media_queries/",
+        "https://ymatuhin.ru/posts/frontend_digest_1/",
+        "https://ymatuhin.ru/posts/restful_api_for_frontender/",
+        "https://ymatuhin.ru/posts/plan_for_frontend_developer/",
+        "https://ymatuhin.ru/posts/what_front_end_developer_need_to_know_in_2015-2016/",
+        "https://ymatuhin.ru/posts/float_and_clearfix/",
+        "https://ymatuhin.ru/posts/frontend_interview_answers/",
+        "https://ymatuhin.ru/posts/using_san_francisco_font/",
+        "https://ymatuhin.ru/posts/good_dev_habits/",
+        "https://ymatuhin.ru/posts/review_ios9_and_osx_el_capitan/",
+        "https://ymatuhin.ru/posts/javascript_styleguide/",
+        "https://ymatuhin.ru/posts/height_transition_css/",
+        "https://ymatuhin.ru/posts/font_smoothing_for_the_developer_and_user_on_mac_os/",
+        "https://ymatuhin.ru/posts/problems_of_the_extensions/",
+        "https://ymatuhin.ru/posts/solve_the_problem_of_basking_macbook/",
+        "https://ymatuhin.ru/posts/prepare_graphics_for_retina_displays/",
+        "https://ymatuhin.ru/posts/see_into_gulp/",
+        "https://ymatuhin.ru/posts/front_end_developer_interview_questions/",
+        "https://ymatuhin.ru/posts/faster_debug_css_with_pesticide/",
+        "https://ymatuhin.ru/posts/cool_webinars_on_geekbrains/",
+        "https://ymatuhin.ru/posts/styling_chrome_dev_tools/",
+        "https://ymatuhin.ru/posts/auto_generate_gitignore/",
+        "https://ymatuhin.ru/posts/git_guidelines_in_russian/",
+        "https://ymatuhin.ru/posts/atom_exclude_folder/",
+        "https://ymatuhin.ru/posts/atom_emmet_with_stylus/",
+        "https://ymatuhin.ru/posts/atom_packages_1/",
+        "https://ymatuhin.ru/posts/sublime_vs_atom/",
+        "https://ymatuhin.ru/posts/extension_for_google_chrome_flickr_tab/",
+        "https://ymatuhin.ru/posts/rem_vs_em/",
+        "https://ymatuhin.ru/posts/tricks_with_svg_and_safe_use/",
+        "https://ymatuhin.ru/posts/better_box_sizing/",
+        "https://ymatuhin.ru/posts/clear_facebook_cache_on_sharing/",
+        "https://ymatuhin.ru/posts/jquery-has-scroll/",
+        "https://ymatuhin.ru/posts/review_about_chrome_data_saver_extension/",
+        "https://ymatuhin.ru/posts/safe_use_of_cdn_and_jquery/",
+        "https://ymatuhin.ru/posts/punto_switcher_to_developers/",
+        "https://ymatuhin.ru/posts/how_to_share_yota_mobile_internet/",
+        "https://ymatuhin.ru/posts/find_the_best_dns/",
+        "https://ymatuhin.ru/posts/typograf/",
+        "https://ymatuhin.ru/posts/good_habits_end/",
+        "https://ymatuhin.ru/posts/good_habits_day_4/",
+        "https://ymatuhin.ru/posts/good_habits_day_1/",
+        "https://ymatuhin.ru/posts/experiment_good_habits_21_days/",
+        "https://ymatuhin.ru/posts/english_as_the_notes/",
+        "https://ymatuhin.ru/posts/vadim_makishvili_36/",
+        "https://ymatuhin.ru/posts/vivaldi_browser_review/",
+        "https://ymatuhin.ru/posts/2/",
+        "https://ymatuhin.ru/posts/3/",
+        "https://ymatuhin.ru/posts/4/",
+        "https://ymatuhin.ru/posts/5/",
+        "https://ymatuhin.ru/posts/6/",
+        "https://ymatuhin.ru/posts/7/",
+        "https://ymatuhin.ru/posts/8/",
+        "https://ymatuhin.ru/tag/development/",
+        "https://ymatuhin.ru/tag/frontend/",
+        "https://ymatuhin.ru/tag/tools/",
+        "https://ymatuhin.ru/tag/css/",
+        "https://ymatuhin.ru/tag/non-development/",
+        "https://ymatuhin.ru/tag/javascript/",
+        "https://ymatuhin.ru/tag/self-improvement/",
+        "https://ymatuhin.ru/tag/editors/",
+        "https://ymatuhin.ru/tag/macos/",
+        "https://ymatuhin.ru/tag/lifehacks/",
+        "https://ymatuhin.ru/tag/reviews/",
+        "https://ymatuhin.ru/tag/browsers/",
+        "https://ymatuhin.ru/tag/digest/",
+        "https://ymatuhin.ru/tag/habits/",
+        "https://ymatuhin.ru/tag/atom/",
+        "https://ymatuhin.ru/tag/plugins/",
+        "https://ymatuhin.ru/tag/interviews/",
+        "https://ymatuhin.ru/tag/fonts/",
+        "https://ymatuhin.ru/tag/experiments/",
+        "https://ymatuhin.ru/tag/optimization/",
+        "https://ymatuhin.ru/tag/extensions/",
+        "https://ymatuhin.ru/tag/tips/",
+        "https://ymatuhin.ru/tag/git/",
+        "https://ymatuhin.ru/tag/architecture/",
+        "https://ymatuhin.ru/tag/conferences/",
+        "https://ymatuhin.ru/tag/education/",
+        "https://ymatuhin.ru/tag/debugging/",
+        "https://ymatuhin.ru/tag/performance/",
+        "https://ymatuhin.ru/tag/code-style/",
+        "https://ymatuhin.ru/tag/typography/",
+        "https://ymatuhin.ru/tag/ios/",
+        "https://ymatuhin.ru/tag/jekyll/",
+        "https://ymatuhin.ru/tag/jquery/",
+        "https://ymatuhin.ru/tag/retina/",
+        "https://ymatuhin.ru/tag/yota/"
+      ],
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/feed.xml",
+      "candidate_source": "public RSS candidate",
+      "checked_at": "2026-10-12T11:17:13.105812+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/feed.xml",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "application/xml",
+      "body_bytes": 7040,
+      "body_sha256": "5f69ef65d60079d4501998e1370a8942948c0970904ce1fb33c0f6ee8de931f4",
+      "canonical": [],
+      "meta_refresh": [],
+      "title": "Юрий Матюхин — фронтендер, обыкновенныйХороший случай для использования sessionStorageClaude AI убрал проверку телефона при регистрацииПлагин Pingometr для SwiftBar (macOS)Код. Плейсхолдер для [contenteditable]Как называть переменныеПлавный, нативный скроллАдекватное подчеркивание ссылокСвязывание текстового редактора с GitМиграция на Visual Studio CodeЧеллендж JavaScript30",
+      "h1": "",
+      "internal_links": [],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [
+          "\"af931453332b3cff336d4b9f905587e0\""
+        ],
+        "last-modified": []
+      },
+      "xml_root": "rss",
+      "rss_item_count": 10,
+      "rss_item_links": [
+        "https://ymatuhin.ru/posts/session-storage-use-cases/",
+        "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+        "https://ymatuhin.ru/posts/pingometr-swiftbar/",
+        "https://ymatuhin.ru/posts/contenteditable-placeholder/",
+        "https://ymatuhin.ru/posts/how-to-name-variables/",
+        "https://ymatuhin.ru/posts/smooth-native-scroll/",
+        "https://ymatuhin.ru/posts/text-decoration-skip/",
+        "https://ymatuhin.ru/posts/git-default-editor/",
+        "https://ymatuhin.ru/posts/migrate-to-vs-studio-code/",
+        "https://ymatuhin.ru/posts/javascript-30/"
+      ],
+      "sitemap_locations": [],
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/tag/development/feed.xml",
+      "candidate_source": "tag RSS candidate",
+      "checked_at": "2026-10-12T11:17:13.394300+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/tag/development/feed.xml",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "application/xml",
+      "body_bytes": 63959,
+      "body_sha256": "f0806853bb6ec8cb0d7575887103c85ea462571bc581f5990946df3aa75e10f0",
+      "canonical": [],
+      "meta_refresh": [],
+      "title": "Юрий Матюхин — фронтендер, обыкновенный — разработкаХороший случай для использования sessionStorageClaude AI убрал проверку телефона при регистрацииКод. Плейсхолдер для [contenteditable]Как называть переменныеПлавный, нативный скроллАдекватное подчеркивание ссылокСвязывание текстового редактора с GitМиграция на Visual Studio CodeЧеллендж JavaScript30Определяем язык страницы в CSSКод. Удаляем дубликаты из массиваjQuery.width без округленияAccelerated Mobile PagesЛогирование в JavaScriptЛайфхак. Номер телефона на сайтеЗа и против. Оформление незагруженных изображений.Обновляемся до Jekyll v3.xНа чем тестировать JavaScript фреймворкиПроверка на блокировку рекламы, или «Пожалуйста, отключите AdBlock»Что почитать фронтендеру на выходных — 3Что почитать фронтендеру на выходных — 2Масштабируемый пиксель артФоллбэчим EmojiЧто почитать фронтендеру на выходных — 1Fira Code: шрифт с лигатурами для кодаУправляем поведением font-face в CSSУскоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…Три плагина, которые сделают Single Page Application лучшеПродвинутые favicon для сайтаПлагины для Atom #2Партизанский рефакторинг. Как улучшить проект, чтобы заказчик этого не понял.Старт курса по архитектуре JavaScript приложений в SmartJS академииCSS. Выравнивание блочного элемента по правому краю.Одиннадцатиклассница, или фиксим баги с длинным текстомВидео и презентации с конференции «FrontTalks» 2015Переносим межбуквенный интервал из Фотошопа в CSSСписок статичных HTTP серверов для терминалаУскоряем сборку блога на JekyllКонтрольные точки медиа выражений BootstrapФронтенд дайджест #2 — БЭМ, CSS матрицы, SVG логотипы, Vivaldi, Bootstrap, CanvasПравильный сниппет медиа выражений для retinaФронтенд дайджест #1 — Awesome lists, bower, regexp, RSS, GitRESTful API для фронтенд разработчикаПлан развития для фронтенд разработчикаЧто нужно знать и уметь front end разработчику в 2015/2016Время обновить clearfixВопросы и ответы на собеседовании разработчика интерфейсов #1Используем системный шрифт San Francisco на Mac OSПолезная привычка #1: Проверяй код перед коммитомГайд по стилю кода на JavaScript от AirBnBАнимируем высоту c auto в CSS через transitionСглаживание шрифтов для разработчика и пользователя на Mac OSПроблема верстки под современные браузеры или борьба с расширениямиОптимизация верстки под retina дисплеиРазбираемся со сборкой front end на GulpВопросы для собеседования кандидату на должность Front-end разработчикаБыстрый дебаг CSS слоев с PesticideВебинары от Geekbrains (ранее Школа Программирования)Стилизуем инструменты разработчика (dev tools) в Google ChromeСоздаем и настраиваем файл .gitignore в gitРуководства по GIT на русском языкеИсключаем папки из обычного и Fuzzy поиска в AtomФиксим Emmet под Atom для работы со Stylus файламиЛучшие плагины для текстового редактора AtomВсе еще сидите на Sublime? Тогда мы, вместе с Atom, идем к вам!Еще одна статья про REM vs EMТрюки с SVG и поддержка старыми браузерамиМеждународный день box-sizing и лучшие практикиОчищаем кэш Вконтакте и FaceBook при шарингеМинималистичный jQuery плагин, который проверяет элемент на наличие полосы прокруткиБезопасное использование CDN для jQuery, Angular, Bootstrap и других библиотекPunto Switcher для разработчиковТипограф Лебедева. Готовим текст к публикации в интернете.Доклад-интрига 36. Выступление Вадима Макишвили на FrontTalks.",
+      "h1": "",
+      "internal_links": [],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [
+          "\"f49a3d9ce07cd1351e314fdc49170633\""
+        ],
+        "last-modified": []
+      },
+      "xml_root": "rss",
+      "rss_item_count": 74,
+      "rss_item_links": [
+        "https://ymatuhin.ru/posts/session-storage-use-cases/",
+        "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+        "https://ymatuhin.ru/posts/contenteditable-placeholder/",
+        "https://ymatuhin.ru/posts/how-to-name-variables/",
+        "https://ymatuhin.ru/posts/smooth-native-scroll/",
+        "https://ymatuhin.ru/posts/text-decoration-skip/",
+        "https://ymatuhin.ru/posts/git-default-editor/",
+        "https://ymatuhin.ru/posts/migrate-to-vs-studio-code/",
+        "https://ymatuhin.ru/posts/javascript-30/",
+        "https://ymatuhin.ru/posts/detect-page-lang-in-css/",
+        "https://ymatuhin.ru/posts/remove-duplicates-from-array/",
+        "https://ymatuhin.ru/posts/jquery-width/",
+        "https://ymatuhin.ru/posts/amp/",
+        "https://ymatuhin.ru/posts/logs-in-javascript/",
+        "https://ymatuhin.ru/posts/lifehack-phone-number/",
+        "https://ymatuhin.ru/posts/styling-broken-images-user-care-or-not/",
+        "https://ymatuhin.ru/posts/migrate-to-jekyll-3/",
+        "https://ymatuhin.ru/posts/flux-challenge/",
+        "https://ymatuhin.ru/posts/detect-adblock/",
+        "https://ymatuhin.ru/posts/read-on-weekend-3/",
+        "https://ymatuhin.ru/posts/read-on-weekend-2/",
+        "https://ymatuhin.ru/posts/scalable-pixel-art/",
+        "https://ymatuhin.ru/posts/emoji-fallback/",
+        "https://ymatuhin.ru/posts/read-on-weekend/",
+        "https://ymatuhin.ru/posts/fira-code-font/",
+        "https://ymatuhin.ru/posts/font-display/",
+        "https://ymatuhin.ru/posts/html5-link-prefetch/",
+        "https://ymatuhin.ru/posts/three-plugins-for-single-page/",
+        "https://ymatuhin.ru/posts/favicons/",
+        "https://ymatuhin.ru/posts/atom_packages_2/",
+        "https://ymatuhin.ru/posts/partisan-refactoring/",
+        "https://ymatuhin.ru/posts/smartjs_started_a_course_on_architecture/",
+        "https://ymatuhin.ru/posts/margin-align-right/",
+        "https://ymatuhin.ru/posts/11grade/",
+        "https://ymatuhin.ru/posts/front-talks/",
+        "https://ymatuhin.ru/posts/convert_photoshop_letter_spacing_to_css/",
+        "https://ymatuhin.ru/posts/list_http_static_servers/",
+        "https://ymatuhin.ru/posts/speed_up_jekyll_server/",
+        "https://ymatuhin.ru/posts/media_queries_breakpoints/",
+        "https://ymatuhin.ru/posts/frontend_digest_2/",
+        "https://ymatuhin.ru/posts/retina_media_queries/",
+        "https://ymatuhin.ru/posts/frontend_digest_1/",
+        "https://ymatuhin.ru/posts/restful_api_for_frontender/",
+        "https://ymatuhin.ru/posts/plan_for_frontend_developer/",
+        "https://ymatuhin.ru/posts/what_front_end_developer_need_to_know_in_2015-2016/",
+        "https://ymatuhin.ru/posts/float_and_clearfix/",
+        "https://ymatuhin.ru/posts/frontend_interview_answers/",
+        "https://ymatuhin.ru/posts/using_san_francisco_font/",
+        "https://ymatuhin.ru/posts/good_dev_habits/",
+        "https://ymatuhin.ru/posts/javascript_styleguide/",
+        "https://ymatuhin.ru/posts/height_transition_css/",
+        "https://ymatuhin.ru/posts/font_smoothing_for_the_developer_and_user_on_mac_os/",
+        "https://ymatuhin.ru/posts/problems_of_the_extensions/",
+        "https://ymatuhin.ru/posts/prepare_graphics_for_retina_displays/",
+        "https://ymatuhin.ru/posts/see_into_gulp/",
+        "https://ymatuhin.ru/posts/front_end_developer_interview_questions/",
+        "https://ymatuhin.ru/posts/faster_debug_css_with_pesticide/",
+        "https://ymatuhin.ru/posts/cool_webinars_on_geekbrains/",
+        "https://ymatuhin.ru/posts/styling_chrome_dev_tools/",
+        "https://ymatuhin.ru/posts/auto_generate_gitignore/",
+        "https://ymatuhin.ru/posts/git_guidelines_in_russian/",
+        "https://ymatuhin.ru/posts/atom_exclude_folder/",
+        "https://ymatuhin.ru/posts/atom_emmet_with_stylus/",
+        "https://ymatuhin.ru/posts/atom_packages_1/",
+        "https://ymatuhin.ru/posts/sublime_vs_atom/",
+        "https://ymatuhin.ru/posts/rem_vs_em/",
+        "https://ymatuhin.ru/posts/tricks_with_svg_and_safe_use/",
+        "https://ymatuhin.ru/posts/better_box_sizing/",
+        "https://ymatuhin.ru/posts/clear_facebook_cache_on_sharing/",
+        "https://ymatuhin.ru/posts/jquery-has-scroll/",
+        "https://ymatuhin.ru/posts/safe_use_of_cdn_and_jquery/",
+        "https://ymatuhin.ru/posts/punto_switcher_to_developers/",
+        "https://ymatuhin.ru/posts/typograf/",
+        "https://ymatuhin.ru/posts/vadim_makishvili_36/"
+      ],
+      "sitemap_locations": [],
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "candidate_source": "published sitemap selected content",
+      "checked_at": "2026-10-12T11:17:13.479031+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 22414,
+      "body_sha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "canonical": [
+        "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/"
+      ],
+      "meta_refresh": [],
+      "title": "Claude AI убрал проверку телефона при регистрации",
+      "h1": "Claude AI убрал проверку телефона при регистрации",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/contenteditable-placeholder/",
+        "/posts/how-to-name-variables/",
+        "/posts/pingometr-swiftbar/",
+        "/posts/session-storage-use-cases/",
+        "/posts/smooth-native-scroll/",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/experiment_good_habits_21_days/",
+      "candidate_source": "published sitemap selected content",
+      "checked_at": "2026-10-12T11:17:13.489741+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/experiment_good_habits_21_days/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 24499,
+      "body_sha256": "22a95627a78df2814e1eb3986a81b1bdec12f77ce5e6311a5a6d1b87129adeb8",
+      "canonical": [
+        "https://ymatuhin.ru/posts/experiment_good_habits_21_days/"
+      ],
+      "meta_refresh": [],
+      "title": "Эксперимент по формированию полезных привычек за 21 день",
+      "h1": "Эксперимент по формированию полезных привычек за 21 день",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/be_better/",
+        "/posts/good_dev_habits/",
+        "/posts/good_habits_day_1/",
+        "/posts/good_habits_day_4/",
+        "/posts/good_habits_end/",
+        "/projects/",
+        "/tag/development/",
+        "/tag/experiments/",
+        "/tag/habits/",
+        "/tag/non-development/",
+        "/tag/self-improvement/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/11grade/",
+      "candidate_source": "published sitemap selected content",
+      "checked_at": "2026-10-12T11:17:13.507163+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/11grade/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 31776,
+      "body_sha256": "192edc372219e54e03030f157814cf1a71d599364286d657a6aded972d28497c",
+      "canonical": [
+        "https://ymatuhin.ru/posts/11grade/"
+      ],
+      "meta_refresh": [],
+      "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом",
+      "h1": "Одиннадцатиклассница, или фиксим баги с длинным текстом",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/contenteditable-placeholder/",
+        "/posts/detect-page-lang-in-css/",
+        "/posts/scalable-pixel-art/",
+        "/posts/styling-broken-images-user-care-or-not/",
+        "/posts/text-decoration-skip/",
+        "/projects/",
+        "/tag/css/",
+        "/tag/development/",
+        "/tag/frontend/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/git_guidelines_in_russian/",
+      "candidate_source": "published sitemap selected content",
+      "checked_at": "2026-10-12T11:17:13.685660+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/git_guidelines_in_russian/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 24239,
+      "body_sha256": "8fbbad1544af2a1aab14d045defc7cbdebb10d7ad2d312e64d20cabc91cdb6ca",
+      "canonical": [
+        "https://ymatuhin.ru/posts/git_guidelines_in_russian/"
+      ],
+      "meta_refresh": [],
+      "title": "Руководства по GIT на русском языке",
+      "h1": "Руководства по GIT на русском языке",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/auto_generate_gitignore/",
+        "/posts/fira-code-font/",
+        "/posts/git-default-editor/",
+        "/posts/migrate-to-jekyll-3/",
+        "/posts/migrate-to-vs-studio-code/",
+        "/projects/",
+        "/tag/development/",
+        "/tag/git/",
+        "/tag/non-development/",
+        "/tag/tools/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/amp/",
+      "candidate_source": "published sitemap selected content",
+      "checked_at": "2026-10-12T11:17:13.798628+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/amp/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 44734,
+      "body_sha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "canonical": [
+        "https://ymatuhin.ru/posts/amp/"
+      ],
+      "meta_refresh": [],
+      "title": "Accelerated Mobile Pages",
+      "h1": "Accelerated Mobile Pages",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/contenteditable-placeholder/",
+        "/posts/html5-link-prefetch/",
+        "/posts/prepare_graphics_for_retina_displays/",
+        "/posts/smooth-native-scroll/",
+        "/posts/text-decoration-skip/",
+        "/projects/",
+        "/tag/development/",
+        "/tag/frontend/",
+        "/tag/non-development/",
+        "/tag/optimization/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:13.770522+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 29562,
+      "body_sha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "canonical": [
+        "https://ymatuhin.ru/"
+      ],
+      "meta_refresh": [],
+      "title": "Юрий Матюхин — фронтендер, обыкновенный",
+      "h1": "Юрий Матюхин, фронтенд разработчик",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/",
+        "/posts/claude-ai-easier-to-sign-up/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/how-to-name-variables/",
+        "/posts/pingometr-swiftbar/",
+        "/posts/session-storage-use-cases/",
+        "/posts/smooth-native-scroll/",
+        "/posts/text-decoration-skip/",
+        "/projects/",
+        "/tag/code-style/",
+        "/tag/css/",
+        "/tag/development/",
+        "/tag/frontend/",
+        "/tag/javascript/",
+        "/tag/macos/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:13.852335+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 33970,
+      "body_sha256": "6a8d41dba7862601aa225ea0e12b9aec0e19629ba453bc32d3601f1d3268dcda",
+      "canonical": [
+        "https://ymatuhin.ru/posts/"
+      ],
+      "meta_refresh": [],
+      "title": "Все заметки, страница #1",
+      "h1": "Все заметки",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/2/",
+        "/posts/claude-ai-easier-to-sign-up/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/detect-page-lang-in-css/",
+        "/posts/git-default-editor/",
+        "/posts/how-to-name-variables/",
+        "/posts/javascript-30/",
+        "/posts/migrate-to-vs-studio-code/",
+        "/posts/pingometr-swiftbar/",
+        "/posts/remove-duplicates-from-array/",
+        "/posts/session-storage-use-cases/",
+        "/posts/smooth-native-scroll/",
+        "/posts/text-decoration-skip/",
+        "/projects/",
+        "/tag/code-style/",
+        "/tag/css/",
+        "/tag/development/",
+        "/tag/editors/",
+        "/tag/frontend/",
+        "/tag/git/",
+        "/tag/javascript/",
+        "/tag/macos/",
+        "/tag/non-development/",
+        "/tag/tips/",
+        "/tag/tools/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/projects/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.013749+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/projects/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 16021,
+      "body_sha256": "f5edd0036840d57baecb11c5bb88ed922209c4318865b040ff6f1b89ef0297ac",
+      "canonical": [
+        "https://ymatuhin.ru/projects/"
+      ],
+      "meta_refresh": [],
+      "title": "Проекты",
+      "h1": "Проекты",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:13 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/tags/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.112060+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/tags/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 14153,
+      "body_sha256": "ba0037bc6bd85827a76599d1ed4be51c6afc5a69d8efdd0c70a1e8f4181105b9",
+      "canonical": [
+        "https://ymatuhin.ru/tags/"
+      ],
+      "meta_refresh": [],
+      "title": "Теги",
+      "h1": "Теги",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/architecture/",
+        "/tag/atom/",
+        "/tag/browsers/",
+        "/tag/code-style/",
+        "/tag/conferences/",
+        "/tag/css/",
+        "/tag/debugging/",
+        "/tag/development/",
+        "/tag/digest/",
+        "/tag/editors/",
+        "/tag/education/",
+        "/tag/experiments/",
+        "/tag/extensions/",
+        "/tag/fonts/",
+        "/tag/frontend/",
+        "/tag/git/",
+        "/tag/habits/",
+        "/tag/interviews/",
+        "/tag/ios/",
+        "/tag/javascript/",
+        "/tag/jekyll/",
+        "/tag/jquery/",
+        "/tag/lifehacks/",
+        "/tag/macos/",
+        "/tag/non-development/",
+        "/tag/optimization/",
+        "/tag/performance/",
+        "/tag/plugins/",
+        "/tag/retina/",
+        "/tag/reviews/",
+        "/tag/self-improvement/",
+        "/tag/tips/",
+        "/tag/tools/",
+        "/tag/typography/",
+        "/tag/yota/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/tag/development/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.252363+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/tag/development/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 125026,
+      "body_sha256": "3890d2b45bdb3f87fb2c50bb2d9c50cf817d17194fbc729e6ce05f5455b1b275",
+      "canonical": [
+        "https://ymatuhin.ru/tag/development/"
+      ],
+      "meta_refresh": [],
+      "title": "Тег: разработка",
+      "h1": "Тег: разработка",
+      "internal_links": [
+        "/",
+        "/posts/11grade/",
+        "/posts/amp/",
+        "/posts/atom_emmet_with_stylus/",
+        "/posts/atom_exclude_folder/",
+        "/posts/atom_packages_1/",
+        "/posts/atom_packages_2/",
+        "/posts/auto_generate_gitignore/",
+        "/posts/better_box_sizing/",
+        "/posts/claude-ai-easier-to-sign-up/",
+        "/posts/clear_facebook_cache_on_sharing/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/convert_photoshop_letter_spacing_to_css/",
+        "/posts/cool_webinars_on_geekbrains/",
+        "/posts/detect-adblock/",
+        "/posts/detect-page-lang-in-css/",
+        "/posts/emoji-fallback/",
+        "/posts/faster_debug_css_with_pesticide/",
+        "/posts/favicons/",
+        "/posts/fira-code-font/",
+        "/posts/float_and_clearfix/",
+        "/posts/flux-challenge/",
+        "/posts/font-display/",
+        "/posts/font_smoothing_for_the_developer_and_user_on_mac_os/",
+        "/posts/front-talks/",
+        "/posts/front_end_developer_interview_questions/",
+        "/posts/frontend_digest_1/",
+        "/posts/frontend_digest_2/",
+        "/posts/frontend_interview_answers/",
+        "/posts/git-default-editor/",
+        "/posts/git_guidelines_in_russian/",
+        "/posts/good_dev_habits/",
+        "/posts/height_transition_css/",
+        "/posts/how-to-name-variables/",
+        "/posts/html5-link-prefetch/",
+        "/posts/javascript-30/",
+        "/posts/javascript_styleguide/",
+        "/posts/jquery-has-scroll/",
+        "/posts/jquery-width/",
+        "/posts/lifehack-phone-number/",
+        "/posts/list_http_static_servers/",
+        "/posts/logs-in-javascript/",
+        "/posts/margin-align-right/",
+        "/posts/media_queries_breakpoints/",
+        "/posts/migrate-to-jekyll-3/",
+        "/posts/migrate-to-vs-studio-code/",
+        "/posts/partisan-refactoring/",
+        "/posts/plan_for_frontend_developer/",
+        "/posts/prepare_graphics_for_retina_displays/",
+        "/posts/problems_of_the_extensions/",
+        "/posts/punto_switcher_to_developers/",
+        "/posts/read-on-weekend-2/",
+        "/posts/read-on-weekend-3/",
+        "/posts/read-on-weekend/",
+        "/posts/rem_vs_em/",
+        "/posts/remove-duplicates-from-array/",
+        "/posts/restful_api_for_frontender/",
+        "/posts/retina_media_queries/",
+        "/posts/safe_use_of_cdn_and_jquery/",
+        "/posts/scalable-pixel-art/",
+        "/posts/see_into_gulp/",
+        "/posts/session-storage-use-cases/",
+        "/posts/smartjs_started_a_course_on_architecture/",
+        "/posts/smooth-native-scroll/",
+        "/posts/speed_up_jekyll_server/",
+        "/posts/styling-broken-images-user-care-or-not/",
+        "/posts/styling_chrome_dev_tools/",
+        "/posts/sublime_vs_atom/",
+        "/posts/text-decoration-skip/",
+        "/posts/three-plugins-for-single-page/",
+        "/posts/tricks_with_svg_and_safe_use/",
+        "/posts/typograf/",
+        "/posts/using_san_francisco_font/",
+        "/posts/vadim_makishvili_36/",
+        "/posts/what_front_end_developer_need_to_know_in_2015-2016/",
+        "/projects/",
+        "/tag/architecture/",
+        "/tag/atom/",
+        "/tag/browsers/",
+        "/tag/code-style/",
+        "/tag/conferences/",
+        "/tag/css/",
+        "/tag/debugging/",
+        "/tag/development/",
+        "/tag/development/feed.xml",
+        "/tag/digest/",
+        "/tag/editors/",
+        "/tag/education/",
+        "/tag/extensions/",
+        "/tag/fonts/",
+        "/tag/frontend/",
+        "/tag/git/",
+        "/tag/habits/",
+        "/tag/interviews/",
+        "/tag/javascript/",
+        "/tag/jekyll/",
+        "/tag/jquery/",
+        "/tag/lifehacks/",
+        "/tag/macos/",
+        "/tag/non-development/",
+        "/tag/optimization/",
+        "/tag/performance/",
+        "/tag/plugins/",
+        "/tag/retina/",
+        "/tag/reviews/",
+        "/tag/self-improvement/",
+        "/tag/tips/",
+        "/tag/tools/",
+        "/tag/typography/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/tag/archive/",
+      "candidate_source": "local archive concept candidate; absent from published sitemap and checked page links",
+      "checked_at": "2026-10-12T11:17:14.170245+00:00",
+      "curl_exit": 0,
+      "http_status": 404,
+      "effective_url": "https://ymatuhin.ru/tag/archive/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "404"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 12272,
+      "body_sha256": "940d71f2c9b89c6fc86df68fedfbef66ce2a245e15d71fe1f2d09541da7b42c6",
+      "canonical": [
+        "https://ymatuhin.ru/404.html"
+      ],
+      "meta_refresh": [],
+      "title": "404",
+      "h1": "404",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/about/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.391213+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/about/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 12194,
+      "body_sha256": "60d6c6b5214c34b9851403c839a963b5407dc2b04efec70751e299a05f98132d",
+      "canonical": [
+        "https://ymatuhin.ru/about/"
+      ],
+      "meta_refresh": [],
+      "title": "Обо мне",
+      "h1": "Обо мне",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true,
+      "additional_content_check": {
+        "visible_main_text": "Тут скоро появится что-то обо мне.",
+        "robots_meta": "index,follow",
+        "evidence": "additional GET https://ymatuhin.ru/about/ and Python HTMLParser text/meta extraction on 2026-10-12"
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/resume/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.423456+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/resume/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 13096,
+      "body_sha256": "52744a653ff672e20aa85e8adb64798cb0557e8f31fc79c7c8400dfbac73bbb4",
+      "canonical": [
+        "https://ymatuhin.ru/resume/"
+      ],
+      "meta_refresh": [],
+      "title": "Фронтенд разработчик",
+      "h1": "Фронтенд разработчик",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/en/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.526372+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/en/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 12055,
+      "body_sha256": "31e6d700df1aad19e2eeea661c97deaa839e820f8f888fa1c8f413f79152faa8",
+      "canonical": [
+        "https://ymatuhin.ru/en/"
+      ],
+      "meta_refresh": [],
+      "title": "Yury Matuhin",
+      "h1": "Yury Matuhin",
+      "internal_links": [
+        "/",
+        "/en/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/autoprefixer_instruction/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.607641+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/autoprefixer_instruction/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 20267,
+      "body_sha256": "de4285bae66d544998262add54fffe293a689ec8111ed14d8fb0786f784c6462",
+      "canonical": [
+        "https://ymatuhin.ru/autoprefixer_instruction/"
+      ],
+      "meta_refresh": [],
+      "title": "Как пользоваться автопрефиксером онлайн",
+      "h1": "Как пользоваться автопрефиксером онлайн",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/2/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.721752+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/2/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 34416,
+      "body_sha256": "22fd36ca0ac80be80cfb54eb929e5fb026e8292e56763ee7957b30fec44023be",
+      "canonical": [
+        "https://ymatuhin.ru/posts/2/"
+      ],
+      "meta_refresh": [],
+      "title": "Все заметки, страница #2",
+      "h1": "Все заметки",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/",
+        "/posts/3/",
+        "/posts/amp/",
+        "/posts/blocking-incoming-calls-on-your-iphone/",
+        "/posts/detect-adblock/",
+        "/posts/flux-challenge/",
+        "/posts/jquery-width/",
+        "/posts/lifehack-phone-number/",
+        "/posts/logs-in-javascript/",
+        "/posts/migrate-to-jekyll-3/",
+        "/posts/read-on-weekend-2/",
+        "/posts/read-on-weekend-3/",
+        "/posts/scalable-pixel-art/",
+        "/posts/styling-broken-images-user-care-or-not/",
+        "/projects/",
+        "/tag/css/",
+        "/tag/debugging/",
+        "/tag/development/",
+        "/tag/digest/",
+        "/tag/frontend/",
+        "/tag/ios/",
+        "/tag/javascript/",
+        "/tag/jekyll/",
+        "/tag/jquery/",
+        "/tag/lifehacks/",
+        "/tag/non-development/",
+        "/tag/optimization/",
+        "/tag/tips/",
+        "/tag/tools/",
+        "/tag/yota/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/posts/8/",
+      "candidate_source": "published sitemap",
+      "checked_at": "2026-10-12T11:17:14.779578+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/posts/8/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 25712,
+      "body_sha256": "51d4a08234b6d0c5eaaaba24f89d6b671d93face8acb08d975bddcc86e36ccc9",
+      "canonical": [
+        "https://ymatuhin.ru/posts/8/"
+      ],
+      "meta_refresh": [],
+      "title": "Все заметки, страница #8",
+      "h1": "Все заметки",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/posts/7/",
+        "/posts/english_as_the_notes/",
+        "/posts/experiment_good_habits_21_days/",
+        "/posts/good_habits_day_1/",
+        "/posts/good_habits_day_4/",
+        "/posts/good_habits_end/",
+        "/posts/typograf/",
+        "/posts/vadim_makishvili_36/",
+        "/posts/vivaldi_browser_review/",
+        "/projects/",
+        "/tag/browsers/",
+        "/tag/conferences/",
+        "/tag/development/",
+        "/tag/experiments/",
+        "/tag/habits/",
+        "/tag/non-development/",
+        "/tag/reviews/",
+        "/tag/self-improvement/",
+        "/tag/tools/",
+        "/tag/typography/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/blog/experiment_good_habits_21_days/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:14.845253+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/blog/experiment_good_habits_21_days/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 496,
+      "body_sha256": "74af10c3179f6e23c92d18effb9bd261154d2f484f9317b997d68f9cea4d820a",
+      "canonical": [
+        "https://ymatuhin.ru/posts/experiment_good_habits_21_days/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/experiment_good_habits_21_days/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/experiment_good_habits_21_days/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/experiment_good_habits_21_days/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/front-end/11grade/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:15.220107+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/front-end/11grade/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 404,
+      "body_sha256": "17f939d153cc588d662c017408f19425249c8d994cafbfaa798217615c02781e",
+      "canonical": [
+        "https://ymatuhin.ru/posts/11grade/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/11grade/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/11grade/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:15 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/11grade/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/front-end/git_guidelines_in_russian/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:14.993977+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/front-end/git_guidelines_in_russian/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 476,
+      "body_sha256": "dc086130d3636e59bf42e5dd7554d9fb24574ba69c751064db4e6f189b590f0d",
+      "canonical": [
+        "https://ymatuhin.ru/posts/git_guidelines_in_russian/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/git_guidelines_in_russian/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/git_guidelines_in_russian/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:14 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/git_guidelines_in_russian/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/front-end/amp/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:15.085696+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/front-end/amp/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 388,
+      "body_sha256": "bd9de2ffe68f45a304819b397d2832e8f39d6212a1d3f2f8afea9b484bf231f4",
+      "canonical": [
+        "https://ymatuhin.ru/posts/amp/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/amp/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/amp/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:15 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/amp/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/page2/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:15.119619+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/page2/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 380,
+      "body_sha256": "1adc8262e38e6fb73aa6d40a1b32fa03465e079558f76276fb5b14a504941d72",
+      "canonical": [
+        "https://ymatuhin.ru/posts/2/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/2/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/2/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:15 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/2/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/page9/",
+      "candidate_source": "local source legacy candidate; not assumed live",
+      "checked_at": "2026-10-12T11:17:15.279807+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/page9/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 380,
+      "body_sha256": "f7654bd50b8e5ce43bf543e9b83b01bce1430fc8f0213bc16eaadc1a7ecf3c37",
+      "canonical": [
+        "https://ymatuhin.ru/posts/8/"
+      ],
+      "meta_refresh": [
+        "0;url=/posts/8/"
+      ],
+      "title": "Redirecting…",
+      "h1": "",
+      "internal_links": [
+        "/posts/8/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:15 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false,
+      "meta_refresh_target_check": {
+        "url": "https://ymatuhin.ru/posts/8/",
+        "http_status": 200,
+        "browser_execution_verified": false
+      }
+    },
+    {
+      "url": "https://ymatuhin.ru/__redesign_audit_missing_20261012__/",
+      "candidate_source": "unique nonexistent-path HTTP status control",
+      "checked_at": "2026-10-12T11:17:15.414762+00:00",
+      "curl_exit": 0,
+      "http_status": 404,
+      "effective_url": "https://ymatuhin.ru/__redesign_audit_missing_20261012__/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "404"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 12272,
+      "body_sha256": "940d71f2c9b89c6fc86df68fedfbef66ce2a245e15d71fe1f2d09541da7b42c6",
+      "canonical": [
+        "https://ymatuhin.ru/404.html"
+      ],
+      "meta_refresh": [],
+      "title": "404",
+      "h1": "404",
+      "internal_links": [
+        "/",
+        "/feed.xml",
+        "/projects/",
+        "/tag/development/",
+        "/tag/non-development/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:17:15 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": false
+    },
+    {
+      "url": "https://ymatuhin.ru/tag/habits/",
+      "candidate_source": "published tags page navigation to selected personal record",
+      "checked_at": "2026-10-12T11:19:28.306929+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/tag/habits/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 20592,
+      "body_sha256": "cdd4f55a7c71d83a36358e25d1c78ae8257332b51919be582ef53ea6fbb68126",
+      "canonical": [
+        "https://ymatuhin.ru/tag/habits/"
+      ],
+      "meta_refresh": [],
+      "title": "Тег: привычки",
+      "h1": "Тег: привычки",
+      "internal_links": [
+        "/",
+        "/posts/experiment_good_habits_21_days/",
+        "/posts/good_dev_habits/",
+        "/posts/good_habits_day_1/",
+        "/posts/good_habits_day_4/",
+        "/posts/good_habits_end/",
+        "/projects/",
+        "/tag/development/",
+        "/tag/experiments/",
+        "/tag/habits/",
+        "/tag/habits/feed.xml",
+        "/tag/non-development/",
+        "/tag/self-improvement/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:19:28 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    },
+    {
+      "url": "https://ymatuhin.ru/tag/non-development/",
+      "candidate_source": "published tags page navigation to selected personal record",
+      "checked_at": "2026-10-12T11:19:28.622844+00:00",
+      "curl_exit": 0,
+      "http_status": 200,
+      "effective_url": "https://ymatuhin.ru/tag/non-development/",
+      "http_redirect_count": 0,
+      "response_chain_statuses": [
+        "200"
+      ],
+      "locations": [],
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 41559,
+      "body_sha256": "4b1e09781161a2cf7169cfb0266bb777e830e77c0aa765cbe779babe50c4c762",
+      "canonical": [
+        "https://ymatuhin.ru/tag/non-development/"
+      ],
+      "meta_refresh": [],
+      "title": "Тег: не разработка",
+      "h1": "Тег: не разработка",
+      "internal_links": [
+        "/",
+        "/posts/be_better/",
+        "/posts/blocking-incoming-calls-on-your-iphone/",
+        "/posts/claude-ai-easier-to-sign-up/",
+        "/posts/english_as_the_notes/",
+        "/posts/experiment_good_habits_21_days/",
+        "/posts/extension_for_google_chrome_flickr_tab/",
+        "/posts/find_the_best_dns/",
+        "/posts/good_habits_day_1/",
+        "/posts/good_habits_day_4/",
+        "/posts/good_habits_end/",
+        "/posts/how_to_share_yota_mobile_internet/",
+        "/posts/mac-os-confirm-from-keyboard/",
+        "/posts/pingometr-swiftbar/",
+        "/posts/review_about_chrome_data_saver_extension/",
+        "/posts/review_ios9_and_osx_el_capitan/",
+        "/posts/solve_the_problem_of_basking_macbook/",
+        "/posts/t_rex_runner_google_chrome/",
+        "/posts/upgrade_quicklook/",
+        "/posts/vivaldi_browser_review/",
+        "/projects/",
+        "/tag/browsers/",
+        "/tag/development/",
+        "/tag/experiments/",
+        "/tag/extensions/",
+        "/tag/habits/",
+        "/tag/ios/",
+        "/tag/lifehacks/",
+        "/tag/macos/",
+        "/tag/non-development/",
+        "/tag/non-development/feed.xml",
+        "/tag/performance/",
+        "/tag/reviews/",
+        "/tag/self-improvement/",
+        "/tag/tools/",
+        "/tag/yota/",
+        "/tags/"
+      ],
+      "headers": {
+        "date": [
+          "Mon, 12 Oct 2026 11:19:28 GMT"
+        ],
+        "etag": [],
+        "last-modified": []
+      },
+      "listed_in_published_sitemap": true
+    }
+  ],
+  "summary": {
+    "checked_url_count": 30,
+    "sitemap_url_count": 142,
+    "sitemap_unique_url_count": 142,
+    "http_200_count": 28,
+    "http_404_count": 2,
+    "html_meta_refresh_count": 6,
+    "broken_checked_sitemap_urls": []
+  },
+  "limitations": [
+    "Only the selected 30 URL candidates were fetched; 142 sitemap entries are an inventory, not 142 availability checks.",
+    "HTTP client follows HTTP redirects but does not execute meta refresh or JavaScript. HTML refresh destinations were checked separately.",
+    "Local source was used only to nominate old URLs and an archive candidate; it is not the published version.",
+    "Matching source code identified as e5f8013a2094f677f21357e54bd50ee1145c000c; see source-commit.json. The exact deployment-system commit identifier is not independently known. Response hashes and dates remain the original audit evidence.",
+    "No performance claims from these curl checks; no browser rendering, comments, or image availability checks in this report."
+  ],
+  "sourceCommit": "e5f8013a2094f677f21357e54bd50ee1145c000c",
+  "sourceCommitVerification": "source-commit.json"
+}

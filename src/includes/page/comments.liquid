@@ -1,18 +1,22 @@
-<div class="comments / js-comments">
-  <div class="comments__headline">
-    <span>виджет</span>
-    <label>
-      <input type="radio" name="comments-system" value="telegram">
-      Телеграм
-    </label>
-    <label>
-      <input type="radio" name="comments-system" value="vk">
-      ВКонтакте
-    </label>
-  </div>
-
-  <div class="comments__content / js-comments-content"></div>
+<div class="comments" data-comments-preview>
+  <ol class="comments-list" id="comments-list" aria-label="Комментарии"></ol>
+  <form class="comment-form" aria-label="Добавить комментарий">
+    <fieldset disabled>
+      <div class="comment-reply-context" hidden>
+        <span></span><button type="button" class="comment-text-button" data-cancel-reply>Отменить ответ</button>
+      </div>
+      <div class="comment-field">
+        <label for="comment-nickname">Ник</label>
+        <input id="comment-nickname" name="nickname" autocomplete="nickname" placeholder="Как к вам обращаться" maxlength="40" required>
+      </div>
+      <div class="comment-field">
+        <label for="comment-body">Комментарий</label>
+        <textarea id="comment-body" name="body" rows="4" placeholder="Поделитесь опытом или задайте вопрос" maxlength="5000" required></textarea>
+      </div>
+      <button class="comment-submit" type="submit">Добавить комментарий</button>
+    </fieldset>
+    <p class="visually-hidden" role="status" data-comment-status></p>
+    <noscript><p class="form-note">Для предпросмотра комментариев включите JavaScript.</p></noscript>
+  </form>
   <script src="/assets/js/comments.js" type="module"></script>
 </div>
-
-{% css %}{% include "styles/comments.css" %}{% endcss %}

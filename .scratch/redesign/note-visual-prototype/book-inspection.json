@@ -1,0 +1,2643 @@
+{
+  "cases": [
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 390,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "short",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "long",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "title",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "links",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-link",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-personal",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "width": 1440,
+      "sample": "mini-code",
+      "overflow": false,
+      "missingImages": 0,
+      "controlsFit": true
+    }
+  ],
+  "fonts": [
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "role": "body",
+      "expected": "Open Sans",
+      "fonts": [
+        {
+          "familyName": "Open Sans",
+          "postScriptName": "OpenSans-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-open",
+      "mode": "mixed",
+      "role": "heading",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "role": "body",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-open",
+      "mode": "swap",
+      "role": "heading",
+      "expected": "Open Sans",
+      "fonts": [
+        {
+          "familyName": "Open Sans",
+          "postScriptName": "OpenSans-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "role": "body",
+      "expected": "Open Sans",
+      "fonts": [
+        {
+          "familyName": "Open Sans",
+          "postScriptName": "OpenSans-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-open",
+      "mode": "sans",
+      "role": "heading",
+      "expected": "Open Sans",
+      "fonts": [
+        {
+          "familyName": "Open Sans",
+          "postScriptName": "OpenSans-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "role": "body",
+      "expected": "Inter",
+      "fonts": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "mixed",
+      "role": "heading",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "role": "body",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "swap",
+      "role": "heading",
+      "expected": "Inter",
+      "fonts": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "role": "body",
+      "expected": "Inter",
+      "fonts": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-inter",
+      "mode": "sans",
+      "role": "heading",
+      "expected": "Inter",
+      "fonts": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "role": "body",
+      "expected": "Roboto",
+      "fonts": [
+        {
+          "familyName": "Roboto",
+          "postScriptName": "Roboto-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "mixed",
+      "role": "heading",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "role": "body",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "swap",
+      "role": "heading",
+      "expected": "Roboto",
+      "fonts": [
+        {
+          "familyName": "Roboto",
+          "postScriptName": "Roboto-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "role": "body",
+      "expected": "Roboto",
+      "fonts": [
+        {
+          "familyName": "Roboto",
+          "postScriptName": "Roboto-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-roboto",
+      "mode": "sans",
+      "role": "heading",
+      "expected": "Roboto",
+      "fonts": [
+        {
+          "familyName": "Roboto",
+          "postScriptName": "Roboto-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "role": "body",
+      "expected": "Source Sans 3",
+      "fonts": [
+        {
+          "familyName": "Source Sans 3 ExtraLight",
+          "postScriptName": "SourceSans3-Roman_Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "mixed",
+      "role": "heading",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "role": "body",
+      "expected": "Merriweather",
+      "fonts": [
+        {
+          "familyName": "Merriweather Light 18pt",
+          "postScriptName": "Merriweather-Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "swap",
+      "role": "heading",
+      "expected": "Source Sans 3",
+      "fonts": [
+        {
+          "familyName": "Source Sans 3 ExtraLight",
+          "postScriptName": "SourceSans3-Roman_Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "role": "body",
+      "expected": "Source Sans 3",
+      "fonts": [
+        {
+          "familyName": "Source Sans 3 ExtraLight",
+          "postScriptName": "SourceSans3-Roman_Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    },
+    {
+      "type": "book-source",
+      "mode": "sans",
+      "role": "heading",
+      "expected": "Source Sans 3",
+      "fonts": [
+        {
+          "familyName": "Source Sans 3 ExtraLight",
+          "postScriptName": "SourceSans3-Roman_Regular",
+          "isCustomFont": true,
+          "glyphCount": 39
+        }
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "palette": "warm-terracotta",
+      "colors": {
+        "paper": [
+          253,
+          249,
+          244
+        ],
+        "surface": [
+          248,
+          242,
+          234
+        ],
+        "ink": [
+          46,
+          36,
+          30
+        ],
+        "muted": [
+          102,
+          87,
+          78
+        ],
+        "accent": [
+          142,
+          59,
+          32
+        ],
+        "accent-soft": [
+          241,
+          231,
+          219
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.440724650456026,
+        "ink/surface": 13.609675824279865,
+        "muted/paper": 6.593651112230785,
+        "muted/surface": 6.2141932837857645,
+        "accent/paper": 7.1633902764052015,
+        "accent/surface": 6.751144546031811,
+        "white/accent": 7.509119890384773,
+        "accent/accent-soft": 6.147971986850521
+      }
+    },
+    {
+      "palette": "warm-ochre",
+      "colors": {
+        "paper": [
+          254,
+          250,
+          241
+        ],
+        "surface": [
+          248,
+          243,
+          232
+        ],
+        "ink": [
+          46,
+          36,
+          30
+        ],
+        "muted": [
+          102,
+          87,
+          78
+        ],
+        "accent": [
+          118,
+          79,
+          5
+        ],
+        "accent-soft": [
+          239,
+          232,
+          218
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.531154953818739,
+        "ink/surface": 13.679252208412851,
+        "muted/paper": 6.63494169042404,
+        "muted/surface": 6.245961939011039,
+        "accent/paper": 6.973129672674218,
+        "accent/surface": 6.564323329950491,
+        "white/accent": 7.264187072081188,
+        "accent/accent-soft": 5.958425473109118
+      }
+    },
+    {
+      "palette": "warm-copper",
+      "colors": {
+        "paper": [
+          254,
+          247,
+          240
+        ],
+        "surface": [
+          248,
+          240,
+          230
+        ],
+        "ink": [
+          46,
+          36,
+          30
+        ],
+        "muted": [
+          102,
+          87,
+          78
+        ],
+        "accent": [
+          123,
+          65,
+          15
+        ],
+        "accent-soft": [
+          240,
+          228,
+          216
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.255895829302803,
+        "ink/surface": 13.40619262947477,
+        "muted/paper": 6.50925806467477,
+        "muted/surface": 6.121282628245738,
+        "accent/paper": 7.591229104851425,
+        "accent/surface": 7.138764262357173,
+        "white/accent": 8.060778693226299,
+        "accent/accent-soft": 6.446315112493697
+      }
+    },
+    {
+      "palette": "warm-brick",
+      "colors": {
+        "paper": [
+          254,
+          251,
+          249
+        ],
+        "surface": [
+          250,
+          243,
+          238
+        ],
+        "ink": [
+          46,
+          36,
+          30
+        ],
+        "muted": [
+          102,
+          87,
+          78
+        ],
+        "accent": [
+          144,
+          40,
+          34
+        ],
+        "accent-soft": [
+          243,
+          231,
+          222
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.691445100985279,
+        "ink/surface": 13.782244136880383,
+        "muted/paper": 6.708130351846992,
+        "muted/surface": 6.292988169351168,
+        "accent/paper": 8.11190508944637,
+        "accent/surface": 7.609888311834927,
+        "white/accent": 8.35829617976958,
+        "accent/accent-soft": 6.884087029733981
+      }
+    },
+    {
+      "palette": "warm-bordeaux",
+      "colors": {
+        "paper": [
+          254,
+          249,
+          245
+        ],
+        "surface": [
+          248,
+          241,
+          234
+        ],
+        "ink": [
+          46,
+          36,
+          30
+        ],
+        "muted": [
+          102,
+          87,
+          78
+        ],
+        "accent": [
+          116,
+          45,
+          51
+        ],
+        "accent-soft": [
+          240,
+          228,
+          220
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.476637358061605,
+        "ink/surface": 13.524087714395954,
+        "muted/paper": 6.61004889490295,
+        "muted/surface": 6.175113656579385,
+        "accent/paper": 9.27294222572042,
+        "accent/surface": 8.662791014885304,
+        "white/accent": 9.696372047830064,
+        "accent/accent-soft": 7.773662466100379
+      }
+    },
+    {
+      "palette": "wine",
+      "colors": {
+        "paper": [
+          253,
+          251,
+          250
+        ],
+        "surface": [
+          248,
+          243,
+          240
+        ],
+        "ink": [
+          41,
+          37,
+          38
+        ],
+        "muted": [
+          97,
+          88,
+          89
+        ],
+        "accent": [
+          130,
+          54,
+          67
+        ],
+        "accent-soft": [
+          240,
+          232,
+          225
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.67722760873917,
+        "ink/surface": 13.749946947886713,
+        "muted/paper": 6.677499532993488,
+        "muted/surface": 6.2556272049995165,
+        "accent/paper": 7.958080486168783,
+        "accent/surface": 7.455303372598794,
+        "white/accent": 8.209918987997687,
+        "accent/accent-soft": 6.777071791490522
+      }
+    },
+    {
+      "palette": "book-6",
+      "colors": {
+        "paper": [
+          250,
+          249,
+          247
+        ],
+        "surface": [
+          246,
+          242,
+          235
+        ],
+        "ink": [
+          39,
+          36,
+          29
+        ],
+        "muted": [
+          98,
+          93,
+          82
+        ],
+        "accent": [
+          166,
+          27,
+          27
+        ],
+        "accent-soft": [
+          239,
+          231,
+          218
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.714503228632552,
+        "ink/surface": 13.874680366294074,
+        "muted/paper": 6.223476477415444,
+        "muted/surface": 5.868274691276385,
+        "accent/paper": 7.143223862719866,
+        "accent/surface": 6.73552795770008,
+        "white/accent": 7.51611196434666,
+        "accent/accent-soft": 6.124880057826658
+      }
+    },
+    {
+      "palette": "book-14",
+      "colors": {
+        "paper": [
+          247,
+          247,
+          247
+        ],
+        "surface": [
+          243,
+          239,
+          238
+        ],
+        "ink": [
+          34,
+          34,
+          34
+        ],
+        "muted": [
+          98,
+          98,
+          98
+        ],
+        "accent": [
+          140,
+          61,
+          16
+        ],
+        "accent-soft": [
+          237,
+          228,
+          223
+        ]
+      },
+      "ratios": {
+        "ink/paper": 14.850998569680886,
+        "ink/surface": 13.934227560375524,
+        "muted/paper": 5.693725159536597,
+        "muted/surface": 5.342244271788598,
+        "accent/paper": 7.025709777604867,
+        "accent/surface": 6.592003787150396,
+        "white/accent": 7.526694764623667,
+        "accent/accent-soft": 6.008384313633205
+      }
+    }
+  ],
+  "interactions": {
+    "independentControls": true,
+    "preservesDraftAndReaction": true,
+    "mutuallyExclusiveModes": true,
+    "relatedLinks": true,
+    "urlRestore": true,
+    "independentHeadingAndSystemFont": true,
+    "headingPresetExclusivity": true
+  },
+  "errors": [],
+  "headingCases": [
+    {
+      "width": 390,
+      "selected": "merriweather",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Merriweather, serif",
+      "section": "Merriweather, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "lora",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Lora, serif",
+      "section": "Lora, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "literata",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Literata, serif",
+      "section": "Literata, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "pt-serif",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"PT Serif\", serif",
+      "section": "\"PT Serif\", serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "system",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "section": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "inter",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Inter, sans-serif",
+      "section": "Inter, sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "open",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Open Sans\", sans-serif",
+      "section": "\"Open Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "roboto",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Roboto, sans-serif",
+      "section": "Roboto, sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "source",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Source Sans 3\", sans-serif",
+      "section": "\"Source Sans 3\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "fira",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Fira Sans\", sans-serif",
+      "section": "\"Fira Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 390,
+      "selected": "pt-sans",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"PT Sans\", sans-serif",
+      "section": "\"PT Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "merriweather",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Merriweather, serif",
+      "section": "Merriweather, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "lora",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Lora, serif",
+      "section": "Lora, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "literata",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Literata, serif",
+      "section": "Literata, serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "pt-serif",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"PT Serif\", serif",
+      "section": "\"PT Serif\", serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "system",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "section": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "inter",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Inter, sans-serif",
+      "section": "Inter, sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "open",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Open Sans\", sans-serif",
+      "section": "\"Open Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "roboto",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "Roboto, sans-serif",
+      "section": "Roboto, sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "source",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Source Sans 3\", sans-serif",
+      "section": "\"Source Sans 3\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "fira",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"Fira Sans\", sans-serif",
+      "section": "\"Fira Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    },
+    {
+      "width": 1440,
+      "selected": "pt-sans",
+      "body": "system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "heading": "\"PT Sans\", sans-serif",
+      "section": "\"PT Sans\", sans-serif",
+      "overflow": false,
+      "controlsFit": true
+    }
+  ],
+  "passed": true
+}

@@ -16,6 +16,7 @@ image:
   alt: jQuery.width
 redirects:
   - /front-end/jquery-width/
+icon: move-horizontal
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

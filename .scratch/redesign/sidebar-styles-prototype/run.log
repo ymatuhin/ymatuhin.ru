@@ -1,0 +1,24 @@
+$ NODE_ENV=production eleventy --output=.scratch/redesign/sidebar-styles-prototype/site --quiet && node .scratch/redesign/sidebar-styles-prototype/serve.cjs
+[11ty] Benchmark    873ms  13%   324× (Configuration) "apply-typography" Transform
+[11ty] Copied 217 Wrote 324 files in 6.48 seconds (20.0ms each, v3.1.2)
+node:events:505
+    throw er; // Unhandled 'error' event
+    ^
+
+Error: listen EPERM: operation not permitted 127.0.0.1:4182
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at node:net:2666:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:2416:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '127.0.0.1',
+  port: 4182
+}
+
+Node.js v24.21.0
+[ELIFECYCLE] Command failed with exit code 1.

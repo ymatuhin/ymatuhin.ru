@@ -1,0 +1,40 @@
+/* Home: recent notes, with subscription and widgets in the right rail. */
+.home-section {
+  margin-block-start: 0;
+  row-gap: var(--space-6);
+}
+.home-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+.home-section-header h1 {
+  font-size: var(--text-heading);
+  font-weight: var(--title-weight);
+  letter-spacing: var(--title-tracking);
+  line-height: 1.25;
+}
+.home .post-list {
+  display: grid;
+}
+
+.article-side.home-side {
+  display: flex;
+}
+@container (inline-size < 84rem) {
+  .home-side {
+    flex: 1 1 100%;
+    inline-size: min(100%, var(--content-width));
+    margin-inline: auto;
+  }
+  .home-side:is([data-fits='true'], [data-fits='bottom']) {
+    position: static;
+  }
+}
+@container (inline-size < 64rem) {
+  .home-side {
+    margin-block-start: var(--gap);
+  }
+}

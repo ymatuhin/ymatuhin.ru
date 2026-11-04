@@ -1,0 +1,1976 @@
+{
+  "acceptedOn": "2026-10-13",
+  "cases": [
+    {
+      "width": 390,
+      "sample": "short",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 339
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "weight": "700",
+        "tracking": "-0.420105px",
+        "width": 339
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.0025,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 339
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "short",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "short",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "long",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "long",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "title",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "title",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 25.19,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "links",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "links",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 36.03,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.54045px",
+        "width": 768.234375
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-link",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-link",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-code",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1100,
+      "sample": "mini-code",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768.234375
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 16.677,
+        "leading": 1.7199976014870781,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 26.72,
+        "leading": 1.35,
+        "weight": "700",
+        "tracking": "normal",
+        "width": 768
+      },
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 39.872,
+        "leading": 1.25,
+        "weight": "700",
+        "tracking": "-0.59808px",
+        "width": 800
+      },
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "comments": 0,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "comments": 2,
+      "overflow": false,
+      "brokenImages": 0,
+      "body": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 800
+      },
+      "title": null,
+      "h2": null,
+      "p": {
+        "font": "\"Open Sans\", sans-serif",
+        "size": 17,
+        "leading": 1.72,
+        "weight": "400",
+        "tracking": "normal",
+        "width": 768
+      },
+      "discussionGap": "16px",
+      "selectors": 0,
+      "copy": {
+        "reaction": "Как вам?",
+        "related": "Почитать ещё"
+      },
+      "reactionHint": false,
+      "activeUnderline": "none",
+      "footer": true
+    }
+  ],
+  "errors": [],
+  "sourceHashes": {
+    "index.html": "6779c270687b32e99efc3219a506c124260d9fdff44d8473d79a248f9ef98a71",
+    "prototype.js": "f3b1f28861c8476c2b5194624370cca8a7ab82aa6e03f15762f04d62398759eb",
+    "prototype.css": "8552a0dfaf184e870c12e7e8dab4bdc8bfc1144d14489081e659ac26ca86134e",
+    "visual.css": "5242725efada9fa1c953a7027a07ce235d786eb51323eecb5fa0ac15786e3db9",
+    "serve.cjs": "caf9989001a310a01c3bac07f5854d3d4d1010a977a164b5249fa91676f30034"
+  },
+  "scope": "Chromium DOM/computed-style inspection; no screenshots. Does not replace stage 06 reading-task evaluation."
+}

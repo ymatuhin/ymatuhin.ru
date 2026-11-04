@@ -14,6 +14,7 @@ image:
   alt: Пиратский сюжет, автор bugpixel
 redirects:
   - /front-end/scalable-pixel-art/
+icon: grid-3x3
 ---
 
 {% mediaImage image.path, image.alt, "eager", true, "pixelated" %}
@@ -69,5 +70,6 @@ Nearest Neighbor. Этим мы и займемся.
 
 {% css %}
   .pixelated { image-rendering: pixelated; }
-  .size256 img { width: 256px; height: 256px; } 
+  /* Demo is scaled from 32×32 on purpose; the default cap would keep it at 32px. */
+  .prose .size256 img { inline-size: 256px; block-size: 256px; max-inline-size: 100%; }
 {% endcss %}

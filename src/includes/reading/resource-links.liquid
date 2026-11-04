@@ -1,0 +1,5 @@
+<ul class="resource-links">
+  {% for resource in resources offset: offset limit: limit %}
+    <li><a href="{{ resource.url | escape }}">{{ resource.title | escape }}</a><small>{{ resource.host | escape }}</small></li>
+  {% endfor %}
+</ul>

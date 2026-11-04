@@ -16,6 +16,7 @@ image:
   alt: Atom
 redirects:
   - /tools/sublime_vs_atom/
+icon: swords
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

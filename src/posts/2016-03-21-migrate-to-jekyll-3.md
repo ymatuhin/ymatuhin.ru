@@ -15,6 +15,7 @@ image:
   alt: Логотип Jekyll
 redirects:
   - /front-end/migrate-to-jekyll-3/
+icon: circle-arrow-up
 ---
 
 Релиз третьей версии генератора статических сайтов Jekyll прошел 27 октября 2015 года. А 1 февраля 2016 года GitHub

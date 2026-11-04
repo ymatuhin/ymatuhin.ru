@@ -15,6 +15,7 @@ image:
 redirects:
   - /front-end/reed-on-week-end/
   - /posts/reed-on-week-end/
+icon: coffee
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

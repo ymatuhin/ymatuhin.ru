@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 320,
+      "scale": 1,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 320,
+      "scale": 2,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 390,
+      "scale": 1,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 390,
+      "scale": 2,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1100,
+      "scale": 1,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1100,
+      "scale": 2,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1440,
+      "scale": 1,
+      "blocks": 3
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1440,
+      "scale": 2,
+      "blocks": 3
+    },
+    {
+      "slug": "amp",
+      "width": 320,
+      "scale": 1,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 320,
+      "scale": 2,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 390,
+      "scale": 1,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 390,
+      "scale": 2,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 1100,
+      "scale": 1,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 1100,
+      "scale": 2,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 1440,
+      "scale": 1,
+      "blocks": 30
+    },
+    {
+      "slug": "amp",
+      "width": 1440,
+      "scale": 2,
+      "blocks": 30
+    }
+  ]
+}

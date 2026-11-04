@@ -1,0 +1,4 @@
+{% comment %}Reusable SVG motifs also serve as artwork for future sharing templates.{% endcomment %}
+{% if post.url contains 'storage' %}{% assign coverMotif = 'storage' %}{% elsif post.url contains 'claude' or post.url contains 'ai-' %}{% assign coverMotif = 'ai' %}{% elsif post.url contains 'ping' %}{% assign coverMotif = 'signal' %}{% elsif post.url contains 'git' %}{% assign coverMotif = 'git' %}{% elsif post.url contains 'css' or post.url contains 'scroll' or post.url contains 'placeholder' or post.url contains 'decoration' %}{% assign coverMotif = 'layout' %}{% else %}{% assign coverMotif = 'code' %}{% endif %}
+
+<div class="card-cover" data-motif="{{ coverMotif }}" aria-hidden="true"><img src="{{ readingCovers[coverMotif] }}" alt="" width="120" height="120"></div>

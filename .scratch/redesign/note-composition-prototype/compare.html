@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+  <title>Сравнение композиций заметки</title>
+  <style>
+    :root { font-family: Arial, sans-serif; color: oklch(24% 0 none); background: oklch(96% 0 none); overflow-wrap: break-word; }
+    * { box-sizing: border-box; min-inline-size: 0; }
+    body { margin: 0; padding: clamp(1rem, .5rem + 2vw, 3rem); }
+    h1 { font-size: clamp(1.75rem, 1rem + 2vw, 2.5rem); margin-block: 0 1rem; }
+    p { max-inline-size: 55rem; line-height: 1.6; }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:focus-visible, select:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    a:active { background: oklch(85% 0 none); }
+    @media (hover: hover) and (pointer: fine) { a:hover { text-decoration-thickness: 2px; } }
+    .controls { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-block: 1.5rem 2rem; }
+    select { font: inherit; padding: .6rem; background: white; border: 1px solid oklch(70% 0 none); border-radius: 1rem; }
+    section { margin-block-start: 3rem; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); gap: 1.5rem; }
+    .shots.mobile { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); max-inline-size: 80rem; }
+    figure { margin: 0; }
+    figcaption { font-weight: 700; margin-block-end: .75rem; }
+    img { display: block; inline-size: 100%; block-size: auto; background: white; border: 1px solid oklch(85% 0 none); border-radius: 2rem; }
+    @supports (corner-shape: squircle) { img, select { corner-shape: squircle; } }
+    .mobile img { max-inline-size: 390px; }
+    .secondary { color: oklch(46% 0 none); }
+  </style>
+</head>
+<body>
+  <h1>Композиция заметки</h1>
+  <p>Б выбран за основу и доработан: изображения выровнены с текстом слева, аватарка получила скруглённые углы, справа на широком экране доступны оглавление и ссылки из заметки. А и В оставлены для сравнения. Нажатие на снимок открывает живой макет.</p>
+  <div class="controls"><label for="size">Размер снимков</label><select id="size"><option value="desktop">1440 × 1000</option><option value="wide">1920 × 1080</option><option value="mobile">390 × 844</option></select><a href="/?variant=B&sample=mini-personal">Открыть живой макет</a></div>
+  <p class="secondary">Одинаковый текст, ширина строк и нейтральная типографика. На телефоне все варианты используют одну компактную шапку. Мини-заметки, комментарии и реакции — тестовые данные.</p>
+  <div id="comparisons"></div>
+  <script>
+    const root = document.querySelector('#comparisons');
+    const size = document.querySelector('#size');
+    size.value = new URLSearchParams(location.search).get('size') || 'desktop';
+    const groups = [['mini-personal', 'Мини-заметка без заголовка', ['A', 'B']], ['short', 'Короткая заметка с изображением', ['A', 'B']], ['long', 'Длинная статья с оглавлением', ['A', 'B', 'C']], ['long-bottom', 'После длинной статьи', ['A', 'B']]];
+    const labels = { A: 'А — одна колонка', B: 'Б — выбранная основа, доработанная', C: 'В — проба оглавления справа' };
+    function render() {
+      root.innerHTML = groups.map(([sample, title, variants]) => `<section><h2>${title}</h2><div class="shots ${size.value === 'mobile' ? 'mobile' : ''}">${variants.map(v => `<figure><figcaption>${labels[v]}</figcaption><a href="/?variant=${v}&sample=${sample === 'long-bottom' ? 'long' : sample}"><img src="/captures/${size.value}-${v}-${sample}.png" alt="${labels[v]}: ${title}, ${size.selectedOptions[0].textContent}" loading="lazy"></a></figure>`).join('')}</div></section>`).join('');
+      history.replaceState(null, '', `?size=${size.value}`);
+    }
+    size.onchange = render; render();
+  </script>
+</body>
+</html>

@@ -12,6 +12,7 @@ tags:
 redirects:
   - /front-end/frontend_diegest_1/
   - /posts/frontend_diegest_1/
+icon: newspaper
 ---
 
 Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается

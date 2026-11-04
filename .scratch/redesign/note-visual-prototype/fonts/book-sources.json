@@ -1,0 +1,386 @@
+[
+  {
+    "family": "Inter",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L9UUMbndwVgHU.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L9UUMbndwVgHU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L3UUMbndwVgHU.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L3UUMbndwVgHU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L5UUMbndwV.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L5UUMbndwV.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L9UUMbndwVgHU.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L9UUMbndwVgHU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L3UUMbndwVgHU.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L3UUMbndwVgHU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L5UUMbndwV.woff2",
+    "file": "UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L5UUMbndwV.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2"
+  },
+  {
+    "family": "Inter",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2",
+    "file": "UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF--drHOg7iDTFw.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF--drHOg7iDTFw.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-WdrHOg7iDTFw.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-WdrHOg7iDTFw.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-udrHOg7iA.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-udrHOg7iA.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF--drHOg7iDTFw.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF--drHOg7iDTFw.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-WdrHOg7iDTFw.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-WdrHOg7iDTFw.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-udrHOg7iA.woff2",
+    "file": "u-4c0qyriQwlOrhSvowK_l5-eTxCVx0ZbwLvKH2Gk9hLmp0v5yA-xXPqCzLvF-udrHOg7iA.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mXq1Gi3iE.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mXq1Gi3iE.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mXq1Gi3iE.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mXq1Gi3iE.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-mXq1Gi.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-mXq1Gi.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mXq1Gi3iE.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSequJ-mXq1Gi3iE.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mXq1Gi3iE.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mXq1Gi3iE.woff2"
+  },
+  {
+    "family": "Merriweather",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-mXq1Gi.woff2",
+    "file": "u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-mXq1Gi.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2",
+    "file": "memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2"
+  },
+  {
+    "family": "Open Sans",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2",
+    "file": "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaSTbQWt4N.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaSTbQWt4N.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCHkaSTbQWt4N.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCHkaSTbQWt4N.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnkaSTbQWg.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnkaSTbQWg.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "cyrillic",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaSTbQWt4N.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkAnkaSTbQWt4N.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin-ext",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCHkaSTbQWt4N.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkCHkaSTbQWt4N.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin",
+    "style": "italic",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnkaSTbQWg.woff2",
+    "file": "KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnkaSTbQWg.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "cyrillic",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBHMdazTgWw.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin-ext",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBHMdazTgWw.woff2"
+  },
+  {
+    "family": "Roboto",
+    "subset": "latin",
+    "style": "normal",
+    "weight": "700",
+    "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+    "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+  }
+]

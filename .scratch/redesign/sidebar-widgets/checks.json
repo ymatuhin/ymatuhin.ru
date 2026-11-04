@@ -1,0 +1,605 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "url": "/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Подписаться",
+        "Сейчас",
+        "Качественный контент",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 3631.140625
+      },
+      "widgets": {
+        "x": 18,
+        "top": 4392.640625
+      },
+      "links": [
+        "/projects/",
+        "/feed.xml",
+        "/posts/partisan-refactoring/",
+        "/posts/rem_vs_em/",
+        "/posts/pingometr-swiftbar/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 320,
+      "url": "/posts/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 7592.671875
+      },
+      "widgets": {
+        "x": 18,
+        "top": 7656.671875
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 320,
+      "url": "/tag/css/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 14719.46875
+      },
+      "widgets": {
+        "x": 18,
+        "top": 14783.46875
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 320,
+      "url": "/posts/rem_vs_em/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Ссылки из заметки",
+        "Почитать ещё",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 5000.15625
+      },
+      "widgets": {
+        "x": 18,
+        "top": 5064.15625
+      },
+      "links": [
+        "/projects/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/text-decoration-skip/",
+        "/posts/detect-page-lang-in-css/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Подписаться",
+        "Сейчас",
+        "Качественный контент",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 2816.5
+      },
+      "widgets": {
+        "x": 18,
+        "top": 3536
+      },
+      "links": [
+        "/projects/",
+        "/feed.xml",
+        "/posts/partisan-refactoring/",
+        "/posts/rem_vs_em/",
+        "/posts/pingometr-swiftbar/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/posts/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 5801.78125
+      },
+      "widgets": {
+        "x": 18,
+        "top": 5865.78125
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/tag/css/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 10672.796875
+      },
+      "widgets": {
+        "x": 18,
+        "top": 10736.796875
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 390,
+      "url": "/posts/rem_vs_em/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Ссылки из заметки",
+        "Почитать ещё",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 18,
+        "bottom": 4521.65625
+      },
+      "widgets": {
+        "x": 18,
+        "top": 4585.65625
+      },
+      "links": [
+        "/projects/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/text-decoration-skip/",
+        "/posts/detect-page-lang-in-css/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 768,
+      "url": "/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Подписаться",
+        "Сейчас",
+        "Качественный контент",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 23.359375,
+        "bottom": 1904.40625
+      },
+      "widgets": {
+        "x": 23.359375,
+        "top": 2539.90625
+      },
+      "links": [
+        "/projects/",
+        "/feed.xml",
+        "/posts/partisan-refactoring/",
+        "/posts/rem_vs_em/",
+        "/posts/pingometr-swiftbar/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 768,
+      "url": "/posts/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 23.359375,
+        "bottom": 3756.109375
+      },
+      "widgets": {
+        "x": 23.359375,
+        "top": 3820.109375
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 768,
+      "url": "/tag/css/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 23.359375,
+        "bottom": 6423.90625
+      },
+      "widgets": {
+        "x": 23.359375,
+        "top": 6487.90625
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 768,
+      "url": "/posts/rem_vs_em/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": true,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Ссылки из заметки",
+        "Почитать ещё",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 23.359375,
+        "bottom": 3581.78125
+      },
+      "widgets": {
+        "x": 23.359375,
+        "top": 3645.78125
+      },
+      "links": [
+        "/projects/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/text-decoration-skip/",
+        "/posts/detect-page-lang-in-css/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1100,
+      "url": "/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Подписаться",
+        "Сейчас",
+        "Качественный контент",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 286.765625,
+        "bottom": 1884.140625
+      },
+      "widgets": {
+        "x": 30,
+        "top": 307
+      },
+      "links": [
+        "/projects/",
+        "/feed.xml",
+        "/posts/partisan-refactoring/",
+        "/posts/rem_vs_em/",
+        "/posts/pingometr-swiftbar/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1100,
+      "url": "/posts/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 286.765625,
+        "bottom": 3771.8125
+      },
+      "widgets": {
+        "x": 30,
+        "top": 307
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1100,
+      "url": "/tag/css/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 286.765625,
+        "bottom": 6438.046875
+      },
+      "widgets": {
+        "x": 30,
+        "top": 307
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1100,
+      "url": "/posts/rem_vs_em/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Ссылки из заметки",
+        "Почитать ещё",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 286.765625,
+        "bottom": 3535.734375
+      },
+      "widgets": {
+        "x": 30,
+        "top": 307
+      },
+      "links": [
+        "/projects/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/text-decoration-skip/",
+        "/posts/detect-page-lang-in-css/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Подписаться",
+        "Сейчас",
+        "Качественный контент",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 308.484375,
+        "bottom": 1924.890625
+      },
+      "widgets": {
+        "x": 50.09375,
+        "top": 317.1875
+      },
+      "links": [
+        "/projects/",
+        "/feed.xml",
+        "/posts/partisan-refactoring/",
+        "/posts/rem_vs_em/",
+        "/posts/pingometr-swiftbar/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/posts/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 308.484375,
+        "bottom": 3765.53125
+      },
+      "widgets": {
+        "x": 50.09375,
+        "top": 317.1875
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/tag/css/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 308.484375,
+        "bottom": 6495.75
+      },
+      "widgets": {
+        "x": 50.09375,
+        "top": 317.1875
+      },
+      "links": [
+        "/projects/",
+        "/projects/"
+      ]
+    },
+    {
+      "width": 1440,
+      "url": "/posts/rem_vs_em/",
+      "widgetCopies": 1,
+      "widgetsFollowMain": false,
+      "overflow": false,
+      "headings": [
+        "Проекты",
+        "Контакты",
+        "Ссылки из заметки",
+        "Почитать ещё",
+        "Проекты",
+        "Контакты"
+      ],
+      "nav": [],
+      "aboutVisible": true,
+      "main": {
+        "x": 308.484375,
+        "bottom": 3607.921875
+      },
+      "widgets": {
+        "x": 50.09375,
+        "top": 317.1875
+      },
+      "links": [
+        "/projects/",
+        "/posts/contenteditable-placeholder/",
+        "/posts/text-decoration-skip/",
+        "/posts/detect-page-lang-in-css/",
+        "/projects/"
+      ]
+    }
+  ],
+  "errors": []
+}

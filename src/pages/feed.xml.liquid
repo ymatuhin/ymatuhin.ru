@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
     <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml" />
     {%- for post in collections.posts limit: 10 -%}
       <item>
-        <title>{{ post.data.title | default: post.fileSlug | escape }}</title>
+        <title>{{ post.data.title | default: post.data.description | default: post.fileSlug | escape }}</title>
         <link>{{ site.url }}{{ post.url }}</link>
         <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
         <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>

@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "footerRemoved": true,
+      "visibleContacts": [
+        "Telegram",
+        "GitHub",
+        "Почта",
+        "RSS"
+      ],
+      "postsLinkVisible": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "footerRemoved": true,
+      "visibleContacts": [
+        "Telegram",
+        "GitHub",
+        "Почта",
+        "RSS"
+      ],
+      "postsLinkVisible": true,
+      "overflow": false
+    }
+  ],
+  "failures": []
+}

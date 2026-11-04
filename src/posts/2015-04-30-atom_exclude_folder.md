@@ -14,6 +14,7 @@ tags:
 redirects:
   - /tools/atom_exclude_foilder/
   - /posts/atom_exclude_foilder/
+icon: folder-x
 ---
 
 Порой, чтобы открыть нужный файл, нужно знать все его название. А все из-за того, что у нас очень много файлов в папках

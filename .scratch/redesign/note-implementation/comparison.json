@@ -1,0 +1,1508 @@
+{
+  "cases": [
+    {
+      "width": 390,
+      "sample": "short",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": null
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "22px",
+          "line": "29.7px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "22px",
+          "line": "29.7px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        }
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "prototype": {
+        ".note": null,
+        ".site-author": null,
+        "h1": null,
+        ".prose": null,
+        ".prose p": null,
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "22px",
+          "line": "29.7px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        }
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "prototype": {
+        ".note": null,
+        ".site-author": null,
+        "h1": null,
+        ".prose": null,
+        ".prose p": null,
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "22px",
+          "line": "29.7px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        }
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "28.007px",
+          "line": "35.0088px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 18,
+          "width": 339
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.0025px",
+          "line": "27.5243px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 18,
+          "width": 339
+        },
+        ".prose h2": null
+      }
+    },
+    {
+      "width": 1100,
+      "sample": "short",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": null
+      }
+    },
+    {
+      "width": 1100,
+      "sample": "long",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1100,
+      "sample": "title",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1100,
+      "sample": "personal",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "25.19px",
+          "line": "34.0065px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1100,
+      "sample": "links",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 30,
+          "width": 208.765625
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "36.03px",
+          "line": "45.0375px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768.234375
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16.677px",
+          "line": "28.6844px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 286.765625,
+          "width": 768
+        },
+        ".prose h2": null
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": null
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "26.72px",
+          "line": "36.072px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 768
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "26.72px",
+          "line": "36.072px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "26.72px",
+          "line": "36.072px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 768
+        }
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "26.72px",
+          "line": "36.072px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "prototype": {
+        ".note": null,
+        ".site-author": null,
+        "h1": null,
+        ".prose": null,
+        ".prose p": null,
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "26.72px",
+          "line": "36.072px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 768
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "prototype": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": null
+      },
+      "site": {
+        ".note": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "normal",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".site-author": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 50.09375,
+          "width": 208
+        },
+        "h1": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "39.872px",
+          "line": "49.84px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "700",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 800
+        },
+        ".prose p": {
+          "font": "\"Open Sans\", sans-serif",
+          "size": "17px",
+          "line": "29.24px",
+          "color": "oklch(0.27 0.018 55)",
+          "weight": "400",
+          "x": 308.484375,
+          "width": 768
+        },
+        ".prose h2": null
+      }
+    }
+  ],
+  "differences": [],
+  "notes": [
+    "Production keeps typographic nonbreaking spaces, published block links, existing comments and full-site recommendations. Prototype reactions/form are omitted."
+  ]
+}

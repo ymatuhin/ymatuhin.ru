@@ -1,0 +1,648 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "10px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 96,
+      "footerGap": 96,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "10px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "24px",
+      "discussionGap": 96,
+      "footerGap": 96,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "10px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 96,
+      "footerGap": 96,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "10px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "24px",
+      "discussionGap": 96,
+      "footerGap": 96,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1200,
+      "sample": "mini-link",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 112,
+      "footerGap": 112,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1200,
+      "sample": "mini-link",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "30px",
+      "discussionGap": 112,
+      "footerGap": 112,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 112,
+      "footerGap": 112,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "30px",
+      "discussionGap": 112,
+      "footerGap": 112,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 121.59375,
+      "footerGap": 121.59375,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "36px",
+      "discussionGap": 121.59375,
+      "footerGap": 121.59375,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 121.59375,
+      "footerGap": 121.59375,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "36px",
+      "discussionGap": 121.59375,
+      "footerGap": 121.59375,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1920,
+      "sample": "mini-link",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 140.796875,
+      "footerGap": 140.796875,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1920,
+      "sample": "mini-link",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "40px",
+      "discussionGap": 140.796875,
+      "footerGap": 140.796875,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "separation": "space",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "padding": "0px",
+      "discussionGap": 140.796875,
+      "footerGap": 140.796875,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "separation": "surface",
+      "overflow": false,
+      "leftGap": "64px",
+      "border": "0px",
+      "background": "oklch(0.96 0 none)",
+      "padding": "40px",
+      "discussionGap": 140.796875,
+      "footerGap": 140.796875,
+      "emoji": "👍",
+      "contacts": [
+        {
+          "label": "Telegram",
+          "title": "Telegram",
+          "href": "https://t.me/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "GitHub",
+          "title": "GitHub",
+          "href": "https://github.com/ymatuhin",
+          "svg": true
+        },
+        {
+          "label": "Почта",
+          "title": "Почта",
+          "href": "mailto:ym@ymatuhin.ru",
+          "svg": true
+        },
+        {
+          "label": "RSS",
+          "title": "RSS",
+          "href": "https://ymatuhin.ru/feed.xml",
+          "svg": true
+        }
+      ],
+      "likeWorks": true
+    }
+  ],
+  "switchWorks": true,
+  "persists": true,
+  "failures": [],
+  "errors": []
+}

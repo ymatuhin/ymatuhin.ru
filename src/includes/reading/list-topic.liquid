@@ -1,0 +1,1 @@
+<li><a href="/tag/{{ topic.slug }}/"{% if topic.isArchived %} class="is-outdated"{% endif %}{% if currentTagPage.key == topic.key %} aria-current="page"{% endif %}><span>{{ topic.name }}</span><span>{{ topic.count }}</span></a></li>

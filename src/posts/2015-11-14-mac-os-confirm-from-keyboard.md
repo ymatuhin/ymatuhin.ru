@@ -14,6 +14,7 @@ image:
   alt: Диалог смены расширения у файла в Mac OS
 redirects:
   - /blog/mac-os-confirm-from-keyboard/
+icon: command
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -1,0 +1,177 @@
+{
+  "result": "pass",
+  "cases": [
+    {
+      "style": "pair",
+      "width": 320,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "pair",
+      "width": 320,
+      "scale": 2,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "pair",
+      "width": 1440,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "group",
+      "width": 320,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "group",
+      "width": 320,
+      "scale": 2,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "group",
+      "width": 1440,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "width": 320,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "width": 320,
+      "scale": 2,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    },
+    {
+      "style": "split",
+      "width": 1440,
+      "scale": 1,
+      "links": [
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        },
+        {
+          "source": "x",
+          "text": "Обсудить в твитере ↗"
+        },
+        {
+          "source": "telegram",
+          "text": "Обсудить в телеге ↗"
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-10-13T06:54:15.146Z"
+}

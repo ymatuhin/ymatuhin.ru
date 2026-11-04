@@ -42,3 +42,11 @@
 .projects .d:hover {
   color: var(--accent);
 }
+
+.projects .item-icon {
+  display: inline-block;
+  inline-size: 1.1em;
+  block-size: 1.1em;
+  margin-inline-end: 0.4em;
+  vertical-align: -0.15em;
+}

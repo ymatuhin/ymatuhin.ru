@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "id": "short",
+      "disabled": true,
+      "unchanged": true,
+      "draftPreserved": true
+    },
+    {
+      "id": "mini-code",
+      "disabled": true,
+      "unchanged": true,
+      "draftPreserved": true
+    }
+  ],
+  "backward": true,
+  "forward": true,
+  "ok": true
+}

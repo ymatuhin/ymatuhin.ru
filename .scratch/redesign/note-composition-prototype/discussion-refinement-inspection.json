@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "separation": "surface",
+      "discussionGap": 32,
+      "belowDiscussion": 32,
+      "footerGap": 64,
+      "iconOffset": null,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "separation": "surface",
+      "discussionGap": 32,
+      "belowDiscussion": 32,
+      "footerGap": 64,
+      "iconOffset": null,
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-link",
+      "separation": "surface",
+      "discussionGap": 40,
+      "belowDiscussion": 40,
+      "footerGap": 64,
+      "iconOffset": 0.05416666666666714,
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "separation": "surface",
+      "discussionGap": 40,
+      "belowDiscussion": 40,
+      "footerGap": 64,
+      "iconOffset": 0.05416666666666714,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "separation": "surface",
+      "discussionGap": 44.796875,
+      "belowDiscussion": 64,
+      "footerGap": 64,
+      "iconOffset": 0.05416666666666714,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "separation": "surface",
+      "discussionGap": 44.796875,
+      "belowDiscussion": 64,
+      "footerGap": 64,
+      "iconOffset": 0.05416666666666714,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-link",
+      "separation": "surface",
+      "discussionGap": 48,
+      "belowDiscussion": 64,
+      "footerGap": 64,
+      "iconOffset": 0.054166666666674246,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "separation": "surface",
+      "discussionGap": 48,
+      "belowDiscussion": 64,
+      "footerGap": 64,
+      "iconOffset": 0.054166666666674246,
+      "overflow": false
+    }
+  ],
+  "failures": []
+}

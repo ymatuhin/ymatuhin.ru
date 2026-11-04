@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "textX": 18,
+      "imageOffsets": [
+        0,
+        0
+      ],
+      "beforeDiscussion": "64px",
+      "insideDiscussion": "64px",
+      "beforeRelated": "64px",
+      "afterRelated": "64px",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "textX": 348.484375,
+      "imageOffsets": [
+        0,
+        0
+      ],
+      "beforeDiscussion": "75.2px",
+      "insideDiscussion": "75.2px",
+      "beforeRelated": "75.2px",
+      "afterRelated": "75.2px",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "textX": 588.5,
+      "imageOffsets": [
+        0,
+        0
+      ],
+      "beforeDiscussion": "89.6px",
+      "insideDiscussion": "89.6px",
+      "beforeRelated": "89.6px",
+      "afterRelated": "89.6px",
+      "overflow": false
+    }
+  ],
+  "failures": []
+}

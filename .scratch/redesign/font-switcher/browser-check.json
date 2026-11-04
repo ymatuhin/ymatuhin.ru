@@ -1,0 +1,340 @@
+{
+  "cases": [
+    {
+      "font": "system",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "system",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "system",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "golos-text",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "golos-text",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "golos-text",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "onest",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "onest",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "onest",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "inter",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "inter",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "inter",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "manrope",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "manrope",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "manrope",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "commissioner",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "commissioner",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "commissioner",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "geologica",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "geologica",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "geologica",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "open-sans",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "open-sans",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "open-sans",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "roboto",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "roboto",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "roboto",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "noto-sans",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "noto-sans",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "noto-sans",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 390,
+      "weight": "400"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 390,
+      "weight": "500"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 390,
+      "weight": "600"
+    },
+    {
+      "font": "system",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "system",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "system",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "golos-text",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "golos-text",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "golos-text",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "onest",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "onest",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "onest",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "inter",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "inter",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "inter",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "manrope",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "manrope",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "manrope",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "commissioner",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "commissioner",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "commissioner",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "geologica",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "geologica",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "geologica",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "open-sans",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "open-sans",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "open-sans",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "roboto",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "roboto",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "roboto",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "noto-sans",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "noto-sans",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "noto-sans",
+      "width": 1440,
+      "weight": "600"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 1440,
+      "weight": "400"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 1440,
+      "weight": "500"
+    },
+    {
+      "font": "source-sans-3",
+      "width": 1440,
+      "weight": "600"
+    }
+  ],
+  "errors": [],
+  "failedDownload": true,
+  "reset": true,
+  "navigation": true,
+  "persistence": true,
+  "passed": true
+}

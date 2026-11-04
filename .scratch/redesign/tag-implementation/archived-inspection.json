@@ -1,0 +1,181 @@
+{
+  "tags": [
+    {
+      "url": "/tag/development/",
+      "archived": false
+    },
+    {
+      "url": "/tag/frontend/",
+      "archived": false
+    },
+    {
+      "url": "/tag/tools/",
+      "archived": false
+    },
+    {
+      "url": "/tag/css/",
+      "archived": false
+    },
+    {
+      "url": "/tag/non-development/",
+      "archived": false
+    },
+    {
+      "url": "/tag/javascript/",
+      "archived": false
+    },
+    {
+      "url": "/tag/self-improvement/",
+      "archived": false
+    },
+    {
+      "url": "/tag/editors/",
+      "archived": false
+    },
+    {
+      "url": "/tag/macos/",
+      "archived": false
+    },
+    {
+      "url": "/tag/lifehacks/",
+      "archived": false
+    },
+    {
+      "url": "/tag/habits/",
+      "archived": false
+    },
+    {
+      "url": "/tag/fonts/",
+      "archived": false
+    },
+    {
+      "url": "/tag/optimization/",
+      "archived": false
+    },
+    {
+      "url": "/tag/tips/",
+      "archived": false
+    },
+    {
+      "url": "/tag/git/",
+      "archived": false
+    },
+    {
+      "url": "/tag/architecture/",
+      "archived": false
+    },
+    {
+      "url": "/tag/debugging/",
+      "archived": false
+    },
+    {
+      "url": "/tag/code-style/",
+      "archived": false
+    },
+    {
+      "url": "/tag/typography/",
+      "archived": false
+    },
+    {
+      "url": "/tag/archive/",
+      "archived": true
+    },
+    {
+      "url": "/tag/reviews/",
+      "archived": true
+    },
+    {
+      "url": "/tag/browsers/",
+      "archived": true
+    },
+    {
+      "url": "/tag/digest/",
+      "archived": true
+    },
+    {
+      "url": "/tag/atom/",
+      "archived": true
+    },
+    {
+      "url": "/tag/plugins/",
+      "archived": true
+    },
+    {
+      "url": "/tag/interviews/",
+      "archived": true
+    },
+    {
+      "url": "/tag/experiments/",
+      "archived": true
+    },
+    {
+      "url": "/tag/extensions/",
+      "archived": true
+    },
+    {
+      "url": "/tag/conferences/",
+      "archived": true
+    },
+    {
+      "url": "/tag/education/",
+      "archived": true
+    },
+    {
+      "url": "/tag/performance/",
+      "archived": true
+    },
+    {
+      "url": "/tag/ios/",
+      "archived": true
+    },
+    {
+      "url": "/tag/jekyll/",
+      "archived": true
+    },
+    {
+      "url": "/tag/jquery/",
+      "archived": true
+    },
+    {
+      "url": "/tag/retina/",
+      "archived": true
+    },
+    {
+      "url": "/tag/yota/",
+      "archived": true
+    }
+  ],
+  "browser": [
+    {
+      "url": "/posts/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "url": "/posts/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 1440,
+      "passed": true
+    }
+  ],
+  "ok": true
+}

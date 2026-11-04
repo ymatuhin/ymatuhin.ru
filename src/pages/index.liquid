@@ -1,44 +1,36 @@
 ---
 layout: default
+readingLayout: true
 permalink: /
 ---
 
-{% assign archiveCount = collections.archivePosts.size %}
-{% assign archiveTag = collections.tagPages | where: "key", "archive" | first %}
+{% comment %}Главная: свежие заметки, подписка и виджеты в правой колонке.{% endcomment %}
+<main class="note posts home" id="note" tabindex="-1">
+  <section class="home-section content-grid" aria-labelledby="home-posts">
+    <header class="home-section-header">
+      <h1 id="home-posts">Свежие заметки</h1>
+    </header>
+    {% comment %} The home page is the first page of /posts/: keep postsPerPage equal to its pagination size. {% endcomment %}
+    {% assign postsPerPage = 12 %}
+    <ol class="post-list">
+      {% for post in collections.posts limit: postsPerPage %}
+        {% include "reading/post-card.liquid", headingLevel: 2 %}
+      {% endfor %}
+    </ol>
+  </section>
+  {% assign pageCount = collections.posts.size | divided_by: postsPerPage | ceil %}
+  {% include "reading/pagination.liquid", pageNumber: 0, pageCount: pageCount, nextHref: "/posts/2/" %}
 
-{% css %}{% include "styles/hero.css" %}{% endcss %}
-{% css %}{% include "styles/sec.css" %}{% endcss %}
+</main>
+<aside class="article-side home-side" aria-label="Подписка и рекомендации автора">
+  <section class="sidebar-widget">
+    <h2 id="home-subscribe">Подписаться</h2>
+    <p>Анонсы новых заметок и&nbsp;короткие находки — <a href="https://t.me/ymatuhin">в&nbsp;Телеграме</a>.</p>
+    <p>Для читалок есть <a href="/feed.xml">RSS</a>.</p>
+  </section>
+  {% include "reading/widgets/now.liquid" %}
+  {% include "reading/widgets/quality-content.liquid" %}
+</aside>
 
-<section class="hero">
-  <h1>Юрий<br>Матюхин<span>фронтендер<br>обыкновенный</span></h1>
-  <div>
-    <p class="lede">Веду фронтенд в <a href="https://lifehacker.ru/">lifehacker.ru</a> и <a href="https://burninghut.ru">burninghut.ru</a>. Здесь складываю заметки: приёмы, которые пригодились в работе, и грабли, на которые уже наступил. Пишу с 2013 года, живу в Брянской области.</p>
-  </div>
-</section>
-
-<section class="sec">
-  <h2>
-    <span><a href="/posts/">Заметки</a></span>
-    <small>Те, что не устарели: приёмы и подходы, которые работают до сих пор.<span class="arch"><a href="/posts/">Полный список</a> — на отдельной странице{% if archiveCount > 0 and archiveTag %}, устаревшие — <a href="/tag/{{ archiveTag.slug }}/">в архиве</a>{% endif %}.</span></small>
-  </h2>
-  <div>
-    {% include "posts/post-list.liquid", posts: collections.freshPosts %}
-  </div>
-</section>
-
-<section class="sec">
-  <h2>
-    <span><a href="/projects/">Проекты</a></span>
-    <small>Небольшие сервисы и игры, которые живут сами по себе.</small>
-  </h2>
-  <div>
-    {% include "page/projects.liquid" %}
-  </div>
-</section>
-
-<section class="sec">
-  <h2><span><a href="/tags/">Теги</a></span></h2>
-  <div>
-    {% include "page/tags-all.liquid" %}
-  </div>
-</section>
+{% css %}{% include "styles/reading-list.css" %}{% endcss %}
+{% css %}{% include "styles/home.css" %}{% endcss %}

@@ -1,0 +1,4 @@
+1440px: 9 SVG centered on both axes (error < 1px)
+768px: 9 SVG centered on both axes (error < 1px)
+390px: 9 SVG centered on both axes (error < 1px)
+320px: 9 SVG centered on both axes (error < 1px)

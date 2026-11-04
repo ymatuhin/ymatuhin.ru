@@ -16,6 +16,7 @@ image:
   alt: Atom + Emmet + Stylus
 redirects:
   - /tools/atom_emmet_with_stylus/
+icon: wrench
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}
@@ -39,7 +40,7 @@ redirects:
 
 Теперь все работает хорошо.
 
-<br><b>UPD #1</b> Добавляем поддержку Emmet для Ruby-файлов `.erb`. Код, который поможет:
+**UPD:** добавляем поддержку Emmet для Ruby-файлов `.erb`. Код, который поможет:
 
 ```bash
 'atom-text-editor[data-grammar="text html erb"]:not([mini])':

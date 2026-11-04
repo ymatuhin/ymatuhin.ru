@@ -1,0 +1,146 @@
+.author-header,
+.author-widgets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+.author-sticky {
+  gap: var(--space-16);
+}
+.author-mobile-links {
+  display: none;
+}
+.sidebar-widget {
+  --widget-heading-leading: 1rem;
+  --widget-first-leading: calc(var(--text-small) * 1.5);
+  --widget-last-leading: calc(var(--text-small) * 1.5);
+  --widget-bracket-gap: clamp(1rem, 1.75vw, 1.5rem);
+  --widget-bracket-color: color-mix(in oklch, var(--ink) 20%, var(--paper));
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  font-size: var(--text-small);
+  line-height: 1.5;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+/* The bracket groups list items only; widgets without a list go without it. */
+.sidebar-widget:has(li)::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(-1 * var(--widget-bracket-gap));
+  /* The heading stays outside; the upper stroke runs through the middle of the first content line. */
+  inset-block-start: calc(var(--widget-heading-leading) + var(--space-4) + var(--widget-first-leading) / 2 - 0.5px);
+  /* Fallback without anchor positioning: the lower stroke meets the widget's last line. */
+  inset-block-end: calc(var(--widget-last-leading) / 2 - 0.5px);
+  /* The lower stroke meets the last item's tick, not trailing dates or «Все проекты». */
+  inset-block-end: calc(anchor(--widget-last-item top) - 0.5lh - 0.5px);
+  inline-size: 0.5rem;
+  border-inline-start: 1px solid var(--widget-bracket-color);
+  border-block: 1px solid var(--widget-bracket-color);
+  pointer-events: none;
+}
+/* The last visible li wins: items inside a closed «Ещё N» are skipped and don't count as anchors. */
+.sidebar-widget li:last-child {
+  anchor-name: --widget-last-item;
+}
+/* Each list item gets its own tick off the bracket, through the middle of its first line. */
+.sidebar-widget li {
+  position: relative;
+}
+.sidebar-widget li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(-1 * var(--widget-bracket-gap));
+  inset-block-start: calc(0.5lh - 0.5px);
+  inline-size: 0.5rem;
+  border-block-start: 1px solid var(--widget-bracket-color);
+  pointer-events: none;
+}
+.sidebar-widget h2,
+.article-side .sidebar-widget h2 {
+  margin: 0;
+  color: color-mix(in oklch, var(--ink) 45%, var(--paper));
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: var(--widget-heading-leading);
+  text-transform: uppercase;
+}
+.sidebar-widget :is(h2, p, ul) {
+  margin: 0;
+}
+.widget-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+.widget-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: var(--space-1);
+}
+.sidebar-widget a {
+  color: var(--ink);
+  text-decoration: none;
+}
+/* Note, project or contact icon on the first line of the title; takes the link colour, hover included. */
+.sidebar-widget .item-icon {
+  display: inline-block;
+  inline-size: 1.125em;
+  block-size: 1.125em;
+  margin-inline-end: 0.375em;
+  vertical-align: -0.2em;
+}
+.sidebar-widget .widget-more {
+  align-self: start;
+  text-decoration: underline;
+}
+.widget-date {
+  font-size: var(--text-caption);
+}
+/* Recommendation dates and resource hosts use a smaller final line. */
+.sidebar-widget.related {
+  --widget-first-leading: calc(var(--text-small) * 1.45);
+  --widget-last-leading: calc(0.75rem * 1.5);
+}
+.sidebar-widget > .resource-links {
+  margin-block-start: 0;
+}
+.sidebar-widget.resources {
+  --widget-last-leading: calc(var(--text-caption) * 1.5);
+}
+.sidebar-widget.resources:has(> .show-more:not([open]):last-child) {
+  --widget-last-leading: calc(var(--text-small) * 1.5);
+}
+.sidebar-widget > .show-more {
+  margin-block-start: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .sidebar-widget a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+}
+/* Compact links replace the author widgets when the left rail no longer fits. */
+@container (inline-size < 64rem) {
+  .author-widgets-rail {
+    display: none;
+  }
+  .author-header {
+    gap: var(--space-4);
+  }
+  .author-sticky {
+    gap: 0;
+  }
+  .author-mobile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    font-size: var(--text-small);
+  }
+}

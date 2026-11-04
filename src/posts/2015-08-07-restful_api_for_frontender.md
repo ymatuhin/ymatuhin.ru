@@ -13,6 +13,7 @@ image:
   alt: Схема RESTful API
 redirects:
   - /front-end/restful_api_for_frontender/
+icon: server
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

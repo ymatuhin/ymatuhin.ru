@@ -1,0 +1,797 @@
+{
+  "results": [
+    {
+      "width": 390,
+      "sample": "short",
+      "textStart": 18,
+      "authorEnd": 357,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 18,
+          "end": 356.984375,
+          "width": 338.984375,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "textStart": 18,
+      "authorEnd": 357,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 18.015625,
+          "end": 356.984375,
+          "width": 338.96875,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "IMG",
+          "start": 18,
+          "end": 356.984375,
+          "width": 338.984375,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "textStart": 18,
+      "authorEnd": 357,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 18.015625,
+          "end": 356.96875,
+          "width": 338.953125,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        },
+        {
+          "type": "PRE",
+          "start": 18,
+          "end": 357,
+          "width": 339,
+          "towardSidebar": 0,
+          "sidebarGap": null
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1200,
+      "sample": "short",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 292.875,
+          "end": 1152.984375,
+          "width": 860.109375,
+          "towardSidebar": 70.046875,
+          "sidebarGap": 52.015625
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1200,
+      "sample": "title",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 362.921875,
+          "end": 1082.921875,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 122.0625
+        },
+        {
+          "type": "IMG",
+          "start": 551.375,
+          "end": 894.484375,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 310.515625
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 440.921875,
+          "end": 1004.921875,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 200.0625
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 496.5,
+          "end": 1216.5,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 179.1875
+        },
+        {
+          "type": "IMG",
+          "start": 684.9375,
+          "end": 1028.046875,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 367.625
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 574.5,
+          "end": 1138.5,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 257.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "short",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "title",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 736.5,
+          "end": 1456.5,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 193.59375
+        },
+        {
+          "type": "IMG",
+          "start": 924.9375,
+          "end": 1268.046875,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 382.03125
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 814.5,
+          "end": 1378.5,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 271.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    }
+  ],
+  "failed": [
+    {
+      "width": 1200,
+      "sample": "short",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 292.875,
+          "end": 1152.984375,
+          "width": 860.109375,
+          "towardSidebar": 70.046875,
+          "sidebarGap": 52.015625
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1200,
+      "sample": "title",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 362.921875,
+          "end": 1082.921875,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 122.0625
+        },
+        {
+          "type": "IMG",
+          "start": 551.375,
+          "end": 894.484375,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 310.515625
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "textStart": 362.921875,
+      "authorEnd": 240.859375,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 440.921875,
+          "end": 1004.921875,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 200.0625
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        },
+        {
+          "type": "PRE",
+          "start": 292.859375,
+          "end": 1153,
+          "width": 860.140625,
+          "towardSidebar": 70.0625,
+          "sidebarGap": 52
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 496.5,
+          "end": 1216.5,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 179.1875
+        },
+        {
+          "type": "IMG",
+          "start": 684.9375,
+          "end": 1028.046875,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 367.625
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "textStart": 496.5,
+      "authorEnd": 317.3125,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 574.5,
+          "end": 1138.5,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 257.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        },
+        {
+          "type": "PRE",
+          "start": 376.5,
+          "end": 1336.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 59.1875
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "short",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "title",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 736.5,
+          "end": 1456.5,
+          "width": 720,
+          "towardSidebar": 0,
+          "sidebarGap": 193.59375
+        },
+        {
+          "type": "IMG",
+          "start": 924.9375,
+          "end": 1268.046875,
+          "width": 343.109375,
+          "towardSidebar": 0,
+          "sidebarGap": 382.03125
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "textStart": 736.5,
+      "authorEnd": 542.90625,
+      "media": [
+        {
+          "type": "IMG",
+          "start": 814.5,
+          "end": 1378.5,
+          "width": 564,
+          "towardSidebar": 0,
+          "sidebarGap": 271.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        },
+        {
+          "type": "PRE",
+          "start": 616.5,
+          "end": 1576.5,
+          "width": 960,
+          "towardSidebar": 120,
+          "sidebarGap": 73.59375
+        }
+      ],
+      "overflow": false,
+      "avatarRadius": "50%",
+      "tocVisible": false
+    }
+  ]
+}

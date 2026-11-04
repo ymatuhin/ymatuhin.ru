@@ -24,9 +24,11 @@ export async function mediaImageShortcode(
     urlPath: '/assets/img-optimized/',
   });
 
+  // Not `sizes="auto"`: with CSS `inline-size: auto` the browser falls back to 300px,
+  // so screenshots shrank and single-candidate images resolved to zero width.
   const imageAttributes = {
     alt: imageAlt,
-    sizes: imageLoading === 'eager' ? '(min-width: 926px) 830px, 366px' : 'auto',
+    sizes: '(min-width: 50rem) 50rem, 100vw',
     loading: imageLoading,
     decoding: 'async',
   };

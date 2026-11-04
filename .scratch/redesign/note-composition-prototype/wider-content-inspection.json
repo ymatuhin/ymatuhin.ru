@@ -1,0 +1,449 @@
+{
+  "rows": [
+    {
+      "width": 390,
+      "sample": "long",
+      "textX": 18,
+      "textWidth": 339,
+      "layoutWidth": 339,
+      "leftGap": -339,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        8,
+        8
+      ],
+      "inset": 8,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            8,
+            8
+          ]
+        },
+        {
+          "textOffset": 0,
+          "bleed": [
+            8,
+            8
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "textX": 18,
+      "textWidth": 339,
+      "layoutWidth": 339,
+      "leftGap": -339,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        8,
+        8
+      ],
+      "inset": 8,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            8,
+            8
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "textX": 18,
+      "textWidth": 339,
+      "layoutWidth": 339,
+      "leftGap": -339,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        8,
+        8
+      ],
+      "inset": 8,
+      "pre": [],
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "sample": "long",
+      "textX": 104.5,
+      "textWidth": 800,
+      "layoutWidth": 952.03125,
+      "leftGap": -800,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        20.46875,
+        20.46875
+      ],
+      "inset": 20.48,
+      "pre": [
+        {
+          "textOffset": 0.011250000000003979,
+          "bleed": [
+            20.46875,
+            20.46875
+          ]
+        },
+        {
+          "textOffset": 0.011250000000003979,
+          "bleed": [
+            20.46875,
+            20.46875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "sample": "mini-code",
+      "textX": 104.5,
+      "textWidth": 800,
+      "layoutWidth": 952.03125,
+      "leftGap": -800,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        20.46875,
+        20.46875
+      ],
+      "inset": 20.48,
+      "pre": [
+        {
+          "textOffset": 0.011250000000003979,
+          "bleed": [
+            20.46875,
+            20.46875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "sample": "mini-personal",
+      "textX": 104.5,
+      "textWidth": 800,
+      "layoutWidth": 952.03125,
+      "leftGap": -800,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        20.46875,
+        20.46875
+      ],
+      "inset": 20.48,
+      "pre": [],
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "sample": "long",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "layoutWidth": 1056,
+      "leftGap": 48,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        24,
+        24
+      ],
+      "inset": 24,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            24,
+            24
+          ]
+        },
+        {
+          "textOffset": 0,
+          "bleed": [
+            24,
+            24
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-code",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "layoutWidth": 1056,
+      "leftGap": 48,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        24,
+        24
+      ],
+      "inset": 24,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            24,
+            24
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1200,
+      "sample": "mini-personal",
+      "textX": 321.296875,
+      "textWidth": 799.203125,
+      "layoutWidth": 1056,
+      "leftGap": 48,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        24,
+        24
+      ],
+      "inset": 24,
+      "pre": [],
+      "overflow": false
+    },
+    {
+      "width": 1360,
+      "sample": "long",
+      "textX": 291.203125,
+      "textWidth": 754.59375,
+      "layoutWidth": 1274.59375,
+      "leftGap": 48,
+      "rightGap": 48,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        27.1875,
+        27.1875
+      ],
+      "inset": 27.2,
+      "pre": [
+        {
+          "textOffset": 0.012499999999988631,
+          "bleed": [
+            27.1875,
+            27.1875
+          ]
+        },
+        {
+          "textOffset": 0.012499999999988631,
+          "bleed": [
+            27.1875,
+            27.1875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1360,
+      "sample": "mini-code",
+      "textX": 291.203125,
+      "textWidth": 754.59375,
+      "layoutWidth": 1274.59375,
+      "leftGap": 48,
+      "rightGap": 48,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        27.1875,
+        27.1875
+      ],
+      "inset": 27.2,
+      "pre": [
+        {
+          "textOffset": 0.012499999999988631,
+          "bleed": [
+            27.1875,
+            27.1875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1360,
+      "sample": "mini-personal",
+      "textX": 291.203125,
+      "textWidth": 754.59375,
+      "layoutWidth": 1274.59375,
+      "leftGap": 48,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        27.1875,
+        27.1875
+      ],
+      "inset": 27.2,
+      "pre": [],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "layoutWidth": 1324.796875,
+      "leftGap": 50.390625,
+      "rightGap": 50.390625,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        28.796875,
+        28.796875
+      ],
+      "inset": 28.8,
+      "pre": [
+        {
+          "textOffset": 0.0031250000000113687,
+          "bleed": [
+            28.796875,
+            28.796875
+          ]
+        },
+        {
+          "textOffset": 0.0031250000000113687,
+          "bleed": [
+            28.796875,
+            28.796875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "layoutWidth": 1324.796875,
+      "leftGap": 50.390625,
+      "rightGap": 50.390625,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        28.796875,
+        28.796875
+      ],
+      "inset": 28.8,
+      "pre": [
+        {
+          "textOffset": 0.0031250000000113687,
+          "bleed": [
+            28.796875,
+            28.796875
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "textX": 308.484375,
+      "textWidth": 800,
+      "layoutWidth": 1324.796875,
+      "leftGap": 50.390625,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        28.796875,
+        28.796875
+      ],
+      "inset": 28.8,
+      "pre": [],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "sample": "long",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "layoutWidth": 1358.390625,
+      "leftGap": 67.1875,
+      "rightGap": 67.1875,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        32,
+        32
+      ],
+      "inset": 32,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            32,
+            32
+          ]
+        },
+        {
+          "textOffset": 0,
+          "bleed": [
+            32,
+            32
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-code",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "layoutWidth": 1358.390625,
+      "leftGap": 67.1875,
+      "rightGap": 67.1875,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        32,
+        32
+      ],
+      "inset": 32,
+      "pre": [
+        {
+          "textOffset": 0,
+          "bleed": [
+            32,
+            32
+          ]
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "sample": "mini-personal",
+      "textX": 548.484375,
+      "textWidth": 800,
+      "layoutWidth": 1358.390625,
+      "leftGap": 67.1875,
+      "rightGap": null,
+      "discussionTextOffset": 0,
+      "discussionBleed": [
+        32,
+        32
+      ],
+      "inset": 32,
+      "pre": [],
+      "overflow": false
+    }
+  ],
+  "failures": []
+}

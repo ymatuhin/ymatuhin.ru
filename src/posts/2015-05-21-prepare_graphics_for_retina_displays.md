@@ -14,6 +14,7 @@ tags:
   - archive
 redirects:
   - /front-end/prepare_graphics_for_retina_displays/
+icon: monitor
 ---
 
 Сейчас, с большой популярностью MacBook-ов, айфонов и других устройств с большим DPI, изображения на сайте нужно

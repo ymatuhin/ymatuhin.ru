@@ -16,6 +16,7 @@ image:
   alt: 'Разнообразие JavaScript-фреймворков'
 redirects:
   - /front-end/flux-challenge/
+icon: flask-conical
 ---
 
 {% mediaImage image.path, image.alt, "eager", true %}

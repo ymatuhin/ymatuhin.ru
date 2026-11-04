@@ -15,6 +15,7 @@ image:
   alt: Окно быстрого просмотра Quick Look в Mac OS
 redirects:
   - /blog/upgrade_quicklook/
+icon: scan-search
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

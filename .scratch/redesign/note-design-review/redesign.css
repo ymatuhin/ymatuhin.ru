@@ -1,0 +1,166 @@
+/* Доработки поверх принятого оформления 05–07. Токены те же: Open Sans, бумага, кирпичный акцент. */
+
+/* Пояснение для устаревшей заметки: вместо метки «Устарело» в строке метаданных */
+.outdated-notice {
+  display: flex;
+  align-items: start;
+  gap: 0.625rem;
+  inline-size: fit-content;
+  margin: 0;
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
+.outdated-notice svg {
+  flex: none;
+  inline-size: 1.25em;
+  block-size: 1.25em;
+  margin-block-start: 0.05em;
+  color: var(--accent);
+}
+
+/* Стрелка внешней ссылки в тексте — тише самой ссылки */
+.prose a > svg.external-arrow {
+  inline-size: 0.8em;
+  block-size: 0.8em;
+  margin-inline-start: 0.15em;
+  vertical-align: 0;
+  opacity: 0.6;
+}
+
+/* Правая колонка: справочные списки нейтральные, акцент — только у текущего пункта и при наведении */
+.article-side :is(.resource-links, .related) a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.article-side .related .is-outdated a {
+  color: var(--muted);
+}
+.article-side .resource-links {
+  gap: 0.75rem;
+}
+.article-side .resource-links .external-arrow {
+  display: none;
+}
+.article-side .resource-links small {
+  margin-block-start: 0.125rem;
+  color: var(--muted);
+}
+.article-side .related ul {
+  gap: 1rem;
+}
+.article-side .related small {
+  margin-block-start: 0.125rem;
+  font-size: 0.75rem;
+}
+@media (hover: hover) and (pointer: fine) {
+  .article-side :is(.resource-links, .related) a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklch, var(--accent) 55%, var(--paper));
+    text-underline-offset: 0.19em;
+  }
+}
+.resource-more {
+  margin-block-start: 0.75rem;
+}
+.resource-more summary {
+  inline-size: fit-content;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+}
+.resource-more summary::-webkit-details-marker {
+  display: none;
+}
+.resource-more summary::after {
+  content: '';
+  display: inline-block;
+  inline-size: 0.4em;
+  block-size: 0.4em;
+  margin-inline-start: 0.5em;
+  border-inline-end: 1.5px solid currentColor;
+  border-block-end: 1.5px solid currentColor;
+  rotate: 45deg;
+  translate: 0 -0.2em;
+}
+.resource-more[open] summary {
+  display: none;
+}
+.resource-more .resource-links {
+  margin-block-start: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .resource-more summary:hover {
+    color: var(--ink);
+  }
+}
+
+/* Содержание в потоке (до появления правой колонки): блок с понятным раскрытием */
+.toc-inline {
+  padding-inline: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+}
+.toc-inline summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 3rem;
+  padding-block: 0.75rem;
+  list-style: none;
+  cursor: pointer;
+}
+.toc-inline summary::-webkit-details-marker {
+  display: none;
+}
+.toc-inline summary::after {
+  content: '';
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-inline-end: 2px solid var(--muted);
+  border-block-end: 2px solid var(--muted);
+  rotate: 45deg;
+  translate: 0 -0.15rem;
+}
+.toc-inline[open] summary::after {
+  rotate: 225deg;
+  translate: 0 0.15rem;
+}
+.toc-inline .toc-links {
+  margin-block: 0 1rem;
+  gap: 0.5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .toc-inline summary::after {
+    transition: rotate 0.2s, translate 0.2s;
+  }
+}
+
+/* Соседние заметки: направление подписью, название — главным */
+.post-navigation {
+  border-block-start: 1px solid var(--line);
+}
+.post-navigation a {
+  gap: 0.25rem;
+}
+.post-navigation-label {
+  font-size: var(--text-caption);
+  color: var(--muted);
+}
+.post-navigation-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .post-navigation a:hover .post-navigation-title {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklch, var(--accent) 55%, var(--paper));
+    text-underline-offset: 0.19em;
+  }
+}

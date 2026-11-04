@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-10-13T10:11:34.895Z",
+  "cases": [
+    {
+      "width": 1440,
+      "scale": 1,
+      "query": "?view=posts&list=cards",
+      "result": "pass"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "query": "?sample=mini-code",
+      "result": "pass"
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "query": "?sample=long",
+      "result": "pass"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "query": "?view=posts&list=cards",
+      "result": "pass"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "query": "?sample=mini-code",
+      "result": "pass"
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "query": "?sample=long",
+      "result": "pass"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "query": "?view=posts&list=cards",
+      "result": "pass"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "query": "?sample=mini-code",
+      "result": "pass"
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "query": "?sample=long",
+      "result": "pass"
+    },
+    {
+      "name": "feedback reset and clipboard denial",
+      "result": "pass"
+    }
+  ],
+  "errors": []
+}

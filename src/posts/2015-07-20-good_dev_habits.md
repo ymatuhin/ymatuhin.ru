@@ -14,6 +14,7 @@ image:
 redirects:
   - /front-end/good_dev_habbits/
   - /posts/good_dev_habbits/
+icon: check-check
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

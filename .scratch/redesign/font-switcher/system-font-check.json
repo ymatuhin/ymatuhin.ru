@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "path": "/",
+      "width": 390,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    },
+    {
+      "path": "/posts/",
+      "width": 390,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    },
+    {
+      "path": "/posts/mini-git-guidelines/",
+      "width": 390,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    },
+    {
+      "path": "/posts/",
+      "width": 1440,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    },
+    {
+      "path": "/posts/mini-git-guidelines/",
+      "width": 1440,
+      "family": "system-ui, sans-serif",
+      "weight": "400",
+      "switcher": false,
+      "overflow": false
+    }
+  ],
+  "fontRequests": 0
+}

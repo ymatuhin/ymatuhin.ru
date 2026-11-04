@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Макет заметки</title>
+  <link rel="stylesheet" href="/prototype.css">
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="stylesheet" href="/book-fonts.css">
+  <link rel="stylesheet" href="/visual.css">
+  <link rel="stylesheet" href="/book-palettes.css">
+  <link rel="stylesheet" href="/list-study.css">
+  <script src="/prototype.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#note">К заметке</a>
+  <div id="page"></div>
+  <aside class="prototype-tools" aria-label="Просмотр заметок">
+    <div class="tool-list" hidden>
+      <button id="list-previous" aria-label="Предыдущий вариант списка">←</button>
+      <label class="visually-hidden" for="list-layout">Композиция списка</label>
+      <select id="list-layout">
+        <option value="cards">А · Карточки в ленте</option>
+        <option value="contrast">Б · С миниатюрами</option>
+        <option value="grid">В · Сетка карточек</option>
+        <option value="rail">Список с колонкой</option>
+        <option value="original">Исходный список</option>
+      </select>
+      <button id="list-next" aria-label="Следующий вариант списка">→</button>
+    </div>
+    <div class="tool-discussion" hidden>
+      <label for="discussion-style">Обсуждение</label>
+      <select id="discussion-style">
+        <option value="pair">1 · Две ссылки</option>
+        <option value="group">2 · Общая подпись</option>
+        <option value="split">3 · Акцент на сайте</option>
+      </select>
+    </div>
+    <p id="list-hint" class="tool-note" aria-live="polite" hidden></p>
+    <div class="tool-main">
+      <button id="previous" aria-label="Предыдущая заметка">←</button>
+      <label class="visually-hidden" for="sample">Проверочная заметка</label>
+      <select id="sample"></select>
+      <button id="next" aria-label="Следующая заметка">→</button>
+      <button id="settings-toggle" aria-expanded="false" aria-controls="settings">Состояния</button>
+    </div>
+    <p class="tool-note">Макет: мини-заметки вымышлены, реакции и ответы никуда не отправляются. Пункты меню «Главная», «Темы», «Проекты» и «Об авторе» открывают действующий сайт.</p>
+    <div id="settings" hidden>
+      <div class="state-fields">
+        <label>Обсуждение <select id="comments"><option value="0">Пустое</option><option value="2">Два ответа</option></select></label>
+        <label>Похожие заметки <select id="related"><option value="auto">По общим темам</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+        <label><input id="outdated" type="checkbox"> Устарело</label>
+        <label><input id="updated" type="checkbox"> Есть обновление</label>
+      </div>
+      <p id="state" aria-live="polite"></p>
+    </div>
+  </aside>
+</body>
+</html>

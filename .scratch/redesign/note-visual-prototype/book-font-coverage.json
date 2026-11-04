@@ -1,0 +1,114 @@
+[
+  {
+    "family": "Inter",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Inter",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Inter",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Inter",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Merriweather",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Merriweather",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Merriweather",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Merriweather",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Open Sans",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Open Sans",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Open Sans",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Open Sans",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "italic",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Roboto",
+    "weight": "400",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  },
+  {
+    "family": "Roboto",
+    "weight": "700",
+    "style": "normal",
+    "russianLetters": 66,
+    "missing": ""
+  }
+]

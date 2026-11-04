@@ -16,6 +16,7 @@ image:
   alt: Логотип редактора Atom
 redirects:
   - /tools/atom_packages_2/
+icon: package-plus
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

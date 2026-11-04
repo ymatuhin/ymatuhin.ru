@@ -14,6 +14,7 @@ image:
   alt: Полосы прокрутки семейства Windows
 redirects:
   - /front-end/smooth-native-scroll/
+icon: mouse
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -1,0 +1,148 @@
+{
+  "pages": [
+    {
+      "url": "/posts/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/2/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/3/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/4/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/5/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/6/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/7/",
+      "cards": 12
+    },
+    {
+      "url": "/posts/8/",
+      "cards": 8
+    }
+  ],
+  "browser": [
+    {
+      "width": 320,
+      "scale": 1,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 1,
+      "url": "/posts/8/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "url": "/posts/8/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "url": "/posts/8/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "url": "/posts/8/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "url": "/posts/8/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "url": "/posts/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "url": "/posts/2/",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "url": "/posts/8/",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

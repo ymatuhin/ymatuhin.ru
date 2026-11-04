@@ -1,5 +1,7 @@
 import { minify } from 'html-minifier-terser';
 import Typograf from 'typograf';
+import { parseDocument, DomUtils } from 'htmlparser2';
+import site from './site.js';
 
 // Первая локаль — основная: от неё зависят кавычки («» для ru, “” для en) и правила тире
 const typografOptions = {
@@ -44,6 +46,32 @@ export function addExternalLinkSecurityAttrs(content) {
       ? withTarget.replace(/\brel\s*=\s*(['"])(.*?)\1/i, `rel="${rel}"`)
       : withTarget.replace(/>$/, ` rel="${rel}">`);
   });
+}
+
+export function addExternalLinkArrows(content) {
+  if (!this.outputPath?.endsWith('.html')) return content;
+  const ownHost = new URL(site.url).hostname.replace(/^www\./, '');
+  const doc = parseDocument(content, { withStartIndices: true, withEndIndices: true });
+  const links = DomUtils.findAll((node) => node.name === 'a' && node.attribs.href, doc.children);
+  const arrow = '&#8288;<svg class="external-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg>';
+  const insertions = [];
+  for (const link of links) {
+    let target;
+    try { target = new URL(link.attribs.href, site.url); } catch { continue; }
+    if (!['http:', 'https:'].includes(target.protocol) || target.hostname.replace(/^www\./, '') === ownHost) continue;
+    if (DomUtils.findOne((node) => node.attribs?.class?.split(/\s+/).includes('external-arrow'), link.children)) continue;
+    // Lists that are external by context (contacts, links from the note) opt out with data-no-external-arrow.
+    let ancestor = link.parent;
+    while (ancestor && !(ancestor.attribs && 'data-no-external-arrow' in ancestor.attribs)) ancestor = ancestor.parent;
+    if (ancestor) continue;
+    // Patch the original source so scripts, code examples and SVG markup stay intact.
+    const close = content.slice(link.startIndex, link.endIndex + 1).match(/<\/a\s*>$/i);
+    if (close) insertions.push(link.endIndex + 1 - close[0].length);
+  }
+  for (const index of insertions.sort((a, b) => b - a)) {
+    content = content.slice(0, index) + arrow + content.slice(index);
+  }
+  return content;
 }
 
 export async function minifyHtmlAndInlineCss(content) {

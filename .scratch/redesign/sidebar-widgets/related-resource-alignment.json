@@ -1,0 +1,50 @@
+[
+  {
+    "url": "/posts/rem_vs_em/",
+    "open": false,
+    "widgets": [
+      {
+        "heading": "Ссылки из заметки",
+        "topError": 0,
+        "bottomError": 0
+      },
+      {
+        "heading": "Почитать ещё",
+        "topError": 0,
+        "bottomError": 0
+      }
+    ]
+  },
+  {
+    "url": "/posts/javascript_styleguide/",
+    "open": false,
+    "widgets": [
+      {
+        "heading": "Ссылки из заметки",
+        "topError": 0,
+        "bottomError": 0
+      },
+      {
+        "heading": "Почитать ещё",
+        "topError": 0,
+        "bottomError": 0
+      }
+    ]
+  },
+  {
+    "url": "/posts/javascript_styleguide/",
+    "open": true,
+    "widgets": [
+      {
+        "heading": "Ссылки из заметки",
+        "topError": 0,
+        "bottomError": 0
+      },
+      {
+        "heading": "Почитать ещё",
+        "topError": 0,
+        "bottomError": 0
+      }
+    ]
+  }
+]

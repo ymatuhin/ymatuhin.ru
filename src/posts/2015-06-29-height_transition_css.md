@@ -14,6 +14,7 @@ image:
   alt: CSS анимация высоты через transition
 redirects:
   - /front-end/height_transition_css/
+icon: move-vertical
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

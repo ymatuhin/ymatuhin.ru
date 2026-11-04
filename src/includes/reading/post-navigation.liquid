@@ -1,0 +1,17 @@
+{% assign adjacent = collections.posts | adjacentPosts: page %}
+{% if adjacent.previous or adjacent.next %}
+  <nav class="post-navigation" aria-label="Соседние заметки">
+    {% if adjacent.previous %}
+      <a class="post-navigation-previous" href="{{ adjacent.previous.url }}" rel="prev" aria-label="Предыдущая заметка: {{ adjacent.previous.data.title | default: adjacent.previous.data.description | escape }}">
+        <span class="post-navigation-label"><span aria-hidden="true">←</span> Предыдущая</span>
+        <span class="post-navigation-title">{{ adjacent.previous.data.title | default: adjacent.previous.data.description | escape }}</span>
+      </a>
+    {% endif %}
+    {% if adjacent.next %}
+      <a class="post-navigation-next" href="{{ adjacent.next.url }}" rel="next" aria-label="Следующая заметка: {{ adjacent.next.data.title | default: adjacent.next.data.description | escape }}">
+        <span class="post-navigation-label">Следующая <span aria-hidden="true">→</span></span>
+        <span class="post-navigation-title">{{ adjacent.next.data.title | default: adjacent.next.data.description | escape }}</span>
+      </a>
+    {% endif %}
+  </nav>
+{% endif %}

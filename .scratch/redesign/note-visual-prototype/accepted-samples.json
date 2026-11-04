@@ -1,0 +1,196 @@
+[
+  {
+    "id": "short",
+    "label": "Короткая с изображением",
+    "title": "Claude AI убрал проверку телефона при регистрации",
+    "body": "<p>Пару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ. Но вчера я обнаружил, что этого больше не требуется и можно войти с текущим гугл-аккаунтом.</p>\n<figure><img src=\"/assets/img/claude.png\" alt=\"Обложка для поста, сгенерированная через Claude AI\" loading=\"eager\"><figcaption>Обложка для поста, сгенерированная через Claude AI</figcaption></figure>\n<p>И это хорошая новость. Можно пользоваться бесплатной версией Claude AI, а вот для Claude Code нужна уже платная подписка. Последние дни я сравниваю его с GPT Codex, и пока Claude «думает» получше, но и лимиты уходят быстрее.</p>\n",
+    "headings": [],
+    "date": "2026-02-26",
+    "tags": [
+      "non-development",
+      "development",
+      "Claude AI",
+      "neural network"
+    ],
+    "outdated": false,
+    "file": "2026-02-26-claude-ai-easier-to-sign-up.md",
+    "href": "/posts/claude-ai-easier-to-sign-up/",
+    "mini": false
+  },
+  {
+    "id": "long",
+    "label": "Длинная статья: AMP",
+    "title": "Accelerated Mobile Pages",
+    "body": "<p>Последнюю неделю я переделывал блог с\nиспользованием <a href=\"https://www.ampproject.org/ru/\" rel=\"nofollow\">Google Accelerated Mobile Pages Project</a> (далее АМП).\nПотом еще неделю исправлял ошибки. И теперь готов рассказать вам об этом проекте и ответить на вопросы.</p>\n<figure><img src=\"/assets/img/amp/amp_logo.gif\" alt=\"Google Accelerated Mobile Pages Project\" loading=\"eager\"></figure>\n<h2 id=\"section-1\">Что это</h2>\n<p>АМП — это надстройка над HTML, которая вводит кастомные элементы, ограничивает стандартные возможности и оптимизирует\nдоставку содержимого. На практике АМП состоит из трех частей:</p>\n<ul>\n<li><strong>HTML</strong> — базовая разметка с надстройками и ограничениями</li>\n<li><strong>JS</strong> — <a href=\"https://www.ampproject.org/docs/reference/components\" rel=\"nofollow\">библиотека компонентов</a></li>\n<li><strong>Cache</strong> — АМП-страница кэшируется гуглом и отдается с его серверов</li>\n</ul>\n<p>В совокупности эти части ускоряют загрузку страницы.</p>\n<h2 id=\"section-2\">Как ускоряет</h2>\n<ol>\n<li>Асинхронные скрипты</li>\n<li>Определение размеров ресурсов (изображений, видео, iframe)</li>\n<li>Предотвращение блокировки визуализации механизмами расширений</li>\n<li>Устранение сторонних сценариев JavaScript из основного потока операций</li>\n<li>Все CSS должны быть встроенными и ограниченными по размеру</li>\n<li>Переключение шрифта должно быть эффективным</li>\n<li>Сокращение пересчетов стилей</li>\n<li>Запуск анимации только с аппаратным ускорением</li>\n<li>Приоритетная загрузка ресурсов</li>\n<li>Мгновенная загрузка страниц</li>\n</ol>\n<p>Я не буду подробно расписывать каждый аспект, вы можете сами прочитать об этом\nна <a href=\"https://www.ampproject.org/ru/learn/how-amp-works/\" rel=\"nofollow\">странице проекта</a>.</p>\n<h2 id=\"section-3\">Теория</h2>\n<p>Добавить АМП на сайт можно двумя способами:</p>\n<ol>\n<li>Создать АМП-версию страниц и сослаться на них с основной страницы</li>\n<li>Вместо основной страницы использовать АМП-версию</li>\n</ol>\n<p>Часто у вас нет выбора, поскольку в АМП-страницах не работает JavaScript (за исключением библиотек элементов). Если\nфункционал сайта вплотную завязан на него, то вам придется урезать его и делать отдельную АМП-версию.</p>\n<p>Если у вас блог, то, скорее всего, можно перевести его в АМП и поддерживать только одну версию, а не две, как в предыдущем\nслучае. Этот способ я использую у себя.</p>\n<h2 id=\"section-4\">Ограничения</h2>\n<p>Выше я предупредил вас о невозможности использовать JavaScript на АМП-страницах, но это не всё.</p>\n<ol>\n<li>У медиафайлов обязательно указание размеров</li>\n<li>Размер CSS ограничен, и он должен быть заинлайнен в <code>head</code></li>\n<li>У АМП-страниц формата <code>BlogPost</code> в микроразметке обязательно указание изображения</li>\n<li>Поддерживаются последние 2 версии популярных браузеров</li>\n<li>Придется попотеть, чтобы все заработало</li>\n<li><code>iframe</code> с вашего домена недоступен, если нужно что-то встроить через <code>iframe</code> — вам нужен другой домен или\nсубдомен</li>\n<li>Аналитика из Яндекс.Метрики <s>не\nработает</s>, <a href=\"https://yandex.ru/support/metrika/code/install-counter-amp.xml\" rel=\"nofollow\">настройка метрики для AMP</a></li>\n</ol>\n<p>Даже если вас не смущают эти ограничения, я рекомендую не переписывать весь проект. Попробуйте сначала добавить АМП-версию к новой статье. Проверьте, стоит ли это затраченных усилий.</p>\n<h2 id=\"section-5\">Практика</h2>\n<p>У АМП-страниц строгая разметка. Если её не соблюдать, то гугл не будет показывать страницу в выдаче.</p>\n<pre tabindex=\"0\" aria-label=\"Пример кода с горизонтальной прокруткой\"><code class=\"language-html\">&lt;!doctype html&gt;\n&lt;html amp lang=&quot;en&quot;&gt;\n  &lt;head&gt;\n    &lt;meta charset=&quot;utf-8&quot;&gt;\n    &lt;title&gt;Hello, AMPs&lt;/title&gt;\n    &lt;link rel=&quot;canonical&quot; href=&quot;http://example.ampproject.org/article-metadata.html&quot; /&gt;\n    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,minimum-scale=1,initial-scale=1&quot;&gt;\n    &lt;script type=&quot;application/ld+json&quot;&gt;\n      {\n        &quot;@context&quot;: &quot;http://schema.org&quot;,\n        &quot;@type&quot;: &quot;NewsArticle&quot;,\n        &quot;headline&quot;: &quot;Open-source framework for publishing content&quot;,\n        &quot;datePublished&quot;: &quot;2015-10-07T12:02:41Z&quot;,\n        &quot;image&quot;: [\n          &quot;logo.jpg&quot;\n        ]\n      }\n    &lt;/script&gt;\n    &lt;style amp-boilerplate&gt;body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}&lt;/style&gt;&lt;noscript&gt;&lt;style amp-boilerplate&gt;body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}&lt;/style&gt;&lt;/noscript&gt;\n    &lt;script async src=&quot;https://cdn.ampproject.org/v0.js&quot;&gt;&lt;/script&gt;\n  &lt;/head&gt;\n  &lt;body&gt;\n    &lt;h1&gt;Welcome to the mobile web&lt;/h1&gt;\n  &lt;/body&gt;\n&lt;/html&gt;\n</code></pre>\n<p>Обратите внимание на обязательный <code>doctype</code> и атрибут <code>amp</code> у <code>html</code>. Вместо атрибута <code>amp</code> можно вставить эмодзи ⚡.\nКаноническая ссылка ведет на основную страницу или на саму себя, если у вас только АМП-страница. В\n<code>&lt;script type=&quot;application/ld+json&quot;&gt;</code> описывается информация о странице в формате <a href=\"http://schema.org\" rel=\"nofollow\">schema.org</a>. Тег <code>&lt;style amp-boilerplate&gt;</code> и <code>&lt;script async src=&quot;https://cdn.ampproject.org/v0.js&quot;&gt;&lt;/script&gt;</code> также\nобязательны.</p>\n<p>Осталось добавить ваше содержимое и стили. Как создать АМП-страницу по шагам, читайте\nв <a href=\"https://www.ampproject.org/ru/docs/get_started/create/basic_markup\" rel=\"nofollow\">документации</a>.</p>\n<h2 id=\"section-6\">Нестандартные элементы</h2>\n<p>Для оптимизации загрузки в АМП нельзя вставить элемент <code>img</code>. Для этого в АМП есть свой элемент:</p>\n<pre class=\"pre-wrap\"><code class=\"language-html\">&lt;amp-img src=&quot;welcome.jpg&quot; alt=&quot;Welcome&quot; height=&quot;400&quot; width=&quot;800&quot;&gt;&lt;/amp-img&gt;\n</code></pre>\n<p>Задание размеров для изображения обязательно. Поддержка <code>amp-img</code> включена в библиотеку по умолчанию. Для некоторых\nэлементов придется подгружать дополнительную библиотеку.</p>\n<h3 id=\"section-7\">Советы</h3>\n<ol>\n<li>Внимательно изучите <a href=\"https://www.ampproject.org/ru/docs/\" rel=\"nofollow\">документацию</a></li>\n<li>Проверяйте результат через <a href=\"https://validator.ampproject.org/\" rel=\"nofollow\">валидатор</a></li>\n<li>Начинайте по чуть-чуть, не спешите переписывать весь проект</li>\n<li>Подключите <a href=\"https://webmaster.google.com\" rel=\"nofollow\">гугл вебмастер</a> к сайту и следите за ошибками в АМП</li>\n<li>Размечайте микроразметку согласно содержимому страницы, о поддерживаемых видах читайте\nна <a href=\"http://schema.org\" rel=\"nofollow\">schema.org</a></li>\n<li><a href=\"https://chrome.google.com/webstore/detail/amp-validator/nmoffdblmcmgeicmolmhobpoocbbmknc\">Расширение для хрома</a> для\nпроверки валидности документа (спасибо Михаилу <a href=\"https://disqus.com/by/mihdan/\" rel=\"nofollow\">mihdan</a>)</li>\n</ol>\n<p>Задавайте вопросы в комментариях.\nСпасибо.</p>\n",
+    "headings": [
+      {
+        "id": "section-1",
+        "level": 2,
+        "text": "Что это"
+      },
+      {
+        "id": "section-2",
+        "level": 2,
+        "text": "Как ускоряет"
+      },
+      {
+        "id": "section-3",
+        "level": 2,
+        "text": "Теория"
+      },
+      {
+        "id": "section-4",
+        "level": 2,
+        "text": "Ограничения"
+      },
+      {
+        "id": "section-5",
+        "level": 2,
+        "text": "Практика"
+      },
+      {
+        "id": "section-6",
+        "level": 2,
+        "text": "Нестандартные элементы"
+      },
+      {
+        "id": "section-7",
+        "level": 3,
+        "text": "Советы"
+      }
+    ],
+    "date": "2016-11-03",
+    "tags": [
+      "development",
+      "frontend",
+      "amp",
+      "optimization"
+    ],
+    "outdated": true,
+    "file": "2016-11-03-amp.md",
+    "href": "/posts/amp/",
+    "mini": false
+  },
+  {
+    "id": "title",
+    "label": "Длинный заголовок",
+    "title": "Одиннадцатиклассница, или фиксим баги с длинным текстом",
+    "body": "<figure><img src=\"/assets/img/11grade/preview.jpg\" alt=\"Когда не хочется фиксить...\" loading=\"eager\"></figure>\n<p>Эта статья — логическое продолжение\nстатьи «<a href=\"https://habrahabr.ru/company/2gis/blog/246831/\">Одиннадцатиклассница, или тестируем баги вёрстки</a>». В ней\nговорится о тестировании верстки с использованием длинных слов. Я расскажу о способах борьбы с этими багами и\nподелюсь букмарклетом для тестирования вашей верстки.</p>\n<p>Прежде чем продолжить, я хочу, чтобы вы посмотрели эту <a href=\"https://codepen.io/ymatuhin/pen/xrMxJz?editors=1100\">демку</a>. В ней четыре блока, которые на первый взгляд\nкажутся готовыми. Но если проверить на «одиннадцатиклассницу», то станет видно, что первый блок плох. А остальные\nвыглядят куда лучше.</p>\n<figure><img src=\"/assets/img/11grade/example1.jpg\" alt=\"Одиннадцатиклассница, или фиксим баги с длинным текстом — пример блока\" loading=\"eager\"></figure>\n<p>У нас 3 варианта для фикса таких ошибок:</p>\n<ol>\n<li>Установить перенос текста через CSS;</li>\n<li>Обрезать лишний текст и вставить в конце многоточие;</li>\n<li>Разбить длинные слова и вставить мягкий перенос (<code>&amp;shy;</code>);</li>\n</ol>\n<p>Я расскажу о плюсах и минусах этих способов. Но какой вариант выбрать, решать только вам.</p>\n<h2 id=\"section-1\">Установить перенос текста через CSS</h2>\n<pre tabindex=\"0\" aria-label=\"Пример кода с горизонтальной прокруткой\"><code class=\"language-css\">.hyphens {\n    word-wrap: break-word;\n    overflow-wrap: break-word;\n    -webkit-hyphens: auto;\n    -ms-hyphens: auto;\n    -moz-hyphens: auto;\n    hyphens: auto;\n}\n</code></pre>\n<p><strong><code>+</code></strong> нужно только добавить класс для блока<br>\n<strong><code>+</code></strong> универсальный код, который везде работает<br></p>\n<p><strong><code>—</code></strong> в браузерах на движке chromium не ставит символ переноса строки «-»</p>\n<h2 id=\"section-2\">Обрезать лишний текст и вставить в конце многоточие</h2>\n<pre tabindex=\"0\" aria-label=\"Пример кода с горизонтальной прокруткой\"><code class=\"language-css\">.ellipsis {\n    text-overflow: ellipsis;\n    white-space: nowrap;\n    overflow: hidden;\n}\n</code></pre>\n<p><strong><code>+</code></strong> нужно только добавить класс для блока<br>\n<strong><code>+</code></strong> универсальный код, который везде работает<br>\n<strong><code>+</code></strong> красиво выглядит<br></p>\n<p><strong><code>—</code></strong> не подойдет для блока с большим текстом</p>\n<h2 id=\"section-3\">Разбить длинные слова и вставить мягкий перенос</h2>\n<pre class=\"pre-wrap\"><code class=\"language-html\">Один&amp;shy;над&amp;shy;ца&amp;shy;ти&amp;shy;класс&amp;shy;ни&amp;shy;ца\n</code></pre>\n<p><strong><code>+</code></strong> везде работает<br>\n<strong><code>+</code></strong> красиво выглядит (вместе с переносами)<br></p>\n<p><strong><code>—</code></strong> нужно либо вставлять переносы руками, либо автоматизировать</p>\n<h3 id=\"section-4\">Дополнения</h3>\n<p>Способ с переносом подойдет для больших блоков текста. С многоточием — для кнопок фиксированной высоты. А вставлять\nмягкий перенос нужно либо автоматизированно, либо в экстренном случае, когда поехала верстка из-за длинного слова (хотя\nтоже так себе вариант).</p>\n<p>При использовании способа с переносом блок может увеличиться в размерах по вертикали. Вы можете ограничить его через\n<code>max-height</code> и добавить скролл (<code>overflow: auto</code>).</p>\n<h3 id=\"section-5\">Букмарклет</h3>\n<p>Перетащите ссылку из <a href=\"https://codepen.io/ymatuhin/pen/xrMxJz?editors=1100\">демо-страницы</a> себе в панель закладок. Теперь при нажатии на неё текст на сайте заменится\nна текст с длинными словами и вы протестируете верстку.</p>\n<p>Исходный код букмарклета:</p>\n<pre class=\"pre-wrap\"><code class=\"language-html\">&lt;a href=&quot;javascript:(function () {var a, w = document.createNodeIterator(document, NodeFilter.SHOW_TEXT); while (a = w.nextNode()) { if (a.textContent.trim().length &amp;&amp; a.parentNode.tagName != 'STYLE' &amp;&amp; a.parentNode.tagName !== 'TITLE' &amp;&amp; a.parentNode.tagName !== 'SCRIPT') a.textContent = 'Одиннадцатиклассница пошла посмотреть на достопримечательность, а Константин Константинопольский рассказал о клиентоориентированности.' }})()&quot;&gt;11классница&lt;/a&gt;\n</code></pre>\n",
+    "headings": [
+      {
+        "id": "section-1",
+        "level": 2,
+        "text": "Установить перенос текста через CSS"
+      },
+      {
+        "id": "section-2",
+        "level": 2,
+        "text": "Обрезать лишний текст и вставить в конце многоточие"
+      },
+      {
+        "id": "section-3",
+        "level": 2,
+        "text": "Разбить длинные слова и вставить мягкий перенос"
+      },
+      {
+        "id": "section-4",
+        "level": 3,
+        "text": "Дополнения"
+      },
+      {
+        "id": "section-5",
+        "level": 3,
+        "text": "Букмарклет"
+      }
+    ],
+    "date": "2015-10-16",
+    "tags": [
+      "development",
+      "frontend",
+      "css",
+      "bugs"
+    ],
+    "outdated": false,
+    "file": "2015-10-16-11grade.md",
+    "href": "/posts/11grade/",
+    "mini": false
+  },
+  {
+    "id": "personal",
+    "label": "Личная запись: привычки",
+    "title": "Эксперимент по формированию полезных привычек за 21 день",
+    "body": "<p>Прочитав вчера вечером статью на лайфхакере про привычки, я всерьез задумался о том, что есть много вещей, которые вроде\nбы было бы неплохо делать, но не делаются ну никак. Также вспомнил про то, что для того, чтобы привычка выработалась,\nнужно следовать ей в течение <b>21 дня</b>. Так и было решено составить список привычек, которыми нужно будет овладеть,\nи следить за результатами.</p>\n<p>Я составил <em>список привычек</em>, которые буду выполнять. Во всех руководствах по привычкам, которые мне попадались,\nсоветуют одновременно внедрять <em>не более трех привычек</em>. Но такой подход показался мне слишком долгим, поэтому у меня их\nбудет немного больше.\nДля удобства я разбил эти привычки по времени.</p>\n<h2 id=\"section-1\">Список полезных привычек</h2>\n<p><strong>Утренние привычки:</strong></p>\n<ul>\n<li>проснуться рано (в 7), сразу встать с кровати (никаких еще 5 минуточек)</li>\n<li>выпить стакан чистой воды</li>\n<li>сделать зарядку (около 10 минут)</li>\n<li>пробежка (во время неё я буду слушать аудиокурсы по английскому, и во время ходьбы в течение дня на улице)</li>\n<li>душ</li>\n<li>повторить 5 слов, выученных вчера</li>\n<li>составить план на день/неделю</li>\n</ul>\n<p><strong>Дневные привычки:</strong></p>\n<ul>\n<li>30 минут на тренировку дома (планирую пройти курс 100 отжиманий) + вести журнал тренировок</li>\n<li>30 минут на чтение книг</li>\n<li>30 минут на творчество (рисовать, писать и т.д.)</li>\n<li>30 минут на собственные проекты</li>\n<li>15 минут на портфолио работ</li>\n</ul>\n<p><strong>Вечерние привычки:</strong></p>\n<ul>\n<li>медитация</li>\n<li>чистить зубы перед сном</li>\n<li>горячий душ</li>\n<li>стакан горячего молока с медом и мускатным орехом</li>\n<li>проветрить комнату перед сном</li>\n<li>ложиться спать в одно время</li>\n</ul>\n<p><strong>В течение дня:</strong></p>\n<ul>\n<li>учить 5 иностранных слов в день</li>\n<li>одна партия в шахматы с записью ходов</li>\n</ul>\n<p><strong>На пятницу:</strong></p>\n<ul>\n<li>сходить в коворкинг на встречу по английскому языку, если я не ошибаюсь, то там каждую неделю так</li>\n</ul>\n<p>В любом случае в течение 21 дня я буду стараться выполнять все из задуманного, а после этого мне уже будет виднее, от\nчего можно будет отказаться, а что добавить :-)</p>\n",
+    "headings": [
+      {
+        "id": "section-1",
+        "level": 2,
+        "text": "Список полезных привычек"
+      }
+    ],
+    "date": "2015-02-08",
+    "tags": [
+      "non-development",
+      "self-improvement",
+      "habits",
+      "experiments"
+    ],
+    "outdated": true,
+    "file": "2015-02-08-experiment_good_habits_21_days.md",
+    "href": "/posts/experiment_good_habits_21_days/",
+    "mini": false
+  },
+  {
+    "id": "links",
+    "label": "Подборка ссылок",
+    "title": "Руководства по GIT на русском языке",
+    "body": "<figure><img src=\"/assets/img/git/git_guide.png\" alt=\"Руководства по GIT на русском языке\" loading=\"eager\"></figure>\n<p>Руководств по Git на английском языке великое множество, но на русском их на порядок меньше. Я, конечно, согласен с тем,\nчто нужно учить английский и читать в оригинале, но у меня с этим есть небольшие проблемы. И если есть возможность найти\nэту же информацию на русском языке, то для меня выбор очевиден.</p>\n<p>Я выбрал три хороших руководства для изучающих Git на русском языке, которыми хочу поделиться с вами:</p>\n<ol>\n<li><a href=\"http://rogerdudler.github.io/git-guide/index.ru.html\">Git the simple guide</a> — простое руководство по\nработе с git. <br> Но для кого-то этого материала может не хватить, поскольку там описано все очень кратко и только\nосновные моменты.</li>\n<li><a href=\"https://git-scm.com/book/ru/v1\">Pro Git</a> — исчерпывающая книга по Git, которую можно купить на Амазоне\nили читать онлайн / скачать бесплатно.</li>\n<li><a href=\"https://githowto.com/ru\">Git How To</a> — это интерактивный тур, который познакомит вас с основами Git. Тур\nсоздан с пониманием того, что лучший способ научиться чему-нибудь — сделать это своими руками.</li>\n</ol>\n<p>Очень понравились ресурсы <em>Git the simple guide</em> и <em>Git How To</em>. У меня уже был опыт работы с Git, но только через GUI.\nПоэтому первый ресурс мне очень подошел.</p>\n<p>Кстати, если вас не привлекает работа через терминал, то в\nконце <a href=\"http://rogerdudler.github.io/git-guide/index.ru.html\"><em>Git the simple guide</em></a> есть полезные ссылки с\nпрограммами для работы с Git через графические интерфейсы (GUI) и несколько руководств.</p>\n",
+    "headings": [],
+    "date": "2015-05-01",
+    "tags": [
+      "development",
+      "tools",
+      "git"
+    ],
+    "outdated": true,
+    "file": "2015-05-01-git_guidelines_in_russian.md",
+    "href": "/posts/git_guidelines_in_russian/",
+    "mini": false
+  },
+  {
+    "id": "mini-link",
+    "label": "Мини: находка со ссылкой",
+    "title": "",
+    "body": "<p>Вернулся к своей <a href=\"https://ymatuhin.ru/posts/git_guidelines_in_russian/\">подборке руководств по Git</a>. Оставлю здесь, чтобы в следующий раз не искать по закладкам.</p>\n",
+    "headings": [],
+    "date": "2026-10-12",
+    "tags": [
+      "git"
+    ],
+    "outdated": false,
+    "mini": true
+  },
+  {
+    "id": "mini-personal",
+    "label": "Мини: личная запись",
+    "title": "",
+    "body": "<p>Сегодня гуляли с сыном без плана. Полчаса смотрели, как экскаватор копает яму.</p>\n<p>Кажется, иногда лучший план на вечер — никуда не торопиться.</p>\n",
+    "headings": [],
+    "date": "2026-10-12",
+    "tags": [],
+    "outdated": false,
+    "mini": true
+  },
+  {
+    "id": "mini-code",
+    "label": "Мини: короткий код",
+    "title": "",
+    "body": "<p>Оставлю себе команду для поиска незакрытых TODO:</p>\n<pre><code class=\"language-sh\">rg 'TODO' src\n</code></pre>\n<p>Удобно перед тем, как решить, что работа уже закончена.</p>\n",
+    "headings": [],
+    "date": "2026-10-12",
+    "tags": [
+      "development"
+    ],
+    "outdated": false,
+    "mini": true
+  }
+]

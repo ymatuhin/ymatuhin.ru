@@ -1,0 +1,51 @@
+{
+  "verifiedOn": "2026-10-12",
+  "sourceCommit": "e5f8013a2094f677f21357e54bd50ee1145c000c",
+  "commitDate": "2026-06-15T21:10:01+03:00",
+  "subject": "add new post",
+  "buildCommand": "TZ=UTC npm run build",
+  "buildResult": "Eleventy 3.1.2: copied 1281, wrote 317 files; exit 0",
+  "dependencies": "Existing local node_modules were used; no dependencies installed or changed.",
+  "comparison": "Compared production build with the three saved published HTML responses from the audit. Only JSON-LD dateModified is ignored in normalized comparison; the old modified shortcode derives it from input-file mtime.",
+  "checks": [
+    {
+      "snapshot": "home.html",
+      "builtPath": "index.html",
+      "byteEqual": true,
+      "equalExceptDateModified": true,
+      "snapshotSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "buildSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "snapshotDateModified": [],
+      "buildDateModified": []
+    },
+    {
+      "snapshot": "short.html",
+      "builtPath": "posts/claude-ai-easier-to-sign-up/index.html",
+      "byteEqual": false,
+      "equalExceptDateModified": true,
+      "snapshotSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "buildSha256": "362b873b82f5764e99d47f761399840bc7e7b8cdb34029c004d8940698472357",
+      "snapshotDateModified": [
+        "2026-06-15T18:10:27.452Z"
+      ],
+      "buildDateModified": [
+        "2026-06-15T18:10:01.000Z"
+      ]
+    },
+    {
+      "snapshot": "long.html",
+      "builtPath": "posts/amp/index.html",
+      "byteEqual": false,
+      "equalExceptDateModified": true,
+      "snapshotSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "buildSha256": "ae5bd727753fd4e83d62e082577adc4185e06ed5997870360a8286cd22ba632d",
+      "snapshotDateModified": [
+        "2026-06-15T18:10:27.452Z"
+      ],
+      "buildDateModified": [
+        "2026-06-15T18:10:01.000Z"
+      ]
+    }
+  ],
+  "equivalentLaterSource": "a66e0e981ea5923ede8abb77e695aea6a15a34d6 differs from sourceCommit only by adding pnpm-workspace.yaml. This verification identifies matching source code, not the deployment system commit identifier."
+}

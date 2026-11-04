@@ -16,6 +16,7 @@ redirects:
   - /front-end/blog/lifehack-phone-number/
   - /blog/lifehack-phone-number/
   - /front-end/lifehack-phone-number/
+icon: phone
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -14,13 +14,16 @@ import {
 } from './config/collections.js';
 import {
   addExternalLinkSecurityAttrs,
+  addExternalLinkArrows,
   applyTypography,
   minifyHtmlAndInlineCss,
 } from './config/transforms.js';
 import { buildRelatedPosts } from './config/relatedPosts.js';
+import { lucideIcon } from './config/lucide-icon.js';
 import { toTagLabel, toTagSlug } from './config/tag-utils.js';
 import { blockAnchorsPlugin } from './config/markdown-block-anchors.js';
 import siteData from './config/site.js';
+import { readingHeadings, readingContent, readingResources, adjacentPosts, pluralRu } from './config/reading.js';
 
 export default function (eleventyConfig) {
   // Preprocessors
@@ -47,6 +50,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('tagSlug', toTagSlug);
   eleventyConfig.addFilter('tagLabel', toTagLabel);
   eleventyConfig.addFilter('relatedPosts', buildRelatedPosts);
+  eleventyConfig.addFilter('readingHeadings', readingHeadings);
+  eleventyConfig.addFilter('readingContent', readingContent);
+  eleventyConfig.addFilter('readingResources', readingResources);
+  eleventyConfig.addFilter('adjacentPosts', adjacentPosts);
+  eleventyConfig.addFilter('pluralRu', pluralRu);
+  eleventyConfig.addFilter('lucideIcon', lucideIcon);
   eleventyConfig.addAsyncFilter('ogImage', ogImageFilter);
   eleventyConfig.addFilter('json', (value) => JSON.stringify(value));
   // Markdown из фронтматтера (upd и т.п.); без env.layout якоря блоков не ставятся
@@ -88,6 +97,7 @@ export default function (eleventyConfig) {
   // Transforms
   eleventyConfig.addTransform('apply-typography', applyTypography);
   eleventyConfig.addTransform('add-external-link-security-attrs', addExternalLinkSecurityAttrs);
+  eleventyConfig.addTransform('add-external-link-arrows', addExternalLinkArrows);
   eleventyConfig.addTransform('minify-html-and-inline-css', minifyHtmlAndInlineCss);
 
   return {

@@ -1,0 +1,376 @@
+{
+  "tags": [
+    {
+      "url": "/tag/development/",
+      "count": 74
+    },
+    {
+      "url": "/tag/archive/",
+      "count": 62
+    },
+    {
+      "url": "/tag/frontend/",
+      "count": 51
+    },
+    {
+      "url": "/tag/tools/",
+      "count": 27
+    },
+    {
+      "url": "/tag/css/",
+      "count": 21
+    },
+    {
+      "url": "/tag/non-development/",
+      "count": 19
+    },
+    {
+      "url": "/tag/javascript/",
+      "count": 15
+    },
+    {
+      "url": "/tag/self-improvement/",
+      "count": 9
+    },
+    {
+      "url": "/tag/editors/",
+      "count": 8
+    },
+    {
+      "url": "/tag/macos/",
+      "count": 7
+    },
+    {
+      "url": "/tag/lifehacks/",
+      "count": 6
+    },
+    {
+      "url": "/tag/reviews/",
+      "count": 6
+    },
+    {
+      "url": "/tag/browsers/",
+      "count": 5
+    },
+    {
+      "url": "/tag/digest/",
+      "count": 5
+    },
+    {
+      "url": "/tag/habits/",
+      "count": 5
+    },
+    {
+      "url": "/tag/atom/",
+      "count": 5
+    },
+    {
+      "url": "/tag/plugins/",
+      "count": 4
+    },
+    {
+      "url": "/tag/interviews/",
+      "count": 4
+    },
+    {
+      "url": "/tag/fonts/",
+      "count": 4
+    },
+    {
+      "url": "/tag/experiments/",
+      "count": 4
+    },
+    {
+      "url": "/tag/optimization/",
+      "count": 3
+    },
+    {
+      "url": "/tag/extensions/",
+      "count": 3
+    },
+    {
+      "url": "/tag/tips/",
+      "count": 3
+    },
+    {
+      "url": "/tag/git/",
+      "count": 3
+    },
+    {
+      "url": "/tag/architecture/",
+      "count": 2
+    },
+    {
+      "url": "/tag/conferences/",
+      "count": 2
+    },
+    {
+      "url": "/tag/education/",
+      "count": 2
+    },
+    {
+      "url": "/tag/debugging/",
+      "count": 2
+    },
+    {
+      "url": "/tag/performance/",
+      "count": 2
+    },
+    {
+      "url": "/tag/code-style/",
+      "count": 2
+    },
+    {
+      "url": "/tag/typography/",
+      "count": 2
+    },
+    {
+      "url": "/tag/ios/",
+      "count": 2
+    },
+    {
+      "url": "/tag/jekyll/",
+      "count": 2
+    },
+    {
+      "url": "/tag/jquery/",
+      "count": 2
+    },
+    {
+      "url": "/tag/retina/",
+      "count": 2
+    },
+    {
+      "url": "/tag/yota/",
+      "count": 2
+    }
+  ],
+  "cases": [
+    {
+      "url": "/tag/javascript/",
+      "width": 320,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 320,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 390,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 390,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 768,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 768,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1100,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1100,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1440,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/javascript/",
+      "width": 1440,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 320,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 320,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 390,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 390,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 768,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 768,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 1100,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 1100,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 1440,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/archive/",
+      "width": 1440,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 320,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 320,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 390,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 390,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 768,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 768,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 1100,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 1100,
+      "scale": 2,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 1440,
+      "scale": 1,
+      "passed": true
+    },
+    {
+      "url": "/tag/yota/",
+      "width": 1440,
+      "scale": 2,
+      "passed": true
+    }
+  ],
+  "flows": [
+    "keyboard skip → card → article → Back restores focus and scroll",
+    "switch topic → all posts",
+    "mobile topics and article navigation without JavaScript"
+  ],
+  "errors": [],
+  "changedPages": [
+    "posts/index.html",
+    "tag/architecture/index.html",
+    "tag/archive/index.html",
+    "tag/atom/index.html",
+    "tag/browsers/index.html",
+    "tag/code-style/index.html",
+    "tag/conferences/index.html",
+    "tag/css/index.html",
+    "tag/debugging/index.html",
+    "tag/development/index.html",
+    "tag/digest/index.html",
+    "tag/editors/index.html",
+    "tag/education/index.html",
+    "tag/experiments/index.html",
+    "tag/extensions/index.html",
+    "tag/fonts/index.html",
+    "tag/frontend/index.html",
+    "tag/git/index.html",
+    "tag/habits/index.html",
+    "tag/interviews/index.html",
+    "tag/ios/index.html",
+    "tag/javascript/index.html",
+    "tag/jekyll/index.html",
+    "tag/jquery/index.html",
+    "tag/lifehacks/index.html",
+    "tag/macos/index.html",
+    "tag/non-development/index.html",
+    "tag/optimization/index.html",
+    "tag/performance/index.html",
+    "tag/plugins/index.html",
+    "tag/retina/index.html",
+    "tag/reviews/index.html",
+    "tag/self-improvement/index.html",
+    "tag/tips/index.html",
+    "tag/tools/index.html",
+    "tag/typography/index.html",
+    "tag/yota/index.html"
+  ],
+  "ok": true
+}

@@ -15,6 +15,7 @@ image:
   alt: 'Расширение для Google Chrome — Flickr Tab'
 redirects:
   - /blog/extension_for_google_chrome_flickr_tab/
+icon: image
 ---
 
 Вот такой милый пес появился у меня при открытии новой вкладки в Google Chrome. И про это я хочу сегодня рассказать вам.

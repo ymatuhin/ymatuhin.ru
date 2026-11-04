@@ -1,0 +1,118 @@
+/* Disposable stage-06 study: three card layouts with a shared topic rail.
+   Keep the accepted note typography and palette. No production styles. */
+.tool-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem; }
+.tool-list select { flex: 0 1 auto; max-inline-size: min(17rem, calc(100vw - 8rem)); }
+.tool-discussion { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .75rem; margin-block-start: .35rem; }
+.tool-discussion select { max-inline-size: min(17rem, calc(100vw - 2rem)); }
+.list-side h2 { margin: 0; color: var(--ink); font-size: 1rem; line-height: 1.5; }
+.list-topics { display: flex; flex-direction: column; gap: .25rem; margin-block: 1rem 0; padding: 0; list-style: none; }
+.list-topics a { display: flex; align-items: baseline; gap: 1rem; padding-block: .35rem; text-decoration: none; color: var(--muted); }
+.list-topics a span:last-child { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
+.list-topics a[aria-current] { color: var(--accent); font-weight: 700; }
+.list-topics-inline { margin-block-end: 2rem; font-size: .875rem; color: var(--muted); }
+.list-topics-inline summary { cursor: pointer; padding-block: .5rem; }
+.list-topics-inline summary:active { color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  .list-topics a:hover, .list-topics-inline summary:hover { color: var(--accent); }
+}
+@container (inline-size >= 84rem) {
+  .list-topics-inline { display: none; }
+}
+.entry-body { display: flex; flex-direction: column; gap: .875rem; }
+.entry-date { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; line-height: 1.5; color: var(--muted); }
+.source-mark { flex: none; inline-size: .5rem; block-size: .5rem; border-radius: 50%; }
+.source-mark[data-source="telegram"] { background: oklch(66% .13 229); }
+.source-mark[data-source="x"] { background: oklch(0% 0 none); }
+.source-mark[data-source="site"] { border: 1.5px solid var(--accent); background: transparent; }
+.source-mark[data-source="article"] { background: var(--accent); }
+.post-summary { margin: 0; font-size: var(--text-body); line-height: var(--leading); }
+.post-list:has(.post-card) { row-gap: 1rem; }
+.post-card, .post-card + .post-card {
+  position: relative;
+  padding: clamp(1rem, .75rem + 1vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: oklch(100% 0 none);
+}
+.card-link::after { content: ""; position: absolute; inset: 0; }
+.card-link:focus-visible { outline: 2px solid transparent; }
+.post-card:has(.card-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 4px; }
+.post-card:has(.card-link:active) { background: var(--accent-soft); }
+/* Inner links sit above the title link's card-wide click area. */
+.post-card :is(button, a:not(.card-link)) { position: relative; z-index: 1; }
+/* Enlarge isolated links without changing their visible position. Wrapped rows
+   have 24px gaps so the 44px targets don't overlap. */
+.post-card :is(.card-action, .topics a)::before {
+  content: "";
+  position: absolute;
+  inset-inline: -.375rem;
+  inset-block: min(0px, calc((100% - 2.75rem) / 2));
+}
+.post-card .prose a { padding-block: .125rem; }
+.post-card .topics { gap: 1.5rem .875rem; }
+.topics a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 1.5rem;
+  max-inline-size: 100%;
+  padding-block: .125rem;
+  padding-inline: .625rem;
+  border-radius: .375rem;
+  background: color-mix(in oklch, var(--ink) 5%, var(--paper));
+  color: var(--muted);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.topics a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.topics a:active { color: var(--accent); background: var(--accent-soft); }
+.post-card article, .post-card.is-mini article { gap: 1.5rem; max-inline-size: none; }
+.post-card .reactions-feed { margin-block: 0; }
+.post-card .prose { --paragraph-gap: .75rem; line-height: 1.6; }
+.post-card .post-summary { line-height: 1.6; }
+.post-card .entry-body { gap: .75rem; }
+.post-card h2 { font-size: clamp(1.125rem, 1rem + .35vw, 1.375rem); }
+.post-card .metadata:empty { display: none; }
+.post-card .card-content { display: flex; flex-wrap: wrap; align-items: start; gap: 1.25rem; }
+.post-card .entry-body { flex: 999 1 0; min-inline-size: min(100%, 16rem); }
+.post-card .card-image { flex: 1 1 7rem; inline-size: 7rem; max-inline-size: 100%; block-size: auto; max-block-size: 10rem; object-fit: contain; border-radius: .5rem; }
+.card-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+.card-actions { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; gap: 1.5rem 1.25rem; margin-inline-start: auto; }
+.external-arrow { display: inline-block; inline-size: 1em; block-size: 1em; vertical-align: -.125em; }
+.discussion-icon { display: inline-block; inline-size: 1.125em; block-size: 1.125em; vertical-align: -.2em; }
+.card-action {
+  display: inline;
+  max-inline-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: .875rem;
+  line-height: 1.5;
+  text-align: start;
+  text-decoration: none;
+  text-decoration-thickness: from-font;
+  text-underline-offset: .19em;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.card-action:active { background: var(--accent-soft); }
+.card-action-text { text-decoration: underline; text-decoration-thickness: from-font; text-underline-offset: .19em; }
+.action-label { font-size: .875rem; line-height: 1.5; color: var(--muted); }
+[data-discussion="group"] .card-actions { gap: 1.5rem .875rem; }
+[data-discussion="split"] a.card-action { font-weight: 600; }
+[data-discussion="split"] [data-external-demo] { color: var(--muted); }
+.card-demo-note { color: var(--muted); font-size: .8125rem; line-height: 1.5; }
+[data-list="grid"] .post-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); column-gap: 1rem; align-items: start; }
+[data-list="grid"] .post-item { grid-column: auto; }
+[data-list="grid"] .post-card h2 { font-size: 1.125rem; }
+@media (hover: hover) and (pointer: fine) {
+  .topics a:hover { color: var(--accent); background: color-mix(in oklch, var(--accent) 9%, var(--paper)); text-decoration: none; }
+  .post-card:not(.is-mini):hover { background: color-mix(in oklch, var(--accent) 1.5%, oklch(100% 0 none)); border-color: color-mix(in oklch, var(--accent) 14%, var(--paper)); }
+  .post-card .card-link:hover { color: var(--ink); text-decoration: none; }
+  .post-card.is-outdated .card-link:hover { color: var(--muted); }
+  .card-action:hover { color: var(--accent-hover); }
+}

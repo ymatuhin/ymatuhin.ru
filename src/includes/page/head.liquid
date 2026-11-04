@@ -1,11 +1,14 @@
 <head>
   {% assign brandName = siteName | default: site.social.name %}
-  {% if page.url == "/" or title == blank or title == brandName %}
-    {% assign seoTitle = title | default: site.title %}
+  {% comment %} A mini note has no title; its description names the browser tab. {% endcomment %}
+  {% assign pageTitle = title %}
+  {% if mini %}{% assign pageTitle = description %}{% endif %}
+  {% if page.url == "/" or pageTitle == blank or pageTitle == brandName %}
+    {% assign seoTitle = pageTitle | default: site.title %}
     {% assign docTitle = seoTitle %}
   {% else %}
-    {% assign seoTitle = title %}
-    {% assign docTitle = title | append: " — " | append: brandName %}
+    {% assign seoTitle = pageTitle %}
+    {% assign docTitle = pageTitle | append: " — " | append: brandName %}
   {% endif %}
   {% assign seoDescription = description | default: site.description | strip_newlines | strip %}
   {% assign canonicalUrl = site.url | append: page.url %}
@@ -25,8 +28,8 @@
   <meta name="description" content="{{ seoDescription | escape }}">
   <meta name="author" content="{{ authorName | default: site.social.name | escape }}">
   <meta name="robots" content="{{ robots | default: 'index,follow' }}">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0F1219">
+  <meta name="color-scheme" content="{% if readingLayout %}light{% else %}dark{% endif %}">
+  <meta name="theme-color" content="{% if readingLayout %}#fcfbf9{% else %}#0F1219{% endif %}">
   <link rel="canonical" href="{{ canonicalUrl }}">
   {%- if page.url == '/' or page.url == '/en/' %}
   <link rel="alternate" hreflang="ru" href="{{ site.url }}/">
@@ -64,15 +67,24 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
 
-  <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  {% unless readingLayout %}
+    <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  {% endunless %}
 
   <style>
-    {% include "styles/fonts.css" %}
-    {% include "styles/base.css" %}
-    {% if content contains "language-" %}
-      {% include "styles/prism.css" %}
+    {% if readingLayout %}
+      {% include "styles/reading.css" %}
+      {% include "styles/widgets.css" %}
+    {% else %}
+      {% include "styles/fonts.css" %}
+      {% include "styles/base.css" %}
+      {% if content contains "language-" %}
+        {% include "styles/prism.css" %}
+      {% endif %}
     {% endif %}
     {% getBundle "css" %}
+    {% include "styles/external-links.css" %}
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
   </style>
 
   {% include "page/schema-general.liquid" %}

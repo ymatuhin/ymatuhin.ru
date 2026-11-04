@@ -3,10 +3,9 @@ import { toLegacyTagSlug, toTagLabel, toTagSlug, toUniqueTagSlug } from './tag-u
 const postsGlob = 'src/posts/*.{md,html}';
 const postTypeTags = new Set(['blog', 'frontend', 'tools', 'books']);
 const archiveTag = 'archive';
-// Пагинации больше нет: старые /pageN/ (Jekyll) и /posts/N/ ведут на общий список
+// Старые /pageN/ (Jekyll) ведут на общий список заметок.
 const staticLegacyRedirects = [
   ...Array.from({ length: 8 }, (_, i) => ({ from: `/page${i + 2}/`, to: '/posts/' })),
-  ...Array.from({ length: 7 }, (_, i) => ({ from: `/posts/${i + 2}/`, to: '/posts/' })),
 ];
 const extractPostTags = (item) => {
   if (!item?.data?.tags) return [];
@@ -78,7 +77,7 @@ export function buildTagPagesCollection(collectionApi) {
     const tagPosts = posts.filter((post) =>
       extractPostTags(post).some((postTag) => toTagSlug(postTag) === key),
     );
-    pages.push({ name, slug, legacySlug, count, key, posts: tagPosts });
+    pages.push({ name, slug, legacySlug, count, key, posts: tagPosts, isArchived: tagPosts.every(hasArchiveTag) });
   }
 
   return pages.sort((a, b) => {

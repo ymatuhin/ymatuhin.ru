@@ -15,6 +15,7 @@ image:
   alt: Http-server статики в терминале
 redirects:
   - /front-end/list_http_static_servers/
+icon: hard-drive
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: CSS. Выравнивание блочного элемента по правому краю.
+title: CSS. Выравнивание блочного элемента по правому краю
 description: >-
   Разбираю способ выравнивания блочных элементов по правому краю и по центру с помощью CSS.
   Подход подходит для типовых макетов и избавляет от лишних оберток и хака с float.
@@ -13,6 +13,7 @@ image:
   alt: Горизонтальное выравнивание в CSS
 redirects:
   - /front-end/margin-align-right/
+icon: text-align-end
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

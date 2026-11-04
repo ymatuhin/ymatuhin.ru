@@ -1,0 +1,2150 @@
+{
+  "date": "2026-10-13T11:08:32.219Z",
+  "cases": [
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 320,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 390,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 768,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 1100,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 1440,
+      "scale": 1,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 320,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 390,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 768,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 1100,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    },
+    {
+      "slug": "claude-ai-easier-to-sign-up",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 508,
+      "code": []
+    },
+    {
+      "slug": "amp",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 5378,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "11grade",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2755,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "experiment_good_habits_21_days",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1803,
+      "code": []
+    },
+    {
+      "slug": "git_guidelines_in_russian",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1224,
+      "code": []
+    },
+    {
+      "slug": "git-default-editor",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1499,
+      "code": [
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        },
+        {
+          "wide": false,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "session-storage-use-cases",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 1421,
+      "code": [
+        {
+          "wide": true,
+          "scroll": "auto",
+          "tab": 0,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "slug": "smartjs_started_a_course_on_architecture",
+      "width": 1440,
+      "scale": 2,
+      "overflow": false,
+      "images": [],
+      "text": 2008,
+      "code": []
+    }
+  ],
+  "flows": [
+    "keyboard skip → note",
+    "keyboard TOC → section; TOC available after resize",
+    "top returns focus and scroll",
+    "clipboard: real copy and denial",
+    "list → note → browser Back preserves position and focus",
+    "existing #b5 deep link",
+    "both blocked widgets: fallback and article remain available",
+    "JavaScript disabled: text, native TOC and fallback"
+  ],
+  "errors": [],
+  "links": [
+    "/",
+    "/posts/",
+    "/tag/",
+    "/projects/",
+    "/about/",
+    "/tag/non-development/",
+    "/tag/development/",
+    "/posts/session-storage-use-cases/",
+    "/posts/pingometr-swiftbar/",
+    "/posts/contenteditable-placeholder/",
+    "/tag/frontend/",
+    "/tag/optimization/",
+    "/posts/html5-link-prefetch/",
+    "/posts/prepare_graphics_for_retina_displays/",
+    "/tag/css/",
+    "/posts/text-decoration-skip/",
+    "/posts/detect-page-lang-in-css/",
+    "/tag/self-improvement/",
+    "/tag/habits/",
+    "/tag/experiments/",
+    "/posts/good_habits_end/",
+    "/posts/good_habits_day_4/",
+    "/posts/good_habits_day_1/",
+    "/tag/tools/",
+    "/tag/git/",
+    "/posts/git-default-editor/",
+    "/posts/auto_generate_gitignore/",
+    "/posts/migrate-to-vs-studio-code/",
+    "/tag/editors/",
+    "/posts/fira-code-font/",
+    "/posts/atom_packages_2/",
+    "/posts/claude-ai-easier-to-sign-up/",
+    "/posts/how-to-name-variables/",
+    "/tag/javascript/",
+    "/tag/architecture/",
+    "/tag/education/",
+    "/posts/partisan-refactoring/",
+    "/posts/smooth-native-scroll/"
+  ],
+  "baseline": {
+    "index.html": true,
+    "posts/index.html": true,
+    "about/index.html": true,
+    "projects/index.html": true,
+    "tag/index.html": true
+  },
+  "limitations": [
+    "Chromium only; no physical devices or screen reader",
+    "200% root font size; OS/browser full zoom not simulated",
+    "External widgets blocked in matrix; live probe reported separately"
+  ],
+  "browser": "151.0.7922.34",
+  "ok": true
+}

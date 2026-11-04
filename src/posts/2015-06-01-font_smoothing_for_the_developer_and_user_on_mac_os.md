@@ -15,6 +15,7 @@ image:
   alt: Сглаживание шрифтов CSS
 redirects:
   - /front-end/font_smoothing_for_the_developer_and_user_on_mac_os/
+icon: a-large-small
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

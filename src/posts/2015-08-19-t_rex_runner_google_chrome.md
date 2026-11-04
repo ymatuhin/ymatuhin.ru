@@ -15,6 +15,7 @@ image:
 has_youtube: true
 redirects:
   - /blog/t_rex_runner_google_chrome/
+icon: gamepad-2
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

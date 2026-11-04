@@ -1,0 +1,15 @@
+{
+  "atLimit": {
+    "total": 10,
+    "disabled": true,
+    "hints": [
+      "10 из 10 реакций",
+      "10 из 10 реакций"
+    ]
+  },
+  "extraBlocked": true,
+  "placementPreserved": true,
+  "otherNoteFresh": true,
+  "returnPreserved": true,
+  "ok": true
+}

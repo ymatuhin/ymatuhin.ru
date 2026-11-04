@@ -17,6 +17,7 @@ image:
 redirects:
   - /front-end/media_quires_breakpoins/
   - /posts/media_quires_breakpoins/
+icon: monitor-smartphone
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

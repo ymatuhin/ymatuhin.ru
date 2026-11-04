@@ -1,0 +1,11 @@
+<section class="related sidebar-widget {{ placement }}" aria-label="Почитать ещё">
+  <h2>Почитать ещё</h2>
+  <ul>
+    {% for post in relatedPosts limit: 3 %}
+      <li{% if post.data.tags contains 'archive' %} class="is-outdated"{% endif %}>
+        <a href="{{ post.url }}">{{ post.data.icon | lucideIcon }}{{ post.data.title | default: post.data.description | default: 'Заметка' }}</a>
+        <small>{{ post.date | dateRu: true }}{% if post.data.tags contains 'archive' %} — Устарело{% endif %}</small>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

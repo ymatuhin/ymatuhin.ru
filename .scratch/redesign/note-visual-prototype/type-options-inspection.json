@@ -1,0 +1,6774 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.2999999999999998,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.2999999999999998,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 18,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 20,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 18.4
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 320,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.1400007141071875,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2499987514046695,
+        "margin": 56
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.250005552100915,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.1400007141071875,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.25000124980628,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 56
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.2500045431416733,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2999975028093393,
+        "margin": 32
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.300002220840366,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.3000034994575842,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.3000018172566694,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.35000124859533,
+        "margin": 48
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.3500044416807322,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.350000749883768,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3500020794343937,
+        "margin": 48
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.3500036345133386,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.400001110420183,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.400002999535072,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3999999999999997,
+        "margin": 64
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.400005451770008,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2499987514046695,
+        "margin": 56
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.250005552100915,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.1400007141071875,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.25000124980628,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 56
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.2500045431416733,
+        "margin": 56
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2999975028093393,
+        "margin": 32
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.300002220840366,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.3000034994575842,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.3000018172566694,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.35000124859533,
+        "margin": 48
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.3500044416807322,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.350000749883768,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3500020794343937,
+        "margin": 48
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.3500036345133386,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 18.0112,
+        "leading": 1.400001110420183,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 20.0031,
+        "leading": 1.400002999535072,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3999999999999997,
+        "margin": 64
+      },
+      "h3": {
+        "size": 22.0112,
+        "leading": 1.400005451770008,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2499987514046695,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.1400007141071875,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.25,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 56
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.2999975028093393,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.35000124859533,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3500020794343937,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 20.0225,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 22,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 24.045,
+        "leading": 1.3999999999999997,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.1400007141071875,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.249997920565606,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.2500017852679688,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 24.045,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 28.007,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 32.09,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 18.4029
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 390,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 16.0025,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.1400005016051364,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2000000000000002,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "short",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.1400005016051364,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2000000000000002,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "long",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.1400005016051364,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 68.8
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2000000000000002,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.3,
+        "margin": 24
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.35,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.3499999999999999,
+        "margin": 32
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 19.98,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": {
+        "size": 21.25,
+        "leading": 1.4,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "title",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": {
+        "size": 23.98,
+        "leading": 1.4000000000000001,
+        "margin": 48
+      },
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.1400005016051364,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.25,
+        "margin": 68.8
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 68.8
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2000000000000002,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 32
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.35,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.3499999999999999,
+        "margin": 48
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": {
+        "size": 23.96,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 26.72,
+        "leading": 1.4000000000000001,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": {
+        "size": 31.92,
+        "leading": 1.4,
+        "margin": 64
+      },
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.1400000000000001,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.1400005016051364,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.14,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2000000000000002,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.25,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2499999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 31.92,
+        "leading": 1.3,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 39.872,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "links",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": {
+        "size": 47.84,
+        "leading": 1.2999999999999998,
+        "margin": 0
+      },
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-link",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 19.55
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 16
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 24
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-personal",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 32
+      }
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "original",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "tight",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "balanced",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "small",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "current",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    },
+    {
+      "width": 1440,
+      "sample": "mini-code",
+      "rhythm": "airy",
+      "size": "large",
+      "overflow": false,
+      "body": {
+        "size": 17,
+        "leading": 1.72,
+        "margin": 0
+      },
+      "h1": null,
+      "h2": null,
+      "h3": null,
+      "paragraph": null
+    }
+  ],
+  "errors": [],
+  "interactions": "Draft and reactions preserved; independent selectors, related URLs, reload and sample navigation checked."
+}

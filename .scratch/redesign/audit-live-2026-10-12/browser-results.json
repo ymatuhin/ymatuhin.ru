@@ -1,0 +1,1980 @@
+{
+  "started": "2026-10-12T11:16:07.959Z",
+  "base": "https://ymatuhin.ru",
+  "profiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "cpu": 1
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "cpu": 4,
+      "network": {
+        "offline": false,
+        "latency": 150,
+        "downloadThroughput": 200000,
+        "uploadThroughput": 93750,
+        "connectionType": "cellular3g"
+      }
+    }
+  ],
+  "method": "Three fresh browser contexts per page/profile, HTTP cache disabled; observe for 5 seconds after load, before scrolling. Mobile is viewport/CPU/network emulation in desktop Chromium, not a real phone. LCP/CLS are lab observations, not field metrics. No optimization target.",
+  "runs": [
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "desktop",
+      "run": 1,
+      "started": "2026-10-12T11:16:08.683Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 464,
+        "cls": 0.00007329161844135802,
+        "longTasks": [],
+        "fcp": 408,
+        "ttfb": 132.19999998807907,
+        "load": 457.30000001192093,
+        "domContentLoaded": 433.30000001192093,
+        "knownTransferBytes": 87742,
+        "resourceCount": 11,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-830.avif",
+            "duration": 135,
+            "transferSize": 6577
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 91.5,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 111.30000001192093,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 101.59999996423721,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 102.40000003576279,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/OScd2KQs3I-572.avif",
+            "duration": 107.20000004768372,
+            "transferSize": 12622
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 119.90000003576279,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/xxRrU_qEiw-366.avif",
+            "duration": 114.10000002384186,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/_jbN9wgPz1-366.avif",
+            "duration": 115.10000002384186,
+            "transferSize": 3851
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/Ba4Ry3H24F-366.avif",
+            "duration": 126.30000001192093,
+            "transferSize": 2531
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/DOsl-Qqh8g-830.avif",
+            "duration": 148,
+            "transferSize": 8028
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "desktop",
+      "run": 2,
+      "started": "2026-10-12T11:16:14.333Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 460,
+        "cls": 0.0006144356282552084,
+        "longTasks": [],
+        "fcp": 344,
+        "ttfb": 189.9000000357628,
+        "load": 491.69999998807907,
+        "domContentLoaded": 485.19999998807907,
+        "knownTransferBytes": 87780,
+        "resourceCount": 11,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-830.avif",
+            "duration": 133.39999997615814,
+            "transferSize": 6577
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 60,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 173.9000000357628,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 173.10000002384186,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 117.5,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 123.90000003576279,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/xxRrU_qEiw-366.avif",
+            "duration": 117.5,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/DOsl-Qqh8g-830.avif",
+            "duration": 127.89999997615814,
+            "transferSize": 8028
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/Ba4Ry3H24F-366.avif",
+            "duration": 151.69999998807907,
+            "transferSize": 2531
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/OScd2KQs3I-572.avif",
+            "duration": 212.19999998807907,
+            "transferSize": 12622
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/_jbN9wgPz1-366.avif",
+            "duration": 124.80000001192093,
+            "transferSize": 3851
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "desktop",
+      "run": 3,
+      "started": "2026-10-12T11:16:19.901Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 352,
+        "cls": 0.00042344437210648146,
+        "longTasks": [],
+        "fcp": 264,
+        "ttfb": 104.60000002384186,
+        "load": 370.60000002384186,
+        "domContentLoaded": 329.4000000357628,
+        "knownTransferBytes": 87742,
+        "resourceCount": 11,
+        "resources": [
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 96.80000001192093,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-830.avif",
+            "duration": 98.40000003576279,
+            "transferSize": 6577
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 96.39999997615814,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 131.19999998807907,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 92.79999995231628,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/DOsl-Qqh8g-830.avif",
+            "duration": 70.5,
+            "transferSize": 8028
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/OScd2KQs3I-572.avif",
+            "duration": 80.60000002384186,
+            "transferSize": 12622
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/Ba4Ry3H24F-366.avif",
+            "duration": 117.30000001192093,
+            "transferSize": 2531
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 127.30000001192093,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/xxRrU_qEiw-366.avif",
+            "duration": 127.90000003576279,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/_jbN9wgPz1-366.avif",
+            "duration": 128.4000000357628,
+            "transferSize": 3851
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "desktop",
+      "run": 1,
+      "started": "2026-10-12T11:16:25.354Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 408,
+        "cls": 0.009317695161795909,
+        "longTasks": [],
+        "fcp": 316,
+        "ttfb": 123.60000002384186,
+        "load": 437.69999998807907,
+        "domContentLoaded": 437.5,
+        "knownTransferBytes": 81469,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 153.89999997615814,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-830.avif",
+            "duration": 107.60000002384186,
+            "transferSize": 36993
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 62.89999997615814,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 84.5,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 82.80000001192093,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 138.39999997615814,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 133.39999997615814,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": [
+        {
+          "url": "https://tns-counter.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://top-fwz1.mail.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ads.vk.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://top-fwz1.mail.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://tns-counter.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ads.vk.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://r0.mradx.net/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://r0.mradx.net/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://stats.vk-portal.net/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://privacy-cs.mail.ru/fp/?id=WifbueR0cssdezBrw0fzJ",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://privacy-cs.mail.ru/fp/?id=WifbueR0cssdezBrw0fzJ",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "desktop",
+      "run": 2,
+      "started": "2026-10-12T11:16:35.515Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 456,
+        "cls": 0.008557866391782408,
+        "longTasks": [],
+        "fcp": 280,
+        "ttfb": 136.60000002384186,
+        "load": 423.19999998807907,
+        "domContentLoaded": 371.89999997615814,
+        "knownTransferBytes": 81507,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 110.69999998807907,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 100.80000001192093,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-830.avif",
+            "duration": 164.10000002384186,
+            "transferSize": 36993
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 63,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 80.80000001192093,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 92,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 74.30000001192093,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "desktop",
+      "run": 3,
+      "started": "2026-10-12T11:16:41.012Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 340,
+        "cls": 0.008618020833333333,
+        "longTasks": [],
+        "fcp": 284,
+        "ttfb": 118.10000002384186,
+        "load": 367.4000000357628,
+        "domContentLoaded": 332.60000002384186,
+        "knownTransferBytes": 81507,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 74.79999995231628,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-830.avif",
+            "duration": 77.20000004768372,
+            "transferSize": 36993
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 74.69999998807907,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 66.69999998807907,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 87.90000003576279,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 108.19999998807907,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 100.69999998807907,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "desktop",
+      "run": 1,
+      "started": "2026-10-12T11:16:46.499Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 428,
+        "cls": 0.00006708839699074074,
+        "longTasks": [],
+        "fcp": 296,
+        "ttfb": 134.89999997615814,
+        "load": 424.80000001192093,
+        "domContentLoaded": 368.4000000357628,
+        "knownTransferBytes": 53173,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 93.39999997615814,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 97.19999998807907,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-564.gif",
+            "duration": 159.89999997615814,
+            "transferSize": 4570
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 58.19999998807907,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 85.30000001192093,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 84.19999998807907,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 81.5,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": [
+        {
+          "url": "https://tns-counter.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://top-fwz1.mail.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ads.vk.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://tns-counter.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://top-fwz1.mail.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://ads.vk.ru/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://r0.mradx.net/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://r0.mradx.net/",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://stats.vk-portal.net/",
+          "failure": "net::ERR_CERT_DATE_INVALID"
+        },
+        {
+          "url": "https://privacy-cs.mail.ru/fp/?id=lQtUf8NruKTX04T0F9alC",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://privacy-cs.mail.ru/fp/?id=lQtUf8NruKTX04T0F9alC",
+          "failure": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "desktop",
+      "run": 2,
+      "started": "2026-10-12T11:16:57.164Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 392,
+        "cls": 0.00006708839699074074,
+        "longTasks": [],
+        "fcp": 300,
+        "ttfb": 129.10000002384186,
+        "load": 370,
+        "domContentLoaded": 369.30000001192093,
+        "knownTransferBytes": 53173,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 102.59999996423721,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-564.gif",
+            "duration": 106.10000002384186,
+            "transferSize": 4570
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 102.69999998807907,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 63.10000002384186,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 100.90000003576279,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 89.5,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 85,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "desktop",
+      "run": 3,
+      "started": "2026-10-12T11:17:02.592Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 388,
+        "cls": 0.00007329161844135802,
+        "longTasks": [],
+        "fcp": 280,
+        "ttfb": 137.5,
+        "load": 381.19999998807907,
+        "domContentLoaded": 333.19999998807907,
+        "knownTransferBytes": 53211,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 79.10000002384186,
+            "transferSize": 704
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 75.29999995231628,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 79.19999998807907,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 80.79999995231628,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-564.gif",
+            "duration": 127.89999997615814,
+            "transferSize": 4570
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 90.60000002384186,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 77.10000002384186,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "mobile",
+      "run": 1,
+      "started": "2026-10-12T11:17:08.045Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 492,
+        "cls": 0.010740587266618345,
+        "longTasks": [],
+        "fcp": 360,
+        "ttfb": 135.30000001192093,
+        "load": 770.8999999761581,
+        "domContentLoaded": 586.1000000238419,
+        "knownTransferBytes": 55479,
+        "resourceCount": 6,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 406.5999999642372,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-366.avif",
+            "duration": 185.19999998807907,
+            "transferSize": 2836
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 357.2000000476837,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 298.4000000357628,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 177.69999998807907,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 365,
+            "transferSize": 0
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "mobile",
+      "run": 2,
+      "started": "2026-10-12T11:17:14.017Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 520,
+        "cls": 0.010740587266618345,
+        "longTasks": [],
+        "fcp": 364,
+        "ttfb": 115.39999997615814,
+        "load": 815.0999999642372,
+        "domContentLoaded": 608.8999999761581,
+        "knownTransferBytes": 55479,
+        "resourceCount": 6,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 394.5,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 331.5,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-366.avif",
+            "duration": 201.30000001192093,
+            "transferSize": 2836
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 387,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 178.60000002384186,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 268.5,
+            "transferSize": 8460
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "home",
+      "route": "/",
+      "profile": "mobile",
+      "run": 3,
+      "started": "2026-10-12T11:17:19.941Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "c22912d28939354ce562cf161915176b12f937b212eebe1cd67086dffc713529",
+      "metrics": {
+        "lcp": 496,
+        "cls": 0.010740587266618345,
+        "longTasks": [],
+        "fcp": 360,
+        "ttfb": 94.80000001192093,
+        "load": 760.6999999880791,
+        "domContentLoaded": 561.0999999642372,
+        "knownTransferBytes": 55479,
+        "resourceCount": 6,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 417.19999998807907,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-366.avif",
+            "duration": 191.5,
+            "transferSize": 2836
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 377.80000001192093,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 169.39999997615814,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 353.80000001192093,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 288.39999997615814,
+            "transferSize": 8460
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "mobile",
+      "run": 1,
+      "started": "2026-10-12T11:17:25.813Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 532,
+        "cls": 0.0014393612201300567,
+        "longTasks": [],
+        "fcp": 440,
+        "ttfb": 123,
+        "load": 776.4000000357628,
+        "domContentLoaded": 547.6000000238419,
+        "knownTransferBytes": 52936,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 155.5999999642372,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 252.30000001192093,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 169.10000002384186,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 162.19999998807907,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 364.30000001192093,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 372.4000000357628,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 304.5,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "mobile",
+      "run": 2,
+      "started": "2026-10-12T11:17:36.294Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 456,
+        "cls": 0.0014393612201300567,
+        "longTasks": [],
+        "fcp": 356,
+        "ttfb": 121.60000002384186,
+        "load": 726.2999999523163,
+        "domContentLoaded": 509.5,
+        "knownTransferBytes": 52974,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 157.30000001192093,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 283.69999998807907,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 164.19999998807907,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 193.60000002384186,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 381.19999998807907,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 395.9000000357628,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 332,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "short",
+      "route": "/posts/claude-ai-easier-to-sign-up/",
+      "profile": "mobile",
+      "run": 3,
+      "started": "2026-10-12T11:17:42.104Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/claude-ai-easier-to-sign-up/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "ac94c1a18e84dec2a13dbf594591d129528533ca7ca515443026a0d7032f6b82",
+      "metrics": {
+        "lcp": 472,
+        "cls": 0.0014393612201300567,
+        "longTasks": [],
+        "fcp": 384,
+        "ttfb": 97.19999998807907,
+        "load": 740.5,
+        "domContentLoaded": 507.60000002384186,
+        "knownTransferBytes": 52936,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 163.39999997615814,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+            "duration": 290.2999999523163,
+            "transferSize": 8460
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 176.9000000357628,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 183.69999998807907,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 380.0999999642372,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 394.19999998807907,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 326.2999999523163,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "mobile",
+      "run": 1,
+      "started": "2026-10-12T11:17:47.900Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 472,
+        "cls": 0.025229692545695813,
+        "longTasks": [],
+        "fcp": 364,
+        "ttfb": 85.80000001192093,
+        "load": 717.6999999880791,
+        "domContentLoaded": 539.3999999761581,
+        "knownTransferBytes": 51987,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 155.60000002384186,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-366.gif",
+            "duration": 172.10000002384186,
+            "transferSize": 3384
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 360.0999999642372,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 303.5999999642372,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 167.89999997615814,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 175.0999999642372,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 354.5999999642372,
+            "transferSize": 0
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "mobile",
+      "run": 2,
+      "started": "2026-10-12T11:17:59.197Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 576,
+        "cls": 0.025229692545695813,
+        "longTasks": [],
+        "fcp": 476,
+        "ttfb": 119.09999996423721,
+        "load": 845.5,
+        "domContentLoaded": 676.1000000238419,
+        "knownTransferBytes": 52025,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 156.10000002384186,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-366.gif",
+            "duration": 199.69999998807907,
+            "transferSize": 3384
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 357.39999997615814,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 312,
+            "transferSize": 12232
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 173.5,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 202.39999997615814,
+            "transferSize": 1528
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 374.89999997615814,
+            "transferSize": 0
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    },
+    {
+      "name": "long",
+      "route": "/posts/amp/",
+      "profile": "mobile",
+      "run": 3,
+      "started": "2026-10-12T11:18:05.194Z",
+      "status": 200,
+      "finalUrl": "https://ymatuhin.ru/posts/amp/",
+      "responseHeaders": {
+        "content-type": "text/html; charset=utf-8",
+        "server": "cloudflare"
+      },
+      "htmlSha256": "5aa836a115c8114107f3b3443f9030cd0066e7abf02b60f6ad4eae2772850fe6",
+      "metrics": {
+        "lcp": 560,
+        "cls": 0.025229692545695813,
+        "longTasks": [],
+        "fcp": 472,
+        "ttfb": 134.5999999642372,
+        "load": 794.5,
+        "domContentLoaded": 587.1000000238419,
+        "knownTransferBytes": 51987,
+        "resourceCount": 7,
+        "resources": [
+          {
+            "url": "https://ymatuhin.ru/assets/js/heading-anchors.js",
+            "duration": 161,
+            "transferSize": 704
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-latin.woff2",
+            "duration": 371.2000000476837,
+            "transferSize": 21484
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-366.gif",
+            "duration": 222.30000001192093,
+            "transferSize": 3384
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/comments.js",
+            "duration": 167.9000000357628,
+            "transferSize": 1104
+          },
+          {
+            "url": "https://mc.yandex.ru/watch/28017147",
+            "duration": 369.19999998807907,
+            "transferSize": 0
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/js/links-animation.js",
+            "duration": 175.69999998807907,
+            "transferSize": 1490
+          },
+          {
+            "url": "https://ymatuhin.ru/assets/fonts/ubuntu-sans-mono-normal-cyrillic.woff2",
+            "duration": 318,
+            "transferSize": 12232
+          }
+        ]
+      },
+      "errors": [],
+      "failures": []
+    }
+  ],
+  "inspections": [
+    {
+      "name": "home",
+      "profile": "desktop",
+      "title": "Юрий Матюхин — фронтендер, обыкновенный",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Юрий Матюхин, фронтенд разработчик"
+        },
+        {
+          "tag": "H2",
+          "text": "Хороший случай для использования sessionStorage"
+        },
+        {
+          "tag": "H2",
+          "text": "Claude AI убрал проверку телефона при регистрации"
+        },
+        {
+          "tag": "H2",
+          "text": "Плагин Pingometr для SwiftBar (macOS)"
+        },
+        {
+          "tag": "H2",
+          "text": "Код. Плейсхолдер для [contenteditable]"
+        },
+        {
+          "tag": "H2",
+          "text": "Как называть переменные"
+        },
+        {
+          "tag": "H2",
+          "text": "Плавный, нативный скролл"
+        },
+        {
+          "tag": "H2",
+          "text": "Адекватное подчеркивание ссылок"
+        }
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 750.65625
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-830.avif",
+          "alt": "Хороший случай для использования sessionStorage",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+          "alt": "Обложка для поста, сгенерированная через Claude AI",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/OScd2KQs3I-572.avif",
+          "alt": "Скриншот плагина Pingometr для SwiftBar",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/DOsl-Qqh8g-830.avif",
+          "alt": "[contenteditable]",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/xxRrU_qEiw-366.avif",
+          "alt": "Как называть переменные",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/Ba4Ry3H24F-366.avif",
+          "alt": "Полосы прокрутки семейства Windows",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/_jbN9wgPz1-366.avif",
+          "alt": "Пример css свойства text-decoration-skip",
+          "loaded": true
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/posts/session-storage-use-cases/"
+        },
+        {
+          "text": "Хороший случай для использования sessionStorage",
+          "href": "/posts/session-storage-use-cases/"
+        },
+        {
+          "text": "разработка",
+          "href": "/tag/development/"
+        }
+      ],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nЮРИЙ МАТЮХИН, ФРОНТЕНД РАЗРАБОТЧИК\n Хэлллоу 👋\n\nЯ Юра Матюхин, фронтенд лид в lifehacker.ru и burninghut.ru\n\nИногда я нахожу что-то интересное, и мне хочется этим поделиться. Этот сайт создан как раз для таких случаев. Поскольку работа занимает большу́ю часть моей жизни, заметок об этом будет больше, но я также планирую писать обо всем подряд.\n\nЖиву в Брянской области. Увлекаюсь всем понемногу: сейчас активно в ЛоЛ, смотрю аниме и ютуб, нравится что-то делать руками дома или на участке.\n\nХОРОШИЙ СЛУЧАЙ ДЛЯ ИСПОЛЬЗОВАНИЯ SESSIONSTORAGE\n\nСессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.\n\n15 июня 2026 ::: разработка, sessionStorage, localStorage\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ.\n\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\nПЛАГИН PINGOMETR ДЛЯ SWIFTBAR (MACOS)\n\nМой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN.\n\n21 февраля 2026 ::: не разработка, macOS, сеть, swiftbar\nКОД. ПЛЕЙСХОЛДЕР ДЛЯ [CONTENTEDITABLE]\n\nЯ уже сильно привык к атрибуту placeholder, и немного грустил зная что не работает с placeholder. Но чутка погуглив я нашел интересное решение, которым хочу поделиться с вами.\n\n24 ноября 2017 ::: разработка, фронтенд, css\nКАК НАЗЫВАТЬ ПЕРЕМЕННЫЕ\n\nДля меня основной критерий хорошего кода — его читаемость. Поэтому важно чтобы переменные, функции и методы легко читались и понимались.\n\n7 августа 2017 ::: разработка, javascript, стиль-кода\nПЛАВНЫЙ, НАТИВНЫЙ СКРОЛЛ\n\nО нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который легче поддерживать.\n\n5 августа 2017 ::: разработка, фронтенд, javascript, скролл\nАДЕКВАТНОЕ ПОДЧЕРКИВАНИЕ ССЫЛОК\n\nСтандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза.\n\n15 июля 2017 ::: разработка, фронтенд, css, ссылки\nВсе записи\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "short",
+      "profile": "desktop",
+      "title": "Claude AI убрал проверку телефона при регистрации",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude AI убрал проверку телефона при регистрации"
+        },
+        {
+          "tag": "H2",
+          "text": "Статьи с такими же тегами"
+        },
+        {
+          "tag": "H3",
+          "text": "Комментарии"
+        }
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 832
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-830.avif",
+          "alt": "Обложка для поста, сгенерированная через Claude AI",
+          "loaded": true
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ. Но вчера я обнаружил, что этого больше не требуется и можно войти с текущим гугл-аккаунтом.\n\nОбложка для поста, сгенерированная через Claude AI\n\nИ это хорошая новость. Можно пользоваться бесплатной версией Claude AI, а вот для Claude Code нужна уже платная подписка. Последние дни я сравниваю его с GPT Codex и пока Claude «думает» получше, но и лимиты уходят быстрее.\n\nСТАТЬИ С ТАКИМИ ЖЕ ТЕГАМИ\nХороший случай для использования sessionStorage\nПлагин Pingometr для SwiftBar (macOS)\nКод. Плейсхолдер для [contenteditable]\nКак называть переменные\nПлавный, нативный скролл\nКомментарии\n Телеграм\n Вконтакте\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "short",
+      "profile": "desktop",
+      "afterScroll": {
+        "frames": [
+          {
+            "src": "https://t.me/yury_matuhin?embed=1&discussion=1&page_url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Fclaude-ai-easier-to-sign-up%2F&comments_limit=5&color=b4befe&dark=1",
+            "title": "",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "src": "https://vk.ru/widget_comments.php?app=54457625&width=100%25&_ver=1&limit=20&height=0&mini=auto&norealtime=0&page=0&status_publish=0&attach=*&url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Fclaude-ai-easier-to-sign-up%2F&title=Claude%20AI%20%D1%83%D0%B1%D1%80%D0%B0%D0%BB%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%BF%D1%80%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8&description=%D0%9F%D0%B0%D1%80%D1%83%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%20%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4%20%D1%8F%20%D1%85%D0%BE%D1%82%D0%B5%D0%BB%20%D0%BF%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%82%D1%8C%20Claude%20AI%2C%20%D0%BD%D0%BE%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D0%B3.%20%D0%94%D0%B5%D0%BB%D0%BE%20%D0%B2%20%D1%82%D0%BE%D0%BC%2C%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20%D0%BD%D1%83%D0%B6%D0%B5%D0%BD%20%D0%B1%D1%8B%D0%BB%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%BD%D0%B5%20%D1%81%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%A0%D0%A4.&image=https%3A%2F%2Fymatuhin.ru%2Fassets%2Fimg%2Fclaude.png&startWidth=1150&referrer=&1a12fd417a4",
+            "title": "",
+            "width": 1150,
+            "height": 210
+          }
+        ],
+        "bottomText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ. Но вчера я обнаружил, что этого больше не требуется и можно войти с текущим гугл-аккаунтом.\n\nОбложка для поста, сгенерированная через Claude AI\n\nИ это хорошая новость. Можно пользоваться бесплатной версией Claude AI, а вот для Claude Code нужна уже платная подписка. Последние дни я сравниваю его с GPT Codex и пока Claude «думает» получше, но и лимиты уходят быстрее.\n\nСТАТЬИ С ТАКИМИ ЖЕ ТЕГАМИ\nХороший случай для использования sessionStorage\nПлагин Pingometr для SwiftBar (macOS)\nКод. Плейсхолдер для [contenteditable]\nКак называть переменные\nПлавный, нативный скролл\nКомментарии\n Телеграм\n Вконтакте\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+      }
+    },
+    {
+      "name": "long",
+      "profile": "desktop",
+      "title": "Accelerated Mobile Pages",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Accelerated Mobile Pages"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Что это'Что это"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Как ускоряет'Как ускоряет"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Теория'Теория"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Ограничения'Ограничения"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Практика'Практика"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Нестандартные элементы'Нестандартные элементы"
+        },
+        {
+          "tag": "H3",
+          "text": "Jump to 'Советы'Советы"
+        }
+      ],
+      "width": 1440,
+      "scrollWidth": 1440,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 832
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-564.gif",
+          "alt": "Google Accelerated Mobile Pages Project",
+          "loaded": true
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [
+        {
+          "text": "Google Accelerated Mobile Pages Project",
+          "href": "https://www.ampproject.org/ru/"
+        },
+        {
+          "text": "Jump to 'Что это'",
+          "href": "#chto-eto"
+        },
+        {
+          "text": "библиотека компонентов",
+          "href": "https://www.ampproject.org/docs/reference/components"
+        },
+        {
+          "text": "Jump to 'Как ускоряет'",
+          "href": "#kak-uskoryaet"
+        },
+        {
+          "text": "странице проекта",
+          "href": "https://www.ampproject.org/ru/learn/how-amp-works/"
+        },
+        {
+          "text": "Jump to 'Теория'",
+          "href": "#teoriya"
+        },
+        {
+          "text": "Jump to 'Ограничения'",
+          "href": "#ogranicheniya"
+        },
+        {
+          "text": "настройка метрики для AMP",
+          "href": "https://yandex.ru/support/metrika/code/install-counter-amp.xml"
+        },
+        {
+          "text": "Jump to 'Практика'",
+          "href": "#praktika"
+        },
+        {
+          "text": "schema.org",
+          "href": "http://schema.org"
+        },
+        {
+          "text": "документации",
+          "href": "https://www.ampproject.org/ru/docs/get_started/create/basic_markup"
+        },
+        {
+          "text": "Jump to 'Нестандартные элементы'",
+          "href": "#nestandartnye-elementy"
+        },
+        {
+          "text": "Jump to 'Советы'",
+          "href": "#sovety"
+        },
+        {
+          "text": "документацию",
+          "href": "https://www.ampproject.org/ru/docs/"
+        },
+        {
+          "text": "валидатор",
+          "href": "https://validator.ampproject.org/"
+        },
+        {
+          "text": "гугл вебмастер",
+          "href": "https://webmaster.google.com"
+        },
+        {
+          "text": "schema.org",
+          "href": "http://schema.org"
+        },
+        {
+          "text": "Расширение для хрома",
+          "href": "https://chrome.google.com/webstore/detail/amp-validator/nmoffdblmcmgeicmolmhobpoocbbmknc"
+        },
+        {
+          "text": "mihdan",
+          "href": "https://disqus.com/by/mihdan/"
+        }
+      ],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nACCELERATED MOBILE PAGES\n3 ноября 2016 ::: разработка, фронтенд, amp, оптимизация\n\nПоследнюю неделю я переделывал блог с использованием Google Accelerated Mobile Pages Project (далее АМП). Потом еще неделю исправлял ошибки. И теперь готов рассказать вам об этом проекте и ответить на вопросы.\n\nJUMP TO 'ЧТО ЭТО'ЧТО ЭТО\n\nАМП это надстройка на HTML, которая вводит кастомные элементы, ограничивает стандартные возможности и оптимизирует доставку содержимого. На практике АМП состоит из трех частей:\n\nHTML — базовая разметка с надстройками и ограничениями\nJS — библиотека компонентов\nCache — АМП страница кэшируется гуглом и отдается с его серверов\n\nВ совокупности эти части ускоряют загрузку страницы.\n\nJUMP TO 'КАК УСКОРЯЕТ'КАК УСКОРЯЕТ\nАсинхронные скрипты\nОпределение размеров ресурсов (изображений, видео, iframe)\nПредотвращение блокировки визуализации механизмами расширений\nУстранение сторонних сценариев JavaScript из основного потока операций\nВсе CSS должны быть встроенными и ограниченными по размеру\nПереключение шрифта должно быть эффективным\nСокращение пересчетов стилей\nЗапуск анимации только с аппаратным ускорением\nПриоритетная загрузка ресурсов\nМгновенная загрузка страниц\n\nЯ не буду подробно расписывать каждый аспект, вы можете сами прочитать об этом на странице проекта.\n\nJUMP TO 'ТЕОРИЯ'ТЕОРИЯ\n\nДобавить АМП на сайт можно двумя способами:\n\nСоздать АМП версию страниц и указать о них на основной странице\nВместо основной страницы использовать АМП версию\n\nЧасто у вас нет выбора, поскольку в АМП страницах не работает JavaScript (за исключением библиотек элементов). Если функционал сайта вплотную завязан на него, то вам придется урезать его и делать отдельную АМП версию.\n\nЕсли у вас блог, то скорее всего можно перевести его в АМП и поддерживать только одну версию, а не две как в предыдущем случае. Этот способ я использую у себя.\n\nJUMP TO 'ОГРАНИЧЕНИЯ'ОГРАНИЧЕНИЯ\n\nВыше я предупредил вас о невозможности использовать JavaScript на АМП страницах, но это не всё.\n\nУ медиа файлов обязательно указание размеров\nРазмер CSS ограничен и он должен быть заинлайнен в head\nУ АМП страниц формата BlogPost в микроразметке обязательно указание изображения\nПоддерживаются последние 2 версии популярных браузеров\nПридется попотеть, чтобы все заработало\niframe с вашего домена недоступен, если нужно что-то встроить через iframe — вам нужен другой домен или субдомен\nАналитика из Яндекс.Метрики не работает, настройка метрики для AMP{: rel='nofollow'}\n\nДаже если вас не смущают эти ограничения, я рекомендую не переписывать весь проект. Попробуйте сначала добавить АМП версию к новой статье. Проверьте стоит ли это затраченных усилий.\n\nJUMP TO 'ПРАКТИКА'ПРАКТИКА\n\nУ АМП страниц строгая разметка. Если её не соблюдать, то гугл не будет показывать страницу в выдаче.\n\n<!doctype html>\n<html amp lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Hello, AMPs</title>\n    <link rel=\"canonical\" href=\"http://example.ampproject.org/article-metadata.html\" />\n    <meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\">\n    <script type=\"application/ld+json\">\n      {\n        \"@context\": \"http://schema.org\",\n        \"@type\": \"NewsArticle\",\n        \"headline\": \"Open-source framework for publishing content\",\n        \"datePublished\": \"2015-10-07T12:02:41Z\",\n        \"image\": [\n          \"logo.jpg\"\n        ]\n      }\n    </script>\n    <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>\n    <script async src=\"https://cdn.ampproject.org/v0.js\"></script>\n  </head>\n  <body>\n    <h1>Welcome to the mobile web</h1>\n  </body>\n</html>\n\nОбратите внимание на обязательный doctype и атрибут amp у html. Вместо атрибута amp можно вставить эмодзи ⚡. Каноническая ссылка ведет на основную страницу или на саму себя если у вас только АМП страница. В <script type=\"application/ld+json\"> описывается информация о странице в формате schema.org{: rel='nofollow'}. Тег <style amp-boilerplate> и <script async src=\"https://cdn.ampproject.org/v0.js\"></script> также обязательны.\n\nОсталось добавить ваше содержимое и стили. Как создать АМП страницу по шагам читайте в документации.\n\nJUMP TO 'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ\n\nДля оптимизации загрузки в АМП нельзя вставить элемент img. Для этого в АМП есть свой элемент:\n\n<amp-img src=\"welcome.jpg\" alt=\"Welcome\" height=\"400\" width=\"800\"></amp-img>\n\nЗадание размеров для изображения обязательно. Поддержка amp-img включена в библиотеку по умолчанию. Для некоторых элементов придется подгружать дополнительную библиотеку.\n\nJump to 'Советы'Советы\nВнимательно изучите документацию\nПроверяйте результат через валидатор\nНачинайте по чуть-чуть, не спешите переписывать весь проект\nПодключите гугл вебмастер к сайту и следите за ошибками в АМП\nРазмечайте микроразметку согласно содержимому страницы, о поддерживаемых видах читайте на schema.org\nРасширение для хрома для проверки валидности документа (спасибо Михаилу mihdan)\n\nЗадавайте вопросы в комментариях. Спасибо.\n\nСтатьи с такими же тегами\nУскоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…\nОптимизация верстки под retina дисплеи\nКод. Плейсхолдер для [contenteditable]\nПлавный, нативный скролл\nАдекватное подчеркивание ссылок\nКомментарии\n Телеграм\n Вконтакте\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "long",
+      "profile": "desktop",
+      "afterScroll": {
+        "frames": [
+          {
+            "src": "https://t.me/yury_matuhin?embed=1&discussion=1&page_url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Famp%2F&comments_limit=5&color=b4befe&dark=1",
+            "title": "",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "src": "https://vk.ru/widget_comments.php?app=54457625&width=100%25&_ver=1&limit=20&height=0&mini=auto&norealtime=0&page=0&status_publish=0&attach=*&url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Famp%2F&title=Accelerated%20Mobile%20Pages&description=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8E%D1%8E%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E%20%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%8B%D0%B2%D0%B0%D0%BB%20%D0%B1%D0%BB%D0%BE%D0%B3%20%D1%81%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20Google%20Accelerated%20Mobile%20Pages%20Project%20(%D0%B4%D0%B0%D0%BB%D0%B5%D0%B5%20%D0%90%D0%9C%D0%9F).%20%D0%98%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C%20%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%20%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B2%D0%B0%D0%BC%20%D0%BE%D0%B1%20%D1%8D%D1%82%D0%BE%D0%BC%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5%20%D0%B8%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D0%B8...&image=https%3A%2F%2Fymatuhin.ru%2Fassets%2Fimg%2Famp%2Famp_logo.gif&startWidth=1150&referrer=&1a12fd46bb5",
+            "title": "",
+            "width": 1150,
+            "height": 210
+          }
+        ],
+        "bottomText": "art 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>\n    <script async src=\"https://cdn.ampproject.org/v0.js\"></script>\n  </head>\n  <body>\n    <h1>Welcome to the mobile web</h1>\n  </body>\n</html>\n\nОбратите внимание на обязательный doctype и атрибут amp у html. Вместо атрибута amp можно вставить эмодзи ⚡. Каноническая ссылка ведет на основную страницу или на саму себя если у вас только АМП страница. В <script type=\"application/ld+json\"> описывается информация о странице в формате schema.org{: rel='nofollow'}. Тег <style amp-boilerplate> и <script async src=\"https://cdn.ampproject.org/v0.js\"></script> также обязательны.\n\nОсталось добавить ваше содержимое и стили. Как создать АМП страницу по шагам читайте в документации.\n\nJUMP TO 'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ\n\nДля оптимизации загрузки в АМП нельзя вставить элемент img. Для этого в АМП есть свой элемент:\n\n<amp-img src=\"welcome.jpg\" alt=\"Welcome\" height=\"400\" width=\"800\"></amp-img>\n\nЗадание размеров для изображения обязательно. Поддержка amp-img включена в библиотеку по умолчанию. Для некоторых элементов придется подгружать дополнительную библиотеку.\n\nJump to 'Советы'Советы\nВнимательно изучите документацию\nПроверяйте результат через валидатор\nНачинайте по чуть-чуть, не спешите переписывать весь проект\nПодключите гугл вебмастер к сайту и следите за ошибками в АМП\nРазмечайте микроразметку согласно содержимому страницы, о поддерживаемых видах читайте на schema.org\nРасширение для хрома для проверки валидности документа (спасибо Михаилу mihdan)\n\nЗадавайте вопросы в комментариях. Спасибо.\n\nСтатьи с такими же тегами\nУскоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…\nОптимизация верстки под retina дисплеи\nКод. Плейсхолдер для [contenteditable]\nПлавный, нативный скролл\nАдекватное подчеркивание ссылок\nКомментарии\n Телеграм\n Вконтакте\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+      }
+    },
+    {
+      "name": "home",
+      "profile": "mobile",
+      "title": "Юрий Матюхин — фронтендер, обыкновенный",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Юрий Матюхин, фронтенд разработчик"
+        },
+        {
+          "tag": "H2",
+          "text": "Хороший случай для использования sessionStorage"
+        },
+        {
+          "tag": "H2",
+          "text": "Claude AI убрал проверку телефона при регистрации"
+        },
+        {
+          "tag": "H2",
+          "text": "Плагин Pingometr для SwiftBar (macOS)"
+        },
+        {
+          "tag": "H2",
+          "text": "Код. Плейсхолдер для [contenteditable]"
+        },
+        {
+          "tag": "H2",
+          "text": "Как называть переменные"
+        },
+        {
+          "tag": "H2",
+          "text": "Плавный, нативный скролл"
+        },
+        {
+          "tag": "H2",
+          "text": "Адекватное подчеркивание ссылок"
+        }
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 342
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/e8lTHxkEP6-366.avif",
+          "alt": "Хороший случай для использования sessionStorage",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+          "alt": "Обложка для поста, сгенерированная через Claude AI",
+          "loaded": true
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/OScd2KQs3I-366.png",
+          "alt": "Скриншот плагина Pingometr для SwiftBar",
+          "loaded": false
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/DOsl-Qqh8g-366.jpeg",
+          "alt": "[contenteditable]",
+          "loaded": false
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/xxRrU_qEiw-366.jpeg",
+          "alt": "Как называть переменные",
+          "loaded": false
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/Ba4Ry3H24F-366.jpeg",
+          "alt": "Полосы прокрутки семейства Windows",
+          "loaded": false
+        },
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/_jbN9wgPz1-366.png",
+          "alt": "Пример css свойства text-decoration-skip",
+          "loaded": false
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/posts/session-storage-use-cases/"
+        },
+        {
+          "text": "Хороший случай для использования sessionStorage",
+          "href": "/posts/session-storage-use-cases/"
+        },
+        {
+          "text": "разработка",
+          "href": "/tag/development/"
+        }
+      ],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nЮРИЙ МАТЮХИН, ФРОНТЕНД РАЗРАБОТЧИК\n Хэлллоу 👋\n\nЯ Юра Матюхин, фронтенд лид в lifehacker.ru и burninghut.ru\n\nИногда я нахожу что-то интересное, и мне хочется этим поделиться. Этот сайт создан как раз для таких случаев. Поскольку работа занимает большу́ю часть моей жизни, заметок об этом будет больше, но я также планирую писать обо всем подряд.\n\nЖиву в Брянской области. Увлекаюсь всем понемногу: сейчас активно в ЛоЛ, смотрю аниме и ютуб, нравится что-то делать руками дома или на участке.\n\nХОРОШИЙ СЛУЧАЙ ДЛЯ ИСПОЛЬЗОВАНИЯ SESSIONSTORAGE\n\nСессионное хранилище — странная штука, я много лет знаю о нём, но почти никогда не использовал. Просто потому что почти всегда localStorage лучше.\n\n15 июня 2026 ::: разработка, sessionStorage, localStorage\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ.\n\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\nПЛАГИН PINGOMETR ДЛЯ SWIFTBAR (MACOS)\n\nМой небольшой плагин Pingometr для SwiftBar (системы микроплагинов на macOS для меню-бара). Показывает стабильность сети, работает под VPN.\n\n21 февраля 2026 ::: не разработка, macOS, сеть, swiftbar\nКОД. ПЛЕЙСХОЛДЕР ДЛЯ [CONTENTEDITABLE]\n\nЯ уже сильно привык к атрибуту placeholder, и немного грустил зная что не работает с placeholder. Но чутка погуглив я нашел интересное решение, которым хочу поделиться с вами.\n\n24 ноября 2017 ::: разработка, фронтенд, css\nКАК НАЗЫВАТЬ ПЕРЕМЕННЫЕ\n\nДля меня основной критерий хорошего кода — его читаемость. Поэтому важно чтобы переменные, функции и методы легко читались и понимались.\n\n7 августа 2017 ::: разработка, javascript, стиль-кода\nПЛАВНЫЙ, НАТИВНЫЙ СКРОЛЛ\n\nО нативной плавной прокрутке внутри страницы без дополнительных JavaScript-библиотек. Показываю современный подход на CSS и браузерном API, который легче поддерживать.\n\n5 августа 2017 ::: разработка, фронтенд, javascript, скролл\nАДЕКВАТНОЕ ПОДЧЕРКИВАНИЕ ССЫЛОК\n\nСтандартное подчеркивание — ад перфекциониста. Оно нагло перекрывает висячие символы в тексте, его становится сложнее читать, и это режет глаза.\n\n15 июля 2017 ::: разработка, фронтенд, css, ссылки\nВсе записи\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "short",
+      "profile": "mobile",
+      "title": "Claude AI убрал проверку телефона при регистрации",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Claude AI убрал проверку телефона при регистрации"
+        },
+        {
+          "tag": "H2",
+          "text": "Статьи с такими же тегами"
+        },
+        {
+          "tag": "H3",
+          "text": "Комментарии"
+        }
+      ],
+      "width": 390,
+      "scrollWidth": 390,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 342
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/q8ROhnA4Zy-366.avif",
+          "alt": "Обложка для поста, сгенерированная через Claude AI",
+          "loaded": true
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ. Но вчера я обнаружил, что этого больше не требуется и можно войти с текущим гугл-аккаунтом.\n\nОбложка для поста, сгенерированная через Claude AI\n\nИ это хорошая новость. Можно пользоваться бесплатной версией Claude AI, а вот для Claude Code нужна уже платная подписка. Последние дни я сравниваю его с GPT Codex и пока Claude «думает» получше, но и лимиты уходят быстрее.\n\nСТАТЬИ С ТАКИМИ ЖЕ ТЕГАМИ\nХороший случай для использования sessionStorage\nПлагин Pingometr для SwiftBar (macOS)\nКод. Плейсхолдер для [contenteditable]\nКак называть переменные\nПлавный, нативный скролл\nКомментарии\n TG\n VK\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "short",
+      "profile": "mobile",
+      "afterScroll": {
+        "frames": [
+          {
+            "src": "https://t.me/yury_matuhin?embed=1&discussion=1&page_url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Fclaude-ai-easier-to-sign-up%2F&comments_limit=5&color=b4befe&dark=1",
+            "title": "",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "src": "https://vk.ru/widget_comments.php?app=54457625&width=100%25&_ver=1&limit=20&height=0&mini=auto&norealtime=0&page=0&status_publish=0&attach=*&url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Fclaude-ai-easier-to-sign-up%2F&title=Claude%20AI%20%D1%83%D0%B1%D1%80%D0%B0%D0%BB%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%BF%D1%80%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8&description=%D0%9F%D0%B0%D1%80%D1%83%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86%D0%B5%D0%B2%20%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4%20%D1%8F%20%D1%85%D0%BE%D1%82%D0%B5%D0%BB%20%D0%BF%D0%BE%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%82%D1%8C%20Claude%20AI%2C%20%D0%BD%D0%BE%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D0%B3.%20%D0%94%D0%B5%D0%BB%D0%BE%20%D0%B2%20%D1%82%D0%BE%D0%BC%2C%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%B8%20%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8%20%D0%BD%D1%83%D0%B6%D0%B5%D0%BD%20%D0%B1%D1%8B%D0%BB%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%BD%D0%B5%20%D1%81%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%A0%D0%A4.&image=https%3A%2F%2Fymatuhin.ru%2Fassets%2Fimg%2Fclaude.png&startWidth=342&referrer=&1a12fd5062e",
+            "title": "",
+            "width": 342,
+            "height": 182
+          }
+        ],
+        "bottomText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nCLAUDE AI УБРАЛ ПРОВЕРКУ ТЕЛЕФОНА ПРИ РЕГИСТРАЦИИ\n26 февраля 2026 ::: не разработка, разработка, Claude AI, нейросети\n\nПару месяцев назад я хотел потестить Claude AI, но не смог. Дело в том, что при регистрации нужен был номер телефона не с территории РФ. Но вчера я обнаружил, что этого больше не требуется и можно войти с текущим гугл-аккаунтом.\n\nОбложка для поста, сгенерированная через Claude AI\n\nИ это хорошая новость. Можно пользоваться бесплатной версией Claude AI, а вот для Claude Code нужна уже платная подписка. Последние дни я сравниваю его с GPT Codex и пока Claude «думает» получше, но и лимиты уходят быстрее.\n\nСТАТЬИ С ТАКИМИ ЖЕ ТЕГАМИ\nХороший случай для использования sessionStorage\nПлагин Pingometr для SwiftBar (macOS)\nКод. Плейсхолдер для [contenteditable]\nКак называть переменные\nПлавный, нативный скролл\nКомментарии\n TG\n VK\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+      }
+    },
+    {
+      "name": "long",
+      "profile": "mobile",
+      "title": "Accelerated Mobile Pages",
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Accelerated Mobile Pages"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Что это'Что это"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Как ускоряет'Как ускоряет"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Теория'Теория"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Ограничения'Ограничения"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Практика'Практика"
+        },
+        {
+          "tag": "H2",
+          "text": "Jump to 'Нестандартные элементы'Нестандартные элементы"
+        },
+        {
+          "tag": "H3",
+          "text": "Jump to 'Советы'Советы"
+        }
+      ],
+      "width": 390,
+      "scrollWidth": 683,
+      "textStyle": {
+        "fontSize": "18px",
+        "lineHeight": "28px",
+        "color": "rgb(205, 214, 244)",
+        "fontFamily": "\"Ubuntu Sans Mono\", \"JetBrains Mono\", \"Fira Code\", Iosevka, Consolas, \"Ubuntu Mono\", monospace, monospace",
+        "width": 342
+      },
+      "images": [
+        {
+          "src": "https://ymatuhin.ru/assets/img-optimized/WQQgoG5rgv-366.gif",
+          "alt": "Google Accelerated Mobile Pages Project",
+          "loaded": true
+        },
+        {
+          "src": "https://mc.yandex.ru/watch/28017147",
+          "alt": "",
+          "loaded": true
+        }
+      ],
+      "links": [
+        {
+          "text": "Google Accelerated Mobile Pages Project",
+          "href": "https://www.ampproject.org/ru/"
+        },
+        {
+          "text": "Jump to 'Что это'",
+          "href": "#chto-eto"
+        },
+        {
+          "text": "библиотека компонентов",
+          "href": "https://www.ampproject.org/docs/reference/components"
+        },
+        {
+          "text": "Jump to 'Как ускоряет'",
+          "href": "#kak-uskoryaet"
+        },
+        {
+          "text": "странице проекта",
+          "href": "https://www.ampproject.org/ru/learn/how-amp-works/"
+        },
+        {
+          "text": "Jump to 'Теория'",
+          "href": "#teoriya"
+        },
+        {
+          "text": "Jump to 'Ограничения'",
+          "href": "#ogranicheniya"
+        },
+        {
+          "text": "настройка метрики для AMP",
+          "href": "https://yandex.ru/support/metrika/code/install-counter-amp.xml"
+        },
+        {
+          "text": "Jump to 'Практика'",
+          "href": "#praktika"
+        },
+        {
+          "text": "schema.org",
+          "href": "http://schema.org"
+        },
+        {
+          "text": "документации",
+          "href": "https://www.ampproject.org/ru/docs/get_started/create/basic_markup"
+        },
+        {
+          "text": "Jump to 'Нестандартные элементы'",
+          "href": "#nestandartnye-elementy"
+        },
+        {
+          "text": "Jump to 'Советы'",
+          "href": "#sovety"
+        },
+        {
+          "text": "документацию",
+          "href": "https://www.ampproject.org/ru/docs/"
+        },
+        {
+          "text": "валидатор",
+          "href": "https://validator.ampproject.org/"
+        },
+        {
+          "text": "гугл вебмастер",
+          "href": "https://webmaster.google.com"
+        },
+        {
+          "text": "schema.org",
+          "href": "http://schema.org"
+        },
+        {
+          "text": "Расширение для хрома",
+          "href": "https://chrome.google.com/webstore/detail/amp-validator/nmoffdblmcmgeicmolmhobpoocbbmknc"
+        },
+        {
+          "text": "mihdan",
+          "href": "https://disqus.com/by/mihdan/"
+        }
+      ],
+      "bodyText": "разработка не разработка проекты теги\nгитхаб телега почта рсс\nACCELERATED MOBILE PAGES\n3 ноября 2016 ::: разработка, фронтенд, amp, оптимизация\n\nПоследнюю неделю я переделывал блог с использованием Google Accelerated Mobile Pages Project (далее АМП). Потом еще неделю исправлял ошибки. И теперь готов рассказать вам об этом проекте и ответить на вопросы.\n\nJUMP TO 'ЧТО ЭТО'ЧТО ЭТО\n\nАМП это надстройка на HTML, которая вводит кастомные элементы, ограничивает стандартные возможности и оптимизирует доставку содержимого. На практике АМП состоит из трех частей:\n\nHTML — базовая разметка с надстройками и ограничениями\nJS — библиотека компонентов\nCache — АМП страница кэшируется гуглом и отдается с его серверов\n\nВ совокупности эти части ускоряют загрузку страницы.\n\nJUMP TO 'КАК УСКОРЯЕТ'КАК УСКОРЯЕТ\nАсинхронные скрипты\nОпределение размеров ресурсов (изображений, видео, iframe)\nПредотвращение блокировки визуализации механизмами расширений\nУстранение сторонних сценариев JavaScript из основного потока операций\nВсе CSS должны быть встроенными и ограниченными по размеру\nПереключение шрифта должно быть эффективным\nСокращение пересчетов стилей\nЗапуск анимации только с аппаратным ускорением\nПриоритетная загрузка ресурсов\nМгновенная загрузка страниц\n\nЯ не буду подробно расписывать каждый аспект, вы можете сами прочитать об этом на странице проекта.\n\nJUMP TO 'ТЕОРИЯ'ТЕОРИЯ\n\nДобавить АМП на сайт можно двумя способами:\n\nСоздать АМП версию страниц и указать о них на основной странице\nВместо основной страницы использовать АМП версию\n\nЧасто у вас нет выбора, поскольку в АМП страницах не работает JavaScript (за исключением библиотек элементов). Если функционал сайта вплотную завязан на него, то вам придется урезать его и делать отдельную АМП версию.\n\nЕсли у вас блог, то скорее всего можно перевести его в АМП и поддерживать только одну версию, а не две как в предыдущем случае. Этот способ я использую у себя.\n\nJUMP TO 'ОГРАНИЧЕНИЯ'ОГРАНИЧЕНИЯ\n\nВыше я предупредил вас о невозможности использовать JavaScript на АМП страницах, но это не всё.\n\nУ медиа файлов обязательно указание размеров\nРазмер CSS ограничен и он должен быть заинлайнен в head\nУ АМП страниц формата BlogPost в микроразметке обязательно указание изображения\nПоддерживаются последние 2 версии популярных браузеров\nПридется попотеть, чтобы все заработало\niframe с вашего домена недоступен, если нужно что-то встроить через iframe — вам нужен другой домен или субдомен\nАналитика из Яндекс.Метрики не работает, настройка метрики для AMP{: rel='nofollow'}\n\nДаже если вас не смущают эти ограничения, я рекомендую не переписывать весь проект. Попробуйте сначала добавить АМП версию к новой статье. Проверьте стоит ли это затраченных усилий.\n\nJUMP TO 'ПРАКТИКА'ПРАКТИКА\n\nУ АМП страниц строгая разметка. Если её не соблюдать, то гугл не будет показывать страницу в выдаче.\n\n<!doctype html>\n<html amp lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Hello, AMPs</title>\n    <link rel=\"canonical\" href=\"http://example.ampproject.org/article-metadata.html\" />\n    <meta name=\"viewport\" content=\"width=device-width,minimum-scale=1,initial-scale=1\">\n    <script type=\"application/ld+json\">\n      {\n        \"@context\": \"http://schema.org\",\n        \"@type\": \"NewsArticle\",\n        \"headline\": \"Open-source framework for publishing content\",\n        \"datePublished\": \"2015-10-07T12:02:41Z\",\n        \"image\": [\n          \"logo.jpg\"\n        ]\n      }\n    </script>\n    <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>\n    <script async src=\"https://cdn.ampproject.org/v0.js\"></script>\n  </head>\n  <body>\n    <h1>Welcome to the mobile web</h1>\n  </body>\n</html>\n\nОбратите внимание на обязательный doctype и атрибут amp у html. Вместо атрибута amp можно вставить эмодзи ⚡. Каноническая ссылка ведет на основную страницу или на саму себя если у вас только АМП страница. В <script type=\"application/ld+json\"> описывается информация о странице в формате schema.org{: rel='nofollow'}. Тег <style amp-boilerplate> и <script async src=\"https://cdn.ampproject.org/v0.js\"></script> также обязательны.\n\nОсталось добавить ваше содержимое и стили. Как создать АМП страницу по шагам читайте в документации.\n\nJUMP TO 'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ\n\nДля оптимизации загрузки в АМП нельзя вставить элемент img. Для этого в АМП есть свой элемент:\n\n<amp-img src=\"welcome.jpg\" alt=\"Welcome\" height=\"400\" width=\"800\"></amp-img>\n\nЗадание размеров для изображения обязательно. Поддержка amp-img включена в библиотеку по умолчанию. Для некоторых элементов придется подгружать дополнительную библиотеку.\n\nJump to 'Советы'Советы\nВнимательно изучите документацию\nПроверяйте результат через валидатор\nНачинайте по чуть-чуть, не спешите переписывать весь проект\nПодключите гугл вебмастер к сайту и следите за ошибками в АМП\nРазмечайте микроразметку согласно содержимому страницы, о поддерживаемых видах читайте на schema.org\nРасширение для хрома для проверки валидности документа (спасибо Михаилу mihdan)\n\nЗадавайте вопросы в комментариях. Спасибо.\n\nСтатьи с такими же тегами\nУскоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…\nОптимизация верстки под retina дисплеи\nКод. Плейсхолдер для [contenteditable]\nПлавный, нативный скролл\nАдекватное подчеркивание ссылок\nКомментарии\n TG\n VK\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+    },
+    {
+      "name": "long",
+      "profile": "mobile",
+      "afterScroll": {
+        "frames": [
+          {
+            "src": "https://t.me/yury_matuhin?embed=1&discussion=1&page_url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Famp%2F&comments_limit=5&color=b4befe&dark=1",
+            "title": "",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "src": "https://vk.ru/widget_comments.php?app=54457625&width=100%25&_ver=1&limit=20&height=0&mini=auto&norealtime=0&page=0&status_publish=0&attach=*&url=https%3A%2F%2Fymatuhin.ru%2Fposts%2Famp%2F&title=Accelerated%20Mobile%20Pages&description=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8E%D1%8E%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E%20%D1%8F%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D1%8B%D0%B2%D0%B0%D0%BB%20%D0%B1%D0%BB%D0%BE%D0%B3%20%D1%81%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20Google%20Accelerated%20Mobile%20Pages%20Project%20(%D0%B4%D0%B0%D0%BB%D0%B5%D0%B5%20%D0%90%D0%9C%D0%9F).%20%D0%98%20%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D1%8C%20%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%20%D1%80%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B2%D0%B0%D0%BC%20%D0%BE%D0%B1%20%D1%8D%D1%82%D0%BE%D0%BC%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5%20%D0%B8%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D0%B8...&image=https%3A%2F%2Fymatuhin.ru%2Fassets%2Fimg%2Famp%2Famp_logo.gif&startWidth=342&referrer=&1a12fd55f38",
+            "title": "",
+            "width": 342,
+            "height": 182
+          }
+        ],
+        "bottomText": "ation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>\n    <script async src=\"https://cdn.ampproject.org/v0.js\"></script>\n  </head>\n  <body>\n    <h1>Welcome to the mobile web</h1>\n  </body>\n</html>\n\nОбратите внимание на обязательный doctype и атрибут amp у html. Вместо атрибута amp можно вставить эмодзи ⚡. Каноническая ссылка ведет на основную страницу или на саму себя если у вас только АМП страница. В <script type=\"application/ld+json\"> описывается информация о странице в формате schema.org{: rel='nofollow'}. Тег <style amp-boilerplate> и <script async src=\"https://cdn.ampproject.org/v0.js\"></script> также обязательны.\n\nОсталось добавить ваше содержимое и стили. Как создать АМП страницу по шагам читайте в документации.\n\nJUMP TO 'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ'НЕСТАНДАРТНЫЕ ЭЛЕМЕНТЫ\n\nДля оптимизации загрузки в АМП нельзя вставить элемент img. Для этого в АМП есть свой элемент:\n\n<amp-img src=\"welcome.jpg\" alt=\"Welcome\" height=\"400\" width=\"800\"></amp-img>\n\nЗадание размеров для изображения обязательно. Поддержка amp-img включена в библиотеку по умолчанию. Для некоторых элементов придется подгружать дополнительную библиотеку.\n\nJump to 'Советы'Советы\nВнимательно изучите документацию\nПроверяйте результат через валидатор\nНачинайте по чуть-чуть, не спешите переписывать весь проект\nПодключите гугл вебмастер к сайту и следите за ошибками в АМП\nРазмечайте микроразметку согласно содержимому страницы, о поддерживаемых видах читайте на schema.org\nРасширение для хрома для проверки валидности документа (спасибо Михаилу mihdan)\n\nЗадавайте вопросы в комментариях. Спасибо.\n\nСтатьи с такими же тегами\nУскоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…\nОптимизация верстки под retina дисплеи\nКод. Плейсхолдер для [contenteditable]\nПлавный, нативный скролл\nАдекватное подчеркивание ссылок\nКомментарии\n TG\n VK\n\nЮрий Матюхин, фронтендер, обыкновенный © 2013–2026.\nВдохновлено темой Terminal, под капотом работает на 11ty."
+      }
+    }
+  ],
+  "browser": "153.0.8010.12",
+  "node": "v24.21.0",
+  "finished": "2026-10-12T11:18:11.027Z"
+}

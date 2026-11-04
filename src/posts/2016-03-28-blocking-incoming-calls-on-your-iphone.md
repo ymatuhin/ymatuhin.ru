@@ -15,6 +15,7 @@ image:
   alt: iPhone с входящим звонком
 redirects:
   - /blog/blocking-incoming-calls-on-your-iphone/
+icon: phone-off
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

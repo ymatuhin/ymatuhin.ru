@@ -1,0 +1,332 @@
+{
+  "siteStyle": {
+    "font": "\"Open Sans\", sans-serif",
+    "palette": [
+      "oklch(99% 0.004 60)",
+      "oklch(27% 0.018 55)",
+      "oklch(44% 0.14 28)",
+      "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+      "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+    ]
+  },
+  "states": [
+    {
+      "width": 1440,
+      "variant": "cover",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 1440,
+      "variant": "spread",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 1440,
+      "variant": "paths",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 1440,
+      "variant": "board",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 1440,
+      "variant": "letter",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 390,
+      "variant": "cover",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 390,
+      "variant": "spread",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 390,
+      "variant": "paths",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 390,
+      "variant": "board",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 390,
+      "variant": "letter",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 320,
+      "variant": "cover",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 320,
+      "variant": "spread",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 320,
+      "variant": "paths",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 320,
+      "variant": "board",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    },
+    {
+      "width": 320,
+      "variant": "letter",
+      "newSet": true,
+      "h1": 1,
+      "switchers": 1,
+      "overflow": false,
+      "brokenImages": 0,
+      "authorVisible": true,
+      "footerVisible": true,
+      "fonts": [
+        "\"Open Sans\", sans-serif"
+      ],
+      "palette": [
+        "oklch(99% 0.004 60)",
+        "oklch(27% 0.018 55)",
+        "oklch(44% 0.14 28)",
+        "color-mix(in oklch, oklch(44% 0.14 28) 4%, oklch(99% 0.004 60))",
+        "color-mix(in oklch, oklch(27% 0.018 55) 10%, oklch(99% 0.004 60))"
+      ]
+    }
+  ],
+  "previewWorks": true,
+  "localLinksChecked": 11,
+  "issues": []
+}

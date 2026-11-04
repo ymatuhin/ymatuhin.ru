@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "width": 1200,
+      "height": 1000,
+      "initial": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 40,
+        "expectedGap": 40,
+        "menuGap": 417.125,
+        "overflow": false
+      },
+      "scrolled": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 40,
+        "expectedGap": 40,
+        "menuGap": 417.125,
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "initial": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 47.21875,
+        "expectedGap": 47.2,
+        "menuGap": 402.71875,
+        "overflow": false
+      },
+      "scrolled": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 47.21875,
+        "expectedGap": 47.2,
+        "menuGap": 402.71875,
+        "overflow": false
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1000,
+      "initial": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 61.609375,
+        "expectedGap": 61.6,
+        "menuGap": 373.921875,
+        "overflow": false
+      },
+      "scrolled": {
+        "position": "sticky",
+        "linksVisible": true,
+        "bottomGap": 61.609375,
+        "expectedGap": 61.6,
+        "menuGap": 373.921875,
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "height": 400,
+      "initial": {
+        "position": "static",
+        "linksVisible": true,
+        "bottomGap": -214.0625,
+        "expectedGap": 47.2,
+        "menuGap": 64,
+        "overflow": false
+      },
+      "scrolled": {
+        "position": "static",
+        "linksVisible": true,
+        "bottomGap": 285.9375,
+        "expectedGap": 47.2,
+        "menuGap": 64,
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "position": "static",
+        "linksVisible": false,
+        "bottomGap": 844,
+        "expectedGap": 18,
+        "menuGap": -126,
+        "overflow": false
+      },
+      "scrolled": {
+        "position": "static",
+        "linksVisible": false,
+        "bottomGap": 844,
+        "expectedGap": 18,
+        "menuGap": 374,
+        "overflow": false
+      }
+    }
+  ],
+  "failures": [],
+  "errors": []
+}

@@ -1,12 +1,16 @@
 [
     {
         "name": "Pingometr для SwiftBar",
+        "icon": "activity",
+        "sidebarSummary": "Стабильность сети в меню macOS.",
         "summary": "Плагин для меню-бара macOS: показывает задержку, потери пакетов и стабильность сети, в том числе при работе через VPN.",
         "category": "service",
         "link": "https://github.com/ymatuhin/swiftbar-pingometer"
     },
     {
         "name": "Какая сейчас неделя?",
+        "icon": "calendar-range",
+        "sidebarSummary": "Чётная или нечётная неделя для студентов.",
         "summary": "Подсказывает студентам, четная сейчас неделя или нет, и помогает не запутаться в расписании.",
         "category": "service",
         "cover": "projects/whataweek.png",
@@ -14,12 +18,15 @@
     },
     {
         "name": "Lines98",
+        "icon": "grid-3x3",
+        "sidebarSummary": "Классическая головоломка в браузере.",
         "summary": "Небольшая браузерная игра-головоломка по мотивам классических Lines 98 с шариками и сериями.",
         "category": "game",
         "link": "https://lines98.ru/"
     },
     {
         "name": "Автопрефиксер онлайн",
+        "icon": "braces",
         "summary": "Расставляет вендорные префиксы в CSS прямо в браузере, без установки Node.js и сборщика.",
         "category": "service",
         "cover": "projects/autoprefixer.png",
@@ -27,6 +34,7 @@
     },
     {
         "name": "Решатель замков для Gothic 1 Remake",
+        "icon": "lock-keyhole",
         "summary": "Солвер замков сундуков для Gothic 1 Remake: подбирает последовательность поворотов отмычки.",
         "category": "service",
         "link": "https://gothic-lockpick.com/"

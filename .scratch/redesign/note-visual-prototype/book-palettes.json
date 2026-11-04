@@ -1,0 +1,93 @@
+[
+  {
+    "palette": 6,
+    "pdfPages": [
+      33,
+      35
+    ],
+    "tokens": {
+      "paper": "#FAF9F7",
+      "ink": "#27241D",
+      "muted": "#625D52",
+      "accent": "#A61B1B"
+    }
+  },
+  {
+    "palette": 7,
+    "pdfPages": [
+      39,
+      40
+    ],
+    "tokens": {
+      "paper": "#FAF9F7",
+      "ink": "#27241D",
+      "muted": "#625D52",
+      "accent": "#0A6C74"
+    }
+  },
+  {
+    "palette": 8,
+    "pdfPages": [
+      45,
+      46
+    ],
+    "tokens": {
+      "paper": "#F5F7FA",
+      "ink": "#1F2933",
+      "muted": "#52606D",
+      "accent": "#0552B5"
+    }
+  },
+  {
+    "palette": 10,
+    "pdfPages": [
+      57,
+      58
+    ],
+    "tokens": {
+      "paper": "#F5F7FA",
+      "ink": "#1F2933",
+      "muted": "#52606D",
+      "accent": "#4055A8"
+    }
+  },
+  {
+    "palette": 12,
+    "pdfPages": [
+      69,
+      70
+    ],
+    "tokens": {
+      "paper": "#F7F7F7",
+      "ink": "#222222",
+      "muted": "#626262",
+      "accent": "#207227"
+    }
+  },
+  {
+    "palette": 14,
+    "pdfPages": [
+      81,
+      83
+    ],
+    "tokens": {
+      "paper": "#F7F7F7",
+      "ink": "#222222",
+      "muted": "#626262",
+      "accent": "#8C3D10"
+    }
+  },
+  {
+    "palette": 18,
+    "pdfPages": [
+      105,
+      106
+    ],
+    "tokens": {
+      "paper": "#FAF9F7",
+      "ink": "#27241D",
+      "muted": "#625D52",
+      "accent": "#51279B"
+    }
+  }
+]

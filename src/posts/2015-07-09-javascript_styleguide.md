@@ -1,5 +1,7 @@
 ---
 layout: post
+# Тело — сырой HTML с пустыми строками внутри <pre>: markdown разрезал бы его на куски
+templateEngineOverride: liquid
 title: Гайд по стилю кода на JavaScript от Airbnb
 description: >-
   Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного
@@ -15,52 +17,52 @@ image:
   alt: Гайд по стилю кода на JavaScript от Airbnb
 redirects:
   - /front-end/javascript_styleguide/
+icon: braces
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}
 
 <blockquote>
-  <p>Перевод Airbnb Style Guide — [Airbnb JavaScript Style
-      Guide](https://github.com/airbnb/javascript) (en) на русский язык от команды Uprock. За что им огромное спасибо! Подробнее о переводе на <a
+  <p>Перевод Airbnb Style Guide — <a href="https://github.com/airbnb/javascript">Airbnb JavaScript Style
+      Guide</a> (en) на русский язык от команды Uprock. За что им огромное спасибо! Подробнее о переводе на <a
       rel="nofollow" href="https://habrahabr.ru/company/uprock/blog/204848/">хабре</a>.</p>
 </blockquote>
 
 <p>Стиль вашего кода может сказать о вас достаточно много. Это один из показателей опытного разработчика. Помимо
   исключительно визуальной составляющей, в переводе содержатся бенчмарки и рекомендации по производительности. А в
   некоторых случаях использование такого кодстайла может избавить вас от проблем, связанных с тонкостями языка. Статья
-  является отличным дополнением к [вопросам для
-    собеседования кандидату на должность Front-end-разработчика](/posts/front_end_developer_interview_questions/) и к вашему скиллу как разработчика 😉</p>
+  является отличным дополнением к <a href="/posts/front_end_developer_interview_questions/">вопросам для
+    собеседования кандидату на должность Front-end-разработчика</a> и к вашему скиллу как разработчика 😉</p>
 
 <h2><a id="Оглавление" class="anchor" href="#Оглавление" aria-hidden="true"><span
 class="octicon octicon-link"></span></a>Оглавление</h2>
 
 <ol>
-  <li>[Типы](#types)</li>
-  <li>[Объекты](#objects)</li>
-  <li>[Массивы](#arrays)</li>
-  <li>[Строки](#strings)</li>
-  <li>[Функции](#functions)</li>
-  <li>[Свойства](#properties)</li>
-  <li>[Переменные](#variables)</li>
-  <li>[Области видимости](#hoisting)</li>
-  <li>[Условные выражения и равенства](#conditionals)</li>
-  <li>[Блоки кода](#blocks)</li>
-  <li>[Комментарии](#comments-rules)</li>
-  <li>[Пробелы](#whitespace)</li>
-  <li>[Запятые](#commas)</li>
-  <li>[Точки с запятой](#semicolons)</li>
-  <li>[Приведение типов](#type-coercion)</li>
-  <li>[Соглашение об именовании](#naming-conventions)</li>
-  <li>[Геттеры и сеттеры](#accessors)</li>
-  <li>[Конструкторы](#constructors)</li>
-  <li>[События](#events)</li>
-  <li>[Модули](#modules)</li>
-  <li>[jQuery](#jquery)</li>
-  <li>[Совместимость с ES5](#es5)</li>
-  <li>[Тестирование](#testing)</li>
-  <li>[Быстродействие](#performance)</li>
-  <li>[Ресурсы](#resources)</li>
-  <li>[В реальном мире](#in-the-wild)</li>
+  <li><a href="#types">Типы</a></li>
+  <li><a href="#objects">Объекты</a></li>
+  <li><a href="#arrays">Массивы</a></li>
+  <li><a href="#strings">Строки</a></li>
+  <li><a href="#functions">Функции</a></li>
+  <li><a href="#properties">Свойства</a></li>
+  <li><a href="#variables">Переменные</a></li>
+  <li><a href="#hoisting">Области видимости</a></li>
+  <li><a href="#conditionals">Условные выражения и равенства</a></li>
+  <li><a href="#blocks">Блоки кода</a></li>
+  <li><a href="#comments-rules">Комментарии</a></li>
+  <li><a href="#whitespace">Пробелы</a></li>
+  <li><a href="#commas">Запятые</a></li>
+  <li><a href="#semicolons">Точки с запятой</a></li>
+  <li><a href="#type-coercion">Приведение типов</a></li>
+  <li><a href="#naming-conventions">Соглашение об именовании</a></li>
+  <li><a href="#accessors">Геттеры и сеттеры</a></li>
+  <li><a href="#constructors">Конструкторы</a></li>
+  <li><a href="#events">События</a></li>
+  <li><a href="#modules">Модули</a></li>
+  <li><a href="#jquery">jQuery</a></li>
+  <li><a href="#testing">Тестирование</a></li>
+  <li><a href="#performance">Быстродействие</a></li>
+  <li><a href="#resources">Ресурсы</a></li>
+  <li><a href="#in-the-wild">В реальном мире</a></li>
 </ol>
 
 <h2><a id="Типы" class="anchor" href="#Типы" aria-hidden="true"><span class="octicon octicon-link"></span></a><a
@@ -107,7 +109,7 @@ bar[<span class="c1">0</span>] <span class="k">=</span> <span class="c1">9</span
 class="c1">0</span>]); <span class="c">// =&gt; 9, 9.</span></pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -126,8 +128,8 @@ id="objects">Объекты</a></h2>
 <span class="k">var</span> item <span class="k">=</span> {};</pre>
 </div>
   </li>
-  <li><p>Не используйте [зарезервированные слова](http://es5.github.io/#x7.6.1) в качестве
-      ключей объектов. Они не будут работать в IE8. [Подробнее](https://github.com/airbnb/javascript/issues/61)
+  <li><p>Не используйте <a href="http://es5.github.io/#x7.6.1">зарезервированные слова</a> в качестве
+      ключей объектов. Они не будут работать в IE8. <a href="https://github.com/airbnb/javascript/issues/61">Подробнее</a>
     </p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
@@ -165,7 +167,7 @@ type<span class="k">:</span> <span class="s"><span class="pds">'</span>alien<spa
 };</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -198,7 +200,7 @@ someStack.<span class="c1">push</span>(<span class="s"><span class="pds">'</span
 class="pds">'</span></span>);</pre>
 </div>
   </li>
-  <li><p>Если вам необходимо скопировать массив, используйте Array::slice. [jsPerf](https://jsperf.com/converting-arguments-to-an-array/7)
+  <li><p>Если вам необходимо скопировать массив, используйте Array::slice. <a href="https://jsperf.com/converting-arguments-to-an-array/7">jsPerf</a>
     </p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">var</span> len <span class="k">=</span> items.<span
@@ -227,7 +229,7 @@ class="c1">prototype</span>.slice.<span class="c1">call</span>(arguments);
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -257,14 +259,13 @@ class="pds">'</span></span> <span class="k">+</span> <span class="v">this</span>
   </li>
   <li><p>Строки длиннее 80 символов нужно разделять, выполняя перенос через конкатенацию строк.</p></li>
   <li><p>Осторожно: строки с большим количеством конкатенаций могут отрицательно влиять на быстродействие. <a
-        rel="nofollow" href="https://jsperf.com/ya-string-concat">jsPerf</a> и [Обсуждение](https://github.com/airbnb/javascript/issues/40)
+        rel="nofollow" href="https://jsperf.com/ya-string-concat">jsPerf</a> и <a href="https://github.com/airbnb/javascript/issues/40">Обсуждение</a>
     </p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
 <span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта
-сверхдлинная ошибка возникла из-за белой обезьяны. Не говори про обезьяну! Не слушай об обезьяне! Не думай об обезьяне!<
-span
+сверхдлинная ошибка возникла из-за белой обезьяны. Не говори про обезьяну! Не слушай об обезьяне! Не думай об обезьяне!<span
 class="pds">'</span></span>;
 
 <span class="c">// плохо</span>
@@ -283,7 +284,7 @@ class="pds">'</span></span> <span class="k">+</span>
 </div>
   </li>
   <li><p>Когда строка создается программным путем, используйте Array::join вместо объединения строк. В основном для IE:
-      [jsPerf](https://jsperf.com/string-vs-array-concat/2).</p>
+      <a href="https://jsperf.com/string-vs-array-concat/2">jsPerf</a>.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">var</span> items,
     messages,
@@ -333,15 +334,13 @@ items[i] <span class="k">=</span> messages[i].message;
 
 <span class="k">return</span> <span class="s"><span class="pds">'</span>
 &lt;ul&gt;&lt;li&gt;<span class="pds">'</span></span> <span
-class="k">+</span> items.<span class="c1">join</span>(<span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;li&gt;<
-span
-class="pds">'</span></span>) <span class="k">+</span> <span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;/ul&gt;<
-span
+class="k">+</span> items.<span class="c1">join</span>(<span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;li&gt;<span
+class="pds">'</span></span>) <span class="k">+</span> <span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;/ul&gt;<span
 class="pds">'</span></span>;
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -377,15 +376,14 @@ class="pds">'</span></span>);
     объявление функций работает, но в различных браузерах работает по-разному.
   </li>
   <li><p><strong>Примечание</strong> ECMA-262 устанавливает понятие <code>блока</code> как списка операторов. Объявление
-      функции (не путайте с присвоением функции переменной) не является оператором. [Комментарий
-        по этому вопросу в ECMA-262](http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf#page=97).</p>
+      функции (не путайте с присвоением функции переменной) не является оператором. <a href="http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf#page=97">Комментарий
+        по этому вопросу в ECMA-262</a>.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
 <span class="k">if</span> (currentUser) {
 <span class="k">function</span> <span class="en">test</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>Плохой мальчик.<
-span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>Плохой мальчик.<span
 class="pds">'</span></span>);
 }
 }
@@ -417,7 +415,7 @@ class="smi">options</span>, <span class="smi">args</span>) {
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -457,7 +455,7 @@ age<span class="k">:</span> <span class="c1">28</span>
 class="pds">'</span></span>);</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -582,7 +580,7 @@ class="pds">'</span></span>) {
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -631,8 +629,7 @@ anonymous(); <span class="c">// =&gt; TypeError anonymous is not a function</spa
 
 <span class="k">var</span> <span class="en">anonymous</span> <span class="k">=</span> <span class="k">
 function</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>анонимная функция<
-span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>анонимная функция<span
 class="pds">'</span></span>);
 };
 }</pre>
@@ -689,10 +686,10 @@ class="pds">'</span>Я лечууууу<span class="pds">'</span></span>);
 }</pre>
 </div>
   </li>
-  <li><p>Более подробно можно прочитать в статье [JavaScript
-        Scoping &amp; Hoisting](http://www.adequatelygood.com/2010/2/JavaScript-Scoping-and-Hoisting) от [Ben Cherry](http://www.adequatelygood.com/)</p>
+  <li><p>Более подробно можно прочитать в статье <a href="http://www.adequatelygood.com/2010/2/JavaScript-Scoping-and-Hoisting">JavaScript
+        Scoping &amp; Hoisting</a> от <a href="http://www.adequatelygood.com/">Ben Cherry</a></p>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -751,10 +748,10 @@ class="c1">0</span>) {
 }</pre>
 </div>
   </li>
-  <li><p>Более подробно можно прочитать в статье [Truth
-        Equality and JavaScript](https://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/) от Angus Croll</p>
+  <li><p>Более подробно можно прочитать в статье <a href="https://javascriptweblog.wordpress.com/2011/02/07/truth-equality-and-javascript/">Truth
+        Equality and JavaScript</a> от Angus Croll</p>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -786,7 +783,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -840,8 +837,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 
 <span class="c">// плохо</span>
 <span class="k">function</span> <span class="en">getType</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>проверяем тип...<
-span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>проверяем тип...<span
 class="pds">'</span></span>);
 <span class="c">// задаем тип по умолчанию 'no type'</span>
 <span class="k">var</span> type <span class="k">=</span> <span class="v">this</span>._type <span
@@ -852,8 +848,7 @@ class="k">||</span> <span class="s"><span class="pds">'</span>no type<span class
 
 <span class="c">// хорошо</span>
 <span class="k">function</span> <span class="en">getType</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>проверяем тип...<
-span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>проверяем тип...<span
 class="pds">'</span></span>);
 
 <span class="c">// задаем тип по умолчанию 'no type'</span>
@@ -891,7 +886,7 @@ total <span class="k">=</span> <span class="c1">0</span>;
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1013,7 +1008,7 @@ class="k">+</span> <span class="s"><span class="pds">'</span>)<span class="pds">
 .<span class="c1">call</span>(tron.led);</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1056,7 +1051,7 @@ superPower<span class="k">:</span> <span class="s"><span class="pds">'</span>str
   </li>
   <li><p>Дополнительная запятая в конце объектов: <strong>Нет</strong>. Она способна вызвать проблемы с IE6/7 и IE9 в
       режиме совместимости. В некоторых реализациях ES3 запятая в конце массива увеличивает его длину на 1, что может
-      вызвать проблемы. Этот вопрос был прояснен только в ES5 ([оригинал](http://es5.github.io/#D)):</p>
+      вызвать проблемы. Этот вопрос был прояснен только в ES5 (<a href="http://es5.github.io/#D">оригинал</a>):</p>
 
     <blockquote>
       <p> редакция ECMAScript 5 однозначно устанавливает факт, что запятая в конце ArrayInitialiser не должна увеличивать
@@ -1088,7 +1083,7 @@ lastName<span class="k">:</span> <span class="s"><span class="pds">'</span>Flynn
 ];</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1121,7 +1116,7 @@ class="pds">'</span></span>;
 })();</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1180,8 +1175,8 @@ class="c1">10</span>);</pre>
 </div>
   </li>
   <li><p>Если по какой-либо причине вы делаете что-то дикое, и именно на <code>parseInt</code> тратится больше всего
-      ресурсов, используйте побитовый сдвиг [из
-        соображений быстродействия](https://jsperf.com/coercion-vs-casting/3), но обязательно оставьте комментарий с объяснением причин.</p>
+      ресурсов, используйте побитовый сдвиг <a href="https://jsperf.com/coercion-vs-casting/3">из
+        соображений быстродействия</a>, но обязательно оставьте комментарий с объяснением причин.</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// хорошо</span>
 
@@ -1196,7 +1191,7 @@ class="c1">0</span>;</pre>
   </li>
   <li><p><strong>Примечание:</strong> Будьте осторожны с побитовыми операциями. Числа в JavaScript являются <a
         rel="nofollow" href="http://es5.github.io/#x4.3.19">64-битными значениями</a>, но побитовые операции всегда
-      возвращают 32-битные значения. [Источник](http://es5.github.io/#x11.7). Побитовые
+      возвращают 32-битные значения. <a href="http://es5.github.io/#x11.7">Источник</a>. Побитовые
       операции над числами, значение которых выходит за 32 бита (верхний предел: 2,147,483,647).</p>
 
     <pre><code>2147483647 &gt;&gt; 0 //=&gt; 2147483647
@@ -1221,7 +1216,7 @@ age);
 <span class="k">var</span> hasAge <span class="k">=</span> <span class="k">!!</span>age;</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1343,7 +1338,7 @@ class="en">log</span>(<span class="smi">msg</span>) {
 };</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1409,7 +1404,7 @@ class="k">=</span> <span class="k">function</span>(<span class="smi">key</span>)
 };</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1499,8 +1494,7 @@ luke.jump()
           class="smi">options</span>) {
 
 options <span class="k">||</span> (options <span class="k">=</span> {});
-<span class="v">this</span>.<span class="c1">name</span> <span class="k">=</span> options.<span class="c1">name</span> <
-span
+<span class="v">this</span>.<span class="c1">name</span> <span class="k">=</span> options.<span class="c1">name</span> <span
 class="k">||</span> <span class="s"><span class="pds">'</span>no name<span class="pds">'</span></span>;
 }
 
@@ -1518,7 +1512,7 @@ class="k">+</span> <span class="v">this</span>.getName();
 };</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1561,7 +1555,7 @@ data</span>) {
 });</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1570,7 +1564,7 @@ id="modules">Модули</a></h2>
 
 <ul>
   <li>Модуль должен начинаться с <code>!</code>. За счет этого даже некорректно сформированный модуль, в конце которого
-    отсутствует точка с запятой, не вызовет ошибок при автоматической сборке скриптов. [Объяснение](https://github.com/airbnb/javascript/issues/44#issuecomment-13063933)
+    отсутствует точка с запятой, не вызовет ошибок при автоматической сборке скриптов. <a href="https://github.com/airbnb/javascript/issues/44#issuecomment-13063933">Объяснение</a>
   </li>
   <li>Имя файла должно быть записано в camelCase и совпадать с именем экспортируемой
     переменной. Файл должен находиться в папке с тем же именем.
@@ -1601,7 +1595,7 @@ class="en">noConflict</span>() {
 }(<span class="v">this</span>);</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1632,8 +1626,7 @@ $(<span class="s"><span class="pds">'</span>.sidebar<span class="pds">'</span></
 <span class="c">// ...код...</span>
 
 $(<span class="s"><span class="pds">'</span>.sidebar<span class="pds">'</span></span>).css({
-<span class="s"><span class="pds">'</span>background-color<span class="pds">'</span></span><span class="k">:</span> <
-span
+<span class="s"><span class="pds">'</span>background-color<span class="pds">'</span></span><span class="k">:</span> <span
 class="s"><span class="pds">'</span>pink<span class="pds">'</span></span>
 });
 }
@@ -1647,15 +1640,14 @@ $sidebar.hide();
 <span class="c">// ...код...</span>
 
 $sidebar.css({
-<span class="s"><span class="pds">'</span>background-color<span class="pds">'</span></span><span class="k">:</span> <
-span
+<span class="s"><span class="pds">'</span>background-color<span class="pds">'</span></span><span class="k">:</span> <span
 class="s"><span class="pds">'</span>pink<span class="pds">'</span></span>
 });
 }</pre>
 </div>
   </li>
   <li><p>Для DOM-запросов используйте классический каскадный CSS-синтаксис <code>$('.sidebar ul')</code> или родитель
-      &gt; потомок <code>$('.sidebar &gt; ul')</code>. [jsPerf](https://jsperf.com/jquery-find-vs-context-sel/16)
+      &gt; потомок <code>$('.sidebar &gt; ul')</code>. <a href="https://jsperf.com/jquery-find-vs-context-sel/16">jsPerf</a>
     </p></li>
   <li><p>Используйте <code>find</code> для поиска внутри DOM-объекта.</p>
 
@@ -1679,7 +1671,7 @@ $sidebar.<span class="c1">find</span>(<span class="s"><span class="pds">'</span>
 class="pds">'</span></span>);</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1687,10 +1679,10 @@ class="pds">'</span></span>);</pre>
 class="octicon octicon-link"></span></a><a id="es5">Совместимость ECMAScript 5</a></h2>
 
 <ul>
-  <li><p>Опирайтесь на [таблицу совместимости](http://kangax.github.com/es5-compat-table/) с
-      ES5 от [Kangax](https://twitter.com/kangax/)</p>
+  <li><p>Опирайтесь на <a href="http://kangax.github.com/es5-compat-table/">таблицу совместимости</a> с
+      ES5 от <a href="https://twitter.com/kangax/">Kangax</a></p>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1706,7 +1698,7 @@ class="octicon octicon-link"></span></a><a id="testing">Тестирование
 }</pre>
 </div>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1714,19 +1706,19 @@ class="octicon octicon-link"></span></a><a id="testing">Тестирование
 class="octicon octicon-link"></span></a><a id="performance">Быстродействие</a></h2>
 
 <ul>
-  <li>[On Layout &amp; Web Performance](http://kellegous.com/j/2013/01/26/layout-performance/)
+  <li><a href="http://kellegous.com/j/2013/01/26/layout-performance/">On Layout &amp; Web Performance</a>
   </li>
-  <li>[String vs Array Concat](https://jsperf.com/string-vs-array-concat/2)</li>
-  <li>[Try/Catch Cost In a Loop](https://jsperf.com/try-catch-in-loop-cost)</li>
-  <li>[Bang Function](https://jsperf.com/bang-function)</li>
-  <li>[jQuery Find vs Context, Selector](https://jsperf.com/jquery-find-vs-context-sel/13)
+  <li><a href="https://jsperf.com/string-vs-array-concat/2">String vs Array Concat</a></li>
+  <li><a href="https://jsperf.com/try-catch-in-loop-cost">Try/Catch Cost In a Loop</a></li>
+  <li><a href="https://jsperf.com/bang-function">Bang Function</a></li>
+  <li><a href="https://jsperf.com/jquery-find-vs-context-sel/13">jQuery Find vs Context, Selector</a>
   </li>
-  <li>[innerHTML vs textContent for
-      script text](https://jsperf.com/innerhtml-vs-textcontent-for-script-text)</li>
-  <li>[Long String Concatenation](https://jsperf.com/ya-string-concat)</li>
+  <li><a href="https://jsperf.com/innerhtml-vs-textcontent-for-script-text">innerHTML vs textContent for
+      script text</a></li>
+  <li><a href="https://jsperf.com/ya-string-concat">Long String Concatenation</a></li>
   <li><p>В процессе наполнения...</p>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1736,93 +1728,93 @@ id="resources">Ресурсы</a></h2>
 <p><strong>Прочитайте это</strong></p>
 
 <ul>
-  <li>[Annotated ECMAScript 5.1](http://es5.github.io/)</li>
+  <li><a href="http://es5.github.io/">Annotated ECMAScript 5.1</a></li>
 </ul>
 
 <p><strong>Другие руководства по стилю</strong></p>
 
 <ul>
-  <li>[Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
+  <li><a href="https://google.github.io/styleguide/javascriptguide.xml">Google JavaScript Style Guide</a>
   </li>
-  <li>[jQuery Core Style Guidelines](http://docs.jquery.com/JQuery_Core_Style_Guidelines)</li>
-  <li>[Principles of Writing Consistent, Idiomatic
-      JavaScript](https://github.com/rwldrn/idiomatic.js/)</li>
+  <li><a href="http://docs.jquery.com/JQuery_Core_Style_Guidelines">jQuery Core Style Guidelines</a></li>
+  <li><a href="https://github.com/rwldrn/idiomatic.js/">Principles of Writing Consistent, Idiomatic
+      JavaScript</a></li>
 </ul>
 
 <p><strong>Другие стили</strong></p>
 
 <ul>
-  <li>[Naming this in nested functions](http://gist.github.com/4135065) - Christian Johansen
+  <li><a href="http://gist.github.com/4135065">Naming this in nested functions</a> - Christian Johansen
   </li>
-  <li>[Conditional Callbacks](https://github.com/airbnb/javascript/issues/52)</li>
-  <li>[Popular JavaScript Coding Conventions
-      on GitHub](http://sideeffect.kr/popularconvention/#javascript)</li>
+  <li><a href="https://github.com/airbnb/javascript/issues/52">Conditional Callbacks</a></li>
+  <li><a href="http://sideeffect.kr/popularconvention/#javascript">Popular JavaScript Coding Conventions
+      on GitHub</a></li>
 </ul>
 
 <p><strong>Дальнейшее прочтение</strong></p>
 
 <ul>
-  <li>[Understanding
-      JavaScript Closures](https://javascriptweblog.wordpress.com/2010/10/25/understanding-javascript-closures/) - Angus Croll
+  <li><a href="https://javascriptweblog.wordpress.com/2010/10/25/understanding-javascript-closures/">Understanding
+      JavaScript Closures</a> - Angus Croll
   </li>
-  <li>[Basic JavaScript for the impatient
-      programmer](http://www.2ality.com/2013/06/basic-javascript.html) - Dr. Axel Rauschmayer
+  <li><a href="http://www.2ality.com/2013/06/basic-javascript.html">Basic JavaScript for the impatient
+      programmer</a> - Dr. Axel Rauschmayer
   </li>
 </ul>
 
 <p><strong>Книги</strong></p>
 
 <ul>
-  <li>[JavaScript:
-      The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) - Douglas Crockford
+  <li><a href="http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742">JavaScript:
+      The Good Parts</a> - Douglas Crockford
   </li>
-  <li>[JavaScript
-      Patterns](http://www.amazon.com/JavaScript-Patterns-Stoyan-Stefanov/dp/0596806752) - Stoyan Stefanov
+  <li><a href="http://www.amazon.com/JavaScript-Patterns-Stoyan-Stefanov/dp/0596806752">JavaScript
+      Patterns</a> - Stoyan Stefanov
   </li>
-  <li>[Pro
-      JavaScript Design Patterns](http://www.amazon.com/JavaScript-Design-Patterns-Recipes-Problem-Solution/dp/159059908X) - Ross Harmes and Dustin Diaz
+  <li><a href="http://www.amazon.com/JavaScript-Design-Patterns-Recipes-Problem-Solution/dp/159059908X">Pro
+      JavaScript Design Patterns</a> - Ross Harmes and Dustin Diaz
   </li>
-  <li>[High Performance
-      Web Sites: Essential Knowledge for Front-End Engineers](http://www.amazon.com/High-Performance-Web-Sites-Essential/dp/0596529309) - Steve Souders
+  <li><a href="http://www.amazon.com/High-Performance-Web-Sites-Essential/dp/0596529309">High Performance
+      Web Sites: Essential Knowledge for Front-End Engineers</a> - Steve Souders
   </li>
-  <li>[Maintainable
-      JavaScript](http://www.amazon.com/Maintainable-JavaScript-Nicholas-C-Zakas/dp/1449327680) - Nicholas C. Zakas
+  <li><a href="http://www.amazon.com/Maintainable-JavaScript-Nicholas-C-Zakas/dp/1449327680">Maintainable
+      JavaScript</a> - Nicholas C. Zakas
   </li>
-  <li>[JavaScript
-      Web Applications](http://www.amazon.com/JavaScript-Web-Applications-Alex-MacCaw/dp/144930351X) - Alex MacCaw
+  <li><a href="http://www.amazon.com/JavaScript-Web-Applications-Alex-MacCaw/dp/144930351X">JavaScript
+      Web Applications</a> - Alex MacCaw
   </li>
-  <li>[Pro JavaScript
-      Techniques](http://www.amazon.com/Pro-JavaScript-Techniques-John-Resig/dp/1590597273) - John Resig
+  <li><a href="http://www.amazon.com/Pro-JavaScript-Techniques-John-Resig/dp/1590597273">Pro JavaScript
+      Techniques</a> - John Resig
   </li>
-  <li>[Smashing
-      Node.js: JavaScript Everywhere](http://www.amazon.com/Smashing-Node-js-JavaScript-Everywhere-Magazine/dp/1119962595) - Guillermo Rauch
+  <li><a href="http://www.amazon.com/Smashing-Node-js-JavaScript-Everywhere-Magazine/dp/1119962595">Smashing
+      Node.js: JavaScript Everywhere</a> - Guillermo Rauch
   </li>
-  <li>[Secrets of the
-      JavaScript Ninja](http://www.amazon.com/Secrets-JavaScript-Ninja-John-Resig/dp/193398869X) - John Resig and Bear Bibeault
+  <li><a href="http://www.amazon.com/Secrets-JavaScript-Ninja-John-Resig/dp/193398869X">Secrets of the
+      JavaScript Ninja</a> - John Resig and Bear Bibeault
   </li>
-  <li>[Human JavaScript](http://humanjavascript.com/) - Henrik Joreteg</li>
-  <li>[Superhero.js](http://superherojs.com/) - Kim Joar Bekkelund, Mads Mobæk, &amp; Olav
+  <li><a href="http://humanjavascript.com/">Human JavaScript</a> - Henrik Joreteg</li>
+  <li><a href="http://superherojs.com/">Superhero.js</a> - Kim Joar Bekkelund, Mads Mobæk, &amp; Olav
     Bjorkoy
   </li>
-  <li>[JSBooks](http://jsbooks.revolunet.com/)</li>
+  <li><a href="http://jsbooks.revolunet.com/">JSBooks</a></li>
 </ul>
 
 <p><strong>Блоги</strong></p>
 
 <ul>
-  <li>[DailyJS](http://dailyjs.com/)</li>
-  <li>[JavaScript Weekly](http://javascriptweekly.com/)</li>
-  <li>[JavaScript, JavaScript...](https://javascriptweblog.wordpress.com/)</li>
-  <li>[Bocoup Weblog](http://weblog.bocoup.com/)</li>
-  <li>[Adequately Good](http://www.adequatelygood.com/)</li>
-  <li>[NCZOnline](https://www.nczonline.net/)</li>
-  <li>[Perfection Kills](http://perfectionkills.com/)</li>
-  <li>[Ben Alman](http://benalman.com/)</li>
-  <li>[Dmitry Baranovskiy](http://dmitry.baranovskiy.com/)</li>
-  <li>[Dustin Diaz](http://dustindiaz.com/)</li>
-  <li><p>[nettuts](http://net.tutsplus.com/?s=javascript)</p>
+  <li><a href="http://dailyjs.com/">DailyJS</a></li>
+  <li><a href="http://javascriptweekly.com/">JavaScript Weekly</a></li>
+  <li><a href="https://javascriptweblog.wordpress.com/">JavaScript, JavaScript...</a></li>
+  <li><a href="http://weblog.bocoup.com/">Bocoup Weblog</a></li>
+  <li><a href="http://www.adequatelygood.com/">Adequately Good</a></li>
+  <li><a href="https://www.nczonline.net/">NCZOnline</a></li>
+  <li><a href="http://perfectionkills.com/">Perfection Kills</a></li>
+  <li><a href="http://benalman.com/">Ben Alman</a></li>
+  <li><a href="http://dmitry.baranovskiy.com/">Dmitry Baranovskiy</a></li>
+  <li><a href="http://dustindiaz.com/">Dustin Diaz</a></li>
+  <li><p><a href="http://net.tutsplus.com/?s=javascript">nettuts</a></p>
 
-    <p><strong>[[⬆]](#Оглавление)</strong></p></li>
+    <p><strong><a href="#Оглавление">[⬆]</a></strong></p></li>
 
 </ul>
 
@@ -1834,35 +1826,35 @@ class="octicon octicon-link"></span></a><a id="in-the-wild">В реальном 
   использующих данный перевод.</p>
 
 <ul>
-  <li><strong>Aan Zee</strong>: [AanZee/javascript](https://github.com/AanZee/javascript)</li>
-  <li><strong>Airbnb</strong>: [airbnb/javascript](https://github.com/airbnb/javascript)</li>
-  <li><strong>Compass Learning</strong>: [compasslearning/javascript-style-guide](https://github.com/compasslearning/javascript-style-guide)
+  <li><strong>Aan Zee</strong>: <a href="https://github.com/AanZee/javascript">AanZee/javascript</a></li>
+  <li><strong>Airbnb</strong>: <a href="https://github.com/airbnb/javascript">airbnb/javascript</a></li>
+  <li><strong>Compass Learning</strong>: <a href="https://github.com/compasslearning/javascript-style-guide">compasslearning/javascript-style-guide</a>
   </li>
-  <li><strong>ExactTarget</strong>: [ExactTarget/javascript](https://github.com/ExactTarget/javascript)
+  <li><strong>ExactTarget</strong>: <a href="https://github.com/ExactTarget/javascript">ExactTarget/javascript</a>
   </li>
-  <li><strong>Gawker Media</strong>: [gawkermedia/javascript](https://github.com/gawkermedia/javascript)
+  <li><strong>Gawker Media</strong>: <a href="https://github.com/gawkermedia/javascript">gawkermedia/javascript</a>
   </li>
-  <li><strong>GeneralElectric</strong>: [GeneralElectric/javascript](https://github.com/GeneralElectric/javascript)
+  <li><strong>GeneralElectric</strong>: <a href="https://github.com/GeneralElectric/javascript">GeneralElectric/javascript</a>
   </li>
-  <li><strong>GoodData</strong>: [gooddata/gdc-js-style](https://github.com/gooddata/gdc-js-style)</li>
-  <li><strong>Grooveshark</strong>: [grooveshark/javascript](https://github.com/grooveshark/javascript)
+  <li><strong>GoodData</strong>: <a href="https://github.com/gooddata/gdc-js-style">gooddata/gdc-js-style</a></li>
+  <li><strong>Grooveshark</strong>: <a href="https://github.com/grooveshark/javascript">grooveshark/javascript</a>
   </li>
-  <li><strong>How About We</strong>: [howaboutwe/javascript](https://github.com/howaboutwe/javascript)
+  <li><strong>How About We</strong>: <a href="https://github.com/howaboutwe/javascript">howaboutwe/javascript</a>
   </li>
-  <li><strong>Mighty Spring</strong>: [mightyspring/javascript](https://github.com/mightyspring/javascript)
+  <li><strong>Mighty Spring</strong>: <a href="https://github.com/mightyspring/javascript">mightyspring/javascript</a>
   </li>
-  <li><strong>MinnPost</strong>: [MinnPost/javascript](https://github.com/MinnPost/javascript)
+  <li><strong>MinnPost</strong>: <a href="https://github.com/MinnPost/javascript">MinnPost/javascript</a>
   </li>
-  <li><strong>ModCloth</strong>: [modcloth/javascript](https://github.com/modcloth/javascript)
+  <li><strong>ModCloth</strong>: <a href="https://github.com/modcloth/javascript">modcloth/javascript</a>
   </li>
-  <li><strong>National Geographic</strong>: [natgeo/javascript](https://github.com/natgeo/javascript)
+  <li><strong>National Geographic</strong>: <a href="https://github.com/natgeo/javascript">natgeo/javascript</a>
   </li>
-  <li><strong>Razorfish</strong>: [razorfish/javascript-style-guide](https://github.com/razorfish/javascript-style-guide)
+  <li><strong>Razorfish</strong>: <a href="https://github.com/razorfish/javascript-style-guide">razorfish/javascript-style-guide</a>
   </li>
-  <li><strong>Shutterfly</strong>: [shutterfly/javascript](https://github.com/shutterfly/javascript)
+  <li><strong>Shutterfly</strong>: <a href="https://github.com/shutterfly/javascript">shutterfly/javascript</a>
   </li>
-  <li><strong>Zillow</strong>: [zillow/javascript](https://github.com/zillow/javascript)</li>
-  <li><strong>ZocDoc</strong>: [ZocDoc/javascript](https://github.com/ZocDoc/javascript)</li>
+  <li><strong>Zillow</strong>: <a href="https://github.com/zillow/javascript">zillow/javascript</a></li>
+  <li><strong>ZocDoc</strong>: <a href="https://github.com/ZocDoc/javascript">ZocDoc/javascript</a></li>
 </ul>
 
-<p><strong>[[⬆]](#Оглавление)</strong></p>
+<p><strong><a href="#Оглавление">[⬆]</a></strong></p>

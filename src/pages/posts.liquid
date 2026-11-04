@@ -1,21 +1,33 @@
 ---
 layout: default
-permalink: /posts/
-title: Все заметки
+readingLayout: true
+postsIndex: true
+pagination:
+  data: collections.posts
+  size: 12
+  alias: pagePosts
+  addAllPagesToCollections: true
+permalink: "{% if pagination.pageNumber == 0 %}/posts/{% else %}/posts/{{ pagination.pageNumber | plus: 1 }}/{% endif %}"
+eleventyComputed:
+  title: "Все заметки{% if pagination.pageNumber > 0 %} — страница {{ pagination.pageNumber | plus: 1 }}{% endif %}"
 description: Все публикации Юрия Матюхина о фронтенд-разработке и технологиях, включая архив.
 ---
 
-{% assign archiveCount = collections.archivePosts.size %}
-{% assign archiveTag = collections.tagPages | where: "key", "archive" | first %}
+<main class="note posts" id="note" tabindex="-1">
+  <header class="note-header content-grid"><h1>Все заметки</h1></header>
+  <details class="list-topics-inline">
+    <summary>Темы заметок</summary>
+    {% include "reading/list-topics.liquid" %}
+  </details>
+  <ol class="post-list content-grid">
+    {% for post in pagePosts %}
+      {% include "reading/post-card.liquid" %}
+    {% endfor %}
+  </ol>
+  {% include "reading/pagination.liquid" %}
+</main>
+<aside class="article-side list-side" aria-label="Выбор заметок">
+  <nav aria-label="Темы заметок"><h2>Темы</h2>{% include "reading/list-topics.liquid" %}</nav>
+</aside>
 
-{% css %}{% include "styles/sec.css" %}{% endcss %}
-
-<section class="sec sec_first">
-  <h1>
-    <span>Все заметки<span class="n">{{ collections.posts.size }}</span></span>
-    <small>Всё, что написано с 2015 года.{% if archiveCount > 0 and archiveTag %} Заметки с пометкой <a href="/tag/{{ archiveTag.slug }}/">архив</a> устарели, но пусть лежат.{% endif %}</small>
-  </h1>
-  <div>
-    {% include "posts/post-list.liquid", posts: collections.posts, archiveBadge: true %}
-  </div>
-</section>
+{% css %}{% include "styles/reading-list.css" %}{% endcss %}

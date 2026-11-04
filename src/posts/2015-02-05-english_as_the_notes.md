@@ -13,6 +13,7 @@ tags:
 has_youtube: true
 redirects:
   - /blog/english_as_the_notes/
+icon: languages
 ---
 
 Если вы изучаете английский язык и еще не видели этот видеокурс, то я рекомендую посмотреть его. Представляю вам

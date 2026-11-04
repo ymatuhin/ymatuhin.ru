@@ -1,0 +1,310 @@
+[
+  {
+    "width": 1440,
+    "sizes": [
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 150.375,
+        "textHeight": 150.375
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 121.96875,
+        "textHeight": 121.96875
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 149.15625,
+        "textHeight": 149.15625
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 94.78125,
+        "textHeight": 94.78125
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "sizes": [
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 140.953125,
+        "textHeight": 140.953125
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 140.953125,
+        "textHeight": 140.953125
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 115.734375,
+        "textHeight": 115.734375
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 141.90625,
+        "textHeight": 141.90625
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 115.734375,
+        "textHeight": 115.734375
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 141.90625,
+        "textHeight": 141.90625
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 115.734375,
+        "textHeight": 115.734375
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 168.078125,
+        "textHeight": 168.078125
+      },
+      {
+        "square": true,
+        "matches": true,
+        "fitted": true,
+        "inside": true,
+        "height": 89.5625,
+        "textHeight": 89.5625
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "sizes": [
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 264.046875
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 264.046875
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 214.15625
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 290.9375
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 239.75
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 316.53125
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 289.640625
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 340.828125
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 82.34375,
+        "textHeight": 188.5625
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "sizes": [
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 415.015625
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 389.421875
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 390.71875
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 493.09375
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 342.125
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 417.609375
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 340.828125
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 494.390625
+      },
+      {
+        "square": true,
+        "matches": false,
+        "fitted": false,
+        "inside": true,
+        "height": 72,
+        "textHeight": 264.046875
+      }
+    ]
+  }
+]

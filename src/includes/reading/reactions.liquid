@@ -1,0 +1,10 @@
+{% comment %} noteKey separates counters when several notes share a page, as in the list. {% endcomment %}
+<section class="reactions {{ placement }}" {% if placement == "reactions-feed" %}aria-label="Реакции на заметку"{% else %}aria-labelledby="{{ placement }}-title"{% endif %} data-reactions="{{ noteKey | default: page.url }}">
+  {% unless placement == "reactions-feed" %}<h2 id="{{ placement }}-title">Как вам?</h2>{% endunless %}
+  <div class="reaction-buttons">
+    {% for reaction in reading.reactions %}
+      <button class="reaction" type="button" data-reaction="{{ reaction.id }}" data-selected="false" aria-label="{{ reaction.label }}: 0" title="{{ reaction.label }}" disabled><span class="reaction-emoji" aria-hidden="true">{{ reaction.emoji }}</span><span class="reaction-count" hidden></span></button>
+    {% endfor %}
+  </div>
+</section>
+<script src="/assets/js/reactions.js" type="module"></script>

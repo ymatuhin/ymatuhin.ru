@@ -15,6 +15,7 @@ image:
   alt: Набор эмодзи разных платформ
 redirects:
   - /front-end/emoji-fallback/
+icon: smile
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

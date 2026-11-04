@@ -1,0 +1,236 @@
+{
+  "states": [
+    {
+      "width": 1440,
+      "variant": "all",
+      "panels": 10,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "1",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "2",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "3",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "4",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "5",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "6",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "7",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "8",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "9",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 1440,
+      "variant": "10",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "all",
+      "panels": 10,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "1",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "2",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "3",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "4",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "5",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "6",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "7",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "8",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "9",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "10",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "all",
+      "panels": 10,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "1",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "2",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "3",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "4",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "5",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "6",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "7",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "8",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "9",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    },
+    {
+      "width": 320,
+      "variant": "10",
+      "panels": 1,
+      "overflow": false,
+      "internalOverflow": false
+    }
+  ],
+  "issues": []
+}

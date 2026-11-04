@@ -13,6 +13,7 @@ tags:
   - archive
 redirects:
   - /blog/experiment_good_habits_21_days/
+icon: calendar-check
 ---
 
 Прочитав вчера вечером статью на лайфхакере про привычки, я всерьез задумался о том, что есть много вещей, которые вроде

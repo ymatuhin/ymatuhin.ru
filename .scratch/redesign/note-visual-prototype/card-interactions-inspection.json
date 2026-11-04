@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-10-13T10:11:33.680Z",
+  "cases": [
+    {
+      "layout": "cards",
+      "width": 390,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "cards",
+      "width": 320,
+      "scale": 2,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "cards",
+      "width": 1440,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "contrast",
+      "width": 390,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "contrast",
+      "width": 320,
+      "scale": 2,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "contrast",
+      "width": 1440,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "grid",
+      "width": 390,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "grid",
+      "width": 320,
+      "scale": 2,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    },
+    {
+      "layout": "grid",
+      "width": 1440,
+      "scale": 1,
+      "before": "oklch(1 0 none)",
+      "hovered": "oklch(0.9916 0.0021 28)",
+      "reactions": "pass: isolated counters, list/note sync, limit 10, keyboard",
+      "result": "pass"
+    }
+  ],
+  "errors": [],
+  "result": "pass"
+}

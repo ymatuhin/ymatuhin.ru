@@ -13,6 +13,7 @@ image:
   alt: '[contenteditable]'
 redirects:
   - /front-end/contenteditable-placeholder/
+icon: text-cursor-input
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

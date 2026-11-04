@@ -1,0 +1,132 @@
+// DOM-only inspection of both visual directions; no screenshots.
+const { chromium } = require(process.env.PROTOTYPE_PLAYWRIGHT_MODULE || 'playwright');
+const fs = require('node:fs');
+const path = require('node:path');
+
+(async () => {
+  const browser = await chromium.launch();
+  const report = { cases: [], interactions: {}, colors: [], fonts: [], errors: [] };
+  try {
+    const page = await browser.newPage();
+    page.on('pageerror', error => report.errors.push(error.message));
+    page.on('response', response => {
+      if (response.status() >= 400) report.errors.push(`${response.status()} ${response.url()}`);
+    });
+    await page.goto('http://127.0.0.1:4175/');
+    await page.waitForSelector('.prose');
+    const samples = await page.locator('#sample option').evaluateAll(options => options.map(o => o.value));
+    for (const look of ['modern', 'editorial']) {
+    for (const width of [390, 1200, 1440, 1920]) {
+      await page.setViewportSize({ width, height: 1000 });
+      for (const sample of samples) {
+        await page.goto(`http://127.0.0.1:4175/?look=${look}&sample=${sample}`);
+        await page.waitForSelector('.prose');
+        await page.evaluate(() => Promise.all([...document.images].map(img => img.decode().catch(() => {}))));
+        report.cases.push(await page.evaluate(({ width, sample, look }) => {
+          const q = selector => document.querySelector(selector);
+          const text = q('.prose > p').getBoundingClientRect();
+          const reactions = [...document.querySelectorAll('.reactions')].filter(el => el.checkVisibility());
+          const side = q('.article-side');
+          return {
+            width, sample, look, textX: text.x, textWidth: text.width,
+            overflow: document.documentElement.scrollWidth > innerWidth,
+            missingImages: [...document.images].filter(img => !img.naturalWidth).length,
+            reactionBlocks: reactions.length,
+            reactionButtons: reactions[0]?.querySelectorAll('button').length,
+            reactionsInSidebar: Boolean(reactions[0]?.closest('.article-side')),
+            sidebarSticky: !side.checkVisibility() || getComputedStyle(side).position === 'sticky',
+            blockOrder: [...side.children].map(el => el.className),
+            hasFooter: Boolean(q('.site-footer')),
+            comparisonControls: Boolean(q('#variant, #reactions, #separation')),
+          };
+        }, { width, sample, look }));
+      }
+    }
+    }
+    for (const look of ['modern', 'editorial']) {
+      await page.goto(`http://127.0.0.1:4175/?look=${look}&sample=long`);
+      await page.waitForSelector('.prose');
+      report.colors.push(await page.evaluate(look => {
+        const css = getComputedStyle(document.documentElement);
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = 1;
+        const ctx = canvas.getContext('2d', {willReadFrequently:true});
+        function rgb(token) {
+          const probe = document.createElement('span');
+          probe.style.color = `var(--${token})`;
+          document.body.append(probe);
+          ctx.fillStyle = getComputedStyle(probe).color;
+          ctx.fillRect(0, 0, 1, 1); probe.remove();
+          return [...ctx.getImageData(0,0,1,1).data].slice(0,3);
+        }
+        function luminance(rgb) { return rgb.map(v => {v /= 255; return v <= .04045 ? v/12.92 : ((v+.055)/1.055)**2.4;}).reduce((a,v,i) => a+v*[.2126,.7152,.0722][i],0); }
+        function contrast(a,b) { const x=luminance(a),y=luminance(b); return +((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(2); }
+        const colors = Object.fromEntries(['paper','ink','muted','surface','accent','control-line','accent-soft'].map(k=>[k,rgb(k)]));
+        const ratios = {};
+        for (const fg of ['ink','muted','accent']) for (const bg of ['paper','surface']) ratios[`${fg}/${bg}`] = contrast(colors[fg],colors[bg]);
+        ratios['white/accent'] = contrast([255,255,255],colors.accent);
+        ratios['accent/accent-soft'] = contrast(colors.accent, colors['accent-soft']);
+        return {look, colors, ratios, controlContrast:contrast(colors['control-line'],colors.paper), imagesUnfiltered:[...document.images].every(img=>getComputedStyle(img).filter==='none')};
+      }, look));
+      const cdp = await page.context().newCDPSession(page);
+      await cdp.send('DOM.enable'); await cdp.send('CSS.enable');
+      const {root} = await cdp.send('DOM.getDocument');
+      const used = {};
+      for (const selector of ['.prose > p','h1']) {
+        const {nodeId} = await cdp.send('DOM.querySelector',{nodeId:root.nodeId, selector});
+        used[selector] = (await cdp.send('CSS.getPlatformFontsForNode',{nodeId})).fonts;
+      }
+      report.fonts.push({look,used}); await cdp.detach();
+    }
+    await page.setViewportSize({ width: 1440, height: 1000 });
+    await page.goto('http://127.0.0.1:4175/?sample=mini-link');
+    await page.waitForSelector('.prose');
+    for (let i = 0; i < 10; i++) {
+      await page.locator(`[data-reaction="${i % 2 ? 'dislike' : 'like'}"]:visible`).click();
+    }
+    report.interactions.reactionLimit = await page.locator('.reactions-side').evaluate(el =>
+      el.querySelector('.reaction-hint').textContent === '10 из 10 реакций'
+      && [...el.querySelectorAll('button')].every(button => button.disabled));
+    await page.locator('#reply').fill('Проверка принятого макета');
+    const sampleBefore = await page.locator('#sample').inputValue();
+    const scrollBefore = await page.evaluate(() => scrollY);
+    await page.locator('[data-look-option="editorial"]').click();
+    report.interactions.switchPreservesDraft = await page.locator('#reply').inputValue() === 'Проверка принятого макета';
+    report.interactions.switchPreservesReactions = (await page.locator('.reactions-side .reaction-hint').textContent()).includes('10 из 10');
+    report.interactions.switchPreservesSample = await page.locator('#sample').inputValue() === sampleBefore;
+    report.interactions.switchPreservesScroll = Math.abs(await page.evaluate(() => scrollY) - scrollBefore) < 2;
+    report.interactions.switchUpdatesUrl = new URL(page.url()).searchParams.get('look') === 'editorial';
+    report.interactions.switchUpdatesStyle = await page.locator('html').getAttribute('data-look') === 'editorial';
+    await page.locator('.submit').click();
+    report.interactions.localReply = (await page.locator('#comments-list').textContent()).includes('Проверка принятого макета');
+    for (const [sample, button, key] of [[samples[0], 'previous', 'ArrowLeft'], [samples.at(-1), 'next', 'ArrowRight']]) {
+      await page.selectOption('#sample', sample);
+      await page.locator('#note').focus();
+      await page.keyboard.press(key);
+      report.interactions[button + 'Boundary'] = await page.locator('#' + button).isDisabled()
+        && await page.locator('#sample').inputValue() === sample;
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.locator('.author-details summary').click();
+    report.interactions.mobileContacts = await page.locator('.author-details .author-links a:visible').count() === 4;
+    const failures = report.cases.filter(row => {
+      const baseline = report.cases.find(other => other.width === row.width && other.look === row.look);
+      const order = row.blockOrder;
+      const reactionIndex = order.indexOf('reactions reactions-side');
+      return row.overflow || row.missingImages || row.reactionBlocks !== 1 || row.reactionButtons !== 6
+        || row.reactionsInSidebar !== (row.width >= 1344) || !row.sidebarSticky
+        || row.hasFooter || row.comparisonControls || Math.abs(row.textX - baseline.textX) > .5
+        || Math.abs(row.textWidth - baseline.textWidth) > .5
+        || (order.includes('resources') && order.indexOf('resources') > reactionIndex)
+        || (order.includes('related') && order.indexOf('related') < reactionIndex);
+    });
+    report.failures = failures;
+    report.colorOk = report.colors.every(row => row.imagesUnfiltered && row.controlContrast >= 3 && Object.values(row.ratios).every(v => v >= 4.5));
+    report.ok = report.colorOk && !failures.length && !report.errors.length && Object.values(report.interactions).every(Boolean);
+    fs.writeFileSync(path.join(__dirname, 'visual-inspection.json'), JSON.stringify(report, null, 2));
+    console.log(JSON.stringify({ cases: report.cases.length, failures, errors: report.errors, interactions: report.interactions, colors: report.colors, fonts: report.fonts, ok: report.ok }));
+    process.exitCode = report.ok ? 0 : 1;
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

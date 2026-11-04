@@ -15,6 +15,7 @@ tags:
   - archive
 redirects:
   - /front-end/plan_for_frontend_developer/
+icon: map
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

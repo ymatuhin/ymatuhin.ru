@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "width": 320,
+      "scale": 1,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scale": 2,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 1,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scale": 2,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 1,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scale": 2,
+      "tags": 36,
+      "collapsedTags": 15,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "noJavaScript": "all topics accessible",
+  "ok": true
+}

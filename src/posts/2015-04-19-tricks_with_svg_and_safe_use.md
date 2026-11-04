@@ -14,6 +14,7 @@ image:
   alt: Логотип SVG
 redirects:
   - /front-end/tricks_with_svg_and_safe_use/
+icon: pen-tool
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

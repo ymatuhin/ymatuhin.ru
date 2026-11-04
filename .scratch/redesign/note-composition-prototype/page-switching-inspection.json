@@ -1,0 +1,136 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "action": "only B and accepted discussion",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next title",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next personal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next links",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next mini-link",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next mini-personal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next mini-code",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next short",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "next long",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "previous",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "keyboard right",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "keyboard left",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "action": "editing does not switch note",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "only B and accepted discussion",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next title",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next personal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next links",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next mini-link",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next mini-personal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next mini-code",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next short",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "next long",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "previous",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "keyboard right",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "keyboard left",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "action": "editing does not switch note",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "errors": []
+}

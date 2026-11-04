@@ -16,6 +16,7 @@ image:
   alt: Интернет-браузер Vivaldi
 redirects:
   - /blog/vivaldi_browser_review/
+icon: globe
 ---
 
 Мои поздравления всем, но в особенности поклонникам браузера Opera, которые, возможно, все еще сидят на ней или уже

@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "textStart": 496.5,
+    "imageStart": 376.5,
+    "intrusion": 120
+  },
+  "grid": {
+    "textStart": 496.5,
+    "imageStart": 496.5,
+    "intrusion": 0
+  },
+  "image": {
+    "textStart": 496.5,
+    "imageStart": 376.5,
+    "intrusion": 120
+  },
+  "sidebar": {
+    "textStart": 475.6875,
+    "imageStart": 355.6875,
+    "intrusion": 120
+  }
+}

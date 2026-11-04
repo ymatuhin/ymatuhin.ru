@@ -1,0 +1,94 @@
+{
+  "viewport": 390,
+  "documentWidth": 683,
+  "clippedInlineCode": [
+    {
+      "text": "<script type=\"application/ld+json\">",
+      "left": 24,
+      "right": 390.8125,
+      "whiteSpace": "nowrap",
+      "display": "inline",
+      "ancestors": [
+        {
+          "tag": "CODE",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 0,
+          "scrollWidth": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 342,
+          "scrollWidth": 659
+        },
+        {
+          "tag": "HEADING-ANCHORS",
+          "class": "post__content",
+          "overflowX": "visible",
+          "clientWidth": 342,
+          "scrollWidth": 659
+        },
+        {
+          "tag": "BODY",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 390,
+          "scrollWidth": 683
+        },
+        {
+          "tag": "HTML",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 390,
+          "scrollWidth": 683
+        }
+      ]
+    },
+    {
+      "text": "<script async src=\"https://cdn.ampproject.org/v0.js\"></script>",
+      "left": 44.171875,
+      "right": 683.140625,
+      "whiteSpace": "nowrap",
+      "display": "inline",
+      "ancestors": [
+        {
+          "tag": "CODE",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 0,
+          "scrollWidth": 0
+        },
+        {
+          "tag": "P",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 342,
+          "scrollWidth": 659
+        },
+        {
+          "tag": "HEADING-ANCHORS",
+          "class": "post__content",
+          "overflowX": "visible",
+          "clientWidth": 342,
+          "scrollWidth": 659
+        },
+        {
+          "tag": "BODY",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 390,
+          "scrollWidth": 683
+        },
+        {
+          "tag": "HTML",
+          "class": "",
+          "overflowX": "visible",
+          "clientWidth": 390,
+          "scrollWidth": 683
+        }
+      ]
+    }
+  ]
+}

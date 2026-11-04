@@ -15,6 +15,7 @@ image:
 has_youtube: true
 redirects:
   - /front-end/logs-in-javascript/
+icon: terminal
 ---
 
 Логирование — незаменимый инструмент в отладке JS-кода. Расставьте логи в критических местах, и при возникновении ошибки

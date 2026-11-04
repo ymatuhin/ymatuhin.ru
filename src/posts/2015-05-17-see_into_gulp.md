@@ -16,6 +16,7 @@ image:
 image_link: http://gulpjs.com
 redirects:
   - /front-end/see_into_gulp/
+icon: cog
 ---
 
 {% mediaImage image.path, image.alt, "eager" %}

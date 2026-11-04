@@ -13,6 +13,7 @@ tags:
 redirects:
   - /front-end/frontend_diegest_2/
   - /posts/frontend_diegest_2/
+icon: library
 ---
 
 Когда я нахожу интересные ссылки, то хочу ими поделиться. Поэтому я собираю эти ссылки в Wunderlist, а когда набирается

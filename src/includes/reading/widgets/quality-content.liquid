@@ -1,0 +1,12 @@
+<section class="sidebar-widget">
+  <h2>Избранное</h2>
+  <ul class="widget-list">
+    {% for item in sidebar.qualityContent %}
+      {% assign itemPost = collections.posts | where: "url", item.url | first %}
+      <li>
+        <a href="{{ item.url }}">{{ itemPost.data.icon | lucideIcon }}{{ item.title }}</a>
+        <p>{{ item.description }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
