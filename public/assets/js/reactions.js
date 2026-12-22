@@ -15,7 +15,8 @@ function render(note, id) {
     count.hidden = false;
     button.setAttribute('aria-label', `${button.title}: ${counts[note][id]}`);
   }
-  for (const button of noteButtons) button.disabled = total(note) >= limit;
+  // aria-disabled, not disabled: the pressed button keeps keyboard focus at the limit.
+  if (total(note) >= limit) for (const button of noteButtons) button.setAttribute('aria-disabled', 'true');
 }
 
 for (const button of buttons) {

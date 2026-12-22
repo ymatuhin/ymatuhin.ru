@@ -1,34 +1,26 @@
 ---
 layout: default
-layoutClass: layout_post
-readingLayout: true
 ---
-{% assign words = content | strip_html | split: " " | size %}
-{% assign minutes = words | plus: 90 | divided_by: 180 | floor | at_least: 1 %}
 {% assign relatedPosts = collections.posts | relatedPosts: page, tags %}
 {% assign readingHeadings = content | readingHeadings %}
 {% assign updateContent = upd | markdown %}
 {% assign resources = updateContent | append: content | readingResources: page.url, site.url %}
+{% comment %} A mini note may have no title: its description names it here, in <title> (page/head.liquid) and in the feeds. {% endcomment %}
+{% assign noteTitle = title | default: description | strip_html | strip_newlines | strip %}
+{% if noteTitle == blank %}{% capture noteTitle %}Заметка от {{ page.date | dateRu: true }}{% endcapture %}{% endif %}
 
 <main class="note" id="note" tabindex="-1">
   <article>
     <header class="note-header content-grid">
-      {% if title != blank %}<h1>{{ title }}</h1>{% endif %}
+      {% comment %} Without a visible title the page still has its h1 for screen readers. {% endcomment %}
+      {% if title != blank %}<h1>{{ title }}</h1>{% else %}<h1 class="visually-hidden">{{ noteTitle }}</h1>{% endif %}
       <div class="metadata">
         <span class="date-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="{{ page.date | dateISO }}">{{ page.date | dateRu: true }}</time></span>
         {% if updated %}
           <span class="updated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1a8 8 0 0 1 13.2 3.2M4.7 14.7a8 8 0 0 0 13.2 3.2"/></svg><span>Обновлено <time datetime="{{ updated | dateISO }}">{{ updated | dateRu: true }}</time></span></span>
         {% endif %}
-        <span class="visually-hidden">{{ minutes }} мин чтения</span>
-        <div class="topics" aria-label="Темы заметки">
-          {% for itemTag in tags %}
-            {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}
-              {% assign tagKey = itemTag | tagSlug %}
-              {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
-              {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% else %}<span>{{ itemTag | tagLabel }}</span>{% endif %}
-            {% endunless %}
-          {% endfor %}
-        </div>
+        {% unless mini %}{% render "reading/time.liquid", body: content %}{% endunless %}
+        {% render "reading/card-topics.liquid", tags: tags, collections: collections %}
       </div>
       {% if tags contains 'archive' %}
         <p class="outdated-notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>Часть сведений в&nbsp;заметке могла устареть.</span></p>
@@ -47,17 +39,22 @@ readingLayout: true
       {{ content | readingContent }}
     </div>
   </article>
-  {% comment %} Reactions live in the right rail on wide screens; this copy is for narrower ones. {% endcomment %}
-  {% if comments != false %}
+  {% comment %} Reactions and «Почитать ещё» live in the right rail on wide screens; these copies are for narrower ones.
+    Only one copy is displayed at a time, so screen readers meet each block once. {% endcomment %}
+  {% if source == 'telegram' or source == 'x' %}
+    {% render "reading/external-discussion.liquid", source: source, sourceUrl: sourceUrl %}
+    {% include "reading/reactions.liquid", placement: "reactions-inline" %}
+  {% elsif comments != false %}
     <section class="discussion" id="comments" tabindex="-1" aria-labelledby="discussion-title">
       <h2 class="discussion-title" id="discussion-title">Обсуждение</h2>
-      {% include "reading/reactions.liquid", placement: "reactions-inline" %}
+      {% include "reading/reactions.liquid", placement: "reactions-inline", inDiscussion: true %}
       {% include "page/comments.liquid" %}
     </section>
   {% else %}
     {% include "reading/reactions.liquid", placement: "reactions-inline" %}
   {% endif %}
   {% include "reading/post-navigation.liquid" %}
+  {% if relatedPosts.size > 0 %}{% include "reading/related.liquid", placement: "related-inline" %}{% endif %}
 </main>
 <aside class="article-side" aria-label="Материалы к заметке">
   {% if toc and readingHeadings.size > 0 %}
@@ -75,7 +72,11 @@ readingLayout: true
     </section>
   {% endif %}
   {% include "reading/reactions.liquid", placement: "reactions-side" %}
-  {% if relatedPosts.size > 0 %}{% include "reading/related.liquid" %}{% endif %}
+  {% if relatedPosts.size > 0 %}{% include "reading/related.liquid", placement: "related-side" %}{% endif %}
+  {% assign sidebarItems = resources.size | plus: relatedPosts.size %}
+  {% unless toc and readingHeadings.size > 0 %}
+    {% if sidebarItems <= 2 %}{% include "reading/widgets/updates.liquid" %}{% endif %}
+  {% endunless %}
 </aside>
 
 {% html "head" %}{% include "page/schema-post.liquid" %}{% endhtml %}

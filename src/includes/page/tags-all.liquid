@@ -1,6 +1,0 @@
-{%- css %}{% include "styles/tags-all.css" %}{% endcss -%}
-<p class="tags-all">
-  {%- for tagPage in collections.tagPages -%}
-    <a href="/tag/{{ tagPage.slug }}/">{{ tagPage.name }}<b>{{ tagPage.count }}</b></a>
-  {%- endfor -%}
-</p>

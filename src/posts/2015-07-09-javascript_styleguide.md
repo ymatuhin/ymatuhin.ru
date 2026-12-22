@@ -1599,8 +1599,7 @@ class="en">noConflict</span>() {
 
 </ul>
 
-<h2><a id="jquery" class="anchor" href="#jquery" aria-hidden="true"><span class="octicon octicon-link"></span></a><a
-id="jquery">jQuery</a></h2>
+<h2><a id="jquery" class="anchor" href="#jquery" aria-hidden="true"><span class="octicon octicon-link"></span></a>jQuery</h2>
 
 <ul>
   <li><p>Для jQuery-переменных используйте префикс <code>$</code>.</p>

@@ -1,0 +1,12 @@
+{% comment %} One <item> body for /feed.xml and the tag feeds.
+  A mini note is read in full in the list, so the feed carries its text; it is named like its page (layouts/post.liquid). {% endcomment %}
+{%- assign postUrl = site.url | append: post.url -%}
+<title>{{ post.data.title | default: post.data.description | default: post.fileSlug | escape }}</title>
+<link>{{ postUrl }}</link>
+<guid isPermaLink="true">{{ postUrl }}</guid>
+<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+{%- if post.data.mini %}
+<description>{{ post.content | listContent | absoluteUrls: postUrl | escape }}</description>
+{%- elsif post.data.description %}
+<description>{{ post.data.description | escape }}</description>
+{%- endif %}

@@ -1,6 +1,7 @@
 ---
 layout: post
 mini: true
+sourceUrl: '#'
 source: x
 description: Короткие записи без заголовка в общей ленте
 tags:

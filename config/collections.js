@@ -6,6 +6,10 @@ const archiveTag = 'archive';
 // Старые /pageN/ (Jekyll) ведут на общий список заметок.
 const staticLegacyRedirects = [
   ...Array.from({ length: 8 }, (_, i) => ({ from: `/page${i + 2}/`, to: '/posts/' })),
+  ...Array.from({ length: 7 }, (_, i) => ({ from: `/posts/${i + 2}/`, to: '/posts/' })),
+  { from: '/tags/', to: '/posts/' },
+  { from: '/tag/', to: '/posts/' },
+  { from: '/projects/', to: '/' },
 ];
 const extractPostTags = (item) => {
   if (!item?.data?.tags) return [];

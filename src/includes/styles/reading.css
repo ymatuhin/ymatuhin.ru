@@ -4,6 +4,8 @@
   --paper: oklch(99% 0.004 60);
   --ink: oklch(27% 0.018 55);
   --muted: oklch(47% 0.025 55);
+  /* Quieter than --muted for labels and outdated items; still 4.6:1 or more on paper, cards and chips. */
+  --faint: oklch(53% 0.025 55);
   --accent: oklch(44% 0.14 28);
   --surface: color-mix(in oklch, var(--accent) 4%, var(--paper));
   /* Neutral and fainter than --surface so code never reads as part of the discussion. */
@@ -14,12 +16,27 @@
   --field-line: color-mix(in oklch, var(--ink) 16%, var(--paper));
   --accent-soft: color-mix(in oklch, var(--accent) 10%, var(--paper));
   --accent-hover: color-mix(in oklch, var(--accent), oklch(0% 0 none) 18%);
+  /* Reaction borders on hover and when selected. */
+  --accent-line: color-mix(in oklch, var(--accent) 35%, var(--paper));
+  --link-line: color-mix(in oklch, var(--accent) 55%, var(--paper));
+  /* Feed cards sit a step lighter than the page. */
+  --card: oklch(100% 0 none);
+  --on-accent: oklch(100% 0 none);
+  --code-string: oklch(39% 0.08 150);
+  --code-function: oklch(40% 0.09 270);
+  --source-telegram: oklch(66% 0.13 229);
+  --source-x: oklch(0% 0 none);
   --font-site: system-ui, sans-serif;
-  --text-body: clamp(1rem, 0.977rem + 0.095vw, 1.0625rem);
-  --text-title: clamp(1.75rem, 1.475rem + 1.13vw, 2.5rem);
-  --text-heading: clamp(1.375rem, 1.265rem + 0.45vw, 1.6875rem);
-  --text-small: 0.875rem;
+  /* Type scale, smallest to largest. Prose uses --text-body; interface text uses fixed steps. */
+  --text-label: 0.75rem;
   --text-caption: 0.8125rem;
+  --text-small: 0.875rem;
+  --text-ui: 1rem;
+  --text-body: clamp(1rem, 0.977rem + 0.095vw, 1.0625rem);
+  --text-large: 1.125rem;
+  --text-subheading: calc(var(--text-body) * 1.25);
+  --text-heading: clamp(1.375rem, 1.265rem + 0.45vw, 1.6875rem);
+  --text-title: clamp(1.75rem, 1.475rem + 1.13vw, 2.5rem);
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -32,6 +49,8 @@
   --title-weight: 700;
   --title-tracking: -0.015em;
   --radius-small: 0.5rem;
+  /* Images, iframes and code blocks. */
+  --radius-media: 0.75rem;
   --radius-control: 1rem;
   --radius-surface: 2rem;
   font-family: var(--font-site);
@@ -55,6 +74,7 @@
   --heading-gap: var(--space-4);
   --title-gap: var(--space-6);
   --header-gap: var(--space-8);
+  /* 768px of text, as accepted in stage 05. */
   --reading-width: 48rem;
   --author-photo-gap: 1.9375rem;
   --author-name-gap: var(--space-3);
@@ -68,6 +88,8 @@
 }
 body {
   margin: 0;
+  /* Avoids a lone word on the last line of a paragraph. */
+  text-wrap: pretty;
 }
 button,
 input,
@@ -91,6 +113,7 @@ textarea {
     select,
     textarea,
     .outdated-mark,
+    .code-frame,
     .discussion,
     .author-links a
   ) {
@@ -114,10 +137,10 @@ a {
   text-decoration-thickness: from-font;
 }
 :is(a, button, summary, select):active {
-  background-color: var(--line);
+  background-color: var(--accent-soft);
 }
 :focus-visible {
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -180,22 +203,19 @@ h3 {
 .site-author {
   flex: 1 1 13rem;
   min-inline-size: 0;
-  font-size: 1rem;
+  font-size: var(--text-ui);
   line-height: 1.5;
 }
 .author-sticky {
   display: flex;
   flex-direction: column;
-  gap: 4rem;
+  gap: var(--space-16);
 }
+/* Sticks only when it fits the window. A taller rail stuck by its bottom edge would hide the name
+   and menu, the parts worth keeping in view, so it scrolls with the page instead. */
 .site-author[data-fits='true'] {
   position: sticky;
   inset-block-start: var(--page-space);
-  align-self: start;
-}
-.site-author[data-fits='bottom'] {
-  position: sticky;
-  inset-block-start: calc(100dvh - var(--rail-height) - var(--page-space));
   align-self: start;
 }
 .identity {
@@ -212,7 +232,7 @@ h3 {
   border-radius: 30%;
 }
 .author-name {
-  font-size: 1.125rem;
+  font-size: var(--text-large);
   font-weight: 700;
   text-decoration: none;
 }
@@ -231,15 +251,16 @@ h3 {
 .author-description a {
   color: var(--ink);
 }
-/* Offset the target padding and the first icon's inset to align its visible stroke. */
+/* Contact icons in the compact header; wide screens show the contacts widget instead. */
 .author-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem;
-  margin-inline-start: -0.75rem;
-  /* The icons, not their tap targets, end the column: it stops on the same line as the note. */
-  margin-block-end: calc((1.375rem - 2.75rem) / 2);
-  color: var(--muted);
+  display: none;
+}
+@container (inline-size < 64rem) {
+  .author-links {
+    display: flex;
+    margin-inline: auto calc((1.375rem - 2.75rem) / 2);
+    color: var(--muted);
+  }
 }
 .author-links a {
   display: grid;
@@ -287,22 +308,21 @@ h3 {
   font-weight: var(--title-weight);
   letter-spacing: var(--title-tracking);
   line-height: var(--title-leading);
-  hyphens: manual;
 }
 .metadata {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.45rem 1rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   line-height: 1.5;
   color: var(--muted);
 }
 .topics {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 0.75rem;
-  font-size: 0.875rem;
+  gap: var(--space-3);
+  font-size: var(--text-small);
   line-height: 1.5;
   color: var(--muted);
 }
@@ -374,7 +394,7 @@ h3 {
   font-size: var(--text-heading);
 }
 .prose h3 {
-  font-size: 1.25em;
+  font-size: var(--text-subheading);
 }
 /* Lists: tight items sit close; parts of a loose item (paragraph, media, code)
    are closer to each other than to the next item. */
@@ -385,7 +405,7 @@ h3 {
 .prose li > :is(ul, ol) {
   margin-block-start: var(--space-2);
 }
-.prose li > * + :is(p, figure, pre, .code-block, .highlight, blockquote, table) {
+.prose li > * + :is(p, figure, pre, .code-frame, .highlight, blockquote, table) {
   margin-block-start: var(--space-3);
 }
 .prose :is(ul, ol):has(> li > :is(p, figure)) > li + li {
@@ -400,7 +420,9 @@ h3 {
 .prose img {
   max-block-size: 32rem;
   inline-size: auto;
+  max-inline-size: min(100%, var(--image-width, 100%));
   margin-inline: 0;
+  border-radius: var(--radius-media);
   object-fit: contain;
 }
 figcaption {
@@ -415,7 +437,7 @@ code {
   overflow-wrap: anywhere;
 }
 /* Code hugs its longest line instead of filling the column; longer lines scroll. */
-:is(pre, .code-block) {
+:is(pre, .code-frame) {
   inline-size: fit-content;
   max-inline-size: 100%;
 }
@@ -424,7 +446,7 @@ pre {
   background: var(--code-surface);
   overflow: auto;
   line-height: 1.6;
-  border-radius: var(--radius-surface);
+  border-radius: var(--radius-media);
 }
 pre code {
   overflow-wrap: normal;
@@ -434,23 +456,30 @@ pre code {
   overflow-wrap: anywhere;
   white-space: pre-wrap;
 }
-.code-block {
-  position: relative;
+/* The copy button gets its own column, so scrolled code never runs under it. */
+.code-frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
   background: var(--code-surface);
-  border-radius: 0.75rem;
+  border-radius: var(--radius-media);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
 }
-.code-block pre {
+.code-frame pre {
   margin: 0;
   padding-block: 0.75rem;
-  padding-inline-end: 5rem;
+  padding-inline-end: 0.25rem;
   background: transparent;
 }
+/* The block draws the frame; the pre keeps only its focus outline. */
+.code-frame > pre:not(:focus-visible) {
+  outline: none;
+}
 .code-tools {
+  position: relative;
   display: flex;
-  position: absolute;
-  z-index: 1;
-  inset-block-start: min(0.375rem, calc((100% - 2.75rem) / 2));
-  inset-inline-end: 0.5rem;
+  padding: 0.25rem 0.25rem 0 0;
 }
 .code-copy {
   display: inline-flex;
@@ -461,7 +490,7 @@ pre code {
   block-size: 2.75rem;
   padding: 0.5rem;
   border: 0;
-  border-radius: 0.5rem;
+  border-radius: var(--radius-small);
   color: var(--muted);
   background: transparent;
   cursor: pointer;
@@ -478,14 +507,14 @@ pre code {
   max-inline-size: min(16rem, 60vw);
   color: var(--muted);
   font-family: inherit;
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
   line-height: 1.4;
   pointer-events: none;
 }
 .copy-status:not(:empty) {
   padding: 0.375rem 0.625rem;
   border: 1px solid var(--line);
-  border-radius: 0.375rem;
+  border-radius: var(--radius-small);
   background: var(--paper);
 }
 .code-copy:focus-visible {
@@ -494,6 +523,12 @@ pre code {
 }
 .code-copy:active {
   background: var(--accent-soft);
+}
+.code-copy[data-copied] {
+  color: var(--accent);
+}
+.copy-status:not(:empty) {
+  color: var(--ink);
 }
 @media (hover: hover) and (pointer: fine) {
   .code-copy:hover {
@@ -514,10 +549,10 @@ blockquote {
   padding-inline: 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
-  font-size: 1rem;
+  font-size: var(--text-ui);
   line-height: 1.55;
 }
-:is(.toc-inline, .list-topics-inline) > summary {
+.toc-inline > summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -527,10 +562,10 @@ blockquote {
   list-style: none;
   cursor: pointer;
 }
-:is(.toc-inline, .list-topics-inline) > summary::-webkit-details-marker {
+.toc-inline > summary::-webkit-details-marker {
   display: none;
 }
-:is(.toc-inline, .list-topics-inline) > summary::after {
+.toc-inline > summary::after {
   content: '';
   inline-size: 0.5rem;
   block-size: 0.5rem;
@@ -539,7 +574,7 @@ blockquote {
   rotate: 45deg;
   translate: 0 -0.15rem;
 }
-:is(.toc-inline, .list-topics-inline)[open] > summary::after {
+.toc-inline[open] > summary::after {
   rotate: 225deg;
   translate: 0 0.15rem;
 }
@@ -548,7 +583,7 @@ blockquote {
   gap: 0.5rem;
 }
 @media (prefers-reduced-motion: no-preference) {
-  :is(.toc-inline, .list-topics-inline) > summary::after {
+  .toc-inline > summary::after {
     transition: rotate 0.2s, translate 0.2s;
   }
 }
@@ -574,11 +609,9 @@ blockquote {
   display: none;
   flex-direction: column;
   gap: var(--space-16);
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   line-height: 1.5;
   color: var(--muted);
-}
-.article-side {
   align-self: start;
 }
 .article-side[data-fits='true'] {
@@ -594,7 +627,7 @@ blockquote {
 }
 .article-side strong {
   color: var(--ink);
-  font-size: 1rem;
+  font-size: var(--text-ui);
 }
 .resource-links {
   display: flex;
@@ -612,7 +645,17 @@ blockquote {
 .resource-links small {
   display: block;
   margin-block-start: 0.125rem;
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
+}
+/* Short single-line links and toggles get a 44px tall tap area without changing their look. */
+:is(.show-more summary, .widget-list a, .topics a, .card-action, .home-all-posts) {
+  position: relative;
+}
+:is(.show-more summary, .widget-list a, .card-action, .home-all-posts)::before {
+  content: '';
+  position: absolute;
+  inset-inline: -0.375rem;
+  inset-block: min(0px, calc((100% - 2.75rem) / 2));
 }
 /* «Ещё N …»: the rest of a long list opens in place, without JavaScript. */
 .show-more {
@@ -648,7 +691,7 @@ blockquote {
   margin-block: var(--after-note-space);
 }
 .related h2 {
-  font-size: 1.125rem;
+  font-size: var(--text-large);
   margin-block-end: 2rem;
 }
 .related ul {
@@ -659,7 +702,7 @@ blockquote {
   gap: 1.25rem;
 }
 .related a {
-  font-size: 1rem;
+  font-size: var(--text-ui);
   line-height: 1.45;
 }
 .related small {
@@ -671,7 +714,7 @@ blockquote {
   margin-block: 0;
 }
 .article-side .related h2 {
-  font-size: 1rem;
+  font-size: var(--text-ui);
   color: var(--ink);
   margin-block-end: 1.5rem;
 }
@@ -681,13 +724,10 @@ blockquote {
 }
 .article-side .related small {
   margin-block-start: 0.125rem;
-  font-size: 0.75rem;
+  font-size: var(--text-caption);
 }
 .article-side .related a {
-  font-size: 0.875rem;
-}
-.related .is-outdated a {
-  color: var(--muted);
+  font-size: var(--text-small);
 }
 /* Selected B keeps the same grid even without right-rail content. */
 @container (inline-size >= 64rem) {
@@ -725,8 +765,8 @@ blockquote {
   .toc-inline {
     display: none;
   }
-  /* Reactions move to the right rail, before «Почитать ещё». */
-  .reactions.reactions-inline {
+  /* Reactions and «Почитать ещё» move to the right rail. */
+  :is(.reactions-inline, .related-inline) {
     display: none;
   }
   .reactions-side {
@@ -734,8 +774,8 @@ blockquote {
   }
   /* Same quiet label as the widget headings in the rail. */
   .reactions.reactions-side h2 {
-    color: color-mix(in oklch, var(--ink) 45%, var(--paper));
-    font-size: 0.75rem;
+    color: var(--faint);
+    font-size: var(--text-label);
     font-weight: 500;
     letter-spacing: 0.06em;
     line-height: 1rem;
@@ -746,9 +786,7 @@ blockquote {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
   }
-  .reactions-side .reaction {
-    padding-inline: 0.25rem;
-  }
+
 }
 /* The rail changes role at the same point where it no longer fits beside the note. */
 @container (inline-size < 64rem) {
@@ -764,34 +802,27 @@ blockquote {
     position: static;
     inline-size: min(100%, var(--content-width));
     margin-inline: auto;
-    margin-block-end: var(--space-12);
+    margin-block-end: var(--space-8);
   }
-  .site-author:is([data-fits='true'], [data-fits='bottom']) {
+  .site-author[data-fits='true'] {
     position: static;
   }
   .author-sticky {
-    gap: 0.625rem;
+    gap: 0;
   }
-  .identity {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: start;
-    gap: 0.25rem 1rem;
-  }
+  /* With enlarged text the photo stops growing, so the description keeps whole words. */
   .avatar {
     grid-row: span 2;
-    inline-size: 3.5rem;
-    block-size: 3.5rem;
+    inline-size: min(3.5rem, 20cqi);
+    block-size: min(3.5rem, 20cqi);
   }
   .author-name {
     align-self: end;
-    font-size: 1rem;
-  }
-  .author-links {
-    display: none;
+    font-size: var(--text-ui);
   }
   .author-description {
     grid-column: 2;
+    align-self: start;
     max-inline-size: none;
     font-size: var(--text-small);
   }
@@ -802,9 +833,6 @@ blockquote {
 
 /* Accepted type, palette and spacing. */
 
-img {
-  filter: none;
-}
 :is(.avatar, .prose :is(img, iframe), pre) {
   outline: 1px solid var(--line);
   outline-offset: -1px;
@@ -814,25 +842,13 @@ img {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
-.prose img,
-.prose pre {
-  border-radius: 0.75rem;
-}
 .prose a,
 .topics a {
   color: var(--accent);
 }
 .prose a {
-  text-decoration-thickness: from-font;
-  text-underline-offset: 0.19em;
-}
-.prose a {
-  text-decoration-style: solid;
-  text-decoration-color: color-mix(in oklch, var(--accent) 55%, var(--paper));
+  text-decoration-color: var(--link-line);
   text-underline-offset: 0.24em;
-}
-.resource-links small {
-  font-size: var(--text-caption) !important;
 }
 .prose :not(pre) > code {
   background: var(--code-surface);
@@ -853,27 +869,17 @@ img {
 .note > .reactions {
   margin-block-start: var(--space-12);
 }
-/* Inside the discussion «Обсуждение» already heads the reactions. */
-.discussion .reactions h2 {
-  display: none;
-}
 .discussion-title {
   margin-block: 0;
-  font-size: 1.375rem;
+  font-size: var(--text-heading);
   font-weight: 700;
   line-height: 1.25;
 }
 .discussion p {
   line-height: 1.65;
 }
-:focus-visible {
-  outline-color: var(--accent);
-}
-:is(a, summary, select, button):active {
-  background-color: var(--accent-soft);
-}
 @media (hover: hover) and (pointer: fine) {
-  .prose a:hover,
+  .prose a:not(.heading-link):hover,
   .resource-links a:hover,
   .topics a:hover,
   .related a:hover {
@@ -883,7 +889,7 @@ img {
   .article-side :is(.resource-links, .related) a:hover {
     color: var(--accent);
     text-decoration: underline;
-    text-decoration-color: color-mix(in oklch, var(--accent) 55%, var(--paper));
+    text-decoration-color: var(--link-line);
     text-underline-offset: 0.19em;
   }
   .show-more summary:hover {
@@ -897,7 +903,7 @@ img {
 }
 
 /* Accepted reading width and headline tracking. */
-.prose > :is(p, ul, ol, blockquote, h2, h3) {
+.prose > :is(p, ul, ol, blockquote, h2, h3, .upd) {
   max-inline-size: min(100%, var(--reading-width));
 }
 .prose > p:has(> img, > picture, > a > img) {
@@ -919,38 +925,28 @@ img {
   gap: var(--gap);
   min-block-size: 100svh;
 }
+.site-footer,
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+}
 .site-footer {
+  justify-content: space-between;
   inline-size: min(calc(100% - var(--gutter) * 2), 78rem);
   margin-inline: auto;
   margin-block-start: auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-6) var(--space-8);
   padding-block: var(--space-6);
   border-block-start: 1px solid var(--line);
   color: var(--muted);
   font-size: var(--text-small);
   line-height: 1.6;
 }
-.footer-signature {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-.footer-signature a {
-  color: var(--ink);
-  text-decoration: none;
-}
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-6);
-}
-.footer-links a {
+.site-footer a {
   display: inline-block;
-  padding-block: var(--space-2);
+  padding-block: 0.6875rem;
+  margin-block: -0.6875rem;
+  color: var(--ink);
   text-decoration: none;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -976,21 +972,25 @@ img {
   }
 }
 
-.topics :is(a, span) {
+.topics a {
   display: inline-flex;
   align-items: center;
   min-block-size: 1.5rem;
-  max-inline-size: 100%;
-  padding-block: 0.125rem;
-  padding-inline: 0.625rem;
-  border-radius: 0.375rem;
-  background: color-mix(in oklch, var(--ink) 5%, var(--paper));
   color: var(--muted);
-  font-size: 0.8125rem;
-  font-weight: 500;
-  line-height: 1.4;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.2em;
   overflow-wrap: anywhere;
+}
+.topics a::before {
+  content: '';
+  position: absolute;
+  inset: calc(var(--space-3) / -2);
+}
+@media (pointer: coarse) {
+  .topics a {
+    min-block-size: 2rem;
+  }
 }
 .topics a:focus-visible {
   outline: 2px solid var(--accent);
@@ -1005,15 +1005,11 @@ img {
 .prose > .blk {
   position: relative;
 }
-.prose > .blk:not(:has(figure, pre, .code-block, iframe, table, picture, img)) {
+.prose > .blk:not(:has(figure, pre, .code-frame, iframe, table, picture, img)) {
   max-inline-size: min(100%, var(--reading-width));
 }
 .prose :is(picture, figure > div, iframe) {
   display: block;
-}
-.prose img {
-  inline-size: auto;
-  max-inline-size: min(100%, var(--image-width, 100%));
 }
 .prose :is(iframe, video) {
   max-inline-size: 100%;
@@ -1023,7 +1019,7 @@ img {
   block-size: auto;
   aspect-ratio: 16 / 9;
   border: 0;
-  border-radius: 0.75rem;
+  border-radius: var(--radius-media);
 }
 /* Row dividers only: a full cell grid competes with the content. */
 .prose table {
@@ -1053,7 +1049,7 @@ img {
 }
 .prose mark {
   padding-inline: 0.15em;
-  border-radius: 0.25rem;
+  border-radius: var(--radius-small);
   background: var(--accent-soft);
   color: inherit;
 }
@@ -1062,16 +1058,35 @@ img {
 .prose :is(h2, h3, h4) a {
   color: inherit;
 }
-.prose a:not([href]) {
+.prose a:not([href]),
+.prose :is(h2, h3) > .heading-link {
   text-decoration: none;
+}
+/* «#» after a heading marks the link to its section: shown on hover and focus with a mouse,
+   always (quietly) on touch screens, where hover does not exist. */
+.prose .heading-link::after {
+  content: '#' / '';
+  margin-inline-start: 0.3em;
+  color: var(--faint);
+  opacity: 0;
+}
+.prose .heading-link:focus-visible::after {
+  opacity: 1;
+}
+@media (hover: none) {
+  .prose .heading-link::after {
+    opacity: 0.6;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .prose .heading-link:hover::after {
+    opacity: 1;
+  }
 }
 .prose .upd {
   padding: 1rem;
   border-inline-start: 3px solid var(--accent);
   background: var(--surface);
-}
-.prose :not(pre) > code {
-  background: var(--code-surface);
 }
 .token.comment,
 .token.doctype {
@@ -1085,12 +1100,12 @@ img {
 }
 .token.string,
 .token.attr-value {
-  color: oklch(39% 0.08 150);
+  color: var(--code-string);
 }
 .token.function,
 .token.number,
 .token.boolean {
-  color: oklch(40% 0.09 270);
+  color: var(--code-function);
 }
 .post-navigation {
   display: grid;
@@ -1114,15 +1129,50 @@ img {
   text-align: end;
 }
 /* The external arrow in running text stays quieter than the link itself. */
-.prose a > svg.external-arrow {
+.prose a > .external-arrow {
   inline-size: 0.8em;
   block-size: 0.8em;
   margin-inline-start: 0.15em;
   vertical-align: 0;
   opacity: 0.6;
 }
-/* Reactions: right rail on wide screens, before the discussion otherwise. */
-.reactions {
+.discussion-icon,
+.source-action-icon {
+  display: inline-block;
+  inline-size: 1.125em;
+  block-size: 1.125em;
+  vertical-align: -0.2em;
+}
+.card-action {
+  display: inline;
+  max-inline-size: 100%;
+  color: var(--muted);
+  font-size: var(--text-small);
+  line-height: 1.5;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.card-action:active {
+  background: var(--accent-soft);
+}
+.card-action-text {
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.19em;
+}
+.note > .card-action {
+  display: block;
+  width: fit-content;
+  margin-block-start: var(--space-6);
+}
+@media (hover: hover) and (pointer: fine) {
+  .card-action:hover {
+    color: var(--accent-hover);
+  }
+  .card-action:hover .card-action-text {
+    text-decoration: underline;
+  }
+}
+:where(.reactions) {
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -1130,30 +1180,29 @@ img {
 .reactions h2 {
   margin: 0;
   color: var(--ink);
-  font-size: 1.125rem;
+  font-size: var(--text-large);
   line-height: 1.35;
 }
 .reaction-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
 }
 .reaction {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.375rem;
+  gap: 0.25rem;
   min-block-size: 2.75rem;
   min-inline-size: 2.75rem;
-  padding: 0.375rem 0.75rem;
-  border: 1px solid var(--field-line);
-  border-radius: var(--radius-control);
-  background: var(--paper);
+  padding: 0.25rem;
+  border: none;
+  border-radius: var(--radius-small);
+  background: transparent;
   color: var(--ink);
   cursor: pointer;
 }
 .reaction-emoji {
-  font-size: 1.25rem;
+  font-size: 1.125rem;
   line-height: 1;
 }
 .reaction-count {
@@ -1163,24 +1212,40 @@ img {
 }
 .reaction[data-selected='true'] {
   background: var(--accent-soft);
-  border-color: color-mix(in oklch, var(--accent) 35%, var(--paper));
 }
 .reaction[data-selected='true'] .reaction-count {
   color: var(--accent);
   font-weight: 700;
 }
-.reaction:disabled {
-  opacity: 0.45;
+.reaction:is(:disabled, [aria-disabled='true']) {
   cursor: default;
+}
+/* At the limit the chosen reactions stay readable; only the unused ones fade. */
+.reaction:is(:disabled, [aria-disabled='true']):not([data-selected='true']) {
+  background: var(--paper);
+  opacity: 0.45;
 }
 .reaction:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+.reaction:not(:disabled, [aria-disabled='true']):active {
+  background: color-mix(in oklch, var(--accent) 18%, var(--paper));
+  border-color: color-mix(in oklch, var(--accent) 50%, var(--paper));
+}
 @media (hover: hover) and (pointer: fine) {
-  .reaction:enabled:hover {
+  .reaction:not(:disabled, [aria-disabled='true']):hover {
     background: var(--accent-soft);
-    border-color: color-mix(in oklch, var(--accent) 35%, var(--paper));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reaction,
+  .code-copy {
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s, scale 0.1s;
+  }
+  .reaction:not(:disabled, [aria-disabled='true']):active,
+  .code-copy:active {
+    scale: 0.94;
   }
 }
 .post-navigation-label {
@@ -1188,7 +1253,7 @@ img {
   color: var(--muted);
 }
 .post-navigation-title {
-  font-size: 1rem;
+  font-size: var(--text-ui);
   font-weight: 700;
   line-height: 1.4;
   text-underline-offset: 0.19em;
@@ -1202,14 +1267,14 @@ img {
   }
   .post-navigation a:hover .post-navigation-title {
     text-decoration: underline;
-    text-decoration-color: color-mix(in oklch, var(--accent) 55%, var(--paper));
+    text-decoration-color: var(--link-line);
   }
 }
 .comments,
 .comments-list,
 .comment-replies,
-.comment,
-.comment > article,
+.comment-item,
+.comment-item > article,
 .comment-form,
 .comment-form fieldset,
 .comment-field {
@@ -1227,14 +1292,11 @@ img {
   list-style: none;
   gap: var(--space-8);
 }
-.comments-list:empty {
-  display: none;
-}
-.comment > article {
+.comment-item > article {
   align-items: start;
   gap: var(--space-1);
 }
-.comment {
+.comment-item {
   gap: var(--space-6);
 }
 .comment-replies {
@@ -1252,14 +1314,14 @@ img {
 .comment-header time,
 .comment-form .form-note {
   color: var(--muted);
-  font-size: 0.875rem;
+  font-size: var(--text-small);
 }
 .comment-header time {
   font-size: var(--text-caption);
 }
 .discussion .comment-body {
   margin: 0;
-  font-size: 1rem;
+  font-size: var(--text-ui);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
@@ -1288,7 +1350,7 @@ img {
   border-radius: var(--radius-control);
   background: var(--paper);
   color: var(--ink);
-  font-size: 1rem;
+  font-size: var(--text-ui);
   line-height: 1.5;
 }
 .comment-form input {
@@ -1336,13 +1398,13 @@ img {
   padding-inline: var(--space-4);
   border-radius: var(--radius-small);
   background: var(--accent);
-  color: oklch(100% 0 none);
+  color: var(--on-accent);
   font-size: var(--text-small);
   font-weight: 600;
 }
 .comment-submit:active {
   background: var(--accent-hover);
-  color: oklch(100% 0 none);
+  color: var(--on-accent);
 }
 .comment-text-button {
   padding: 0;
@@ -1364,13 +1426,99 @@ img {
     color: var(--accent-hover);
     text-decoration: underline;
   }
-  .topics a:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
+
+}
+/* With enlarged text on a phone a line holds under 20 letters and long words would break
+   anywhere; hyphenation breaks them at syllables. At normal size the lines stay unhyphenated. */
+@container (inline-size < 20rem) {
+  .prose {
+    hyphens: auto;
   }
 }
-@supports (corner-shape: squircle) {
-  :is(.avatar, .prose img, .prose iframe, pre, button, .discussion, .author-links a) {
-    corner-shape: squircle;
+/* Forced colors drop fills: the submit button and the chosen reaction get a visible edge. */
+@media (forced-colors: active) {
+  .comment-submit {
+    border: 1px solid;
+  }
+  .reaction[data-selected='true'] {
+    border: 1px solid Highlight;
+  }
+  .prose mark {
+    background: Mark;
+    color: MarkText;
+  }
+}
+/* Print: the note alone, black on white; code wraps instead of scrolling. */
+@media print {
+  :root {
+    --paper: oklch(100% 0 none);
+    --ink: oklch(0% 0 none);
+    --muted: oklch(30% 0 none);
+    --faint: var(--muted);
+    --accent: var(--ink);
+    --link-line: var(--ink);
+    --surface: var(--paper);
+    --code-surface: var(--paper);
+    --code-string: var(--ink);
+    --code-function: var(--ink);
+    --line: oklch(75% 0 none);
+  }
+  @page {
+    margin: 1.5cm;
+  }
+  :is(
+    .skip,
+    .site-author,
+    .article-side,
+    .toc-inline,
+    .topic-select,
+    .reactions,
+    .discussion,
+    .post-navigation,
+    .related,
+    .code-tools,
+    .site-footer
+  ) {
+    display: none !important;
+  }
+  .frame,
+  .layout {
+    display: block;
+    inline-size: auto;
+    max-inline-size: none;
+    min-block-size: 0;
+    margin: 0;
+    padding: 0;
+  }
+  .note {
+    max-inline-size: none;
+  }
+  :is(pre, .code-frame) {
+    inline-size: auto;
+    overflow: visible;
+  }
+  pre,
+  pre code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  :is(h1, h2, h3) {
+    break-after: avoid;
+  }
+  :is(img, figure, tr) {
+    break-inside: avoid;
+  }
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+  .prose .heading-link::after {
+    content: none;
+  }
+  /* Paper has no hover: the address of an outside link follows its text. */
+  .prose a[href^='http']:not(:has(img))::after {
+    content: ' (' attr(href) ')';
+    font-size: var(--text-caption);
+    overflow-wrap: anywhere;
   }
 }

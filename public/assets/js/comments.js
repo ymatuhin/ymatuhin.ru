@@ -21,7 +21,7 @@ if (comments) {
   comments.addEventListener('click', (event) => {
     const reply = event.target.closest('[data-reply]');
     if (reply) {
-      replyingTo = reply.closest('.comment');
+      replyingTo = reply.closest('.comment-item');
       if (Number(replyingTo.dataset.depth) >= 3) return resetReply();
       context.querySelector('span').textContent = `Ответ для ${replyingTo.querySelector('.comment-nickname').textContent}`;
       context.hidden = false;
@@ -48,7 +48,7 @@ if (comments) {
     const depth = replyingTo ? Number(replyingTo.dataset.depth) + 1 : 1;
     if (depth > 3) return;
     const item = document.createElement('li');
-    item.className = 'comment';
+    item.className = 'comment-item';
     item.dataset.depth = String(depth);
     item.innerHTML = '<article tabindex="-1"><header class="comment-header"><strong class="comment-nickname"></strong><time></time></header><p class="comment-body"></p></article>';
     const article = item.querySelector('article');
@@ -82,6 +82,7 @@ if (comments) {
       }
     }
     destination.append(item);
+    list.hidden = false;
     body.value = '';
     resetReply();
     status.textContent = `Пробный комментарий добавлен. Всего: ${nextId}.`;

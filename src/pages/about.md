@@ -7,7 +7,19 @@ permalink: /about/
 robots: noindex,follow
 ---
 
-Тут скоро появится что-то обо мне.
+Фронтенд-разработчик и фронтенд-лид в [Lifehacker](https://lifehacker.ru/) и [BurningHut](https://burninghut.ru/). [На главной](/) пишу о разработке и полезных находках.
+
+## Проекты
+
+{% for project in featuredProjects -%}
+- [{{ project.name }}]({{ project.link }}) — {{ project.summary }}
+{% endfor %}
+
+## Контакты
+
+- Телеграм: [@ymatuhin](https://t.me/ymatuhin)
+- Почта: [ym@ymatuhin.ru](mailto:ym@ymatuhin.ru)
+- Гитхаб: [@ymatuhin](https://github.com/ymatuhin)
 
 [//]: # (Я&nbsp;фронтенд-разработчик и&nbsp;минималист, разрабатываю сайты и&nbsp;веб-приложения **5&nbsp;лет** с&nbsp;2012&nbsp;года.)
 

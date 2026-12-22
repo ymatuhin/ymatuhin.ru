@@ -1,14 +1,13 @@
 ---
 layout: default
 ---
-
-<article class="post post_page">
-  <div class="post__head">
-    <h1>{{ title }}</h1>
-  </div>
-  <div class="post__body">
-    {{ content }}
-  </div>
-</article>
-
-{% css %}{% include "styles/post.css" %}{% endcss %}
+{% comment %} A secondary text page: the note body without dates, topics or discussion. {% endcomment %}
+<main class="note" id="note" tabindex="-1">
+  <article>
+    <header class="note-header content-grid"><h1>{{ title }}</h1></header>
+    <div class="prose content-grid">{{ content | readingContent }}</div>
+  </article>
+</main>
+<aside class="article-side" lang="ru" aria-label="Подписка и новости автора">
+  {% include "reading/widgets/updates.liquid" %}
+</aside>

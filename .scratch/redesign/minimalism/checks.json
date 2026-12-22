@@ -1,0 +1,175 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "design": "mono",
+      "route": "/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "mono",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "benji",
+      "route": "/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "benji",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "matt",
+      "route": "/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "matt",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 1425,
+      "scheme": "light"
+    },
+    {
+      "width": 1440,
+      "design": "denis",
+      "route": "/",
+      "scroll": 1425,
+      "scheme": "dark"
+    },
+    {
+      "width": 1440,
+      "design": "denis",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 1425,
+      "scheme": "dark"
+    },
+    {
+      "width": 390,
+      "design": "mono",
+      "route": "/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "mono",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "benji",
+      "route": "/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "benji",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "matt",
+      "route": "/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "matt",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 375,
+      "scheme": "light"
+    },
+    {
+      "width": 390,
+      "design": "denis",
+      "route": "/",
+      "scroll": 375,
+      "scheme": "dark"
+    },
+    {
+      "width": 390,
+      "design": "denis",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 375,
+      "scheme": "dark"
+    },
+    {
+      "width": 320,
+      "design": "mono",
+      "route": "/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "mono",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "benji",
+      "route": "/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "benji",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "matt",
+      "route": "/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "matt",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 305,
+      "scheme": "light"
+    },
+    {
+      "width": 320,
+      "design": "denis",
+      "route": "/",
+      "scroll": 305,
+      "scheme": "dark"
+    },
+    {
+      "width": 320,
+      "design": "denis",
+      "route": "/posts/session-storage-use-cases/",
+      "scroll": 305,
+      "scheme": "dark"
+    }
+  ],
+  "errors": [],
+  "persistence": true,
+  "scope": true
+}

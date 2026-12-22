@@ -25,13 +25,7 @@ eleventyExcludeFromCollections: true
       {% endfor %}
       {% if showPost %}
         <item>
-          <title>{{ post.data.title | default: post.fileSlug | escape }}</title>
-          <link>{{ site.url }}{{ post.url }}</link>
-          <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
-          <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
-          {% if post.data.description %}
-            <description>{{ post.data.description | escape }}</description>
-          {% endif %}
+          {% include "page/feed-item.liquid" %}
         </item>
       {% endif %}
     {%- endfor -%}

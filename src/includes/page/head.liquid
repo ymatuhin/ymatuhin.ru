@@ -1,8 +1,8 @@
 <head>
   {% assign brandName = siteName | default: site.social.name %}
-  {% comment %} A mini note has no title; its description names the browser tab. {% endcomment %}
+  {% comment %} A mini note may have no title; then its description names the browser tab, as in layouts/post.liquid. {% endcomment %}
   {% assign pageTitle = title %}
-  {% if mini %}{% assign pageTitle = description %}{% endif %}
+  {% if mini %}{% assign pageTitle = title | default: description %}{% endif %}
   {% if page.url == "/" or pageTitle == blank or pageTitle == brandName %}
     {% assign seoTitle = pageTitle | default: site.title %}
     {% assign docTitle = seoTitle %}
@@ -18,7 +18,7 @@
     {% assign twitterCard = "summary_large_image" %}
   {% else %}
     {% assign ogImage = site.ogImage | ogImage | prepend: site.url %}
-    {% assign ogImageAlt = site.social.name %}
+    {% assign ogImageAlt = authorName | default: site.social.name %}
     {% assign twitterCard = "summary" %}
   {% endif %}
 
@@ -28,8 +28,8 @@
   <meta name="description" content="{{ seoDescription | escape }}">
   <meta name="author" content="{{ authorName | default: site.social.name | escape }}">
   <meta name="robots" content="{{ robots | default: 'index,follow' }}">
-  <meta name="color-scheme" content="{% if readingLayout %}light{% else %}dark{% endif %}">
-  <meta name="theme-color" content="{% if readingLayout %}#fcfbf9{% else %}#0F1219{% endif %}">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fcfbf9">
   <link rel="canonical" href="{{ canonicalUrl }}">
   {%- if page.url == '/' or page.url == '/en/' %}
   <link rel="alternate" hreflang="ru" href="{{ site.url }}/">
@@ -47,11 +47,11 @@
   <meta property="og:image" content="{{ ogImage }}">
   <meta property="og:image:alt" content="{{ ogImageAlt | escape }}">
   {% if layout == 'post' %}
-    <meta property="article:published_time" content="{{ page.date | date: '%Y-%m-%dT%H:%M:%SZ' }}">
-    <meta property="article:modified_time" content="{{ updated | default: page.date | date: '%Y-%m-%dT%H:%M:%SZ' }}">
+    <meta property="article:published_time" content="{{ page.date | dateTimeISO }}">
+    <meta property="article:modified_time" content="{{ updated | default: page.date | dateTimeISO }}">
     <meta property="article:author" content="{{ site.url }}/">
     {% for itemTag in tags %}
-      <meta property="article:tag" content="{{ itemTag | tagLabel | escape }}">
+      {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}<meta property="article:tag" content="{{ itemTag | tagLabel | escape }}">{% endunless %}
     {% endfor %}
   {% endif %}
   <meta name="twitter:card" content="{{ twitterCard }}">
@@ -67,25 +67,15 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
 
-  {% unless readingLayout %}
-    <link rel="preload" href="/assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  {% endunless %}
-
   <style>
-    {% if readingLayout %}
-      {% include "styles/reading.css" %}
-      {% include "styles/widgets.css" %}
-    {% else %}
-      {% include "styles/fonts.css" %}
-      {% include "styles/base.css" %}
-      {% if content contains "language-" %}
-        {% include "styles/prism.css" %}
-      {% endif %}
-    {% endif %}
+    {% include "styles/reading.css" %}
+    {% include "styles/widgets.css" %}
     {% getBundle "css" %}
     {% include "styles/external-links.css" %}
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
   </style>
+  {% comment %} Reactions only work with assets/js/reactions.js; without scripts the block would be a row of dead buttons. {% endcomment %}
+  <noscript><style>[data-reactions] { display: none !important; }</style></noscript>
 
   {% include "page/schema-general.liquid" %}
 

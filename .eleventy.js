@@ -23,7 +23,8 @@ import { lucideIcon } from './config/lucide-icon.js';
 import { toTagLabel, toTagSlug } from './config/tag-utils.js';
 import { blockAnchorsPlugin } from './config/markdown-block-anchors.js';
 import siteData from './config/site.js';
-import { readingHeadings, readingContent, readingResources, adjacentPosts, pluralRu } from './config/reading.js';
+import { readingHeadings, readingContent, readingResources, listContent, adjacentPosts, pluralRu } from './config/reading.js';
+import { absoluteUrls } from './config/feed.js';
 
 export default function (eleventyConfig) {
   // Preprocessors
@@ -53,6 +54,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('readingHeadings', readingHeadings);
   eleventyConfig.addFilter('readingContent', readingContent);
   eleventyConfig.addFilter('readingResources', readingResources);
+  eleventyConfig.addFilter('listContent', listContent);
+  eleventyConfig.addFilter('absoluteUrls', absoluteUrls);
   eleventyConfig.addFilter('adjacentPosts', adjacentPosts);
   eleventyConfig.addFilter('pluralRu', pluralRu);
   eleventyConfig.addFilter('lucideIcon', lucideIcon);
@@ -61,6 +64,8 @@ export default function (eleventyConfig) {
   // Markdown из фронтматтера (upd и т.п.); без env.layout якоря блоков не ставятся
   eleventyConfig.addFilter('markdown', (value) => (value ? md.render(String(value)) : ''));
   eleventyConfig.addFilter('dateISO', (date) => new Date(date).toISOString().slice(0, 10));
+  // Full timestamp in UTC; Liquid's `date` formats in the build machine's time zone.
+  eleventyConfig.addFilter('dateTimeISO', (date) => new Date(date).toISOString().replace(/\.\d{3}Z$/, 'Z'));
   eleventyConfig.addFilter('dateNum', (date) => {
     const d = new Date(date);
     const dd = String(d.getUTCDate()).padStart(2, '0');
@@ -79,10 +84,11 @@ export default function (eleventyConfig) {
   // Passthrough copy
   eleventyConfig.addPassthroughCopy({ public: '/' });
   // Копируем после сборки: passthrough стартует до того, как шорткод сгенерирует картинки
-  eleventyConfig.on('eleventy.after', ({ dir }) => {
+  // `directories.output` honours `--output`; the deprecated `dir.output` always points to _site.
+  eleventyConfig.on('eleventy.after', ({ directories }) => {
     const from = './.cache/eleventy-img';
     if (!fs.existsSync(from)) return;
-    fs.cpSync(from, `${dir.output}/assets/img-optimized`, { recursive: true });
+    fs.cpSync(from, `${directories.output}assets/img-optimized`, { recursive: true });
   });
 
   // Collections

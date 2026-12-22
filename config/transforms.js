@@ -53,7 +53,9 @@ export function addExternalLinkArrows(content) {
   const ownHost = new URL(site.url).hostname.replace(/^www\./, '');
   const doc = parseDocument(content, { withStartIndices: true, withEndIndices: true });
   const links = DomUtils.findAll((node) => node.name === 'a' && node.attribs.href, doc.children);
-  const arrow = '&#8288;<svg class="external-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg>';
+  // An empty span drawn with a CSS mask: an inline SVG with a <path> child makes the HTML minifier
+  // drop the space after </a> («Lifehacker↗и»). The word joiner keeps the arrow on the word's line.
+  const arrow = '&#8288;<span class="external-arrow" aria-hidden="true"></span>';
   const insertions = [];
   for (const link of links) {
     let target;

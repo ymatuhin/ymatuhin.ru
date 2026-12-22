@@ -1,17 +1,10 @@
-{% assign visibleTopics = 15 %}
 {% assign activeTopics = collections.tagPages | where: 'isArchived', false %}
 {% assign archivedTopics = collections.tagPages | where: 'isArchived', true %}
 {% assign sortedTopics = activeTopics | concat: archivedTopics %}
-{% assign currentIsExtra = false %}
-{% for topic in sortedTopics offset: visibleTopics %}{% if currentTagPage.key == topic.key %}{% assign currentIsExtra = true %}{% endif %}{% endfor %}
-<ul class="list-topics">
-  <li><a href="/posts/"{% unless currentTagPage or page.url == '/' %} aria-current="page"{% endunless %}><span>Все заметки</span><span>{{ collections.posts.size }}</span></a></li>
-  {% for topic in sortedTopics limit: visibleTopics %}{% include "reading/list-topic.liquid" %}{% endfor %}
-</ul>
-{% if sortedTopics.size > visibleTopics %}
-  <details class="show-more"{% if currentIsExtra %} open{% endif %}><summary>Ещё {{ sortedTopics.size | minus: visibleTopics | pluralRu: 'тема|темы|тем' }}</summary>
-    <ul class="list-topics">
-      {% for topic in sortedTopics offset: visibleTopics %}{% include "reading/list-topic.liquid" %}{% endfor %}
-    </ul>
-  </details>
-{% endif %}
+<h1 class="visually-hidden">{{ title | escape }}</h1>
+<select class="topic-select" aria-label="Тема заметок" autocomplete="off" onchange="location.assign(this.value)">
+  <option value="/posts/">Все заметки ({{ collections.posts.size }})</option>
+  {% for topic in sortedTopics %}
+    <option value="/tag/{{ topic.slug }}/"{% if currentTagPage.key == topic.key %} selected{% endif %}>{{ topic.name | escape }} ({{ topic.count }})</option>
+  {% endfor %}
+</select>

@@ -1,13 +1,21 @@
+{% comment %} noteTitle comes from layouts/post.liquid: a mini note without a title is named by its description. {% endcomment %}
+{% assign schemaDescription = description | strip_newlines | strip %}
+{% capture keywords %}{% for itemTag in tags %}{% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}{{ itemTag | tagLabel }}, {% endunless %}{% endfor %}{% endcapture %}
+{% assign keywords = keywords | strip | remove_last: "," %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "@id": {{ site.url | append: page.url | append: "#article" | json }},
-  "headline": {{ title | json }},
-  "description": {{ description | strip_newlines | strip | json }},
-  "keywords": {{ tags | join: ", " | json }},
-  "datePublished": {{ page.date | date: "%Y-%m-%dT%H:%M:%SZ" | json }},
-  "dateModified": {{ updated | default: page.date | date: "%Y-%m-%dT%H:%M:%SZ" | json }},
+  "headline": {{ noteTitle | json }},
+  {%- if schemaDescription != blank %}
+  "description": {{ schemaDescription | json }},
+  {%- endif %}
+  {%- if keywords != blank %}
+  "keywords": {{ keywords | json }},
+  {%- endif %}
+  "datePublished": {{ page.date | dateTimeISO | json }},
+  "dateModified": {{ updated | default: page.date | dateTimeISO | json }},
   "inLanguage": {{ languageTag | default: "ru-RU" | json }},
   "isPartOf": { "@id": {{ site.url | append: "/#website" | json }} },
   "author": {
@@ -45,7 +53,7 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": {{ site.social.name | json }}, "item": {{ site.url | append: "/" | json }} },
     { "@type": "ListItem", "position": 2, "name": "Заметки", "item": {{ site.url | append: "/posts/" | json }} },
-    { "@type": "ListItem", "position": 3, "name": {{ title | json }}, "item": {{ site.url | append: page.url | json }} }
+    { "@type": "ListItem", "position": 3, "name": {{ noteTitle | json }}, "item": {{ site.url | append: page.url | json }} }
   ]
 }
 </script>

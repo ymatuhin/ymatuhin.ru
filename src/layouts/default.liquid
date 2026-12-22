@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ lang | default: site.lang | default: 'ru' }}">
 
-  {% unless currentTagPage and currentTagPage.slug %}
+  {% unless layout == "profile" or currentTagPage and currentTagPage.slug %}
     {% html "head" %}
       <link rel="alternate" href="{{ site.feed_url }}" type="application/rss+xml" title="{{ site.title }}">
     {% endhtml %}
@@ -9,9 +9,13 @@
 
   {% include "page/head.liquid" %}
 
-  <body class="{% if readingLayout %}reading{% else %}layout{% if layoutClass %} {{ layoutClass }}{% endif %}{% endif %}">
-    {% if readingLayout %}
-      <a class="skip" href="#note">{% if page.url == "/" or postsIndex or currentTagPage %}К списку заметок{% else %}К тексту заметки{% endif %}</a>
+  <body class="reading">
+    {% if layout == "profile" %}
+      {{ content }}
+    {% else %}
+      {% unless page.url == "/" or postsIndex or currentTagPage %}
+        <a class="skip" href="#note">{% if layout == "post" %}К тексту заметки{% else %}К содержанию{% endif %}</a>
+      {% endunless %}
       <div class="frame">
         <div class="layout">
           {% include "reading/author.liquid" %}
@@ -21,18 +25,8 @@
         {% include "reading/footer.liquid" %}
       </div>
       <script src="/assets/js/reading.js" type="module"></script>
-    {% else %}
-    <div class="wrap">
-      {% include "page/header.liquid" %}
-
-      <main>{{ content }}</main>
-
-      {% include "page/footer.liquid" %}
-    </div>
+      <script src="/assets/js/reading-navigation.js" type="module"></script>
     {% endif %}
-
-
-    <script src="/assets/js/reading-navigation.js" type="module"></script>
     <img src="https://mc.yandex.ru/watch/28017147" style="position:absolute; left:-9999px;" alt="" />
   </body>
 </html>

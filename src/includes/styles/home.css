@@ -16,25 +16,24 @@
   letter-spacing: var(--title-tracking);
   line-height: 1.25;
 }
+/* The way to the full list sits next to the heading, quieter than it. */
+.home-all-posts {
+  color: var(--muted);
+  font-size: var(--text-small);
+  text-decoration: none;
+}
+.home-all-posts::after {
+  content: ' →' / '';
+}
+.home-all-posts-count {
+  font-variant-numeric: tabular-nums;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-all-posts:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+  }
+}
 .home .post-list {
   display: grid;
-}
-
-.article-side.home-side {
-  display: flex;
-}
-@container (inline-size < 84rem) {
-  .home-side {
-    flex: 1 1 100%;
-    inline-size: min(100%, var(--content-width));
-    margin-inline: auto;
-  }
-  .home-side:is([data-fits='true'], [data-fits='bottom']) {
-    position: static;
-  }
-}
-@container (inline-size < 64rem) {
-  .home-side {
-    margin-block-start: var(--gap);
-  }
 }

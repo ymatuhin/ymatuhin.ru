@@ -66,10 +66,24 @@ export function readingHeadings(content) {
   }));
 }
 
+// Code blocks scroll sideways, so keyboard users need to focus them, with or without scripts.
+// A one-line block wraps instead (.pre-wrap), so it needs no tab stop.
+function focusableCode(content) {
+  return content.replace(/<pre\b([^>]*)>([\s\S]*?)<\/pre>/g, (block, attrs, code) => {
+    if (/\btabindex=/.test(attrs)) return block;
+    const multiline = code.replace(/<[^>]*>/g, '').trimEnd().includes('\n');
+    if (multiline) {
+      return `<pre${attrs} tabindex="0" aria-label="Пример кода с горизонтальной прокруткой">${code}</pre>`;
+    }
+    const tag = /\bclass="/.test(attrs) ? attrs.replace(/\bclass="/, 'class="pre-wrap ') : `${attrs} class="pre-wrap"`;
+    return `<pre${tag}>${code}</pre>`;
+  });
+}
+
 export function readingContent(content) {
   // Responsive image candidates may report a density-adjusted intrinsic width.
   // Keep the authored width while still allowing CSS to shrink to the column.
-  return String(content).replace(/<img\b[^>]*>/g, (image) => {
+  return focusableCode(String(content)).replace(/<img\b[^>]*>/g, (image) => {
     const width = image.match(/\bwidth=["'](\d+)["']/)?.[1];
     if (!width) return image;
     const declaration = `--image-width: ${width}px;`;
@@ -81,4 +95,12 @@ export function readingContent(content) {
     }
     return image.replace('<img', `<img style="${declaration}"`);
   });
+}
+
+// A mini note is read in full inside lists. Its block anchors and section links belong to its
+// own page: on a list several notes would repeat id="b1" and the links would point to the list.
+export function listContent(content) {
+  return readingContent(content)
+    .replace(/(<div class="blk[^"]*") id="b\d+"/g, '$1')
+    .replace(/<a class="heading-link" href="#[^"]*">([\s\S]*?)<\/a>/g, '$1');
 }

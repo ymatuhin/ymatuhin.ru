@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: profile
 type: ProfilePage
 lang: en
 languageTag: en-US
@@ -12,7 +12,7 @@ description: Frontend lead and developer building web products, open-source tool
 permalink: /en/
 ---
 
-I’m a frontend lead at [Lifehacker](https://lifehacker.ru/) and [BurningHut](https://burninghut.ru/), two Russian media outlets. I’ve been building websites and web applications since 2012, with a focus on frontend architecture, product development, and practical tools. I also occasionally build independent web projects. I mostly write blog posts in [Russian](/){lang="ru" hreflang="ru"}.
+I’m a frontend lead at [Lifehacker](https://lifehacker.ru/) and [BurningHut](https://burninghut.ru/), two Russian media outlets. I’ve been building websites and web applications since 2012, with a focus on frontend architecture, product development, and practical tools. I also occasionally build independent web projects. I mostly write blog posts in [Russian](/){hreflang="ru"}.
 
 ## Contact
 

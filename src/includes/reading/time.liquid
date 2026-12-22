@@ -1,0 +1,3 @@
+{% assign words = body | strip_html | split: " " | size %}
+{% assign minutes = words | plus: 90 | divided_by: 180 | floor | at_least: 1 %}
+<span>{{ minutes }} мин чтения</span>

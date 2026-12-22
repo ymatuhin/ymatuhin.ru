@@ -1,6 +1,7 @@
 ---
 layout: post
 mini: true
+sourceUrl: '#'
 source: telegram
 description: Вернулся к своей подборке руководств по Git
 tags:

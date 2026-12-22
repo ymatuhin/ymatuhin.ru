@@ -6,50 +6,35 @@ const copiedIcon =
 function addCodeCopyButtons() {
   document.querySelectorAll('.prose pre').forEach((pre) => {
     const block = document.createElement('div');
-    block.className = 'code-block';
+    block.className = 'code-frame';
     pre.before(block);
     block.append(pre);
     block.insertAdjacentHTML(
-      'afterbegin',
+      'beforeend',
       `<div class="code-tools"><span class="copy-status" role="status"></span><button class="code-copy" type="button" data-copy-code aria-label="Скопировать код" title="Скопировать код">${copyIcon}</button></div>`,
     );
   });
 }
 
+// The status is announced; the label stays «Скопировать код» so the button keeps one name.
+function showCopyResult(button, message, copied = false) {
+  button.innerHTML = copied ? copiedIcon : copyIcon;
+  button.toggleAttribute('data-copied', copied);
+  button.closest('.code-frame').querySelector('.copy-status').textContent = message;
+}
+
 async function copyCode(button) {
-  const block = button.closest('.code-block');
-  const status = block.querySelector('.copy-status');
   clearTimeout(button.copyResetTimer);
   try {
-    await navigator.clipboard.writeText(block.querySelector('pre').textContent);
-    button.innerHTML = copiedIcon;
-    button.setAttribute('aria-label', 'Скопировано');
-    button.title = 'Скопировано';
-    status.textContent = 'Скопировано';
+    await navigator.clipboard.writeText(button.closest('.code-frame').querySelector('pre').textContent);
+    showCopyResult(button, 'Скопировано', true);
   } catch {
-    button.innerHTML = copyIcon;
-    button.setAttribute('aria-label', 'Скопировать код');
-    button.title = 'Скопировать код';
-    status.textContent = 'Не удалось скопировать';
+    showCopyResult(button, 'Не удалось скопировать');
   }
-  button.copyResetTimer = setTimeout(() => {
-    button.innerHTML = copyIcon;
-    button.setAttribute('aria-label', 'Скопировать код');
-    button.title = 'Скопировать код';
-    status.textContent = '';
-  }, 2500);
+  button.copyResetTimer = setTimeout(() => showCopyResult(button, ''), 2500);
 }
 
 // Native navigation and published anchors work without this enhancement.
-for (const pre of document.querySelectorAll('.prose pre')) {
-  const multiline = pre.textContent.trimEnd().includes('\n');
-  pre.classList.toggle('pre-wrap', !multiline);
-  pre.tabIndex = 0;
-  pre.setAttribute(
-    'aria-label',
-    multiline ? 'Пример кода с горизонтальной прокруткой' : 'Пример кода',
-  );
-}
 addCodeCopyButtons();
 document.addEventListener('click', (event) => {
   const button = event.target.closest('[data-copy-code]');

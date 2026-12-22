@@ -1,9 +1,9 @@
 <div class="topics" aria-label="Темы заметки">
-  {% for itemTag in post.data.tags %}
+  {% for itemTag in tags %}
     {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}
       {% assign tagKey = itemTag | tagSlug %}
       {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
-      {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% else %}<span>{{ itemTag | tagLabel }}</span>{% endif %}
+      {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% endif %}
     {% endunless %}
   {% endfor %}
 </div>

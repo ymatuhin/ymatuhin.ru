@@ -1,36 +1,23 @@
 ---
 layout: default
-readingLayout: true
 permalink: /
 ---
 
-{% comment %}Главная: свежие заметки, подписка и виджеты в правой колонке.{% endcomment %}
+{% comment %}Главная: свежие заметки; подписка и виджеты в правой колонке.{% endcomment %}
 <main class="note posts home" id="note" tabindex="-1">
   <section class="home-section content-grid" aria-labelledby="home-posts">
     <header class="home-section-header">
       <h1 id="home-posts">Свежие заметки</h1>
+      <a class="home-all-posts" href="/posts/">Все заметки <span class="home-all-posts-count">{{ collections.posts.size }}</span></a>
     </header>
-    {% comment %} The home page is the first page of /posts/: keep postsPerPage equal to its pagination size. {% endcomment %}
-    {% assign postsPerPage = 12 %}
     <ol class="post-list">
-      {% for post in collections.posts limit: postsPerPage %}
+      {% for post in collections.posts limit: 6 %}
         {% include "reading/post-card.liquid", headingLevel: 2 %}
       {% endfor %}
     </ol>
   </section>
-  {% assign pageCount = collections.posts.size | divided_by: postsPerPage | ceil %}
-  {% include "reading/pagination.liquid", pageNumber: 0, pageCount: pageCount, nextHref: "/posts/2/" %}
-
 </main>
-<aside class="article-side home-side" aria-label="Подписка и рекомендации автора">
-  <section class="sidebar-widget">
-    <h2 id="home-subscribe">Подписаться</h2>
-    <p>Анонсы новых заметок и&nbsp;короткие находки — <a href="https://t.me/ymatuhin">в&nbsp;Телеграме</a>.</p>
-    <p>Для читалок есть <a href="/feed.xml">RSS</a>.</p>
-  </section>
-  {% include "reading/widgets/now.liquid" %}
-  {% include "reading/widgets/quality-content.liquid" %}
-</aside>
+{% include "reading/list-sidebar.liquid" %}
 
 {% css %}{% include "styles/reading-list.css" %}{% endcss %}
 {% css %}{% include "styles/home.css" %}{% endcss %}

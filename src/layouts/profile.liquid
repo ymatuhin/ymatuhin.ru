@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<main class="profile">
+  <article>
+    <header class="note-header"><h1>{{ title }}</h1></header>
+    <div class="prose">{{ content }}</div>
+  </article>
+</main>
+
+{% css %}
+.profile {
+  display: grid;
+  place-items: center;
+  min-block-size: 100svh;
+  padding: var(--gutter);
+}
+.profile article {
+  inline-size: min(100%, 44rem);
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-surface);
+  --header-gap: var(--space-4);
+  --section-gap: var(--space-8);
+}
+{% endcss %}

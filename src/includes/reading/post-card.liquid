@@ -1,12 +1,12 @@
-{% comment %} A mini note has no title and is read in full in the list; its page is reached via «Обсудить». {% endcomment %}
 <li class="post-card{% if post.data.mini %} is-mini{% endif %}{% if post.data.tags contains 'archive' %} is-outdated{% endif %}">
   <article {% if post.data.mini %}aria-label="Заметка от {{ post.date | dateRu: true }}"{% else %}aria-labelledby="post-{{ forloop.index }}"{% endif %}>
     <div class="metadata card-meta">
       {% if post.data.mini %}
-        {% case post.data.source %}{% when 'telegram' %}{% assign sourceLabel = 'Telegram' %}{% assign sourceDestination = 'телеге' %}{% when 'x' %}{% assign sourceLabel = 'X (Twitter)' %}{% assign sourceDestination = 'твитере' %}{% else %}{% assign sourceLabel = 'Сайт' %}{% endcase %}
+        {% case post.data.source %}{% when 'telegram' %}{% assign sourceLabel = 'Telegram' %}{% when 'x' %}{% assign sourceLabel = 'X (Twitter)' %}{% else %}{% assign sourceLabel = 'Сайт' %}{% endcase %}
         <span class="date-mark"><span class="source-mark" data-source="{{ post.data.source | default: 'site' }}" role="img" aria-label="Источник: {{ sourceLabel }}" title="Источник: {{ sourceLabel }}"></span><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
       {% else %}
         <span class="date-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
+        {% render "reading/time.liquid", body: post.content %}
       {% endif %}
       {% if post.data.tags contains 'archive' %}
         <span class="outdated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Устарело</span>
@@ -14,10 +14,10 @@
       {% if post.data.updated %}
         <span class="updated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1a8 8 0 0 1 13.2 3.2M4.7 14.7a8 8 0 0 0 13.2 3.2"/></svg><span>Обновлено <time datetime="{{ post.data.updated | dateISO }}">{{ post.data.updated | dateRu: true }}</time></span></span>
       {% endif %}
-      {% render "reading/card-topics.liquid", post: post, collections: collections %}
+      {% render "reading/card-topics.liquid", tags: post.data.tags, collections: collections %}
     </div>
     {% if post.data.mini %}
-      <div class="prose">{{ post.content | readingContent }}</div>
+      <div class="prose">{{ post.content | listContent }}</div>
     {% else %}
     <div class="entry-body">
       {% assign cardHeading = headingLevel | default: 2 | prepend: "h" %}<{{ cardHeading }} id="post-{{ forloop.index }}"><a class="card-link" href="{{ post.url }}">{{ post.data.title }}</a></{{ cardHeading }}>
@@ -25,25 +25,10 @@
     </div>
     {% endif %}
     <footer class="card-footer">
-      {% assign hasExternalDiscussion = false %}
-      {% if post.data.mini and post.data.source %}{% assign hasExternalDiscussion = true %}{% endif %}
-      {% if post.data.mini != true or post.data.comments != false or hasExternalDiscussion %}
-        {% capture sourceIcon %}{% case post.data.source %}
-          {% when 'telegram' %}<svg class="source-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-          {% when 'x' %}<svg class="source-action-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.828L0 1.153h7.594l5.243 6.932zM17.61 20.646h2.039L6.486 3.24H4.298z"/></svg>
-        {% endcase %}{% endcapture %}
-        <div class="card-actions"{% if hasExternalDiscussion %} data-no-external-arrow{% endif %}>
-          {% unless post.data.mini %}<a class="card-action" href="{{ post.url }}"><svg class="reading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9.5 4.5 6.5 4.2 3 5.2v14c3.5-1 6.5-.7 9 .8 2.5-1.5 5.5-1.8 9-.8v-14c-3.5-1-6.5-.7-9 .8Z"/><path d="M12 6v14"/></svg>&nbsp;<span class="card-action-text">Читать полностью</span></a>{% endunless %}
-          {% if hasExternalDiscussion %}
-            {% if post.data.sourceUrl %}
-              <a class="card-action" href="{{ post.data.sourceUrl }}" aria-label="Обсудить в {{ sourceDestination }}">{{ sourceIcon }}&nbsp;<span class="card-action-text">Обсудить в {{ sourceDestination }}</span></a>
-            {% else %}
-              {% comment %} No sourceUrl yet: the button explains itself instead of pointing to a channel or profile. {% endcomment %}
-              <details class="card-demo"><summary class="card-action">{{ sourceIcon }}&nbsp;<span class="card-action-text">Обсудить в {{ sourceDestination }}</span></summary><p class="card-demo-note">Пример: у этой заметки ещё нет обсуждения в {{ sourceLabel }}.</p></details>
-            {% endif %}
-          {% endif %}
-          {% if post.data.comments != false %}<a class="card-action" href="{{ post.url }}#comments" aria-label="Обсудить на сайте"><svg class="discussion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6a7.5 7.5 0 0 1 8.5-12H13a7.5 7.5 0 0 1 7 7.5Z"/></svg>&nbsp;<span class="card-action-text">Обсудить</span></a>{% endif %}
-        </div>
+      {% if post.data.source == 'telegram' or post.data.source == 'x' %}
+        {% render "reading/external-discussion.liquid", source: post.data.source, sourceUrl: post.data.sourceUrl %}
+      {% elsif post.data.comments != false %}
+        <a class="card-action" href="{{ post.url }}#comments" aria-label="Обсудить на сайте"><svg class="discussion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6a7.5 7.5 0 0 1 8.5-12H13a7.5 7.5 0 0 1 7 7.5Z"/></svg>&nbsp;<span class="card-action-text">Обсудить</span></a>
       {% endif %}
       {% if post.data.mini %}{% include "reading/reactions.liquid", placement: "reactions-feed", noteKey: post.url %}{% endif %}
     </footer>

@@ -20,3 +20,18 @@
   }
 }
 </script>
+{% comment %} Pages about the author set `type` in front matter: ProfilePage (/en/), AboutPage (/about/). {% endcomment %}
+{% if type %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": {{ type | json }},
+  "@id": {{ site.url | append: page.url | json }},
+  "url": {{ site.url | append: page.url | json }},
+  "name": {{ title | json }},
+  "inLanguage": {{ languageTag | default: "ru-RU" | json }},
+  "isPartOf": { "@id": {{ site.url | append: "/#website" | json }} },
+  "mainEntity": { "@id": {{ site.url | append: "/#author" | json }} }
+}
+</script>
+{% endif %}

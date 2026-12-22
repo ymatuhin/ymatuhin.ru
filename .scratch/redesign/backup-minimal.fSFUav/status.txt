@@ -1,0 +1,56 @@
+ M .eleventy.js
+ D public/assets/fonts/open-sans/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2
+ D public/assets/fonts/open-sans/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2
+ D public/assets/fonts/open-sans/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2
+ D public/assets/fonts/open-sans/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2
+ D public/assets/fonts/open-sans/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2
+ D public/assets/fonts/open-sans/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2
+ M public/assets/js/reading.js
+ M src/includes/page/footer.liquid
+ M src/includes/page/head.liquid
+ M src/includes/page/header.liquid
+ M src/includes/page/projects.liquid
+ M src/includes/reading/pagination.liquid
+ M src/includes/reading/post-card.liquid
+ M src/includes/styles/base.css
+ M src/includes/styles/fonts.css
+ M src/includes/styles/home.css
+ M src/includes/styles/post.css
+ M src/includes/styles/prism.css
+ M src/includes/styles/projects.css
+ D src/includes/styles/reading-fonts.css
+ M src/includes/styles/reading-list.css
+ M src/includes/styles/reading.css
+ M src/includes/styles/sec.css
+ M src/includes/styles/tags-all.css
+ M src/includes/styles/widgets.css
+ M src/layouts/default.liquid
+ M src/layouts/page.liquid
+ M src/layouts/post.liquid
+ M src/pages/about.md
+ M src/pages/en.md
+ M src/pages/index.liquid
+ M src/pages/posts.liquid
+ M src/pages/projects.liquid
+ M src/pages/tag/index.liquid
+ M src/pages/tag/tag.liquid
+?? .scratch/redesign/backup-minimal.fSFUav/
+?? .scratch/redesign/minimalism-v2/
+?? .scratch/redesign/minimalism/
+?? design-process/minimalism-references.md
+?? design-process/similar-sites.jpg
+?? design-process/similar-sites.md
+?? public/assets/fonts/golos/
+?? public/assets/fonts/inter-tight/
+?? public/assets/fonts/inter/
+?? public/assets/fonts/jetbrains/
+?? public/assets/fonts/manrope/
+?? public/assets/fonts/onest/
+?? public/assets/fonts/open-sans/cyrillic.woff2
+?? public/assets/fonts/open-sans/latin.woff2
+?? public/assets/fonts/plex/
+?? public/assets/fonts/roboto/
+?? public/assets/fonts/rubik/
+?? public/assets/fonts/unbounded-OFL.txt
+?? public/assets/js/font-picker.js
+?? src/includes/reading/post-list.liquid

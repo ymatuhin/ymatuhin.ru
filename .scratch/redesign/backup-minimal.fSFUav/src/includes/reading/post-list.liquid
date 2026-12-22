@@ -1,0 +1,17 @@
+{% comment %} Year-grouped feed. Params: posts, limit. {% endcomment %}
+{% assign feedLimit = limit | default: posts.size %}
+{% assign currentYear = '' %}
+{% for post in posts limit: feedLimit %}
+  {% assign postYear = post.date | date: '%Y' %}
+  {% if postYear != currentYear %}
+    {% if currentYear != '' %}</ol></div></div></section>{% endif %}
+    <section class="section">
+      <div class="container">
+        <div class="post-list-wrapper">
+          <h2 class="display-s">{{ postYear }}</h2>
+          <ol class="post-list">
+    {% assign currentYear = postYear %}
+  {% endif %}
+  {% include "reading/post-card.liquid" %}
+{% endfor %}
+{% if currentYear != '' %}</ol></div></div></section>{% endif %}
