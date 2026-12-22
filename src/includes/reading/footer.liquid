@@ -1,7 +1,11 @@
 <footer class="site-footer" lang="ru">
-  <a href="/">Юрий Матюхин · © 2013–{{ 'now' | date: '%Y' }}</a>
+  <a href="/">Юрий Матюхин © 2013–{{ 'now' | date: '%Y' }}</a>
   <nav aria-label="Подписка" data-no-external-arrow>
     <a href="https://t.me/ymatuhin">Telegram</a>
     <a href="/feed.xml">RSS</a>
   </nav>
+  <div class="footer-settings">
+    <span>v{{ pkg.version }}</span>
+    {% include "reading/theme-select.liquid" %}
+  </div>
 </footer>

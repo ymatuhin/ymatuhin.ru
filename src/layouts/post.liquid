@@ -9,7 +9,7 @@ layout: default
 {% assign noteTitle = title | default: description | strip_html | strip_newlines | strip %}
 {% if noteTitle == blank %}{% capture noteTitle %}Заметка от {{ page.date | dateRu: true }}{% endcapture %}{% endif %}
 
-<main class="note" id="note" tabindex="-1">
+<main class="note{% if mini %} is-mini{% endif %}" id="note" tabindex="-1">
   <article>
     <header class="note-header content-grid">
       {% comment %} Without a visible title the page still has its h1 for screen readers. {% endcomment %}

@@ -1,0 +1,24 @@
+<select class="theme-select" aria-label="{% if lang == "en" %}Theme{% else %}Тема оформления{% endif %}" autocomplete="off" hidden>
+  <option value="">{% if lang == "en" %}System theme{% else %}Системная тема{% endif %}</option>
+  <option value="light">{% if lang == "en" %}Light theme{% else %}Светлая тема{% endif %}</option>
+  <option value="dark">{% if lang == "en" %}Dark theme{% else %}Тёмная тема{% endif %}</option>
+</select>
+<script>
+  const themeSelect = document.querySelector('.theme-select');
+  themeSelect.value = document.documentElement.style.colorScheme;
+  themeSelect.hidden = false;
+  themeSelect.addEventListener('change', () => {
+    applyTheme(themeSelect.value);
+    try {
+      localStorage.setItem('theme', themeSelect.value);
+    } catch {
+      // The choice still applies to this page.
+    }
+  });
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      restoreTheme();
+      themeSelect.value = document.documentElement.style.colorScheme;
+    }
+  });
+</script>

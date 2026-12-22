@@ -5,6 +5,7 @@ layout: default
   <article>
     <header class="note-header"><h1>{{ title }}</h1></header>
     <div class="prose">{{ content }}</div>
+    {% include "reading/theme-select.liquid" %}
   </article>
 </main>
 
@@ -14,6 +15,9 @@ layout: default
   place-items: center;
   min-block-size: 100svh;
   padding: var(--gutter);
+}
+.profile .theme-select {
+  margin-block-start: var(--space-6);
 }
 .profile article {
   inline-size: min(100%, 44rem);

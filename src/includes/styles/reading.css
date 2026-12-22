@@ -1,12 +1,12 @@
-/* Accepted note layout, type and palette; loaded only on post pages. */
+/* Shared palette and typography. */
 :root {
-  color-scheme: light;
-  --paper: oklch(99% 0.004 60);
-  --ink: oklch(27% 0.018 55);
-  --muted: oklch(47% 0.025 55);
+  color-scheme: light dark;
+  --paper: light-dark(oklch(99% 0.004 60), oklch(21% 0.008 55));
+  --ink: light-dark(oklch(27% 0.018 55), oklch(92% 0.012 65));
+  --muted: light-dark(oklch(47% 0.025 55), oklch(76% 0.019 60));
   /* Quieter than --muted for labels and outdated items; still 4.6:1 or more on paper, cards and chips. */
-  --faint: oklch(53% 0.025 55);
-  --accent: oklch(44% 0.14 28);
+  --faint: light-dark(oklch(53% 0.025 55), oklch(69% 0.02 60));
+  --accent: light-dark(oklch(44% 0.14 28), oklch(77% 0.12 28));
   --surface: color-mix(in oklch, var(--accent) 4%, var(--paper));
   /* Neutral and fainter than --surface so code never reads as part of the discussion. */
   --code-surface: color-mix(in oklch, var(--ink) 1.5%, var(--paper));
@@ -15,17 +15,17 @@
   /* Shared by reactions and comment fields so both read as one set of controls. */
   --field-line: color-mix(in oklch, var(--ink) 16%, var(--paper));
   --accent-soft: color-mix(in oklch, var(--accent) 10%, var(--paper));
-  --accent-hover: color-mix(in oklch, var(--accent), oklch(0% 0 none) 18%);
+  --accent-hover: color-mix(in oklch, var(--accent), light-dark(black, white) 18%);
   /* Reaction borders on hover and when selected. */
   --accent-line: color-mix(in oklch, var(--accent) 35%, var(--paper));
   --link-line: color-mix(in oklch, var(--accent) 55%, var(--paper));
   /* Feed cards sit a step lighter than the page. */
-  --card: oklch(100% 0 none);
-  --on-accent: oklch(100% 0 none);
-  --code-string: oklch(39% 0.08 150);
-  --code-function: oklch(40% 0.09 270);
+  --card: light-dark(oklch(100% 0 none), oklch(23% 0.009 55));
+  --on-accent: light-dark(oklch(100% 0 none), oklch(18% 0.014 35));
+  --code-string: light-dark(oklch(39% 0.08 150), oklch(79% 0.09 150));
+  --code-function: light-dark(oklch(40% 0.09 270), oklch(78% 0.1 270));
   --source-telegram: oklch(66% 0.13 229);
-  --source-x: oklch(0% 0 none);
+  --source-x: light-dark(oklch(0% 0 none), oklch(100% 0 none));
   --font-site: system-ui, sans-serif;
   /* Type scale, smallest to largest. Prose uses --text-body; interface text uses fixed steps. */
   --text-label: 0.75rem;
@@ -864,7 +864,7 @@ blockquote {
   padding: clamp(1.25rem, 0.75rem + 2vw, 2.5rem);
   border: 1px solid var(--line);
   border-radius: var(--radius-surface);
-  background: var(--surface);
+  background: light-dark(var(--surface), var(--card));
 }
 .note > .reactions {
   margin-block-start: var(--space-12);
@@ -926,10 +926,24 @@ blockquote {
   min-block-size: 100svh;
 }
 .site-footer,
-.site-footer nav {
+.site-footer nav,
+.footer-settings {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: var(--space-6);
+}
+.theme-select {
+  padding: 0.375rem 0.5rem;
+  border: 1px solid transparent;
+  border-inline-end-width: 0.625rem;
+  box-shadow: 0 0 0 1px var(--field-line);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--text-small);
+}
+.theme-select:hover {
+  box-shadow: 0 0 0 1px var(--accent);
 }
 .site-footer {
   justify-content: space-between;
@@ -953,6 +967,16 @@ blockquote {
   .site-footer a:hover {
     color: var(--accent);
     text-decoration: underline;
+  }
+}
+@container (inline-size >= 42rem) {
+  .site-footer {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    justify-items: start;
+  }
+  .footer-settings {
+    justify-self: end;
   }
 }
 @container (inline-size < 64rem) {
@@ -1113,6 +1137,9 @@ blockquote {
   gap: var(--space-6) var(--space-8);
   margin-block-start: var(--space-8);
 }
+.note.is-mini .post-navigation {
+  margin-block-start: var(--after-note-space);
+}
 .post-navigation a {
   display: flex;
   flex-direction: column;
@@ -1186,20 +1213,27 @@ blockquote {
 .reaction-buttons {
   display: flex;
   flex-wrap: wrap;
+  gap: 0.5rem;
 }
 .reaction {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.25rem;
-  min-block-size: 2.75rem;
+  min-block-size: 2rem;
   min-inline-size: 2.75rem;
-  padding: 0.25rem;
+  padding: 0;
   border: none;
-  border-radius: var(--radius-small);
-  background: transparent;
+  border-radius: 2rem;
+  background-color: transparent;
   color: var(--ink);
   cursor: pointer;
+}
+.reactions-side .reaction {
+  border: 1px solid var(--field-line);
+}
+:where(.reactions-side) .reaction[data-selected='true'] {
+  border-color: var(--accent-line);
 }
 .reaction-emoji {
   font-size: 1.125rem;
@@ -1211,7 +1245,7 @@ blockquote {
   color: var(--muted);
 }
 .reaction[data-selected='true'] {
-  background: var(--accent-soft);
+  background-color: light-dark(var(--surface), var(--accent-soft));
 }
 .reaction[data-selected='true'] .reaction-count {
   color: var(--accent);
@@ -1222,7 +1256,7 @@ blockquote {
 }
 /* At the limit the chosen reactions stay readable; only the unused ones fade. */
 .reaction:is(:disabled, [aria-disabled='true']):not([data-selected='true']) {
-  background: var(--paper);
+  background-color: transparent;
   opacity: 0.45;
 }
 .reaction:focus-visible {
@@ -1230,12 +1264,12 @@ blockquote {
   outline-offset: 2px;
 }
 .reaction:not(:disabled, [aria-disabled='true']):active {
-  background: color-mix(in oklch, var(--accent) 18%, var(--paper));
-  border-color: color-mix(in oklch, var(--accent) 50%, var(--paper));
+  background-color: color-mix(in oklch, var(--accent) 18%, var(--paper));
 }
 @media (hover: hover) and (pointer: fine) {
   .reaction:not(:disabled, [aria-disabled='true']):hover {
-    background: var(--accent-soft);
+    background-color: light-dark(var(--accent-soft), color-mix(in oklch, var(--accent) 17%, var(--paper)));
+    border-color: var(--accent-line);
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -1451,6 +1485,7 @@ blockquote {
 /* Print: the note alone, black on white; code wraps instead of scrolling. */
 @media print {
   :root {
+    color-scheme: light !important;
     --paper: oklch(100% 0 none);
     --ink: oklch(0% 0 none);
     --muted: oklch(30% 0 none);
@@ -1471,6 +1506,7 @@ blockquote {
     .site-author,
     .article-side,
     .toc-inline,
+    .theme-select,
     .topic-select,
     .reactions,
     .discussion,

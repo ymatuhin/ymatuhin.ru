@@ -28,8 +28,24 @@
   <meta name="description" content="{{ seoDescription | escape }}">
   <meta name="author" content="{{ authorName | default: site.social.name | escape }}">
   <meta name="robots" content="{{ robots | default: 'index,follow' }}">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1b1715" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#fcfbf9">
+  <script>
+    function applyTheme(theme) {
+      document.documentElement.style.colorScheme = theme;
+      document.querySelector('meta[name="theme-color"]').media =
+        theme === 'dark' ? 'all' : theme === 'light' ? 'not all' : '(prefers-color-scheme: dark)';
+    }
+    function restoreTheme() {
+      try {
+        applyTheme(localStorage.getItem('theme') || '');
+      } catch {
+        // Keep the system theme when storage is unavailable.
+      }
+    }
+    restoreTheme();
+  </script>
   <link rel="canonical" href="{{ canonicalUrl }}">
   {%- if page.url == '/' or page.url == '/en/' %}
   <link rel="alternate" hreflang="ru" href="{{ site.url }}/">
