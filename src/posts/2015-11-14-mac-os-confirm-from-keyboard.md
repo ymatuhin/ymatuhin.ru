@@ -8,10 +8,15 @@ tags:
   - non-development
   - lifehacks
   - macos
-  - archive
 image:
   path: mac/dialog.png
   alt: Диалог смены расширения у файла в Mac OS
+updated: 2026-12-24
+upd: >-
+  В современных версиях macOS настройка переехала: откройте «Системные настройки» → «Клавиатура»
+  и включите «Клавиатурную навигацию» ([справка
+  Apple](https://support.apple.com/ru-ru/guide/mac-help/kbdm162/mac)). Переключение между
+  кнопками по `Tab` и выбор пробелом работают так же.
 redirects:
   - /blog/mac-os-confirm-from-keyboard/
 icon: command

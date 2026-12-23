@@ -12,6 +12,10 @@ tags:
 image:
   path: pixel-art/pixel-art.gif
   alt: Пиратский сюжет, автор bugpixel
+updated: 2026-12-24
+upd: >-
+  Для всех современных браузеров (включая Edge, Firefox и Safari) достаточно одного стандартного
+  правила `image-rendering: pixelated;` — префиксы из примера ниже больше не нужны.
 redirects:
   - /front-end/scalable-pixel-art/
 icon: grid-3x3
@@ -29,14 +33,14 @@ Nearest Neighbor. Этим мы и займемся.
 Как пример я возьму анимацию бегущего воина. Оригинальный размер 32×32 пикселя. С таким размером нельзя демонстрировать 
 анимацию людям, её нужно растянуть хотя бы до 256×256. И тут начинается проблема. Посмотрите, как это выглядит.
 
-{% mediaImage "pixel-art/walking_man.gif", "Бегущий воин, pixel Art, стандартное сглаживание в браузере", "lazy", "Стандартное сглаживание", "size256" %}
+{% mediaImage "pixel-art/walking_man.gif", "Бегущий воин, pixel art, стандартное сглаживание в браузере", "lazy", "Стандартное сглаживание", "size256" %}
 
 Ужасно, не правда ли? Конечно, можно сделать саму анимацию в размере 256×256, но это не поможет, если рисунок должен 
 масштабироваться или на него посмотрят на экранах с большой плотностью пикселей. Монитор размоет анимацию.
 
 Но что если мы можем на это повлиять? Посмотрите на следующую анимацию.
 
-{% mediaImage "pixel-art/walking_man.gif", "Бегущий воин, pixel Art, улучшенное сглаживание в браузере", "lazy", "Pixelated сглаживание", "pixelated size256" %}
+{% mediaImage "pixel-art/walking_man.gif", "Бегущий воин, pixel art, улучшенное сглаживание в браузере", "lazy", "Pixelated сглаживание", "pixelated size256" %}
 
 Другое дело, и работает в IE 7+, Safari 6+, Firefox 3.6+, Opera 12, 26+, Chrome 41+. Впечатляет? Вот наглядная разница 
 в масштабировании между стандартным методом и пиксельным в формате «было — стало».
@@ -50,7 +54,7 @@ Nearest Neighbor. Этим мы и займемся.
 
 ```css
 .pixelated {
-  -ms-interpolation-mode: nearest-neighbor; /* IE 7+ (не стандартное свойство) */
+  -ms-interpolation-mode: nearest-neighbor; /* IE 7+ (нестандартное свойство) */
   image-rendering: -webkit-optimize-contrast; /* Safari 6, UC Browser 9.9 */
   image-rendering: -webkit-crisp-edges; /* Safari 7+ */
   image-rendering: -moz-crisp-edges; /* Firefox 3.6+ */

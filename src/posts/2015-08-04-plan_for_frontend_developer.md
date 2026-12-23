@@ -33,7 +33,7 @@ icon: map
 3. *CommonJS* удобнее AMD, поэтому я бы выбирал его.
 4. *React.js* выигрывает в качестве второго фреймворка (первый AngularJS), очень популярен сейчас. Webpack часто
    применяется вместе с ним.
-5. *Git* на минимальном уровне с GUI освоить элементарно
+5. *Git* на минимальном уровне с GUI освоить элементарно.
 6. *jQuery*, думаю, все знают.
 
 ## Итоговый список вместе с ресурсами для изучения
@@ -41,17 +41,17 @@ icon: map
 0. *Английский язык* — спросив совета у разработчиков в [твиттере][7]{rel="nofollow"}, я
    выбрал — [Effortless English][8]{rel="nofollow"} (A.J. Hoge).
 1. *REST API, HTTP* — [RESTful API для фронтенд-разработчика][9]{rel="nofollow"}, [restapitutorial][10]{rel="nofollow"}, [stackoverflow][11]{rel="nofollow"}, статьи [1][12]{rel="nofollow"}, [2][13]{rel="nofollow"} с
-   хабра
-2. *OOP, MVC, MVVM в JavaScript* — [1][14]{rel="nofollow"}, [2][15]{rel="nofollow"}, [3][16]{rel="nofollow"}, [4][17]{rel="nofollow"}, [5][18]{rel="nofollow"}, [6][19]{rel="nofollow"}, [7][20]{rel="nofollow"}, [8][21]{rel="nofollow"}
-3. *Gulp* — курс [loft blog][22]{rel="nofollow"}, дальше читать и тренироваться
-4. *CommonJS* — прочитать [доку][23]{rel="nofollow"} и применять в проекте
+   хабра.
+2. *OOP, MVC, MVVM в JavaScript* — [1][14]{rel="nofollow"}, [2][15]{rel="nofollow"}, [3][16]{rel="nofollow"}, [4][17]{rel="nofollow"}, [5][18]{rel="nofollow"}, [6][19]{rel="nofollow"}, [7][20]{rel="nofollow"}, [8][21]{rel="nofollow"}.
+3. *Gulp* — курс [loft blog][22]{rel="nofollow"}, дальше читать и тренироваться.
+4. *CommonJS* — прочитать [доку][23]{rel="nofollow"} и применять в проекте.
 5. *Тестирование JavaScript (unit, TDD, BDD)* — ссылок в сохраненных у меня нет, буду гуглить.
-6. *AngularJS* — курс [loft blog][24]{rel="nofollow"}, прочитать документацию и туториалы, написать модуль
-7. *JSDOC* — также пока нет идей, гуглить и применять
-8. *React.js* — курс [loft blog][25]{rel="nofollow"}
-9. *Node.js* — книга «[Node.js для начинающих»][26]{rel="nofollow"}, курс «Специалиста»
+6. *AngularJS* — курс [loft blog][24]{rel="nofollow"}, прочитать документацию и туториалы, написать модуль.
+7. *JSDOC* — также пока нет идей, гуглить и применять.
+8. *React.js* — курс [loft blog][25]{rel="nofollow"}.
+9. *Node.js* — книга «[Node.js для начинающих][26]{rel="nofollow"}», курс «Специалиста».
 10. *Паттерны / алгоритмы и структуры данных* — проанализировать [JavaScript Patterns Collection][27]{rel="nofollow"},
-    еще раз прочитать «[Паттерны для масштабируемых JavaScript-приложений][28]{rel="nofollow"}»
+    еще раз прочитать «[Паттерны для масштабируемых JavaScript-приложений][28]{rel="nofollow"}».
 
 > Если у вас есть ссылки, пожалуйста, поделитесь ими в комментариях. Вы поможете мне и читающим эту статью людям.
 

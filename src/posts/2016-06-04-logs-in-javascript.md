@@ -13,6 +13,12 @@ image:
   path: logs/bear.jpg
   alt: Вася следит за логами
 has_youtube: true
+updated: 2026-12-24
+upd: >-
+  Bower больше не используется — библиотеку [debug](https://github.com/debug-js/debug) ставят
+  через npm или pnpm, а чтобы видеть её вывод в консоли Chrome, нужно включить уровень
+  `Verbose`. Для разовой отладки без правок кода в Chrome DevTools также появились
+  [Logpoints](https://developer.chrome.com/docs/devtools/javascript/breakpoints).
 redirects:
   - /front-end/logs-in-javascript/
 icon: terminal
@@ -100,14 +106,14 @@ icon: terminal
 
 ## Как подключить себе
 
-1. Установите библиотеку через npm, bower или скачайте с [github](https://github.com/visionmedia/debug)
+1. Установите библиотеку через npm, bower или скачайте с [github](https://github.com/visionmedia/debug).
 
    ```bash
    $ npm install debug --save
    # или
    $ bower install debug --save
    ```
-2. Добавьте файл в систему сборки перед другими модулями или вставьте через тег script
+2. Добавьте файл в систему сборки перед другими модулями или вставьте через тег script.
 
    ```html
    <script src="./path/to/debug.js">
@@ -118,13 +124,13 @@ icon: terminal
    ```js
    debug = window.debug('service:googlemaps')
    ```
-4. Залогируйте что-нибудь
+4. Залогируйте что-нибудь.
 
    ```js
    debug('loading:start')
    ```
 
-5. Включите отображение логов в консоли
+5. Включите отображение логов в консоли.
 
    ```js
    localStorage.debug = '*'
@@ -138,8 +144,7 @@ icon: terminal
 
 О логировании и `console.log` рассказал Антон Шувалов, выступая на конференции DUMP 2016 в секции FrontTalks.
 
-{% include "posts/media-iframe.liquid", url: "https://www.youtube.com/embed/nPYmp586EE0", width: "560", height: "315", caption: "Антон Шувалов — «Отладка
-кода в браузере»" %}
+{% include "posts/media-iframe.liquid", url: "https://www.youtube.com/embed/nPYmp586EE0", width: "560", height: "315", caption: "Антон Шувалов — «Отладка кода в браузере»" %}
 
 Ссылки на записи выступлений с FrontTalks 2016 на [хабре](https://habrahabr.ru/company/it_people/blog/302286/), а за
 прошлый год у меня в статье «[Видео и презентации с конференции “FrontTalks” 2015](/posts/front-talks/)».

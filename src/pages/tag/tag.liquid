@@ -20,11 +20,9 @@ eleventyComputed:
     {% include "reading/list-topics.liquid" %}
     {% if currentTagPage.key == "archive" %}<p class="tag-description">Обзоры, дайджесты и инструменты прошлых лет: писал их для себя и коллег, сейчас это скорее срез времени.</p>{% endif %}
   </header>
-  <ol class="post-list content-grid">
-    {% for post in currentTagPage.posts %}
-      {% include "reading/post-card.liquid" %}
-    {% endfor %}
-  </ol>
+  <div class="content-grid">
+    {% include "reading/post-list.liquid", posts: currentTagPage.posts, recentCount: 0 %}
+  </div>
 </main>
 {% include "reading/list-sidebar.liquid" %}
 

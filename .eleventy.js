@@ -2,7 +2,7 @@ import fs from 'fs';
 import markdownIt from 'markdown-it';
 import markdownItAttrs from 'markdown-it-attrs';
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
-import { mediaImageShortcode, ogImageFilter } from './config/shortcodes.js';
+import { cardImageShortcode, mediaImageShortcode, ogImageFilter } from './config/shortcodes.js';
 import {
   buildArchivePostsCollection,
   buildFreshPostsCollection,
@@ -81,6 +81,7 @@ export default function (eleventyConfig) {
 
   // Shortcodes
   eleventyConfig.addAsyncShortcode('mediaImage', mediaImageShortcode);
+  eleventyConfig.addAsyncShortcode('cardImage', cardImageShortcode);
   // Passthrough copy
   eleventyConfig.addPassthroughCopy({ public: '/' });
   // Копируем после сборки: passthrough стартует до того, как шорткод сгенерирует картинки

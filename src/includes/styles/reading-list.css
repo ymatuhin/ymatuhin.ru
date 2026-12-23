@@ -1,4 +1,3 @@
-/* Accepted feed cards from stage 06. Shared type and colors live in reading.css. */
 .tag-description {
   color: var(--muted);
   margin-block-start: var(--space-4);
@@ -27,11 +26,40 @@
   font-size: var(--text-small);
   font-variant-numeric: tabular-nums;
 }
-.archive-entry:hover span {
+/* Same muted treatment as outdated cards, keeping 4.5:1+ contrast on paper. */
+.archive-entry.is-outdated {
+  color: var(--muted);
+}
+.archive-entry.is-outdated time {
+  color: var(--faint);
+}
+.archive-entry .outdated-mark {
+  margin-inline-start: var(--space-2);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+  font-size: var(--text-caption);
+  vertical-align: middle;
+}
+.archive-entry:hover .archive-title {
   color: var(--accent-hover);
   text-decoration: underline;
 }
+.post-year {
+  margin-block-end: 0.45rem;
+  font-size: var(--text-heading);
+  font-weight: var(--title-weight);
+  letter-spacing: var(--title-tracking);
+  line-height: 1.25;
+}
+.post-list + .post-year {
+  margin-block-start: 2.5rem;
+}
+.post-year + .post-list {
+  margin-block-start: 1rem;
+}
 .post-list {
+  display: grid;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -39,6 +67,7 @@
 }
 .post-card {
   --card-pad: clamp(1rem, 0.75rem + 1vw, 1.5rem);
+  container: post-card / inline-size;
   position: relative;
   padding: var(--card-pad);
   border: 1px solid var(--line);
@@ -46,10 +75,9 @@
   background: var(--card);
 }
 .post-card article {
-  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 0.75rem 1.5rem;
 }
 /* An outdated card recedes into the page instead of fading: its text keeps 4.5:1 contrast. */
 .post-card.is-outdated {
@@ -64,7 +92,7 @@
   gap: 0.75rem;
 }
 .card-meta {
-  gap: var(--space-1) var(--space-6);
+  gap: 0.2rem 1rem;
 }
 .card-meta .date-mark {
   gap: var(--space-2);
@@ -74,29 +102,6 @@
   inline-size: 1.1em;
   block-size: 1.1em;
   margin-inline-end: var(--space-2);
-}
-.source-mark {
-  flex: none;
-  inline-size: 0.5rem;
-  block-size: 0.5rem;
-  border-radius: 50%;
-  background: var(--accent);
-}
-.source-mark[data-source='telegram'] {
-  background: var(--source-telegram);
-}
-.source-mark[data-source='x'] {
-  background: var(--source-x);
-}
-/* The colour tells the source apart, so forced colors keep it. */
-@media (forced-colors: active) {
-  .source-mark {
-    forced-color-adjust: none;
-  }
-}
-.source-mark[data-source='site'] {
-  border: 1.5px solid var(--accent);
-  background: transparent;
 }
 .post-card :is(h2, h3) {
   font-size: var(--text-subheading);
@@ -144,9 +149,6 @@
 .card-footer:not(:has(a, button)) {
   display: none;
 }
-.is-mini .reactions-feed {
-  margin-inline-start: auto;
-}
 .topic-select {
   justify-self: start;
   max-inline-size: 100%;
@@ -165,8 +167,7 @@
     box-shadow: 0 0 0 1px var(--accent);
     color: var(--accent);
   }
-  /* A mini note is not a link as a whole, so it gets no card hover. */
-  .post-card:not(.is-mini):hover {
+  .post-card:has(.card-link):hover {
     background: color-mix(in oklch, var(--accent) 1.5%, var(--card));
     border-color: color-mix(in oklch, var(--accent) 14%, var(--paper));
   }
@@ -174,5 +175,146 @@
     color: var(--accent-hover);
     text-decoration: underline;
     text-underline-offset: 0.18em;
+  }
+}
+
+.card-media {
+  pointer-events: none;
+  background: var(--code-surface);
+  overflow: clip;
+}
+.card-media picture {
+  display: block;
+}
+.card-media :is(picture, img) {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.card-media img {
+  object-fit: cover;
+  object-position: center;
+}
+.post-list .topics {
+  flex: none;
+  max-inline-size: 100%;
+  gap: 0.2rem 0.75rem;
+}
+.post-list .has-image article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(8rem, 27cqi, 13rem);
+  grid-template-areas:
+    'meta media'
+    'body media'
+    'footer media';
+  row-gap: 0;
+}
+.post-list .has-image .card-meta {
+  grid-area: meta;
+  margin-block-end: 0.75rem;
+}
+.post-list .has-image .entry-body {
+  grid-area: body;
+}
+.post-list .has-image .card-footer {
+  grid-area: footer;
+  margin-block-start: 0.875rem;
+}
+.post-list .card-media {
+  grid-area: media;
+  position: relative;
+  border-radius: var(--radius-media);
+  border: 1px solid var(--line);
+}
+.post-list .card-media picture {
+  position: absolute;
+  inset: 0;
+}
+.post-list .is-mini {
+  padding: 1rem 1.25rem;
+}
+.post-list .is-mini article {
+  gap: 0.5rem;
+}
+.post-list .is-mini .card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+}
+.post-list .is-mini .card-link::after {
+  z-index: 1;
+}
+.post-list .is-mini :is(.prose a, button) {
+  position: relative;
+  z-index: 2;
+}
+.post-list .is-mini .prose {
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+.post-list .is-mini .reactions-feed {
+  margin: 0 0 -0.25rem -0.375rem;
+  gap: 0;
+}
+.post-list .is-mini .reaction-buttons {
+  gap: 0.25rem;
+}
+.post-list .is-mini .reaction {
+  min-inline-size: 2rem;
+}
+.post-list .is-mini .reaction-emoji {
+  font-size: 0.875rem;
+}
+@container post-card (width < 35rem) {
+  .post-list .has-image article {
+    grid-template-columns: minmax(0, 1fr) clamp(4rem, 24cqi, 8rem);
+    grid-template-areas:
+      'meta meta'
+      'title title'
+      'summary media'
+      'footer footer';
+    column-gap: 0.75rem;
+  }
+  .post-list .has-image .entry-body {
+    display: contents;
+  }
+  .post-list .entry-body {
+    gap: 1rem;
+  }
+  .post-list .has-image :is(h2, h3) {
+    grid-area: title;
+    margin-block-end: 1rem;
+    text-wrap: pretty;
+  }
+  .post-list .post-summary {
+    grid-area: summary;
+  }
+  .post-list .card-media {
+    inline-size: 100%;
+    aspect-ratio: 1;
+    align-self: start;
+  }
+  .post-list .card-meta,
+  .post-list .topics {
+    font-size: 0.875rem;
+  }
+  .post-list .topics {
+    gap: 0.1rem 0.65rem;
+  }
+  .post-list .topics a {
+    min-block-size: 1.5rem;
+  }
+  .post-list .date-mark svg,
+  .post-list .topics-icon {
+    display: none;
+  }
+}
+@container post-card (width < 17rem) {
+  .post-list .has-image article {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'meta' 'title' 'summary' 'footer';
+  }
+  .post-list .card-media {
+    display: none;
   }
 }

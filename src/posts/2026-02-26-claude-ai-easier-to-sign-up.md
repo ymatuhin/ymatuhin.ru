@@ -11,6 +11,12 @@ tags:
 image:
   path: claude.png
   alt: 'Обложка для поста, сгенерированная через Claude AI'
+updated: 2026-12-24
+upd: >-
+  Это личный опыт входа через Google в феврале 2026 года. В [официальной справке
+  Claude](https://support.claude.com/en/articles/8287232-verify-your-phone-number) по-прежнему
+  указано, что для новых аккаунтов требуется подтверждение номера телефона из поддерживаемого
+  региона.
 icon: bot
 ---
 

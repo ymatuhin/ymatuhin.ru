@@ -1,34 +1,48 @@
-<li class="post-card{% if post.data.mini %} is-mini{% endif %}{% if post.data.tags contains 'archive' %} is-outdated{% endif %}">
+{% assign cardUrl = post.url %}
+{% if post.data.sourceUrl != blank %}
+  {% if post.data.source == 'telegram' or post.data.source == 'x' %}
+    {% assign cardUrl = post.data.sourceUrl %}
+  {% endif %}
+{% endif %}
+{% assign cardImagePath = nil %}
+{% unless post.data.mini %}
+  {% assign cardImagePath = post.data.image.path %}
+{% endunless %}
+<li class="post-card{% if post.data.mini %} is-mini{% endif %}{% if post.data.tags contains 'archive' %} is-outdated{% endif %}{% if cardImagePath %} has-image{% endif %}">
   <article {% if post.data.mini %}aria-label="Заметка от {{ post.date | dateRu: true }}"{% else %}aria-labelledby="post-{{ forloop.index }}"{% endif %}>
     <div class="metadata card-meta">
       {% if post.data.mini %}
         {% case post.data.source %}{% when 'telegram' %}{% assign sourceLabel = 'Telegram' %}{% when 'x' %}{% assign sourceLabel = 'X (Twitter)' %}{% else %}{% assign sourceLabel = 'Сайт' %}{% endcase %}
-        <span class="date-mark"><span class="source-mark" data-source="{{ post.data.source | default: 'site' }}" role="img" aria-label="Источник: {{ sourceLabel }}" title="Источник: {{ sourceLabel }}"></span><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
+        {% if cardUrl != post.url %}
+          {% render "reading/external-discussion.liquid", source: post.data.source, sourceUrl: cardUrl, cardLabel: sourceLabel %}
+        {% else %}
+          <strong>{{ sourceLabel }}</strong>
+        {% endif %}
+        <time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time>
       {% else %}
         <span class="date-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
       {% endif %}
-      {% if post.data.tags contains 'archive' %}
-        <span class="outdated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Устарело</span>
-      {% endif %}
+      {% include "reading/outdated-mark.liquid" %}
       {% if post.data.updated %}
         <span class="updated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1a8 8 0 0 1 13.2 3.2M4.7 14.7a8 8 0 0 0 13.2 3.2"/></svg><span>Обновлено <time datetime="{{ post.data.updated | dateISO }}">{{ post.data.updated | dateRu: true }}</time></span></span>
       {% endif %}
-      {% render "reading/card-topics.liquid", tags: post.data.tags, collections: collections, showIcon: true %}
+      {% unless post.data.mini %}
+        {% render "reading/card-topics.liquid", tags: post.data.tags, collections: collections, showIcon: true %}
+      {% endunless %}
     </div>
     {% if post.data.mini %}
       <div class="prose">{{ post.content | listContent }}</div>
     {% else %}
-    <div class="entry-body">
-      {% assign cardHeading = headingLevel | default: 2 | prepend: "h" %}<{{ cardHeading }} id="post-{{ forloop.index }}"><a class="card-link" href="{{ post.url }}">{{ post.data.title }}</a></{{ cardHeading }}>
-      {% if post.data.description %}<p class="post-summary">{{ post.data.description | strip_html | truncate: 240 | escape }}</p>{% endif %}
-    </div>
+      <div class="entry-body">
+        {% assign cardHeading = headingLevel | default: 2 | prepend: "h" %}<{{ cardHeading }} id="post-{{ forloop.index }}"><a class="card-link" href="{{ cardUrl | escape }}">{{ post.data.title }}</a></{{ cardHeading }}>
+        {% if post.data.description %}<p class="post-summary">{{ post.data.description | strip_html | truncate: 240 | escape }}</p>{% endif %}
+      </div>
+      {% if cardImagePath %}
+        {% if forloop.index <= 2 %}{% assign cardImageLoading = 'eager' %}{% else %}{% assign cardImageLoading = 'lazy' %}{% endif %}
+        <div class="card-media" aria-hidden="true">{% cardImage cardImagePath, cardImageLoading %}</div>
+      {% endif %}
     {% endif %}
     <footer class="card-footer">
-      {% if post.data.source == 'telegram' or post.data.source == 'x' %}
-        {% render "reading/external-discussion.liquid", source: post.data.source, sourceUrl: post.data.sourceUrl %}
-      {% elsif post.data.comments != false %}
-        <a class="card-action" href="{{ post.url }}#comments" aria-label="Обсудить на сайте"><svg class="discussion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6a7.5 7.5 0 0 1 8.5-12H13a7.5 7.5 0 0 1 7 7.5Z"/></svg><span class="card-action-text">Обсудить</span></a>
-      {% endif %}
       {% if post.data.mini %}{% include "reading/reactions.liquid", placement: "reactions-feed", noteKey: post.url %}{% endif %}
     </footer>
   </article>

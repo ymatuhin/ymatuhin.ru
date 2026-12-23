@@ -10,6 +10,13 @@ tags:
   - javascript
   - cdn
   - archive
+updated: 2026-12-24
+upd: >-
+  От `document.write()` и RequireJS давно отказались, а браузеры изолируют HTTP-кэш по домену
+  сайта — общий кэш публичных CDN между сайтами больше не работает. Если всё же подключаете
+  библиотеку с CDN, используйте HTTPS и [Subresource
+  Integrity](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity)
+  (`integrity` и `crossorigin="anonymous"`).
 redirects:
   - /front-end/safe_use_of_cdn_and_jquery/
 icon: shield-check
@@ -42,9 +49,8 @@ AngularJS.
 <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.11.2.min.js"><\/script>')</script>
 ```
 
-Конечно, это самый простой способ, применимый для большинства сайтов. Для больших <abbr title="Single Page Application">
-SPA</abbr> я рекомендовал бы воспользоваться асинхронной загрузкой скриптов через [
-RequireJS](http://requirejs.org/).
+Конечно, это самый простой способ, применимый для большинства сайтов. Для больших <abbr title="Single Page Application">SPA</abbr>
+я рекомендовал бы воспользоваться асинхронной загрузкой скриптов через [RequireJS](http://requirejs.org/).
 
 Пример загрузки jQuery из CDN с безопасной загрузкой с нашего сервера, если с CDN возникли какие-то проблемы:
 
@@ -79,9 +85,9 @@ require(['jquery'], function ($) { /* Ваш код тут */
 1. [Cdnjs](https://cdnjs.com/) — тут есть, наверное, все JS-библиотеки, поскольку их можно захостить туда
    любому желающему;
 1. [jsDelivr](http://www.jsdelivr.com/) — также куча библиотек, можно заливать свои;
-1. [OssCDN](https://osscdn.com/) — тоже много библиотек с возможностью загружать свои;
+1. [OssCDN](https://osscdn.com/) — тоже много библиотек с возможностью загружать свои.
 
-Из всех вышеперечисленных сервисов только Яндекс на русском языке. Поэтому если вы не сильны в английском, я бы
+Из всех вышеперечисленных сервисов только Яндекс на русском языке. Поэтому, если вы не сильны в английском, я бы
 рекомендовал именно его. К тому же там действительно представлены одни из самых популярных JavaScript-библиотек, в том числе
 очень популярный бутстрап. Для которого можно также воспользоваться [Bootstrap
 CDN](https://www.bootstrapcdn.com/).

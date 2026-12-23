@@ -14,6 +14,10 @@ tags:
 image:
   path: dev_tools/dev_tools.png
   alt: Темная тема для Chrome Dev Tools
+updated: 2026-12-24
+upd: >-
+  Экспериментальный флаг и сторонние темы больше не нужны: в Chrome DevTools давно есть
+  встроенная тёмная и светлая тема (Настройки `F1` → Preferences → Appearance → Theme).
 redirects:
   - /front-end/styling_chrome_dev_tools/
   - /tools/styling_chrome_dev_tools/
@@ -27,7 +31,7 @@ icon: palette
 
 ## Подготовка
 
-Для того, чтобы установить тему для dev tools, нужно включить экспериментальные функции. Чтобы это сделать, введите в
+Для того чтобы установить тему для dev tools, нужно включить экспериментальные функции. Чтобы это сделать, введите в
 адресной строке Google Chrome `chrome://flags/#enable-devtools-experiments`. Рядом с пунктом _Enable Developer Tools
 experiments_ нажмите _Enable_. Теперь перезапустите браузер (внизу должна быть кнопка).
 

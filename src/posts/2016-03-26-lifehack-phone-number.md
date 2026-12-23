@@ -9,9 +9,15 @@ tags:
   - frontend
   - javascript
   - lifehacks
+  - archive
 image:
   path: phones/phones.jpeg
   alt: Телефоны на столе
+updated: 2026-12-24
+upd: >-
+  В функции ниже есть ошибки при расчёте дня недели и переходе через полночь в другом часовом
+  поясе. Для такой задачи лучше использовать встроенный `Intl.DateTimeFormat` с параметром
+  `timeZone` и методом `formatToParts()`.
 redirects:
   - /front-end/blog/lifehack-phone-number/
   - /blog/lifehack-phone-number/

@@ -28,6 +28,18 @@ Eleventy записывает в `/discussion.json` адреса опублик�
 
 Для модерации найди комментарий в D1 по адресу заметки и `id`. Удаление строки удаляет и ветку ответов. Чтобы оставить ответы, замени текст и ник у этой строки.
 
+### Ежедневный бэкап и фолбэк
+
+Workflow [.github/workflows/backup-discussion.yml](.github/workflows/backup-discussion.yml) раз в сутки запускает [scripts/backup-discussion.mjs](scripts/backup-discussion.mjs), выгружает агрегированные суммы реакций (без `reader`) и комментарии из D1 в [public/discussion-backup.json](public/discussion-backup.json) и коммитит файл в текущую ветку, только если данные изменились.
+
+Для работы workflow добавь в Settings → Secrets and variables → Actions три секрета:
+
+- `CLOUDFLARE_API_TOKEN` — API-токен Cloudflare с правом `D1:Read`;
+- `CLOUDFLARE_ACCOUNT_ID` — идентификатор аккаунта Cloudflare;
+- `CLOUDFLARE_D1_DATABASE_ID` — идентификатор production-базы D1.
+
+Расписание `schedule` в GitHub Actions запускается только на ветке по умолчанию; на любой другой ветке бэкап можно проверить вручную через `workflow_dispatch`. Если `/api/discussion` недоступен или не отвечает, клиент подгружает `/discussion-backup.json` и показывает реакции и комментарии в режиме только для чтения.
+
 ### Локальная проверка
 
 `pnpm start` обслуживает только статику. Для проверки API собери сайт и запусти Wrangler с [тестовыми ключами](https://developers.cloudflare.com/turnstile/troubleshooting/testing/).
@@ -43,3 +55,4 @@ pnpm dlx wrangler@4 pages dev _site --d1 DB=discussion --compatibility-date=2025
 
 Открой http://localhost:8793. В другом терминале запусти `node scripts/check-discussion.mjs`.
 Проверка оставляет тестовые комментарии в локальной базе. Для проверки Turnstile нужен интернет.
+Скрипт бэкапа и клиентский фолбэк проверяются без сети и Wrangler командой `node scripts/check-discussion-backup.mjs`.

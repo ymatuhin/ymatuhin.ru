@@ -9,7 +9,6 @@ tags:
   - frontend
   - css
   - typography
-  - archive
 image:
   path: letter-spacing/table_of_contents.gif
   alt: Виллу Тоотс. Современный шрифт.
@@ -33,8 +32,9 @@ icon: letter-text
 
 ## Примеры
 
-В фотошопе|В CSS
-1000|1em
-200|0.2em
-30|0.03em
-10|0.01em
+В фотошопе | В CSS
+--- | ---
+1000 | 1em
+200 | 0.2em
+30 | 0.03em
+10 | 0.01em

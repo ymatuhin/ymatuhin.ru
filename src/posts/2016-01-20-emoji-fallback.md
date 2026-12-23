@@ -13,6 +13,11 @@ tags:
 image:
   path: emoji/emoji.jpg
   alt: Набор эмодзи разных платформ
+updated: 2026-12-24
+upd: >-
+  Цветные эмодзи поддерживаются нативно во всех современных ОС, а `navigator.platform` устарел.
+  Если нужны одинаковые иконки на всех платформах, вместо заброшенного репозитория Twitter
+  используют форк сообщества [Twemoji (`@twemoji/api`)](https://github.com/jdecked/twemoji).
 redirects:
   - /front-end/emoji-fallback/
 icon: smile

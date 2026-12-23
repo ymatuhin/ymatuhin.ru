@@ -1,9 +1,10 @@
 /* Home: recent notes, with subscription and widgets in the right rail. */
 .home-section {
   margin-block-start: 0;
-  row-gap: var(--space-6);
+  row-gap: 0;
 }
 .home-section-header {
+  margin-block-end: var(--space-6);
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -33,7 +34,4 @@
     color: var(--accent-hover);
     text-decoration: underline;
   }
-}
-.home .post-list {
-  display: grid;
 }

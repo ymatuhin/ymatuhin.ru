@@ -10,11 +10,8 @@ permalink: /
       <h1 id="home-posts">Свежие заметки</h1>
       <a class="home-all-posts" href="/posts/">Все заметки <span class="home-all-posts-count">{{ collections.posts.size }}</span></a>
     </header>
-    <ol class="post-list">
-      {% for post in collections.posts limit: 6 %}
-        {% include "reading/post-card.liquid", headingLevel: 2 %}
-      {% endfor %}
-    </ol>
+    {% assign homePosts = collections.freshPosts | slice: 0, 10 %}
+    {% include "reading/post-list.liquid", posts: homePosts, recentCount: 3 %}
   </section>
 </main>
 {% include "reading/list-sidebar.liquid" %}

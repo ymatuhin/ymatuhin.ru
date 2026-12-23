@@ -13,6 +13,12 @@ tags:
   - jquery
   - plugins
   - archive
+updated: 2026-12-24
+upd: >-
+  Без jQuery переполнение проверяют через `element.scrollHeight > element.clientHeight` и
+  `element.scrollWidth > element.clientWidth` (для всей страницы — у
+  `document.scrollingElement`). Совет с `offsetHeight` в конце статьи неточен, потому что
+  включает рамки элемента.
 redirects:
   - /front-end/jquery-has-scroll/
 icon: scroll

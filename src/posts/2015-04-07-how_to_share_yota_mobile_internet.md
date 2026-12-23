@@ -13,6 +13,11 @@ tags:
 image:
   path: yota/yota.png
   alt: Yota — снимаем ограничение скорости
+updated: 2026-12-24
+upd: >-
+  По [справке Yota](https://www.yota.ru/support/mobile/razdacha-interneta-na-drugie-ustroystva),
+  оператор больше не ограничивает скорость раздачи мобильного интернета на действующих тарифах.
+  Прежде чем менять TTL, проверьте условия своего тарифа.
 redirects:
   - /blog/how_to_share_yota_mobile_internet/
 icon: wifi

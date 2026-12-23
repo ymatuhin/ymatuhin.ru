@@ -13,6 +13,11 @@ tags:
 image:
   path: jekyll/jekyll-logo.png
   alt: Логотип Jekyll
+updated: 2026-12-24
+upd: >-
+  В команде ниже опечатка в дефисе: флаг пишется как `jekyll serve --limit_posts 3`. В Jekyll 3+
+  для ускорения локальной пересборки также появился режим `--incremental` ([опции сборки
+  Jekyll](https://jekyllrb.com/docs/configuration/options/)).
 redirects:
   - /front-end/speed_up_jekyll_server/
 icon: zap

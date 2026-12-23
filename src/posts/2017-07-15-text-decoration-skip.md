@@ -9,9 +9,17 @@ tags:
   - frontend
   - css
   - links
+  - archive
 image:
   path: text-decoration/preview.png
   alt: Пример CSS-свойства text-decoration-skip
+updated: 2026-12-24
+upd: >-
+  Свойство `text-decoration-skip` заменили на
+  [`text-decoration-skip-ink`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink),
+  и его значение по умолчанию `auto` уже работает во всех современных браузерах — писать CSS или
+  ставить расширение больше не нужно. Для тонкой настройки подчёркивания есть
+  `text-underline-offset` и `text-decoration-thickness`.
 redirects:
   - /front-end/text-decoration-skip/
 icon: underline

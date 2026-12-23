@@ -13,6 +13,11 @@ tags:
 image:
   path: server/http-server.png
   alt: Http-server статики в терминале
+updated: 2026-12-24
+upd: >-
+  Часть команд в списке устарела: Python 2 снят с поддержки, а WEBrick убрали из стандартной
+  библиотеки Ruby 3. Для быстрого локального сервера проще всего выполнить `python3 -m
+  http.server 8000 --bind 127.0.0.1` или `npx serve`.
 redirects:
   - /front-end/list_http_static_servers/
 icon: hard-drive
@@ -21,7 +26,7 @@ icon: hard-drive
 {% mediaImage image.path, image.alt, "eager" %}
 
 Каждая из нижеприведенных команд запускает статичный http-сервер в текущей директории. Сервер будет доступен по
-адресу [http://localhost:8000](http://localhost:8000){rel="nofollow"}
+адресу [http://localhost:8000](http://localhost:8000){rel="nofollow"}.
 
 ## Python 2.x
 

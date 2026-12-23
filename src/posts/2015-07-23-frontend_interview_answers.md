@@ -8,7 +8,6 @@ tags:
   - development
   - frontend
   - interviews
-  - archive
 image:
   path: front_end_interview/head.jpg
   alt: 'Разбор вопросов на собеседовании разработчика интерфейсов #1'

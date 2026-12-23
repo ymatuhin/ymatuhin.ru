@@ -15,6 +15,12 @@ tags:
 image:
   path: spa_plugins/spa_plugins.jpg
   alt: Три плагина для Single Page Application
+updated: 2026-12-24
+upd: >-
+  FastClick современным мобильным браузерам больше не нужен — задержку в 300 мс убирают `<meta
+  name="viewport" content="width=device-width">` и CSS-свойство `touch-action: manipulation`.
+  Для проверки сети надёжнее обрабатывать ошибки самих запросов, чем полагаться на `Offline.js`
+  или `navigator.onLine`.
 redirects:
   - /front-end/three-plugins-for-single-page/
 icon: layers

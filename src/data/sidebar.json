@@ -6,19 +6,19 @@
   },
   "qualityContent": [
     {
-      "title": "Партизанский рефакторинг",
-      "url": "/posts/partisan-refactoring/",
-      "description": "Как постепенно улучшать код в рабочем проекте."
-    },
-    {
-      "title": "REM и EM на практике",
-      "url": "/posts/rem_vs_em/",
-      "description": "От чего зависят размеры и где применять каждую единицу."
+      "title": "Как называть переменные",
+      "url": "/posts/how-to-name-variables/",
+      "description": "Правила для строк, чисел, флагов и функций, чтобы код легко читался."
     },
     {
       "title": "Pingometr для SwiftBar",
       "url": "/posts/pingometr-swiftbar/",
       "description": "Мой плагин для проверки стабильности сети на macOS."
+    },
+    {
+      "title": "Партизанский рефакторинг",
+      "url": "/posts/partisan-refactoring/",
+      "description": "Как постепенно улучшать код в рабочем проекте."
     }
   ]
 }

@@ -8,7 +8,6 @@ tags:
   - development
   - reviews
   - conferences
-  - archive
 image:
   path: 36/vadim.jpg
   alt: Вадим Макишвили выступает на FrontTalks

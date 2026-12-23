@@ -33,7 +33,7 @@ icon: text-cursor-input
 
 <script async src="//jsfiddle.net/414ced8v/3/embed/html,css,result/"></script>
 
-На случай, если вы не видите примера выше &mdash; [ссылка на JS Fiddle](http://jsfiddle.net/414ced8v/3/).
+На случай, если вы не видите примера выше, &mdash; [ссылка на JS Fiddle](http://jsfiddle.net/414ced8v/3/).
 
 Будьте осторожны с `contenteditable`, его поведение разнится в браузерах. В сафари, если удалить весь текст
 в поле, все равно остается `<br>`, и `:empty` не срабатывает.

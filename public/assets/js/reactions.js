@@ -18,9 +18,10 @@ for (const note of new Set(groups.map(group => group.dataset.reactions))) {
     message('Не удалось загрузить реакции.');
     continue;
   }
+  const readonly = Boolean(data.readonly);
   for (const row of data.reactions) {
     if (row.note !== note) continue;
-    others[row.emoji] = row.total - row.mine;
+    others[row.emoji] = row.total - (row.mine || 0);
     if (row.mine) counts[row.emoji] = row.mine;
   }
   let saved = { ...counts };
@@ -30,8 +31,8 @@ for (const note of new Set(groups.map(group => group.dataset.reactions))) {
     for (const button of buttons) {
       const id = button.dataset.reaction;
       const value = (others[id] || 0) + (counts[id] || 0);
-      button.disabled = saving;
-      button.setAttribute('aria-disabled', String(total() >= 10));
+      button.disabled = readonly || saving;
+      button.setAttribute('aria-disabled', String(readonly || total() >= 10));
       button.dataset.selected = String(Boolean(counts[id]));
       const count = button.querySelector('.reaction-count');
       count.textContent = value;
@@ -65,6 +66,12 @@ for (const note of new Set(groups.map(group => group.dataset.reactions))) {
     render();
     clearTimeout(timer);
     timer = setTimeout(flush, 500);
+  }
+
+  if (readonly) {
+    render();
+    message('Реакции временно недоступны.');
+    continue;
   }
 
   for (const button of buttons) {

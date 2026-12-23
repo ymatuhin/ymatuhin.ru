@@ -17,7 +17,7 @@ redirects:
 icon: piggy-bank
 ---
 
-Совсем недавно Google выпустила расширение, экономящее трафик под
+Совсем недавно Google выпустила расширение, экономящее трафик, под
 названием [Data
 Saver (beta)](https://chrome.google.com/webstore/detail/data-saver-beta/pfmgfdlgomnbgkofeojodiodmgpgmkac). Такой аналог
 режима турбо от Оперы, но только для браузеров на движке хромиума.

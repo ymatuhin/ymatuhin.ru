@@ -38,7 +38,7 @@ await react({ like: 1 }, {}, 204);
 const comment = { type: 'comment', nickname: 'Тест', body: '<b>Текст</b>', parent: null, token: 'XXXX.DUMMY.TOKEN.XXXX' };
 await post(note, { ...comment, token: '' }, 400);
 await post(note, { ...comment, body: '  ' }, 400);
-await post(closed, comment, 400);
+if (closed) await post(closed, comment, 400);
 await post('/missing/', comment, 404);
 const root = await post(note, comment, 201);
 await post(other, { ...comment, parent: root.id }, 400);

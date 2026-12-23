@@ -8,11 +8,14 @@ tags:
   - non-development
   - browsers
   - easter-eggs
-  - archive
 image:
   path: eastern_eggs/t-rex-runner.png
   alt: Динозавр T-Rex из офлайн-игры Google Chrome
 has_youtube: true
+updated: 2026-12-24
+upd: >-
+  Чтобы поиграть в динозавра, не нужно отключать интернет —
+  перейдите в Chrome на `chrome://dino` и нажмите пробел.
 redirects:
   - /blog/t_rex_runner_google_chrome/
 icon: gamepad-2
@@ -23,10 +26,6 @@ icon: gamepad-2
 Бегущий динозавр, перепрыгивающий через кактусы, — пасхалка в хроме с 2014 года, о которой я узнал только вчера.
 
 ## Как играть в динозавра
-
-> Если есть интернет: перейдите на сайт **[googledino.ru](http://googledino.ru/){.bigger}**
-
-Если нет, тогда:
 
 1. Отключите интернет
 1. Попробуйте открыть любую страницу (вы увидите сообщение о неподключенном интернете)

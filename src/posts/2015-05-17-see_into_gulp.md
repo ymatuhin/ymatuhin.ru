@@ -12,8 +12,14 @@ tags:
   - archive
 image:
   path: gulp/logo.png
-  alt: Gulp — системы сборки фронтенда
+  alt: Gulp — система сборки фронтенда
 image_link: http://gulpjs.com
+updated: 2026-12-24
+upd: >-
+  Примеры ниже написаны для Gulp 3: начиная с Gulp 4 зависимости задач задают через `series()` и
+  `parallel()`, а пакет `gulp-util` признан устаревшим ([актуальная документация
+  Gulp](https://gulpjs.com/docs/en/getting-started/creating-tasks/)). Для большинства
+  фронтенд-проектов вместо Gulp теперь используют сборщики вроде Vite.
 redirects:
   - /front-end/see_into_gulp/
 icon: cog

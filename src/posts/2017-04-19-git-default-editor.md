@@ -37,7 +37,7 @@ git config --global core.editor "mate -w"
 git config --global core.editor "nano -w"
 ```
 
-## Text Wrangler (Mac)
+## TextWrangler (Mac)
 ```
 git config --global core.editor "edit -w"
 ```

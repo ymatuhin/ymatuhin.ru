@@ -13,6 +13,12 @@ tags:
 image:
   path: quicklook/preview.png
   alt: Окно быстрого просмотра Quick Look в Mac OS
+updated: 2026-12-24
+upd: >-
+  Начиная с macOS 15 Sequoia система перестала поддерживать старые плагины `.qlgenerator` из
+  `~/Library/QuickLook`. Теперь расширения Quick Look поставляются внутри обычных приложений
+  (например, [Syntax Highlight](https://github.com/sbarex/SourceCodeSyntaxHighlight) для
+  подсветки кода), а формат WebP поддерживается macOS из коробки.
 redirects:
   - /blog/upgrade_quicklook/
 icon: scan-search
@@ -67,4 +73,4 @@ Quick Look поддерживает установку сторонних пла
 Плагины работают в OS X El Capitan. Не забудьте перезапустить `Finder`.
 
 **P.S.** Перейти в директорию `/Library/QuickLook` можно через `Finder`. Нажмите в нем `CMD + SHIFT + G` и введите путь.
-Или через терминал: введите `cd /Library/QuickLook &amp;&amp; open .`.
+Или через терминал: введите `cd /Library/QuickLook && open .`.

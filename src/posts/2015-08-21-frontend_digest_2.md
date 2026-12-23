@@ -45,7 +45,7 @@ icon: library
 
 * Библиотека для 2D-векторов — [VictorJS](http://victorjs.org).
 
-* Кроссплатформенные приложения на web стеке? GitHub [Electron](http://electron.atom.io) поможет. На нем написаны Atom,
+* Кроссплатформенные приложения на web-стеке? GitHub [Electron](http://electron.atom.io) поможет. На нем написаны Atom,
   Slack, Avocode.
 
 * Рассуждения Максима Ильяхова

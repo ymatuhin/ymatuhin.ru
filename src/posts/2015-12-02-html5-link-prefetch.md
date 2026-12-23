@@ -3,15 +3,22 @@ layout: post
 title: 'Ускоряем загрузку ресурсов для сайта: preconnect, prefetch, prerender, preloading…'
 description: >-
   Сегодня мы рассмотрим «HTML5 Link Prefetch», а именно dns-prefetch, prefetch, preconnect,
-  subresource, prerender и еще неработающий preload.
+  subresource, prerender и еще не работающий preload.
 tags:
   - development
   - frontend
   - optimization
   - prefetch
+  - archive
 image:
   path: link_prefetch/html5_link_prefetch.png
   alt: Стадии загрузки ресурса / HTML5 Link Prefetch
+updated: 2026-12-24
+upd: >-
+  `<link rel="preload">` давно работает во всех браузерах (обязательно указывайте атрибут `as`,
+  например `as="image"`), `<link rel="subresource">` удалён, а на смену устаревшему
+  `rel="prerender"` пришёл [Speculation Rules
+  API](https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API).
 redirects:
   - /front-end/html5-link-prefetch/
 icon: rocket
@@ -20,7 +27,7 @@ icon: rocket
 {% mediaImage image.path, image.alt, "eager" %}
 
 Сегодня мы рассмотрим «HTML5 Link Prefetch», а именно dns-prefetch, prefetch, preconnect, subresource, prerender и
-еще неработающий preload. HTML5 Link Prefetch уменьшит время загрузки для ресурсов, которые нам понадобятся позже.
+еще не работающий preload. HTML5 Link Prefetch уменьшит время загрузки для ресурсов, которые нам понадобятся позже.
 
 ## Dns-prefetch
 

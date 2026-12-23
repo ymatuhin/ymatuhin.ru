@@ -15,6 +15,11 @@ tags:
 image:
   path: styleguide/styleguide.jpg
   alt: Гайд по стилю кода на JavaScript от Airbnb
+updated: 2026-12-24
+upd: >-
+  Это перевод старой версии руководства под ES5 (с `var` и jQuery). В [оригинальном репозитории
+  Airbnb](https://github.com/airbnb/javascript) правила обновлены под современный JavaScript с
+  `const`/`let`, стрелочными функциями и ES-модулями.
 redirects:
   - /front-end/javascript_styleguide/
 icon: braces
@@ -191,8 +196,7 @@ id="arrays">Массивы</a></h2>
     <div class="highlight highlighter-rouge"><pre><span class="k">var</span> someStack <span class="k">=</span> [];
 
 <span class="c">// плохо</span>
-someStack[someStack.<span class="c1">length</span>] <span class="k">=</span> <span class="s"><span class="pds">'</span>
-abracadabra<span
+someStack[someStack.<span class="c1">length</span>] <span class="k">=</span> <span class="s"><span class="pds">'</span>abracadabra<span
 class="pds">'</span></span>;
 
 <span class="c">// хорошо</span>
@@ -264,19 +268,16 @@ class="pds">'</span></span> <span class="k">+</span> <span class="v">this</span>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
-<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта
-сверхдлинная ошибка возникла из-за белой обезьяны. Не говори про обезьяну! Не слушай об обезьяне! Не думай об обезьяне!<span
+<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта сверхдлинная ошибка возникла из-за белой обезьяны. Не говори про обезьяну! Не слушай об обезьяне! Не думай об обезьяне!<span
 class="pds">'</span></span>;
 
 <span class="c">// плохо</span>
-<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта
-сверхдлинная ошибка возникла из-за белой обезьяны. \</span>
+<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта сверхдлинная ошибка возникла из-за белой обезьяны. \</span>
 <span class="s">Не говори про обезьяну! Не слушай об обезьяне! \</span>
 <span class="s">Не думай об обезьяне!<span class="pds">'</span></span>;
 
 <span class="c">// хорошо</span>
-<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта
-сверхдлинная ошибка возникла из-за белой обезьяны. <span
+<span class="k">var</span> errorMessage <span class="k">=</span> <span class="s"><span class="pds">'</span>Эта сверхдлинная ошибка возникла из-за белой обезьяны. <span
 class="pds">'</span></span> <span class="k">+</span>
 <span class="s"><span class="pds">'</span>Не говори про обезьяну! Не слушай об обезьяне! <span
 class="pds">'</span></span> <span class="k">+</span>
@@ -310,8 +311,7 @@ length <span class="k">=</span> messages.<span class="c1">length</span>;
 <span class="k">function</span> <span class="en">inbox</span>(<span class="smi">messages</span>) {
 items <span class="k">=</span> <span class="s"><span class="pds">'</span>&lt;ul&gt;<span class="pds">'</span></span>;
 
-<span class="k">for</span> (i <span class="k">=</span> <span class="c1">0</span>; i <span class="k">&lt;</span> length;
-i<span
+<span class="k">for</span> (i <span class="k">=</span> <span class="c1">0</span>; i <span class="k">&lt;</span> length; i<span
 class="k">++</span>) {
 items <span class="k">+=</span> <span class="s"><span class="pds">'</span>&lt;li&gt;<span
 class="pds">'</span></span> <span class="k">+</span> messages[i].message <span class="k">+</span> <span
@@ -326,14 +326,12 @@ class="pds">'</span>&lt;/ul&gt;<span class="pds">'</span></span>;
 <span class="k">function</span> <span class="en">inbox</span>(<span class="smi">messages</span>) {
 items <span class="k">=</span> [];
 
-<span class="k">for</span> (i <span class="k">=</span> <span class="c1">0</span>; i <span class="k">&lt;</span> length;
-i<span
+<span class="k">for</span> (i <span class="k">=</span> <span class="c1">0</span>; i <span class="k">&lt;</span> length; i<span
 class="k">++</span>) {
 items[i] <span class="k">=</span> messages[i].message;
 }
 
-<span class="k">return</span> <span class="s"><span class="pds">'</span>
-&lt;ul&gt;&lt;li&gt;<span class="pds">'</span></span> <span
+<span class="k">return</span> <span class="s"><span class="pds">'</span>&lt;ul&gt;&lt;li&gt;<span class="pds">'</span></span> <span
 class="k">+</span> items.<span class="c1">join</span>(<span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;li&gt;<span
 class="pds">'</span></span>) <span class="k">+</span> <span class="s"><span class="pds">'</span>&lt;/li&gt;&lt;/ul&gt;<span
 class="pds">'</span></span>;
@@ -352,8 +350,7 @@ id="functions">Функции</a></h2>
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// объявление анонимной функции</span>
 
-<span class="k">var</span> <span class="en">anonymous</span> <span class="k">=</span> <span class="k">
-function</span>() {
+<span class="k">var</span> <span class="en">anonymous</span> <span class="k">=</span> <span class="k">function</span>() {
 <span class="k">return</span> <span class="c1">true</span>;
 };
 
@@ -365,17 +362,16 @@ class="en">named</span>() {
 
 <span class="c">// объявление функции, которая сразу же выполняется (замыкание)</span>
 (<span class="k">function</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>Если вы читаете
-это, вы открыли консоль.<span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>Если вы читаете это, вы открыли консоль.<span
 class="pds">'</span></span>);
 })();</pre>
 </div>
   </li>
-  <li>Никогда не объявляйте функцию внутри блока кода — например в if, while, else и так далее. Единственное исключение
+  <li>Никогда не объявляйте функцию внутри блока кода — например, в if, while, else и так далее. Единственное исключение
     — блок функции. Вместо этого присваивайте функцию уже объявленной через <code>var</code> переменной. Условное
     объявление функций работает, но в различных браузерах работает по-разному.
   </li>
-  <li><p><strong>Примечание</strong> ECMA-262 устанавливает понятие <code>блока</code> как списка операторов. Объявление
+  <li><p><strong>Примечание:</strong> ECMA-262 устанавливает понятие <code>блока</code> как списка операторов. Объявление
       функции (не путайте с присвоением функции переменной) не является оператором. <a href="http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf#page=97">Комментарий
         по этому вопросу в ECMA-262</a>.</p>
 
@@ -522,8 +518,7 @@ i;</pre>
 
 <span class="k">function</span>() {
 <span class="c1">test</span>();
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>делаю
-что-нибудь..<span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>делаю что-нибудь..<span
 class="pds">'</span></span>);
 
 <span class="c">//..или не делаю...</span>
@@ -543,8 +538,7 @@ class="pds">'</span></span>) {
 <span class="k">var</span> name <span class="k">=</span> getName();
 
 <span class="c1">test</span>();
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>делаю что-то
-полезное..<span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>делаю что-то полезное..<span
 class="pds">'</span></span>);
 
 <span class="c">//..продолжаю приносить пользу людям..</span>
@@ -594,26 +588,23 @@ class="octicon octicon-link"></span></a><a id="hoisting">Области види
 
 <span class="c">// если нет глобальной переменной notDefined</span>
 <span class="k">function</span> <span class="en">example</span>() {
-<span class="en">console</span><span class="c1">.log</span>(notDefined); <span class="c">// =&gt; выбрасывает код с
-ошибкой ReferenceError</span>
+<span class="en">console</span><span class="c1">.log</span>(notDefined); <span class="c">// =&gt; выбрасывает код с ошибкой ReferenceError</span>
 }
 
 <span class="c">// Декларирование переменной после ссылки на нее</span>
 <span class="c">// не будет работать из-за ограничения области видимости.</span>
 <span class="k">function</span> <span class="en">example</span>() {
-<span class="en">console</span><span class="c1">.log</span>(declaredButNotAssigned); <span class="c">// =&gt;
-undefined</span>
+<span class="en">console</span><span class="c1">.log</span>(declaredButNotAssigned); <span class="c">// =&gt; undefined</span>
 <span class="k">var</span> declaredButNotAssigned <span class="k">=</span> <span class="c1">true</span>;
 }
 
 <span class="c">// Интерпретатор переносит объявление переменной</span>
-<span class="c">// кверху области видимости.</span>
+<span class="c">// к верху области видимости.</span>
 <span class="c">// Что значит, что предыдущий пример в действительности</span>
 <span class="c">// будет воспринят интерпретатором так:</span>
 <span class="k">function</span> <span class="en">example</span>() {
 <span class="k">var</span> declaredButNotAssigned;
-<span class="en">console</span><span class="c1">.log</span>(declaredButNotAssigned); <span class="c">// =&gt;
-undefined</span>
+<span class="en">console</span><span class="c1">.log</span>(declaredButNotAssigned); <span class="c">// =&gt; undefined</span>
 declaredButNotAssigned <span class="k">=</span> <span class="c1">true</span>;
 }</pre>
 </div>
@@ -627,8 +618,7 @@ declaredButNotAssigned <span class="k">=</span> <span class="c1">true</span>;
 anonymous(); <span class="c">// =&gt; TypeError anonymous is not a function</span>
 <span class="c">// Ошибка типов: переменная anonymous не является функцией и не может быть вызвана</span>
 
-<span class="k">var</span> <span class="en">anonymous</span> <span class="k">=</span> <span class="k">
-function</span>() {
+<span class="k">var</span> <span class="en">anonymous</span> <span class="k">=</span> <span class="k">function</span>() {
 <span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>анонимная функция<span
 class="pds">'</span></span>);
 };
@@ -645,8 +635,7 @@ class="pds">'</span></span>);
 named(); <span class="c">// =&gt; TypeError named is not a function</span>
 <span class="c">// Ошибка типов: переменная named не является функцией и не может быть вызвана</span>
 
-superPower(); <span class="c">// =&gt; ReferenceError superPower is not defined (Ошибка ссылки: переменная superPower не
-найдена в этой области видимости)</span>
+superPower(); <span class="c">// =&gt; ReferenceError superPower is not defined (Ошибка ссылки: переменная superPower не найдена в этой области видимости)</span>
 
 <span class="k">var</span> <span class="en">named</span> <span class="k">=</span> <span
 class="k">function</span> <span class="en">superPower</span>() {
@@ -666,8 +655,7 @@ named(); <span class="c">// =&gt; TypeError named is not a function</span>
 
 <span class="k">var</span> <span class="en">named</span> <span class="k">=</span> <span
 class="k">function</span> <span class="en">named</span>() {
-<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>именованная
-функция<span
+<span class="en">console</span><span class="c1">.log</span>(<span class="s"><span class="pds">'</span>именованная функция<span
 class="pds">'</span></span>);
 }
 }</pre>
@@ -707,7 +695,7 @@ aria-hidden="true"><span class="octicon octicon-link"></span></a><a id="conditio
       <li><strong>Undefined</strong> всегда соответствует <strong>false</strong></li>
       <li><strong>Null</strong> всегда соответствует <strong>false</strong></li>
       <li><strong>Boolean</strong> остается неизменным</li>
-      <li><strong>Number</strong> соответствует <strong>false</strong>, если является <strong>+0, -0, или NaN</strong>,
+      <li><strong>Number</strong> соответствует <strong>false</strong>, если является <strong>+0, -0 или NaN</strong>,
         в противном случае соответствует <strong>true</strong></li>
       <li><strong>String</strong> означает <strong>false</strong>, если является пустой строкой <code>''</code>, в
         противном случае <strong>true</strong>. Условно говоря, для строки происходит сравнение не ее самой, а ее длины
@@ -718,7 +706,7 @@ aria-hidden="true"><span class="octicon octicon-link"></span></a><a id="conditio
     <div class="highlight highlighter-rouge"><pre><span class="k">if</span> ([<span class="c1">0</span>]) {
 
 <span class="c">// true</span>
-<span class="c">// Массив(Array) является объектом, объекты преобразуются в true</span>
+<span class="c">// Массив (Array) является объектом, объекты преобразуются в true</span>
 }</pre>
 </div>
   </li>
@@ -795,7 +783,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
-<span class="c">// make() возвращает новый элемент</span>
+<span class="c">// make() возвращает новый элемент,</span>
 <span class="c">// основываясь на получаемом имени тега</span>
 <span class="c">//</span>
 <span class="c">// @param &lt;String&gt; tag</span>
@@ -809,7 +797,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 
 <span class="c">// хорошо</span>
 <span class="c">/**</span>
-<span class="c"> * make() возвращает новый элемент</span>
+<span class="c"> * make() возвращает новый элемент,</span>
 <span class="c"> * основываясь на получаемом имени тега</span>
 <span class="c"> *</span>
 <span class="c"> * <span class="k">@param</span> &lt;String&gt; tag</span>
@@ -828,8 +816,7 @@ class="octicon octicon-link"></span></a><a id="blocks">Блоки кода</a></
 
     <div class="highlight highlighter-rouge"><pre><span class="c">// плохо</span>
 
-<span class="k">var</span> active <span class="k">=</span> <span class="c1">true</span>;  <span class="c">//
-устанавливаем активным элементом</span>
+<span class="k">var</span> active <span class="k">=</span> <span class="c1">true</span>;  <span class="c">// устанавливаем активным элементом</span>
 
 <span class="c">// хорошо</span>
 <span class="c">// устанавливаем активным элементом</span>
@@ -931,15 +918,13 @@ class="pds">'</span></span>);
 <span class="c">// плохо</span>
 dog.set(<span class="s"><span class="pds">'</span>attr<span class="pds">'</span></span>,{
 age<span class="k">:</span> <span class="s"><span class="pds">'</span>1 year<span class="pds">'</span></span>,
-breed<span class="k">:</span> <span class="s"><span class="pds">'</span>Bernese Mountain
-Dog<span class="pds">'</span></span>
+breed<span class="k">:</span> <span class="s"><span class="pds">'</span>Bernese Mountain Dog<span class="pds">'</span></span>
 });
 
 <span class="c">// хорошо</span>
 dog.set(<span class="s"><span class="pds">'</span>attr<span class="pds">'</span></span>, {
 age<span class="k">:</span> <span class="s"><span class="pds">'</span>1 year<span class="pds">'</span></span>,
-breed<span class="k">:</span> <span class="s"><span class="pds">'</span>Bernese Mountain
-Dog<span class="pds">'</span></span>
+breed<span class="k">:</span> <span class="s"><span class="pds">'</span>Bernese Mountain Dog<span class="pds">'</span></span>
 });</pre>
 </div>
   </li>
@@ -1033,8 +1018,7 @@ aTime;
 <span class="k">var</span> hero <span class="k">=</span> {
 firstName<span class="k">:</span> <span class="s"><span class="pds">'</span>Bob<span class="pds">'</span></span>
 , lastName<span class="k">:</span> <span class="s"><span class="pds">'</span>Parr<span class="pds">'</span></span>
-, heroName<span class="k">:</span> <span class="s"><span class="pds">'</span>Mr.
-Incredible<span class="pds">'</span></span>
+, heroName<span class="k">:</span> <span class="s"><span class="pds">'</span>Mr. Incredible<span class="pds">'</span></span>
 , superPower<span class="k">:</span> <span class="s"><span class="pds">'</span>strength<span
 class="pds">'</span></span>
 };
@@ -1054,7 +1038,7 @@ superPower<span class="k">:</span> <span class="s"><span class="pds">'</span>str
       вызвать проблемы. Этот вопрос был прояснен только в ES5 (<a href="http://es5.github.io/#D">оригинал</a>):</p>
 
     <blockquote>
-      <p> редакция ECMAScript 5 однозначно устанавливает факт, что запятая в конце ArrayInitialiser не должна увеличивать
+      <p>Редакция ECMAScript 5 однозначно устанавливает факт, что запятая в конце ArrayInitialiser не должна увеличивать
         длину массива. Это несемантическое изменение от редакции ECMAScript 3, но некоторые реализации до этого
         некорректно разрешали этот вопрос.</p>
     </blockquote>
@@ -1153,8 +1137,7 @@ class="k">+</span> <span class="s"><span class="pds">'</span> итого<span cl
           class="s"><span class="pds">'</span>4<span class="pds">'</span></span>;
 
 <span class="c">// плохо</span>
-<span class="k">var</span> val <span class="k">=</span> <span class="k">new</span> <span class="en">Number</span>(
-inputValue);
+<span class="k">var</span> val <span class="k">=</span> <span class="k">new</span> <span class="en">Number</span>(inputValue);
 
 <span class="c">// плохо</span>
 <span class="k">var</span> val <span class="k">=</span> <span class="k">+</span>inputValue;
@@ -1200,14 +1183,13 @@ class="c1">0</span>;</pre>
 2147483649 &gt;&gt; 0 //=&gt; -2147483647
 </code></pre>
   </li>
-  <li><p>логические типы (Boolean):</p>
+  <li><p>Логические типы (Boolean):</p>
 
     <div class="highlight highlighter-rouge"><pre><span class="k">var</span> age <span class="k">=</span> <span
           class="c1">0</span>;
 
 <span class="c">// плохо</span>
-<span class="k">var</span> hasAge <span class="k">=</span> <span class="k">new</span> <span class="en">Boolean</span>(
-age);
+<span class="k">var</span> hasAge <span class="k">=</span> <span class="k">new</span> <span class="en">Boolean</span>(age);
 
 <span class="c">// хорошо</span>
 <span class="k">var</span> hasAge <span class="k">=</span> <span class="c1">Boolean</span>(age);
@@ -1389,8 +1371,7 @@ dragon.setAge(<span class="c1">25</span>);</pre>
 options <span class="k">||</span> (options <span class="k">=</span> {});
 <span class="k">var</span> lightsaber <span class="k">=</span> options.lightsaber <span class="k">||</span> <span
 class="s"><span class="pds">'</span>blue<span class="pds">'</span></span>;
-<span class="v">this</span>.set(<span class="s"><span class="pds">'</span>lightsaber<span class="pds">'</span></span>,
-lightsaber);
+<span class="v">this</span>.set(<span class="s"><span class="pds">'</span>lightsaber<span class="pds">'</span></span>, lightsaber);
 }
 
 <span class="c1">Jedi</span>.<span class="c1">prototype</span>.<span class="en">set</span> <span
@@ -1498,14 +1479,12 @@ options <span class="k">||</span> (options <span class="k">=</span> {});
 class="k">||</span> <span class="s"><span class="pds">'</span>no name<span class="pds">'</span></span>;
 }
 
-<span class="c1">Jedi</span>.<span class="c1">prototype</span>.<span class="en">
-getName</span> <span class="k">=</span> <span
+<span class="c1">Jedi</span>.<span class="c1">prototype</span>.<span class="en">getName</span> <span class="k">=</span> <span
 class="k">function</span> <span class="en">getName</span>() {
 <span class="k">return</span> <span class="v">this</span>.<span class="c1">name</span>;
 };
 
-<span class="c1">Jedi</span>.<span class="c1">prototype</span>.<span class="en">
-toString</span> <span class="k">=</span> <span
+<span class="c1">Jedi</span>.<span class="c1">prototype</span>.<span class="en">toString</span> <span class="k">=</span> <span
 class="k">function</span> <span class="en">toString</span>() {
 <span class="k">return</span> <span class="s"><span class="pds">'</span>Jedi - <span class="pds">'</span></span> <span
 class="k">+</span> <span class="v">this</span>.getName();
@@ -1532,8 +1511,7 @@ class="pds">'</span></span>, listing.<span class="c1">id</span>);
 ...
 
 $(<span class="v">this</span>).on(<span class="s"><span class="pds">'</span>listingUpdated<span
-class="pds">'</span></span>, <span class="k">function</span>(<span class="smi">e</span>, <span class="smi">
-listing</span>) {
+class="pds">'</span></span>, <span class="k">function</span>(<span class="smi">e</span>, <span class="smi">listing</span>) {
 <span class="c">//делаем что-нибудь с listing, например:</span>
 listing.<span class="c1">name</span> <span class="k">=</span> listings[listing.<span class="c1">id</span>]
 });</pre>
@@ -1549,8 +1527,7 @@ class="pds">'</span></span>, { listingId <span class="k">:</span> listing.<span 
 ...
 
 $(<span class="v">this</span>).on(<span class="s"><span class="pds">'</span>listingUpdated<span
-class="pds">'</span></span>, <span class="k">function</span>(<span class="smi">e</span>, <span class="smi">
-data</span>) {
+class="pds">'</span></span>, <span class="k">function</span>(<span class="smi">e</span>, <span class="smi">data</span>) {
 <span class="c">// делаем что-нибудь с data.listingId</span>
 });</pre>
 </div>
@@ -1584,8 +1561,7 @@ id="modules">Модули</a></h2>
 class="k">||</span> {};
 }
 
-<span class="c1">FancyInput</span>.<span class="en">noConflict</span> <span class="k">=</span> <span class="k">
-function</span> <span
+<span class="c1">FancyInput</span>.<span class="en">noConflict</span> <span class="k">=</span> <span class="k">function</span> <span
 class="en">noConflict</span>() {
 <span class="c1">global</span>.FancyInput <span class="k">=</span> previousFancyInput;
 <span class="k">return</span> FancyInput;

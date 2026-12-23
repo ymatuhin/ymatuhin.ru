@@ -12,13 +12,17 @@ if (comments) {
   let replyingTo = null;
   const fieldset = form.querySelector('fieldset');
   const data = await discussion;
+  const canComment = Boolean(data?.comments && data.siteKey && !data.readonly);
   for (const comment of data?.comments || []) appendComment(comment);
 
   if (!data?.comments) {
+    fieldset.hidden = true;
     status.textContent = 'Не удалось загрузить комментарии.';
-  } else if (!data.siteKey) {
+  } else if (!canComment) {
+    fieldset.hidden = true;
     status.textContent = 'Добавление комментариев временно недоступно.';
   } else {
+    fieldset.hidden = false;
     fieldset.disabled = false;
     submit.disabled = true;
     form.addEventListener('focusin', () => {
@@ -114,7 +118,7 @@ if (comments) {
     time.title = createdAt.toLocaleString('ru-RU');
     article.setAttribute('aria-labelledby', name.id);
     item.querySelector('.comment-body').textContent = comment.body;
-    if (depth < 3) {
+    if (canComment && depth < 3) {
       const reply = document.createElement('button');
       reply.type = 'button';
       reply.className = 'comment-text-button';

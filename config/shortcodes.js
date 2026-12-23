@@ -1,5 +1,18 @@
 import Image from '@11ty/eleventy-img';
 
+async function optimizeMediaImage(url) {
+  const source = `./public/assets/img/${url}`;
+  const extension = url.split('.').pop()?.toLowerCase();
+  const formats = extension === 'svg' || extension === 'gif' ? ['auto'] : ['avif', 'webp', 'auto'];
+
+  return Image(source, {
+    widths: ['366', '830', '1660', 'auto'],
+    formats,
+    outputDir: './.cache/eleventy-img/',
+    urlPath: '/assets/img-optimized/',
+  });
+}
+
 export async function mediaImageShortcode(
   url,
   alt,
@@ -13,16 +26,7 @@ export async function mediaImageShortcode(
 
   if (!imageUrl) return '';
 
-  const source = `./public/assets/img/${imageUrl}`;
-  const extension = imageUrl.split('.').pop()?.toLowerCase();
-  const formats = extension === 'svg' || extension === 'gif' ? ['auto'] : ['avif', 'webp', 'auto'];
-
-  const metadata = await Image(source, {
-    widths: ['366', '830', '1660', 'auto'],
-    formats,
-    outputDir: './.cache/eleventy-img/',
-    urlPath: '/assets/img-optimized/',
-  });
+  const metadata = await optimizeMediaImage(imageUrl);
 
   // Not `sizes="auto"`: with CSS `inline-size: auto` the browser falls back to 300px,
   // so screenshots shrank and single-candidate images resolved to zero width.
@@ -45,6 +49,20 @@ export async function mediaImageShortcode(
   const wrappedIfNeeded = imageHtml.startsWith('<picture') ? imageHtml : `<div>${imageHtml}</div>`;
 
   return `<figure${figureClass}>${wrappedIfNeeded}${captionHtml}</figure>`;
+}
+
+export async function cardImageShortcode(url, loading = 'lazy') {
+  if (!url) return '';
+
+  const metadata = await optimizeMediaImage(url);
+  const imageAttributes = {
+    alt: '',
+    sizes: '(min-width: 50rem) 48rem, 100vw',
+    loading: loading === 'eager' ? 'eager' : 'lazy',
+    decoding: 'async',
+  };
+
+  return Image.generateHTML(metadata, imageAttributes);
 }
 
 // og:image / twitter:image / schema.org: один JPEG ≤1200px вместо сырого оригинала.

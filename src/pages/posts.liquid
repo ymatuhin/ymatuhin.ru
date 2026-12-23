@@ -14,9 +14,12 @@ description: Все публикации Юрия Матюхина по года
       <h2 class="archive-year" id="year-{{ year }}">{{ year }}</h2>
       {% assign previousYear = year %}
     {% endif %}
-    <a class="archive-entry" href="{{ post.url }}">
+    <a class="archive-entry{% if post.data.tags contains 'archive' %} is-outdated{% endif %}" href="{{ post.url }}">
       <time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu }}</time>
-      <span>{{ post.data.title | default: post.data.description | strip_html | escape }}</span>
+      <span>
+        <span class="archive-title">{{ post.data.title | default: post.data.description | strip_html | escape }}</span>
+        {% include "reading/outdated-mark.liquid" %}
+      </span>
     </a>
   {% endfor %}
 </main>

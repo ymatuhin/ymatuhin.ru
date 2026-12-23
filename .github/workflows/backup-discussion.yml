@@ -1,0 +1,43 @@
+name: Backup discussion
+
+on:
+  schedule:
+    # Раз в сутки в 03:17 UTC.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backup-discussion-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Export discussion from Cloudflare D1
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
+        run: node scripts/backup-discussion.mjs
+
+      - name: Commit backup if changed
+        run: |
+          if [ -z "$(git status --porcelain -- public/discussion-backup.json)" ]; then
+            echo "No changes in discussion backup."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/discussion-backup.json
+          git commit -m "chore: обновить бэкап реакций и комментариев"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

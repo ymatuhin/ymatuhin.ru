@@ -10,9 +10,16 @@ tags:
   - css
   - macos
   - fonts
+  - archive
 image:
   path: font-smooth/compare.png
   alt: Сглаживание шрифтов CSS
+updated: 2026-12-24
+upd: >-
+  Начиная с macOS 10.14 Mojave Apple убрала субпиксельное сглаживание текста, а
+  `-webkit-font-smoothing` и `-moz-osx-font-smoothing` так и не стали стандартом — лучше
+  оставлять сглаживание по умолчанию. Расширение Stylish в 2018 году поймали на сборе истории
+  посещений; если нужны пользовательские стили, используйте открытый форк Stylus.
 redirects:
   - /front-end/font_smoothing_for_the_developer_and_user_on_mac_os/
 icon: a-large-small

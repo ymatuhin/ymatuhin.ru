@@ -12,6 +12,11 @@ tags:
 image:
   path: clearfix/clearfix.png
   alt: Как работает Clearfix CSS
+updated: 2026-12-24
+upd: >-
+  Для раскладки страниц вместо `float` используют Flexbox и CSS Grid. А если обтекание всё же
+  нужно, вместо хака с псевдоэлементами достаточно задать контейнеру `display: flow-root;` — он
+  поддерживается всеми современными браузерами.
 redirects:
   - /front-end/float_and_clearfix/
 icon: text-align-start

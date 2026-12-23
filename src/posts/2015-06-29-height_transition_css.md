@@ -12,6 +12,13 @@ tags:
 image:
   path: animate_height/transition_sign.jpg
   alt: CSS анимация высоты через transition
+updated: 2026-12-24
+upd: >-
+  Угадывать `max-height` больше не обязательно: кроссбраузерно высоту до `auto` можно
+  анимировать через CSS Grid (`grid-template-rows` от `0fr` к `1fr`), а в браузерах на Chromium
+  с версии 129 работает нативное свойство [`interpolate-size:
+  allow-keywords`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/interpolate-size)
+  (в Firefox и Safari поддержки пока нет).
 redirects:
   - /front-end/height_transition_css/
 icon: move-vertical
@@ -35,7 +42,7 @@ icon: move-vertical
 1. Задать достаточно большую максимальную высоту, чтобы в дальнейшем анимировать её до нужных нам размеров;
 1. Установить `overflow: hidden`, чтобы содержимое скрывалось при анимации;
 1. Помнить про `padding`, а именно про то, что если он есть, то его тоже нужно будет анимировать до 0, чтобы наш блок
-   полностью исчез;
+   полностью исчез.
 
 ### Анимация высоты с 0 до auto
 

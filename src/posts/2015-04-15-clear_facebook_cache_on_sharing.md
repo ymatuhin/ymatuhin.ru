@@ -13,6 +13,12 @@ tags:
 image:
   path: facebook_sharing_error/facebook_sharing_error.png
   alt: Ошибка при шаринге в Facebook — 404 Страница не найдена
+updated: 2026-12-24
+upd: >-
+  В [Sharing Debugger](https://developers.facebook.com/tools/debug/) кнопка повторного
+  сканирования теперь называется `Scrape Again`, документация `pages.clearCache` ВКонтакте
+  переехала на [dev.vk.ru](https://dev.vk.ru/ru/method/pages.clearCache), а в Telegram превью
+  ссылок обновляют через бота [@WebpageBot](https://t.me/WebpageBot).
 redirects:
   - /front-end/clear_facebook_cache_on_sharing/
 icon: share-2

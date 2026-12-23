@@ -12,6 +12,11 @@ tags:
 image:
   path: svg/svg_logo.png
   alt: Логотип SVG
+updated: 2026-12-24
+upd: >-
+  SVG поддерживают все современные браузеры: трюки с `<image>` и градиентами для IE 8 больше не
+  нужны — достаточно обычного `<img src="test.svg" alt="">`, инлайн-`<svg>` или
+  `background-image: url(test.svg)`.
 redirects:
   - /front-end/tricks_with_svg_and_safe_use/
 icon: pen-tool
@@ -60,7 +65,7 @@ icon: pen-tool
 ```
 
 А браузеры, которые не поддерживают SVG, проигнорируют неизвестный тег SVG. Но из-за того, что img и image — это одно и
-то же, то они увидят этот код вот таким:
+то же, они увидят этот код вот таким:
 
 ```html
 <img src="test.png" width="100" height="100">

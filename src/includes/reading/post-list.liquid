@@ -1,0 +1,22 @@
+{% assign previousYear = nil %}
+{% assign headingLevel = 2 %}
+{% for post in posts %}
+  {% assign year = nil %}
+  {% if forloop.index > recentCount %}
+    {% assign year = post.date | dateISO | slice: 0, 4 %}
+  {% endif %}
+  {% if forloop.first or year != previousYear %}
+    {% unless forloop.first %}</ol>{% endunless %}
+    {% if year %}
+      {% assign headingLevel = 3 %}
+      <h2 class="post-year" id="year-{{ year }}">{{ year }}</h2>
+      <ol class="post-list" aria-labelledby="year-{{ year }}">
+    {% else %}
+      <ol class="post-list" aria-labelledby="home-posts">
+    {% endif %}
+    {% assign previousYear = year %}
+  {% endif %}
+  {% include "reading/post-card.liquid" %}
+  {% if forloop.last %}</ol>{% endif %}
+{% endfor %}
+<script type="module" src="/assets/js/card-topics.js"></script>

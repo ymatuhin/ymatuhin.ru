@@ -36,11 +36,11 @@ icon: flask-conical
 
 {% mediaImage "test-framework/sith-database.gif", "Flux Challenge — база данных ситхов", "lazy", true %}
 
-Подробнее о задании читайте в репозитории [Flux challenge](https://github.com/staltz/flux-challenge){rel="nofollow"},
+Подробнее о задании читайте в репозитории [Flux challenge](https://github.com/staltz/flux-challenge){rel="nofollow"}
 или на русском [у меня](https://github.com/ymatuhin/architect/blob/master/learning-1-sith-backbone/README.md){rel="nofollow"}.
 
 Также есть еще одно нетривиальное, но простое задание, чтобы показать проблему взаимодействия Redux и
-react-router — [friend-list](https://github.com/DerekCuevas/friend-list). Там же в репозитории можно посмотреть решения
+react-router, — [friend-list](https://github.com/DerekCuevas/friend-list). Там же в репозитории можно посмотреть решения
 на [Cycle.js](http://cycle.js.org/).
 
 {% mediaImage "test-framework/friendlist.gif", "Friend List" %}

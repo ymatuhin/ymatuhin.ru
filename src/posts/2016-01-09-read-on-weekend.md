@@ -39,21 +39,21 @@ Hibbert ([@joshnh](http://codepen.io/joshnh)) on CodePen'
 ## Статьи и видео
 
 1. [Воркшоп React.js и архитектура Flux][38]{rel="nofollow"} — крутой старт по реакту и флюксу.
-1. [Что читает в PCC Вадим Макеев][23]{rel="nofollow"}
+1. [Что читает в RSS Вадим Макеев][23]{rel="nofollow"}
 1. [Список YouTube-каналов для обучения веб-разработке][24]{rel="nofollow"}
 1. [Чеклист по установке и настройке нового сайта на WordPress][19]{rel="nofollow"}
-1. 🇺🇸  [React для начинающих][39]{rel="nofollow"}
-1. 🇺🇸  [Руководство по React.js][1]{rel="nofollow"}
-1. 🇺🇸  [Путь React.js: руководство по началу работы][2]{rel="nofollow"}
-1. 🇺🇸  [Руководство по Canvas][6]{rel="nofollow"}
-1. 🇺🇸  [Awesome Frontend Development][8]{rel="nofollow"}
-1. 🇺🇸  [Возможно, вам не нужен jQuery][11]{rel="nofollow"}
-1. 🇺🇸  [HTML5 кроссбраузерные полифилы][7]{rel="nofollow"}
-1. 🇺🇸  [Как должно выглядеть хорошее резюме][26]{rel="nofollow"}
-1. 🇺🇸  [Вопросы по JS на собеседовании][35]{rel="nofollow"}
-1. 🇺🇸  [Примеры использования Flexbox][36]{rel="nofollow"}
-1. 🇺🇸  [Critical 0.7.0][37]{rel="nofollow"}
-1. 🇺🇸  [Webpack dev server ProTip][40]{rel="nofollow"}
+1. 🇺🇸 [React для начинающих][39]{rel="nofollow"}
+1. 🇺🇸 [Руководство по React.js][1]{rel="nofollow"}
+1. 🇺🇸 [Путь React.js: руководство по началу работы][2]{rel="nofollow"}
+1. 🇺🇸 [Руководство по Canvas][6]{rel="nofollow"}
+1. 🇺🇸 [Awesome Frontend Development][8]{rel="nofollow"}
+1. 🇺🇸 [Возможно, вам не нужен jQuery][11]{rel="nofollow"}
+1. 🇺🇸 [HTML5 кроссбраузерные полифилы][7]{rel="nofollow"}
+1. 🇺🇸 [Как должно выглядеть хорошее резюме][26]{rel="nofollow"}
+1. 🇺🇸 [Вопросы по JS на собеседовании][35]{rel="nofollow"}
+1. 🇺🇸 [Примеры использования Flexbox][36]{rel="nofollow"}
+1. 🇺🇸 [Critical 0.7.0][37]{rel="nofollow"}
+1. 🇺🇸 [Webpack dev server ProTip][40]{rel="nofollow"}
 
 ## Книги
 
@@ -61,36 +61,36 @@ Hibbert ([@joshnh](http://codepen.io/joshnh)) on CodePen'
 1. [Современные возможности JavaScript][16]{rel="nofollow"}
 1. [Сюрреализм на JavaScript][14]{rel="nofollow"}
 1. [Карманное руководство по написанию SVG][18]{rel="nofollow"}
-1. 🇺🇸  [Книги по JS разных уровней][10]{rel="nofollow"}
-1. 🇺🇸  [Изучаем JavaScript шаблоны проектирования][13]{rel="nofollow"}
-1. 🇺🇸  [JS шаблоны проектирования][17]{rel="nofollow"}
+1. 🇺🇸 [Книги по JS разных уровней][10]{rel="nofollow"}
+1. 🇺🇸 [Изучаем JavaScript шаблоны проектирования][13]{rel="nofollow"}
+1. 🇺🇸 [JS шаблоны проектирования][17]{rel="nofollow"}
 
 ## Библиотеки и фреймворки
 
-1. 🇺🇸  [Garlicjs][9]{rel="nofollow"} — сохраняет данные, введенные пользователем в формы
-1. 🇺🇸  [Барон][12]{rel="nofollow"} — нативный скролл с кастомным скроллбаром
-1. 🇺🇸  [Email-фреймворк][5]{rel="nofollow"} — шаблон для email-писем
-1. 🇺🇸  [jQuery Aim][15]{rel="nofollow"} — гениальный плагин, жаль под jQuery и, возможно, будет тормозить, но идея очень
-   крутая
-1. 🇺🇸  [jQuery Dot Dot Dot][22]{rel="nofollow"} — обрезает текст по высоте блока и ставит многоточие
-1. 🇺🇸  [Полифил для flexbox][32]{rel="nofollow"}
-1. 🇺🇸  [Полифилы по User Agent][31]{rel="nofollow"}
-1. 🇺🇸  [Clipboard.js][28]{rel="nofollow"}
-1. 🇺🇸  [Fast.js][33]{rel="nofollow"} — оптимизированные версии для встроенных JavaScript-методов, таких как `forEach`,
+1. 🇺🇸 [Garlicjs][9]{rel="nofollow"} — сохраняет данные, введенные пользователем в формы.
+1. 🇺🇸 [Барон][12]{rel="nofollow"} — нативный скролл с кастомным скроллбаром.
+1. 🇺🇸 [Email-фреймворк][5]{rel="nofollow"} — шаблон для email-писем.
+1. 🇺🇸 [jQuery Aim][15]{rel="nofollow"} — гениальный плагин, жаль под jQuery и, возможно, будет тормозить, но идея очень
+   крутая.
+1. 🇺🇸 [jQuery Dot Dot Dot][22]{rel="nofollow"} — обрезает текст по высоте блока и ставит многоточие.
+1. 🇺🇸 [Полифил для flexbox][32]{rel="nofollow"}
+1. 🇺🇸 [Полифилы по User Agent][31]{rel="nofollow"}
+1. 🇺🇸 [Clipboard.js][28]{rel="nofollow"}
+1. 🇺🇸 [Fast.js][33]{rel="nofollow"} — оптимизированные версии для встроенных JavaScript-методов, таких как `forEach`,
    `map`, `reduce`.
-1. 🇺🇸  [KeyboardJS][34]{rel="nofollow"} — библиотека для работы с клавиатурными сочетаниями.
-1. 🇺🇸  [AnyBarWebpackPlugin][41]{rel="nofollow"}
+1. 🇺🇸 [KeyboardJS][34]{rel="nofollow"} — библиотека для работы с клавиатурными сочетаниями.
+1. 🇺🇸 [AnyBarWebpackPlugin][41]{rel="nofollow"}
 
 ## Сервисы
 
 1. [Это кеш. Определенно, кеш][21]{rel="nofollow"} — куда посылать клиентов, которые не видят правок.
-1. 🇺🇸  [Inline-css][4]{rel="nofollow"} — сервис для заинлайнивания CSS-свойств. Нужен для email-рассылок.
-1. 🇺🇸  [Instacode][42]{rel="nofollow"} — генератор изображений с кодом, пример в шапке
+1. 🇺🇸 [Inline-css][4]{rel="nofollow"} — сервис для заинлайнивания CSS-свойств. Нужен для email-рассылок.
+1. 🇺🇸 [Instacode][42]{rel="nofollow"} — генератор изображений с кодом, пример в шапке
    статьи «[Что нужно знать и уметь front-end-разработчику в 2015/2016](/posts/what_front_end_developer_need_to_know_in_2015-2016/)».
-1. 🇺🇸  [Баг-репортинг для интернета][20]{rel="nofollow"}
-1. 🇺🇸  [Анимированные визуализации структур данных][25]{rel="nofollow"}
+1. 🇺🇸 [Баг-репортинг для интернета][20]{rel="nofollow"}
+1. 🇺🇸 [Анимированные визуализации структур данных][25]{rel="nofollow"}
 1. 🇺🇸 Букмарклет для [тестирования сайта по медиавыражениям][27]{rel="nofollow"}
-1. 🇺🇸  [Grid Lover][29]{rel="nofollow"} и 🇺🇸  [Type Scale][30]{rel="nofollow"} — вертикальная сетка для текста и
+1. 🇺🇸 [Grid Lover][29]{rel="nofollow"} и 🇺🇸 [Type Scale][30]{rel="nofollow"} — вертикальная сетка для текста и
    подбор пропорции увеличения шрифта.
 
 ### Шорткат недели

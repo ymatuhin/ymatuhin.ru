@@ -1147,7 +1147,7 @@ blockquote {
   }
 }
 .prose .upd {
-  padding: 1rem;
+  padding: 1rem 1.25rem;
   border-inline-start: 3px solid var(--accent);
   background: var(--surface);
 }

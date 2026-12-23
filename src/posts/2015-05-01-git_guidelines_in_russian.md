@@ -8,10 +8,13 @@ tags:
   - development
   - tools
   - git
-  - archive
 image:
   path: git/git_guide.png
   alt: Руководства по GIT на русском языке
+updated: 2026-12-24
+upd: >-
+  У книги Pro Git вышло [второе издание на русском](https://git-scm.com/book/ru/v2) — лучше
+  сразу читать его вместо первой версии по ссылке ниже.
 redirects:
   - /front-end/git_guidelines_in_russian/
 icon: book-open

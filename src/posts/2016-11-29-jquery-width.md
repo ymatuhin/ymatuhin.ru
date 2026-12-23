@@ -14,6 +14,11 @@ tags:
 image:
   path: jquery/jquery.jpg
   alt: jQuery.width
+updated: 2026-12-24
+upd: >-
+  В современных версиях jQuery `.width()` тоже умеет возвращать дробные значения. При замене
+  важно помнить разницу: `.width()` измеряет только ширину содержимого, а
+  `getBoundingClientRect().width` включает `padding`, `border` и учитывает CSS-трансформации.
 redirects:
   - /front-end/jquery-width/
 icon: move-horizontal
@@ -42,5 +47,5 @@ $(".element").get(0).getBoundingClientRect().height
 
 {% mediaImage "jquery/support.png", "Поддержка метода getBoundingClientRect" %}
 
-Полезная информация этого поста влезает в твит, но твиты уходят в небытие и больше их никто не прочитает. Поэтому я
+Полезная информация этого поста влезает в твит, но твиты уходят в небытие, и больше их никто не прочитает. Поэтому я
 публикую это в блоге.

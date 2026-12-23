@@ -14,6 +14,11 @@ tags:
 image:
   path: san_francisco/san_francisco.jpg
   alt: San Francisco
+updated: 2026-12-24
+upd: >-
+  В CSS давно есть стандартное семейство `system-ui`: достаточно написать `font-family:
+  system-ui, sans-serif;`, и на macOS и iOS браузер сам подключит San Francisco без префиксов и
+  приватных имён шрифта.
 redirects:
   - /front-end/using_san_francisco_font/
 icon: case-sensitive

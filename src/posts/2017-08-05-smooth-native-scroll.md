@@ -12,6 +12,12 @@ tags:
 image:
   path: scroll/scrollbar-windows.jpg
   alt: Полосы прокрутки семейства Windows
+updated: 2026-12-24
+upd: >-
+  Полифил больше не нужен: `{ behavior: 'smooth' }` в JavaScript и CSS-свойство
+  `scroll-behavior: smooth` поддерживаются всеми современными браузерами (включая Safari с
+  версии 15.4). В CSS лучше включать плавную прокрутку внутри `@media (prefers-reduced-motion:
+  no-preference)`.
 redirects:
   - /front-end/smooth-native-scroll/
 icon: mouse
