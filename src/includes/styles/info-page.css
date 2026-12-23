@@ -1,30 +1,9 @@
-/* Secondary pages: 404. Shared type, colors and feed cards live in reading.css and reading-list.css. */
-.prose .info-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-  padding: 0;
-  list-style: none;
+.note-header .site-mark {
+  inline-size: 6rem;
 }
-.prose .info-links li {
-  margin: 0;
-}
-.info-links a {
-  display: inline-flex;
-  align-items: center;
-  min-block-size: 2.75rem;
-  padding-inline: var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-control);
-  color: var(--ink);
-  font-weight: 700;
-  text-decoration: none;
-}
-.info-links a:active {
-  background: var(--accent-soft);
-}
-@media (hover: hover) and (pointer: fine) {
-  .info-links a:hover {
-    background: var(--accent-soft);
+@container (inline-size >= 64rem) {
+  .note-header .site-mark {
+    /* Align the visible mark with the avatar, excluding the SVG's top padding. */
+    margin-block-start: -0.98rem;
   }
 }

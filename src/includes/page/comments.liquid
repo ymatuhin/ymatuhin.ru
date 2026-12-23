@@ -1,4 +1,4 @@
-<div class="comments" data-comments-preview>
+<div class="comments" data-comments="{{ page.url }}">
   <ol class="comments-list" id="comments-list" aria-label="Комментарии" hidden></ol>
   <form class="comment-form" aria-label="Добавить комментарий">
     <fieldset disabled>
@@ -13,10 +13,11 @@
         <label for="comment-body">Комментарий</label>
         <textarea id="comment-body" name="body" rows="4" placeholder="Поделитесь опытом или задайте вопрос" maxlength="5000" required></textarea>
       </div>
+      <div data-turnstile></div>
       <button class="comment-submit" type="submit">Добавить комментарий</button>
     </fieldset>
-    <p class="visually-hidden" role="status" data-comment-status></p>
-    <noscript><p class="form-note">Для предпросмотра комментариев включите JavaScript.</p></noscript>
+    <p class="form-note" role="status" data-comment-status></p>
+    <noscript><p class="form-note">Для комментариев включите JavaScript.</p></noscript>
   </form>
   <script src="/assets/js/comments.js" type="module"></script>
 </div>

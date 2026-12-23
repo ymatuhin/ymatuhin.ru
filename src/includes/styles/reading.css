@@ -28,7 +28,6 @@
   --source-x: light-dark(oklch(0% 0 none), oklch(100% 0 none));
   --font-site: system-ui, sans-serif;
   /* Type scale, smallest to largest. Prose uses --text-body; interface text uses fixed steps. */
-  --text-label: 0.75rem;
   --text-caption: 0.8125rem;
   --text-small: 0.875rem;
   --text-ui: 1rem;
@@ -77,7 +76,7 @@
   /* 768px of text, as accepted in stage 05. */
   --reading-width: 48rem;
   --author-photo-gap: 1.9375rem;
-  --author-name-gap: var(--space-3);
+  --author-name-gap: var(--space-1);
 }
 /* Accepted composition from stages 05–06; post pages only. */
 *,
@@ -247,6 +246,12 @@ h3 {
 .author-description {
   color: var(--muted);
   max-inline-size: 26rem;
+}
+.author-tagline {
+  display: block;
+  margin-block-end: var(--space-3);
+  font-size: var(--text-small);
+  color: var(--faint);
 }
 .author-description a {
   color: var(--ink);
@@ -772,14 +777,15 @@ blockquote {
   .reactions-side {
     gap: 0;
   }
+  .reactions-side small:not(:empty) {
+    margin-block-start: 0.5rem;
+  }
   /* Same quiet label as the widget headings in the rail. */
   .reactions.reactions-side h2 {
     color: var(--faint);
-    font-size: var(--text-label);
+    font-size: var(--text-small);
     font-weight: 500;
-    letter-spacing: 0.06em;
     line-height: 1rem;
-    text-transform: uppercase;
     margin-block-end: 1rem;
   }
   .reactions-side .reaction-buttons {
@@ -917,6 +923,9 @@ blockquote {
   .identity .avatar {
     margin-block-end: calc(var(--author-photo-gap) - var(--author-name-gap));
   }
+  .author-tagline {
+    margin-block-end: var(--space-6);
+  }
 }
 
 .frame {
@@ -925,13 +934,17 @@ blockquote {
   gap: var(--gap);
   min-block-size: 100svh;
 }
-.site-footer,
-.site-footer nav,
-.footer-settings {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--space-6);
+.site-mark {
+  display: block;
+  inline-size: 1.5rem;
+  aspect-ratio: 1;
+  background: var(--accent);
+  mask: url('/favicon.svg') center / contain no-repeat;
+}
+.prose > .site-mark {
+  margin-block-start: var(--space-8);
+  /* Offset the transparent left edge of the SVG. */
+  translate: -6.9% 0;
 }
 .theme-select {
   padding: 0.375rem 0.5rem;
@@ -946,7 +959,10 @@ blockquote {
   box-shadow: 0 0 0 1px var(--accent);
 }
 .site-footer {
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--space-3);
   inline-size: min(calc(100% - var(--gutter) * 2), 78rem);
   margin-inline: auto;
   margin-block-start: auto;
@@ -954,12 +970,29 @@ blockquote {
   border-block-start: 1px solid var(--line);
   color: var(--muted);
   font-size: var(--text-small);
-  line-height: 1.6;
+  line-height: 1.5rem;
+}
+.footer-copyright {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+.footer-copyright a {
+  font-weight: 600;
+}
+.footer-copyright small {
+  font-size: var(--text-caption);
+}
+.site-footer .theme-select {
+  justify-self: end;
+}
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: var(--space-6);
 }
 .site-footer a {
-  display: inline-block;
-  padding-block: 0.6875rem;
-  margin-block: -0.6875rem;
   color: var(--ink);
   text-decoration: none;
 }
@@ -969,14 +1002,20 @@ blockquote {
     text-decoration: underline;
   }
 }
-@container (inline-size >= 42rem) {
+@container (inline-size < 42rem) {
   .site-footer {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    justify-items: start;
+    grid-template-columns: 1fr auto;
+    row-gap: var(--space-1);
   }
-  .footer-settings {
-    justify-self: end;
+  .footer-copyright {
+    grid-row: span 2;
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+}
+@container (inline-size < 26rem) {
+  .site-footer nav {
+    gap: var(--space-3);
   }
 }
 @container (inline-size < 64rem) {
@@ -1165,13 +1204,14 @@ blockquote {
 }
 .discussion-icon,
 .source-action-icon {
-  display: inline-block;
+  flex: none;
   inline-size: 1.125em;
   block-size: 1.125em;
-  vertical-align: -0.2em;
 }
 .card-action {
-  display: inline;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
   max-inline-size: 100%;
   color: var(--muted);
   font-size: var(--text-small);
@@ -1187,7 +1227,7 @@ blockquote {
   text-underline-offset: 0.19em;
 }
 .note > .card-action {
-  display: block;
+  display: flex;
   width: fit-content;
   margin-block-start: var(--space-6);
 }

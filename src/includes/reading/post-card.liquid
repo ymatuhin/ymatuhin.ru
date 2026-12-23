@@ -6,7 +6,6 @@
         <span class="date-mark"><span class="source-mark" data-source="{{ post.data.source | default: 'site' }}" role="img" aria-label="Источник: {{ sourceLabel }}" title="Источник: {{ sourceLabel }}"></span><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
       {% else %}
         <span class="date-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu: true }}</time></span>
-        {% render "reading/time.liquid", body: post.content %}
       {% endif %}
       {% if post.data.tags contains 'archive' %}
         <span class="outdated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Устарело</span>
@@ -14,7 +13,7 @@
       {% if post.data.updated %}
         <span class="updated-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6.1a8 8 0 0 1 13.2 3.2M4.7 14.7a8 8 0 0 0 13.2 3.2"/></svg><span>Обновлено <time datetime="{{ post.data.updated | dateISO }}">{{ post.data.updated | dateRu: true }}</time></span></span>
       {% endif %}
-      {% render "reading/card-topics.liquid", tags: post.data.tags, collections: collections %}
+      {% render "reading/card-topics.liquid", tags: post.data.tags, collections: collections, showIcon: true %}
     </div>
     {% if post.data.mini %}
       <div class="prose">{{ post.content | listContent }}</div>
@@ -28,7 +27,7 @@
       {% if post.data.source == 'telegram' or post.data.source == 'x' %}
         {% render "reading/external-discussion.liquid", source: post.data.source, sourceUrl: post.data.sourceUrl %}
       {% elsif post.data.comments != false %}
-        <a class="card-action" href="{{ post.url }}#comments" aria-label="Обсудить на сайте"><svg class="discussion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6a7.5 7.5 0 0 1 8.5-12H13a7.5 7.5 0 0 1 7 7.5Z"/></svg>&nbsp;<span class="card-action-text">Обсудить</span></a>
+        <a class="card-action" href="{{ post.url }}#comments" aria-label="Обсудить на сайте"><svg class="discussion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H9l-5 3v-6a7.5 7.5 0 0 1 8.5-12H13a7.5 7.5 0 0 1 7 7.5Z"/></svg><span class="card-action-text">Обсудить</span></a>
       {% endif %}
       {% if post.data.mini %}{% include "reading/reactions.liquid", placement: "reactions-feed", noteKey: post.url %}{% endif %}
     </footer>

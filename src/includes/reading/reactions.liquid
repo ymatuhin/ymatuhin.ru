@@ -9,5 +9,6 @@
       <button class="reaction" type="button" data-reaction="{{ reaction.id }}" data-selected="false" aria-label="{{ reaction.label }}: 0" title="{{ reaction.label }}" disabled><span class="reaction-emoji" aria-hidden="true">{{ reaction.emoji }}</span><span class="reaction-count" hidden></span></button>
     {% endfor %}
   </div>
+  <small role="status"></small>
 </section>
 <script src="/assets/js/reactions.js" type="module"></script>

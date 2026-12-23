@@ -1,0 +1,7 @@
+{
+  "name": "ymatuhin-local",
+  "compatibility_date": "2025-06-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "discussion", "database_id": "discussion" }
+  ]
+}

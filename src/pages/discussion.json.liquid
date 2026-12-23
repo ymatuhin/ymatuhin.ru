@@ -1,0 +1,9 @@
+---
+permalink: /discussion.json
+eleventyExcludeFromCollections: true
+---
+{
+  {% for post in collections.posts %}
+    {{ post.url | json }}: {% if post.data.source == 'telegram' or post.data.source == 'x' or post.data.comments == false %}false{% else %}true{% endif %}{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+}

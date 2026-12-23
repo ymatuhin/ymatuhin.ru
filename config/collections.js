@@ -9,7 +9,7 @@ const staticLegacyRedirects = [
   ...Array.from({ length: 7 }, (_, i) => ({ from: `/posts/${i + 2}/`, to: '/posts/' })),
   { from: '/tags/', to: '/posts/' },
   { from: '/tag/', to: '/posts/' },
-  { from: '/projects/', to: '/' },
+  { from: '/projects/', to: '/about/' },
 ];
 const extractPostTags = (item) => {
   if (!item?.data?.tags) return [];

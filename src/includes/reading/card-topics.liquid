@@ -3,7 +3,15 @@
     {% unless itemTag == 'archive' or itemTag == 'post' or itemTag == 'posts' %}
       {% assign tagKey = itemTag | tagSlug %}
       {% assign tagPageData = collections.tagPages | where: "key", tagKey | first %}
-      {% if tagPageData %}<a href="/tag/{{ tagPageData.slug }}/">{{ itemTag | tagLabel }}</a>{% endif %}
+      {% if tagPageData %}
+        <a href="/tag/{{ tagPageData.slug }}/">
+          {% if showIcon %}
+            {{ "tag" | lucideIcon: "topics-icon" }}
+            {% assign showIcon = false %}
+          {% endif %}
+          {{ itemTag | tagLabel }}
+        </a>
+      {% endif %}
     {% endunless %}
   {% endfor %}
 </div>

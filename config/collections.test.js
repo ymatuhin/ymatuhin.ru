@@ -9,5 +9,5 @@ test('removed topic and project lists redirect to the closest existing pages', (
   const target = (from) => redirects.find((redirect) => redirect.from === from)?.to;
   assert.equal(target('/tags/'), '/posts/');
   assert.equal(target('/tag/'), '/posts/');
-  assert.equal(target('/projects/'), '/');
+  assert.equal(target('/projects/'), '/about/');
 });

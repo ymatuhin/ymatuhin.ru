@@ -4,7 +4,6 @@ type: AboutPage
 title: Обо мне
 description: О Юрии Матюхине — фронтенд-разработчике и авторе блога ymatuhin.ru.
 permalink: /about/
-robots: noindex,follow
 ---
 
 Фронтенд-разработчик и фронтенд-лид в [Lifehacker](https://lifehacker.ru/) и [BurningHut](https://burninghut.ru/). [На главной](/) пишу о разработке и полезных находках.
