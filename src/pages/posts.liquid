@@ -17,6 +17,7 @@ description: Все публикации Юрия Матюхина по года
     <a class="archive-entry{% if post.data.tags contains 'archive' %} is-outdated{% endif %}" href="{{ post.url }}">
       <time datetime="{{ post.date | dateISO }}">{{ post.date | dateRu }}</time>
       <span>
+        {% render "reading/source-icon.liquid", source: post.data.source, standalone: true %}
         <span class="archive-title">{{ post.data.title | default: post.data.description | strip_html | escape }}</span>
         {% include "reading/outdated-mark.liquid" %}
       </span>

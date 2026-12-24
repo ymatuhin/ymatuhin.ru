@@ -12,6 +12,19 @@ pnpm build   # production build to _site/
 
 `design-variants/` holds design explorations for the site. It lives outside `src/` and never gets into the build.
 
+## Заметки из Телеграма
+
+[GitHub Actions](.github/workflows/sync-telegram.yml) каждый день в 04:17 UTC проверяет
+[@yury_matuhin](https://t.me/s/yury_matuhin), коммитит новые заметки и отправляет их
+в ветку по умолчанию. Запуск вручную доступен в Actions → Sync Telegram.
+Локально `pnpm sync:telegram` (Node.js 24) создаёт заметки в `src/posts/`
+и сохраняет фото в `public/assets/img/telegram/` без коммита.
+
+Скрипт читает публичную страницу без токена. Он сохраняет текст, дату и ссылку на оригинал.
+Фото загружаются в размере, доступном на публичной странице. Сообщения без текста, пересылки и отдельные ссылки на статьи
+этого сайта пропускаются. Правки и удаления из канала не переносятся.
+Если удалить файл на сайте, следующий импорт создаст его снова.
+
 ## Реакции и комментарии
 
 Сайт собирается как раньше. Pages Functions обслуживает только `/api/discussion`.

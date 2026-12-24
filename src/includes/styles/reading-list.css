@@ -33,6 +33,10 @@
 .archive-entry.is-outdated time {
   color: var(--faint);
 }
+.archive-entry .source-action-icon {
+  vertical-align: -0.18em;
+  color: var(--muted);
+}
 .archive-entry .outdated-mark {
   margin-inline-start: var(--space-2);
   padding-inline: var(--space-2);
@@ -235,18 +239,8 @@
 .post-list .is-mini article {
   gap: 0.5rem;
 }
-.post-list .is-mini .card-link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
+.post-list .card-action {
   font-weight: 600;
-}
-.post-list .is-mini .card-link::after {
-  z-index: 1;
-}
-.post-list .is-mini :is(.prose a, button) {
-  position: relative;
-  z-index: 2;
 }
 .post-list .is-mini .prose {
   font-size: var(--text-body);

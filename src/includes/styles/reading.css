@@ -656,7 +656,7 @@ blockquote {
 :is(.show-more summary, .widget-list a, .topics a, .card-action, .home-all-posts) {
   position: relative;
 }
-:is(.show-more summary, .widget-list a, .card-action, .home-all-posts)::before {
+:is(.show-more summary, .widget-list a, .note > .card-action, .home-all-posts)::before {
   content: '';
   position: absolute;
   inset-inline: -0.375rem;

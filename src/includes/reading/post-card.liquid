@@ -10,7 +10,7 @@
 {% endunless %}
 <li class="post-card{% if post.data.mini %} is-mini{% endif %}{% if post.data.tags contains 'archive' %} is-outdated{% endif %}{% if cardImagePath %} has-image{% endif %}">
   <article {% if post.data.mini %}aria-label="Заметка от {{ post.date | dateRu: true }}"{% else %}aria-labelledby="post-{{ forloop.index }}"{% endif %}>
-    <div class="metadata card-meta">
+    <div class="metadata card-meta" data-no-external-arrow>
       {% if post.data.mini %}
         {% case post.data.source %}{% when 'telegram' %}{% assign sourceLabel = 'Telegram' %}{% when 'x' %}{% assign sourceLabel = 'X (Twitter)' %}{% else %}{% assign sourceLabel = 'Сайт' %}{% endcase %}
         {% if cardUrl != post.url %}

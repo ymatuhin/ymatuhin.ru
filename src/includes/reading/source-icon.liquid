@@ -1,0 +1,4 @@
+{%- case source -%}
+  {% when 'telegram' %}<svg class="source-action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" {% if standalone %}role="img" aria-label="Telegram"{% else %}aria-hidden="true"{% endif %}><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+  {% when 'x' %}<svg class="source-action-icon" viewBox="0 0 24 24" fill="currentColor" {% if standalone %}role="img" aria-label="X (Twitter)"{% else %}aria-hidden="true"{% endif %}><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.828L0 1.153h7.594l5.243 6.932zM17.61 20.646h2.039L6.486 3.24H4.298z"/></svg>
+{%- endcase -%}

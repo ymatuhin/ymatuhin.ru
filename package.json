@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Personal website and blog built with Eleventy — https://ymatuhin.ru",
   "scripts": {
+    "sync:telegram": "node scripts/sync-telegram.mjs",
     "prototype:widgets": "NODE_ENV=production eleventy --output=.scratch/redesign/sidebar-styles-prototype/site --quiet && node .scratch/redesign/sidebar-styles-prototype/serve.cjs",
     "start": "rm -rf _site && NODE_ENV=development eleventy --serve",
     "build": "rm -rf _site && NODE_ENV=production eleventy",

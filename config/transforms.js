@@ -62,8 +62,8 @@ export function addExternalLinkArrows(content) {
     try { target = new URL(link.attribs.href, site.url); } catch { continue; }
     if (!['http:', 'https:'].includes(target.protocol) || target.hostname.replace(/^www\./, '') === ownHost) continue;
     if (DomUtils.findOne((node) => node.attribs?.class?.split(/\s+/).includes('external-arrow'), link.children)) continue;
-    // Lists that are external by context (contacts, links from the note) opt out with data-no-external-arrow.
-    let ancestor = link.parent;
+    // Links and lists that are external by context opt out with data-no-external-arrow.
+    let ancestor = link;
     while (ancestor && !(ancestor.attribs && 'data-no-external-arrow' in ancestor.attribs)) ancestor = ancestor.parent;
     if (ancestor) continue;
     // Patch the original source so scripts, code examples and SVG markup stay intact.
