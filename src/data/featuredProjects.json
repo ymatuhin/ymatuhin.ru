@@ -1,5 +1,13 @@
 [
     {
+        "name": "lgtmaybe",
+        "icon": "file-diff",
+        "sidebarSummary": "Код-ревью изменений в Git после ИИ-агентов.",
+        "summary": "Локальное приложение для код-ревью изменений в Git после ИИ-агентов: убирает шум, сохраняет прогресс и собирает замечания в промпт.",
+        "category": "service",
+        "link": "https://github.com/ymatuhin/lgtmaybe"
+    },
+    {
         "name": "Pingometr для SwiftBar",
         "icon": "activity",
         "sidebarSummary": "Стабильность сети в меню macOS.",
@@ -8,21 +16,20 @@
         "link": "https://github.com/ymatuhin/swiftbar-pingometer"
     },
     {
-        "name": "Какая сейчас неделя?",
-        "icon": "calendar-range",
-        "sidebarSummary": "Чётная или нечётная неделя для студентов.",
-        "summary": "Подсказывает студентам, четная сейчас неделя или нет, и помогает не запутаться в расписании.",
-        "category": "service",
-        "cover": "projects/whataweek.png",
-        "link": "https://whataweek.ru/"
-    },
-    {
         "name": "Lines98",
         "icon": "grid-3x3",
         "sidebarSummary": "Классическая головоломка в браузере.",
         "summary": "Небольшая браузерная игра-головоломка по мотивам классических Lines 98 с шариками и сериями.",
         "category": "game",
         "link": "https://lines98.ru/"
+    },
+    {
+        "name": "Какая сейчас неделя?",
+        "icon": "calendar-range",
+        "summary": "Подсказывает студентам, четная сейчас неделя или нет, и помогает не запутаться в расписании.",
+        "category": "service",
+        "cover": "projects/whataweek.png",
+        "link": "https://whataweek.ru/"
     },
     {
         "name": "Автопрефиксер онлайн",
