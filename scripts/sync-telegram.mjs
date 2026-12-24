@@ -84,7 +84,8 @@ description: ${JSON.stringify(description)}
 ---
 <p>${render(body)}</p>
 ${images}`;
-    notes.push({ id, content, photos });
+    const file = `src/posts/${date.slice(0, 10)}-telegram-${id}.html`;
+    notes.push({ file, content, photos });
   }
   const before = DomUtils.findOne((el) => el.attribs['data-before'], page.children)?.attribs[
     'data-before'
@@ -104,8 +105,7 @@ if (import.meta.main) {
       throw new Error('Некорректная пагинация Telegram');
     cursor = Number(before);
     url = before ? `${feed}?before=${cursor}` : null;
-    for (const { id, content, photos } of notes) {
-      const file = `src/posts/telegram-${id}.html`;
+    for (const { file, content, photos } of notes) {
       if (existsSync(file)) continue;
       for (const photo of photos) {
         const image = await fetch(photo.url, {

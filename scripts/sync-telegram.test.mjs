@@ -5,7 +5,7 @@ import { parsePage } from './sync-telegram.mjs';
 function message(id, body, extra = '') {
   return `<div data-post="yury_matuhin/${id}" class="tgme_widget_message ${extra}">
     <div class="js-message_text">${body}</div>
-    <time datetime="2023-12-27T12:55:54+00:00"></time>
+    <time datetime="2023-12-28T01:55:54+03:00"></time>
   </div>`;
 }
 
@@ -19,10 +19,10 @@ test('Сохраняет дату, форматирование и безопа�
   );
   assert.equal(before, '56');
   assert.equal(notes.length, 1);
-  const [{ id, content }] = notes;
-  assert.equal(id, '56');
+  const [{ file, content }] = notes;
+  assert.equal(file, 'src/posts/2023-12-27-telegram-56.html');
   assert.ok(content.includes('sourceUrl: https://t.me/yury_matuhin/56'));
-  assert.ok(content.includes('date: 2023-12-27T12:55:54.000Z'));
+  assert.ok(content.includes('date: 2023-12-27T22:55:54.000Z'));
   assert.ok(
     content.includes(
       '<p><b>раз<br><br>два</b> <a href="https://example.org/">сайт</a> текст &lt;script&gt;</p>',
