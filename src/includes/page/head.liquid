@@ -89,8 +89,8 @@
     {% include "styles/external-links.css" %}
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
   </style>
-  {% comment %} Reactions only work with assets/js/reactions.js; without scripts the block would be a row of dead buttons. {% endcomment %}
-  <noscript><style>[data-reactions] { display: none !important; }</style></noscript>
+  {% comment %} Reactions and the loading status only work with JS; without scripts the reactions block would be a row of dead buttons. {% endcomment %}
+  <noscript><style>[data-reactions], [data-comment-status] { display: none !important; }</style></noscript>
 
   {% include "page/schema-general.liquid" %}
 

@@ -51,7 +51,7 @@
   /* Images, iframes and code blocks. */
   --radius-media: 0.75rem;
   --radius-control: 1rem;
-  --radius-surface: 2rem;
+  --radius-surface: 1.25rem;
   font-family: var(--font-site);
   --gutter: clamp(1.125rem, 0.5rem + 2vw, 3rem);
   --gap: clamp(3rem, 3.5vw, 4.5rem);
@@ -84,6 +84,7 @@
 *::after {
   box-sizing: border-box;
   min-inline-size: 0;
+  corner-shape: squircle;
 }
 body {
   margin: 0;
@@ -100,24 +101,6 @@ button,
 select,
 textarea {
   border-radius: var(--radius-control);
-}
-@supports (corner-shape: squircle) {
-  :is(
-    .avatar,
-    .prose img,
-    .prose iframe,
-    pre,
-    button,
-    input,
-    select,
-    textarea,
-    .outdated-mark,
-    .code-frame,
-    .discussion,
-    .author-links a
-  ) {
-    corner-shape: squircle;
-  }
 }
 button,
 a,
@@ -164,7 +147,10 @@ figure {
 }
 h1,
 h2,
-h3 {
+h3,
+h4,
+h5,
+h6 {
   text-wrap: balance;
 }
 .visually-hidden {
@@ -788,10 +774,6 @@ blockquote {
     line-height: 1rem;
     margin-block-end: 1rem;
   }
-  .reactions-side .reaction-buttons {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-  }
 
 }
 /* The rail changes role at the same point where it no longer fits beside the note. */
@@ -867,7 +849,7 @@ blockquote {
   flex-direction: column;
   gap: var(--space-6);
   margin-block-start: var(--space-12);
-  padding: clamp(1.25rem, 0.75rem + 2vw, 2.5rem);
+  padding: clamp(1.25rem, 0.75rem + 1.5vw, 2rem);
   border: 1px solid var(--line);
   border-radius: var(--radius-surface);
   background: light-dark(var(--surface), var(--card));
@@ -1195,7 +1177,7 @@ blockquote {
   text-align: end;
 }
 /* The external arrow in running text stays quieter than the link itself. */
-.prose a > .external-arrow {
+.prose a > .external-arrow::after {
   inline-size: 0.8em;
   block-size: 0.8em;
   margin-inline-start: 0.15em;
@@ -1262,7 +1244,8 @@ blockquote {
   gap: 0.25rem;
   min-block-size: 2rem;
   min-inline-size: 2.75rem;
-  padding: 0;
+  padding-block: 0;
+  padding-inline: 0.625rem;
   border: none;
   border-radius: 2rem;
   background-color: transparent;
@@ -1389,6 +1372,32 @@ blockquote {
 .comment-form .form-note {
   color: var(--muted);
   font-size: var(--text-small);
+}
+.comment-form .form-note[data-error] {
+  color: var(--accent);
+}
+.comment-form .form-note[data-loading] {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .comment-form .form-note[data-loading]::before {
+    content: '';
+    flex: none;
+    inline-size: 0.9em;
+    block-size: 0.9em;
+    border: 2px solid color-mix(in oklch, currentColor 25%, transparent);
+    border-block-start-color: currentColor;
+    border-radius: 50%;
+    corner-shape: round;
+    animation: comment-spin 0.8s linear infinite;
+  }
+}
+@keyframes comment-spin {
+  to {
+    rotate: 1turn;
+  }
 }
 .comment-header time {
   font-size: var(--text-caption);

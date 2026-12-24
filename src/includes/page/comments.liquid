@@ -1,4 +1,4 @@
-<div class="comments" data-comments="{{ page.url }}">
+<div class="comments" data-comments="{{ page.url }}" aria-busy="true">
   <ol class="comments-list" id="comments-list" aria-label="Комментарии" hidden></ol>
   <form class="comment-form" aria-label="Добавить комментарий">
     <fieldset disabled hidden>
@@ -16,8 +16,8 @@
       <div data-turnstile></div>
       <button class="comment-submit" type="submit">Добавить комментарий</button>
     </fieldset>
-    <p class="form-note" role="status" data-comment-status></p>
+    <p class="form-note" role="status" data-comment-status data-loading>Загрузка комментариев…</p>
     <noscript><p class="form-note">Для комментариев включите JavaScript.</p></noscript>
   </form>
-  <script src="/assets/js/comments.js" type="module"></script>
+  <script src="/assets/js/comments.js" type="module" onerror="const c=this.closest('[data-comments]');const s=c?.querySelector('[data-comment-status]');c?.removeAttribute('aria-busy');if(s){delete s.dataset.loading;s.dataset.error='';s.textContent='Не удалось загрузить комментарии.';}"></script>
 </div>

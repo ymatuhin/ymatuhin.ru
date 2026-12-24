@@ -33,6 +33,8 @@
   inline-size: 0.5rem;
   border-inline-start: 1px solid var(--widget-bracket-color);
   border-block: 1px solid var(--widget-bracket-color);
+  border-start-start-radius: var(--radius-small);
+  border-end-start-radius: var(--radius-small);
   pointer-events: none;
 }
 /* The last visible li wins: items inside a closed «Ещё N» are skipped and don't count as anchors. */
@@ -51,6 +53,17 @@
   inline-size: 0.5rem;
   border-block-start: 1px solid var(--widget-bracket-color);
   pointer-events: none;
+}
+/* The bracket draws the rounded upper arm, so the first item skips its straight tick. */
+.sidebar-widget > ul > li:first-child::before {
+  content: none;
+}
+/* With anchor positioning the bracket's lower arm meets the last visible item directly. */
+@supports (inset-block-end: anchor(top)) {
+  .sidebar-widget:not(:has(.show-more[open])) > ul > li:last-child::before,
+  .sidebar-widget .show-more[open] > ul > li:last-child::before {
+    content: none;
+  }
 }
 .sidebar-widget h2,
 .article-side .sidebar-widget h2 {

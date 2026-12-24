@@ -48,15 +48,25 @@ export function addExternalLinkSecurityAttrs(content) {
   });
 }
 
+const graphemeSegmenter = new Intl.Segmenter();
+
+function trailingGraphemeRange(rawText) {
+  const trimmed = rawText.replace(/(?:\s|&nbsp;|&#160;|&#xa0;)+$/i, '');
+  if (!trimmed) return null;
+  const entity = trimmed.match(/&(?:#\d+|#x[\da-f]+|[a-z][\da-z]+);$/i);
+  const length = entity ? entity[0].length : [...graphemeSegmenter.segment(trimmed)].at(-1).segment.length;
+  return { start: trimmed.length - length, end: trimmed.length };
+}
+
 export function addExternalLinkArrows(content) {
   if (!this.outputPath?.endsWith('.html')) return content;
   const ownHost = new URL(site.url).hostname.replace(/^www\./, '');
   const doc = parseDocument(content, { withStartIndices: true, withEndIndices: true });
   const links = DomUtils.findAll((node) => node.name === 'a' && node.attribs.href, doc.children);
-  // An empty span drawn with a CSS mask: an inline SVG with a <path> child makes the HTML minifier
-  // drop the space after </a> («Lifehacker↗и»). The word joiner keeps the arrow on the word's line.
-  const arrow = '&#8288;<span class="external-arrow" aria-hidden="true"></span>';
-  const insertions = [];
+  // Wrap the last grapheme with the ::after arrow inside white-space: nowrap so the inline-block
+  // arrow cannot wrap onto a line on its own; fall back to an empty span after nested tags.
+  const fallbackArrow = '&#8288;<span class="external-arrow" aria-hidden="true"></span>';
+  const patches = [];
   for (const link of links) {
     let target;
     try { target = new URL(link.attribs.href, site.url); } catch { continue; }
@@ -68,10 +78,22 @@ export function addExternalLinkArrows(content) {
     if (ancestor) continue;
     // Patch the original source so scripts, code examples and SVG markup stay intact.
     const close = content.slice(link.startIndex, link.endIndex + 1).match(/<\/a\s*>$/i);
-    if (close) insertions.push(link.endIndex + 1 - close[0].length);
+    if (!close) continue;
+    const lastChild = link.children.at(-1);
+    const tail = lastChild?.type === 'text' && lastChild.startIndex != null && lastChild.endIndex != null
+      ? trailingGraphemeRange(content.slice(lastChild.startIndex, lastChild.endIndex + 1))
+      : null;
+    if (tail) {
+      const start = lastChild.startIndex + tail.start;
+      const end = lastChild.startIndex + tail.end;
+      patches.push({ start, end, html: `<span class="external-arrow">${content.slice(start, end)}</span>` });
+    } else {
+      const index = link.endIndex + 1 - close[0].length;
+      patches.push({ start: index, end: index, html: fallbackArrow });
+    }
   }
-  for (const index of insertions.sort((a, b) => b - a)) {
-    content = content.slice(0, index) + arrow + content.slice(index);
+  for (const { start, end, html } of patches.sort((a, b) => b.start - a.start)) {
+    content = content.slice(0, start) + html + content.slice(end);
   }
   return content;
 }

@@ -1,21 +1,25 @@
 a > .external-arrow {
+  white-space: nowrap;
+  flex: none;
+}
+a > .external-arrow::after {
+  content: '';
   display: inline-block;
   inline-size: 1em;
   block-size: 1em;
   margin-inline-start: 0.2em;
   vertical-align: -0.125em;
-  flex: none;
   background: currentColor;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12 12 4M4 4h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 @media (forced-colors: active) {
-  a > .external-arrow {
+  a > .external-arrow::after {
     forced-color-adjust: none;
     background: LinkText;
   }
 }
 @media print {
-  a > .external-arrow {
+  a > .external-arrow::after {
     display: none;
   }
 }

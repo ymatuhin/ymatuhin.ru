@@ -255,6 +255,7 @@
 }
 .post-list .is-mini .reaction {
   min-inline-size: 2rem;
+  padding-inline: 0.5rem;
 }
 .post-list .is-mini .reaction-emoji {
   font-size: 0.875rem;
