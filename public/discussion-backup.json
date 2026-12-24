@@ -1,4 +1,20 @@
 {
-  "reactions": [],
+  "reactions": [
+    {
+      "note": "/posts/session-storage-use-cases/",
+      "emoji": "fire",
+      "total": 2
+    },
+    {
+      "note": "/posts/session-storage-use-cases/",
+      "emoji": "like",
+      "total": 1
+    },
+    {
+      "note": "/posts/telegram-42/",
+      "emoji": "fire",
+      "total": 1
+    }
+  ],
   "comments": []
 }
