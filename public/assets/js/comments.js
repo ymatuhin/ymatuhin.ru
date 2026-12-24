@@ -38,7 +38,14 @@ if (comments) {
       fieldset.hidden = true;
       setStatus('Не удалось загрузить комментарии.', { error: true });
     } else {
-      for (const comment of data.comments) appendComment(comment);
+      // Older backups can contain deleted comments without any remaining replies.
+      const parents = new Set();
+      for (const comment of data.comments.toReversed()) {
+        if (comment.nickname || parents.has(comment.id)) parents.add(comment.parent);
+      }
+      for (const comment of data.comments) {
+        if (comment.nickname || parents.has(comment.id)) appendComment(comment);
+      }
       if (!canComment) {
         fieldset.hidden = true;
         setStatus('Добавление комментариев временно недоступно.');
@@ -165,20 +172,46 @@ if (comments) {
     item.className = 'comment-item';
     item.dataset.id = id;
     item.dataset.depth = String(depth);
+    let article;
+    if (comment.nickname) {
+      article = appendArticle(item, comment);
+    } else {
+      const label = document.createElement('span');
+      label.className = 'comment-deleted';
+      label.textContent = comment.body;
+      item.append(label);
+    }
+    let destination = list;
+    if (parentItem) {
+      destination = parentItem.querySelector(':scope > .comment-replies');
+      if (!destination) {
+        destination = document.createElement('ol');
+        destination.className = 'comment-replies';
+        const parentName = parentItem.querySelector('.comment-nickname')?.textContent;
+        destination.setAttribute('aria-label', parentName ? `Ответы для ${parentName}` : 'Ответы на удалённый комментарий');
+        parentItem.append(destination);
+      }
+    }
+    destination.append(item);
+    list.hidden = false;
+    return article;
+  }
+
+  function appendArticle(item, comment) {
+    const { id, depth } = comment;
     item.innerHTML = '<article tabindex="-1"><header class="comment-header"><strong class="comment-nickname"></strong><time></time></header><p class="comment-body"></p></article>';
     const article = item.querySelector('article');
     const name = item.querySelector('.comment-nickname');
     name.id = `comment-name-${id}`;
-    name.textContent = comment.nickname || comment.body;
+    name.textContent = comment.nickname;
     const createdAt = new Date(comment.created);
     const time = item.querySelector('time');
     time.dateTime = createdAt.toISOString();
     time.textContent = createdAt.toLocaleString('ru-RU', { dateStyle: 'short', timeStyle: 'short' });
     time.title = createdAt.toLocaleString('ru-RU');
     article.setAttribute('aria-labelledby', name.id);
-    if (comment.nickname) item.querySelector('.comment-body').textContent = comment.body;
-    else item.querySelector('.comment-body').remove();
-    if (canComment && comment.nickname && depth < 3) {
+    item.querySelector('.comment-body').textContent = comment.body;
+    if (canComment && depth < 3) {
       const reply = document.createElement('button');
       reply.type = 'button';
       reply.className = 'comment-text-button';
@@ -187,20 +220,6 @@ if (comments) {
       reply.setAttribute('aria-label', `Ответить ${comment.nickname}`);
       article.append(reply);
     }
-    let destination = list;
-    if (parentItem) {
-      destination = parentItem.querySelector(':scope > .comment-replies');
-      if (!destination) {
-        destination = document.createElement('ol');
-        destination.className = 'comment-replies';
-        const parentName = parentItem.querySelector('.comment-nickname').textContent;
-        destination.setAttribute('aria-label', parentItem.querySelector('.comment-body')
-          ? `Ответы для ${parentName}` : 'Ответы на удалённый комментарий');
-        parentItem.append(destination);
-      }
-    }
-    destination.append(item);
-    list.hidden = false;
     return article;
   }
 }

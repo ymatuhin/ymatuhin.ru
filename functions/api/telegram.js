@@ -55,9 +55,19 @@ export async function onRequestPost({ request, env }) {
   const [, action, id] = match;
   const message_id = message.message_id;
   if (action === 'confirm') {
-    // An empty nickname is reserved for deleted comments. DELETE would cascade to replies.
-    await env.DB.prepare("UPDATE comments SET nickname = '', body = 'Комментарий удалён' WHERE id = ? AND nickname != ''")
-      .bind(id).run();
+    // Clear the author first, then prune empty branches from the deepest replies up.
+    // Never DELETE a parent with replies: the foreign key would cascade.
+    const comment = await env.DB.prepare(`
+      UPDATE comments SET nickname = '', body = 'Комментарий удалён' WHERE id = ? RETURNING note
+    `).bind(id).first();
+    if (comment) {
+      const prune = env.DB.prepare(`
+        DELETE FROM comments
+        WHERE note = ? AND depth = ? AND nickname = ''
+          AND NOT EXISTS (SELECT 1 FROM comments reply WHERE reply.parent = comments.id)
+      `);
+      await env.DB.batch([3, 2, 1].map(depth => prune.bind(comment.note, depth)));
+    }
     await telegram(env, 'editMessageText', { message_id, text: `Комментарий №${id} удалён` });
   } else {
     await telegram(env, 'editMessageReplyMarkup', { message_id, reply_markup: keyboard(id, action === 'delete') });

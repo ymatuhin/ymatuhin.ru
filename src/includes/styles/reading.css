@@ -1368,6 +1368,7 @@ blockquote {
   align-items: baseline;
   gap: var(--space-1) var(--space-3);
 }
+.comment-deleted,
 .comment-header time,
 .comment-form .form-note {
   color: var(--muted);
@@ -1485,9 +1486,13 @@ blockquote {
   font-size: var(--text-small);
   font-weight: 600;
 }
-.comment-submit:active {
+.comment-submit:disabled {
+  background: var(--line);
+  color: var(--muted);
+  cursor: default;
+}
+.comment-submit:enabled:active {
   background: var(--accent-hover);
-  color: var(--on-accent);
 }
 .comment-text-button {
   padding: 0;

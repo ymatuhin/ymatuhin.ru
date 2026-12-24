@@ -1,4 +1,5 @@
 import fs from 'fs';
+import { createHash } from 'node:crypto';
 import markdownIt from 'markdown-it';
 import markdownItAttrs from 'markdown-it-attrs';
 import syntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
@@ -34,6 +35,8 @@ export default function (eleventyConfig) {
 
   // Global data
   eleventyConfig.addGlobalData('site', siteData);
+  const commentsVersion = createHash('sha256').update(fs.readFileSync('public/assets/js/comments.js')).digest('hex').slice(0, 12);
+  eleventyConfig.addGlobalData('commentsVersion', commentsVersion);
 
   // Bundles
   eleventyConfig.addBundle('css');

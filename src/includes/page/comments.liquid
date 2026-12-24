@@ -19,5 +19,5 @@
     <p class="form-note" role="status" data-comment-status data-loading>Загрузка комментариев…</p>
     <noscript><p class="form-note">Для комментариев включите JavaScript.</p></noscript>
   </form>
-  <script src="/assets/js/comments.js" type="module" onerror="const c=this.closest('[data-comments]');const s=c?.querySelector('[data-comment-status]');c?.removeAttribute('aria-busy');if(s){delete s.dataset.loading;s.dataset.error='';s.textContent='Не удалось загрузить комментарии.';}"></script>
+  <script src="/assets/js/comments.js?v={{ commentsVersion }}" type="module" onerror="const c=this.closest('[data-comments]');const s=c?.querySelector('[data-comment-status]');c?.removeAttribute('aria-busy');if(s){delete s.dataset.loading;s.dataset.error='';s.textContent='Не удалось загрузить комментарии.';}"></script>
 </div>

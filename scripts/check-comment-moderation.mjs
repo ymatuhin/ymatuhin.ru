@@ -18,6 +18,7 @@ const db = new DatabaseSync(':memory:');
 db.exec(readFileSync('migrations/0001_discussion.sql', 'utf8'));
 const env = {
   DB: {
+    batch: statements => statements.map(statement => statement.run()),
     prepare(sql) {
       const statement = db.prepare(sql);
       return { bind: (...args) => ({ first: () => statement.get(...args), run: () => statement.run(...args) }) };
@@ -85,4 +86,28 @@ assert.equal(root().body, 'Комментарий удалён');
 assert.equal(db.prepare('SELECT body FROM comments WHERE parent = 1').get().body, 'Я'.repeat(5000));
 assert.equal(await post(1, 'Поздний ответ'), 400);
 assert.equal(calls.filter(call => call.method === 'sendMessage').length, 2);
+async function remove(id, markup) {
+  assert.equal(await click(markup, `delete:${id}`), 200);
+  assert.equal(await click(calls.at(-1).reply_markup, `confirm:${id}`), 200);
+}
+
+assert.equal(await post(2, 'Вложенный ответ'), 201);
+const nested = calls.at(-1).reply_markup;
+await remove(2, calls[1].reply_markup);
+assert.equal(db.prepare('SELECT count(*) AS total FROM comments').get().total, 3);
+await remove(3, nested);
+assert.equal(db.prepare('SELECT count(*) AS total FROM comments').get().total, 0);
+
+assert.equal(await post(null, 'Без ответов'), 201);
+await remove(4, calls.at(-1).reply_markup);
+assert.equal(db.prepare('SELECT count(*) AS total FROM comments').get().total, 0);
+assert.equal(await post(null, 'Родитель'), 201);
+const parent = calls.at(-1).reply_markup;
+assert.equal(await post(5, 'Первый ответ'), 201);
+const first = calls.at(-1).reply_markup;
+assert.equal(await post(5, 'Второй ответ'), 201);
+await remove(5, parent);
+await remove(6, first);
+assert.deepEqual(db.prepare('SELECT body FROM comments ORDER BY id').all().map(row => row.body),
+  ['Комментарий удалён', 'Второй ответ']);
 console.log('Проверки уведомлений и удаления комментариев прошли.');
