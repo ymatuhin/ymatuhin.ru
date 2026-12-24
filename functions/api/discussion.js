@@ -1,4 +1,4 @@
-import reading from '../../src/data/reading.json' with { type: 'json' };
+import reading from '../../src/data/reading.json';
 
 const emojis = reading.reactions.map(({ id }) => id);
 const error = (status) => new Response(null, { status });
