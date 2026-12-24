@@ -169,15 +169,16 @@ if (comments) {
     const article = item.querySelector('article');
     const name = item.querySelector('.comment-nickname');
     name.id = `comment-name-${id}`;
-    name.textContent = comment.nickname;
+    name.textContent = comment.nickname || comment.body;
     const createdAt = new Date(comment.created);
     const time = item.querySelector('time');
     time.dateTime = createdAt.toISOString();
     time.textContent = createdAt.toLocaleString('ru-RU', { dateStyle: 'short', timeStyle: 'short' });
     time.title = createdAt.toLocaleString('ru-RU');
     article.setAttribute('aria-labelledby', name.id);
-    item.querySelector('.comment-body').textContent = comment.body;
-    if (canComment && depth < 3) {
+    if (comment.nickname) item.querySelector('.comment-body').textContent = comment.body;
+    else item.querySelector('.comment-body').remove();
+    if (canComment && comment.nickname && depth < 3) {
       const reply = document.createElement('button');
       reply.type = 'button';
       reply.className = 'comment-text-button';
@@ -192,7 +193,9 @@ if (comments) {
       if (!destination) {
         destination = document.createElement('ol');
         destination.className = 'comment-replies';
-        destination.setAttribute('aria-label', `Ответы для ${parentItem.querySelector('.comment-nickname').textContent}`);
+        const parentName = parentItem.querySelector('.comment-nickname').textContent;
+        destination.setAttribute('aria-label', parentItem.querySelector('.comment-body')
+          ? `Ответы для ${parentName}` : 'Ответы на удалённый комментарий');
         parentItem.append(destination);
       }
     }

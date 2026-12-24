@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/api/discussion"],
+  "include": ["/api/discussion", "/api/telegram"],
   "exclude": []
 }

@@ -27,7 +27,7 @@ pnpm build   # production build to _site/
 
 ## Реакции и комментарии
 
-Сайт собирается как раньше. Pages Functions обслуживает только `/api/discussion`.
+Pages Functions обслуживает обсуждения на `/api/discussion` и кнопки Telegram на `/api/telegram`.
 Eleventy записывает в `/discussion.json` адреса опубликованных заметок и признак,
 разрешены ли комментарии. При смене адреса заметки обнови поле `note` в обеих таблицах.
 
@@ -39,7 +39,27 @@ Eleventy записывает в `/discussion.json` адреса опублик�
 4. Для защиты от частых прямых запросов создай в зоне домена [правило Rate limiting](https://developers.cloudflare.com/waf/rate-limiting-rules/) с условием `(http.request.uri.path eq "/api/discussion")`. Начни с 30 запросов за 10 секунд с одного IP и блокировки на 10 секунд. Порог общий для читателей за одним IP. Правило зоны не распространяется на `*.pages.dev`.
 5. После настройки нужен новый деплой Pages с папкой `functions` из репозитория.
 
-Для модерации найди комментарий в D1 по адресу заметки и `id`. Удаление строки удаляет и ветку ответов. Чтобы оставить ответы, замени текст и ник у этой строки.
+### Уведомления и удаление в Telegram
+
+1. Создай отдельного бота через [@BotFather](https://t.me/BotFather) командой `/newbot`. Открой личный чат с новым ботом и отправь `/start`.
+2. В терминале задай переменную `TELEGRAM_BOT_TOKEN` с токеном бота. До подключения сайта выполни `curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getUpdates"`. Найди своё сообщение и скопируй `message.chat.id`. Проверь имя отправителя и тип чата `private`.
+3. Сгенерируй секрет командой `openssl rand -hex 32` и задай его в терминале как `TELEGRAM_WEBHOOK_SECRET`. В Cloudflare Pages → Settings → Variables and Secrets для Production добавь три секрета — `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET` и `TELEGRAM_CHAT_ID` (числовой ID из шага 2). Не записывай их в репозиторий.
+4. После деплоя [подключи обработчик нажатий](https://core.telegram.org/bots/api#setwebhook). В ответе должно быть `"ok":true`.
+
+```sh
+curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setWebhook" \
+  --data-urlencode 'url=https://ymatuhin.ru/api/telegram' \
+  --data-urlencode "secret_token=${TELEGRAM_WEBHOOK_SECRET}" \
+  --data-urlencode 'allowed_updates=["callback_query"]'
+```
+
+Бот присылает новые комментарии и ответы со ссылкой на заметку. Длинное уведомление сокращается до 4096 символов. Если Telegram недоступен, комментарий сохранится. Повторной отправки уведомления нет.
+
+Нажми «Удалить», затем «Да, удалить» или «Отмена». После подтверждения сайт показывает «Комментарий удалён» и сохраняет ответы. Напрямую ответить на удалённый комментарий нельзя. Для старых комментариев без уведомления выполни в D1 `UPDATE comments SET nickname = '', body = 'Комментарий удалён' WHERE id = 123;`, заменив 123 нужным ID. Команда `DELETE` удалит и ответы.
+
+Браузер может использовать старый ответ API до минуты. При сбое API старый текст может появляться до публикации обновлённого бэкапа. Удаление из D1 не очищает историю Git.
+
+Локальная проверка с SQLite и имитацией Telegram и Turnstile — `node scripts/check-comment-moderation.mjs` (Node.js 24).
 
 ### Ежедневный бэкап и фолбэк
 

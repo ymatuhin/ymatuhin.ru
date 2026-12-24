@@ -1,4 +1,5 @@
 import reading from '../../src/data/reading.json';
+import { notifyComment } from './telegram.js';
 
 const emojis = reading.reactions.map(({ id }) => id);
 const error = (status) => new Response(null, { status });
@@ -35,7 +36,7 @@ async function read(env, url, reader) {
   return Response.json(data, { headers: { 'Cache-Control': 'private, max-age=60', Vary: 'Cookie' } });
 }
 
-async function addComment(env, note, input, hostname) {
+async function addComment({ env, waitUntil }, note, input, hostname) {
   const { parent, token } = input;
   const nickname = typeof input.nickname === 'string' && input.nickname.trim();
   const body = typeof input.body === 'string' && input.body.trim();
@@ -56,13 +57,16 @@ async function addComment(env, note, input, hostname) {
     INSERT INTO comments (note, parent, depth, nickname, body)
     SELECT ?1, ?2, coalesce(p.depth, 0) + 1, ?3, ?4
     FROM (SELECT 1) LEFT JOIN comments p ON p.id = ?2
-    WHERE ?2 IS NULL OR (p.note = ?1 AND p.depth < 3)
+    WHERE ?2 IS NULL OR (p.note = ?1 AND p.depth < 3 AND p.nickname != '')
     RETURNING id, parent, depth, nickname, body, created
   `).bind(note, parent, nickname, body).first();
-  return comment ? Response.json(comment, { status: 201 }) : error(400);
+  if (!comment) return error(400);
+  waitUntil(notifyComment(env, note, comment));
+  return Response.json(comment, { status: 201 });
 }
 
-export async function onRequest({ request, env }) {
+export async function onRequest(context) {
+  const { request, env } = context;
   const url = new URL(request.url);
   const reader = request.headers.get('Cookie')?.match(/(?:^|; *)__Host-reader=([a-f0-9-]{36})(?:;|$)/)?.[1];
   if (request.method === 'GET') {
@@ -82,7 +86,7 @@ export async function onRequest({ request, env }) {
   if (typeof note !== 'string' || !url.searchParams.getAll('note').includes(note)) return error(400);
   const notes = await (await env.ASSETS.fetch(new URL('/discussion.json', url))).json();
   if (!Object.hasOwn(notes, note)) return error(404);
-  if (input.type === 'comment' && notes[note]) return addComment(env, note, input, url.hostname);
+  if (input.type === 'comment' && notes[note]) return addComment(context, note, input, url.hostname);
   if (input.type !== 'reactions' || !reader || !validCounts(input.counts) || !validCounts(input.previous)) return error(400);
 
   // Compare the previous selection atomically so a stale tab cannot overwrite another one.
