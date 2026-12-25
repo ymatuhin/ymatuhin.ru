@@ -1,6 +1,11 @@
 {
   "reactions": [
     {
+      "note": "/posts/pingometer-update/",
+      "emoji": "fire",
+      "total": 1
+    },
+    {
       "note": "/posts/session-storage-use-cases/",
       "emoji": "fire",
       "total": 2
